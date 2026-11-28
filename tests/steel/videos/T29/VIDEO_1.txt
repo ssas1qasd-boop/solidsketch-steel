@@ -1,0 +1,16 @@
+T29 · End plate (29) · VIDEO 1 (docs/steel/PARITY.md "Group 1 Tekla parity: the two-video method")
+
+URL:      https://www.youtube.com/watch?v=-rjRW7J65oA · channel Mohamed Magdi ("02I End Plate 29 in Tekla Structures"), Tekla 2020, Arabic, mm.
+Found:    YouTube Data API; screening gemini-3-flash-preview: End plate (29) 01:28-09:08 with values typed.
+Reads:    static, 1 fps, high resolution, gemini-3.6-flash, 7 pieces 00:00-10:00 (read_v1_-rjRW7J65oA.json, job t29_v1.json). No frames.
+Character: a tour of the 29's options on one column / beam joint, each tried and modified in turn (not one final example):
+  Picture   gap 1 -> 0 -> 20 -> 0 (01:27-02:10, Modify each); top -40, bottom -80 (02:59 / 03:03).
+  Parts     End plate t 20, b 180, h 560 (03:18-03:29); seat t 12 (03:39); L seat profile (03:50, read "PL300*10", unclear); fitting plate
+            t 12 (04:16); folded plate t 12, b 500 (04:28-04:52, then cleared); stiffeners t 12 (05:01); upper / lower haunch stiffeners
+            t 10 / 20 (05:40-05:43); at 05:40 end plate read 20 x 65 x 560 (b unclear).
+  General / Parameters  stiffener offsets 40, positions 120 / 120 (06:40-07:01); top / bottom 30 then cleared (07:16-07:31).
+  Bolts     M20, A325N, tolerance 2, Site (08:06-08:13); top / bottom edge -40 / -40 (08:17-08:19); vertical spacing 5*120 (08:23).
+  Symbol green throughout; status bar selection prompts only.
+Members: profiles NOT read (column / beam I-sections, the beam on the column flange).
+Not settled: the final state (the last Modify after 08:24 and which options were left on), the profiles. A second static read of
+  08:00-09:10 and the owner's frames (08:24, 09:05) are needed before this becomes a golden case.

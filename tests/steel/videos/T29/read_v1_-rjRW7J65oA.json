@@ -379,6 +379,693 @@
     "geometry": "End plate (29) joint connecting a horizontal blue I-beam to a vertical red column flange. Parameters tested include top/bottom offset projections, End plate thickness/width/height (20x180x560 mm), seat plate thickness (12 mm), L seat profile specification (PL300*10), and filler/fitting plate thickness (12 mm).",
     "notes": "Video tutorial demonstrating parameter inputs in End plate (29) component properties within Tekla Structures 2020."
    }
+  },
+  {
+   "seconds": [
+    255,
+    345
+   ],
+   "span": [
+    "04:15",
+    "05:45"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 942,
+    "totalTokenCount": 27890,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 515,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "I-section (red)",
+      "t": "04:15",
+      "how": "main member connected by end plate",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "I-section (blue)",
+      "t": "04:15",
+      "how": "secondary member connected to column flange",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Folded Plate t",
+      "value": "12.00",
+      "t": "04:28",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Folded Plate b",
+      "value": "500.00 500.00",
+      "t": "04:43",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Folded Plate b",
+      "value": "",
+      "t": "04:52",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Stiffeners t",
+      "value": "12.00",
+      "t": "05:01",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Upper haunch stiff t",
+      "value": "10.00",
+      "t": "05:40",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Lower haunch stiff t",
+      "value": "20.00",
+      "t": "05:43",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:16",
+      "button": "Modify"
+     },
+     {
+      "t": "04:22",
+      "button": "Modify"
+     },
+     {
+      "t": "04:29",
+      "button": "Modify"
+     },
+     {
+      "t": "04:37",
+      "button": "Modify"
+     },
+     {
+      "t": "04:44",
+      "button": "Modify"
+     },
+     {
+      "t": "04:52",
+      "button": "Modify"
+     },
+     {
+      "t": "04:54",
+      "button": "Parameters tab"
+     },
+     {
+      "t": "04:56",
+      "button": "Parts tab"
+     },
+     {
+      "t": "05:02",
+      "button": "Modify"
+     },
+     {
+      "t": "05:44",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:15",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:15",
+      "colour": "green",
+      "selected": true,
+      "how": "visible in 3D model at beam-column connection point",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection (29) attaching a blue steel I-beam to a red steel column flange. Dialog allows configuring end plate dimensions, folded plate extensions, column web/flange stiffeners, and top/bottom haunch web stiffener plates.",
+    "notes": "Demonstrates entering folded plate parameters, stiffeners thickness, and web stiffener variations in component 29."
+   }
+  },
+  {
+   "seconds": [
+    340,
+    430
+   ],
+   "span": [
+    "05:40",
+    "07:10"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 943,
+    "totalTokenCount": 29656,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     }
+    ],
+    "thoughtsTokenCount": 2280,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-section",
+      "t": "05:40",
+      "how": "3D view visual inspection",
+      "sure": true
+     },
+     {
+      "role": "Beam",
+      "profile": "I-section",
+      "t": "05:40",
+      "how": "3D view visual inspection",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "End Plate (t, b, h)",
+      "value": "20.00 65.00 560.00",
+      "t": "05:40",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Stiffeners",
+      "value": "10.00",
+      "t": "05:40",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Upper haunch stiff",
+      "value": "10.00",
+      "t": "05:40",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Lower front stiff",
+      "value": "20.00",
+      "t": "05:42",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Upper stiffener offset",
+      "value": "40.00",
+      "t": "06:40",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Stiffener position box 1",
+      "value": "120.00",
+      "t": "06:57",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Stiffener position box 2",
+      "value": "120.00",
+      "t": "07:01",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Lower front stiff",
+      "value": "10.00",
+      "t": "07:06",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "05:44",
+      "button": "Modify"
+     },
+     {
+      "t": "06:41",
+      "button": "Modify"
+     },
+     {
+      "t": "06:53",
+      "button": "Modify"
+     },
+     {
+      "t": "06:59",
+      "button": "Modify"
+     },
+     {
+      "t": "07:03",
+      "button": "Modify"
+     },
+     {
+      "t": "07:08",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "05:40",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "05:40",
+      "colour": "green",
+      "selected": true,
+      "how": "highlighted in 3D view with green component symbol cone",
+      "sure": true
+     }
+    ],
+    "geometry": "Column attached to beam end plate connection with upper and lower web/flange stiffeners, end plate bolted with standard bolt array.",
+    "notes": "Demonstration of modifying End Plate (29) stiffener parameters, thickness values (10mm vs 20mm), offsets, and position dimensions."
+   }
+  },
+  {
+   "seconds": [
+    425,
+    515
+   ],
+   "span": [
+    "07:05",
+    "08:35"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 1341,
+    "totalTokenCount": 29187,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 1413,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-profile (Main member)",
+      "t": "07:05",
+      "how": "Selected as primary member for End plate (29)",
+      "sure": true
+     },
+     {
+      "role": "Beam / Rafter",
+      "profile": "I-profile (Secondary member)",
+      "t": "07:05",
+      "how": "Connected to column flange via end plate",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Stiffeners",
+      "value": "10.00",
+      "t": "07:05",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Upper haunch stiff",
+      "value": "10.00",
+      "t": "07:05",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Lower haunch stiff",
+      "value": "10.00",
+      "t": "07:06",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Top stiffener extension / clearance offset",
+      "value": "30.00",
+      "t": "07:16",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Bottom stiffener extension / clearance offset",
+      "value": "30.00",
+      "t": "07:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Top stiffener extension / clearance offset",
+      "value": "",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Bottom stiffener extension / clearance offset",
+      "value": "",
+      "t": "07:31",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "20",
+      "t": "08:06",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "A325N",
+      "t": "08:08",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Workshop/Site",
+      "value": "Site",
+      "t": "08:13",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top bolt edge distance",
+      "value": "-40.00",
+      "t": "08:17",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bottom bolt edge distance",
+      "value": "-40.00",
+      "t": "08:19",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt row spacing (Y)",
+      "value": "5*120",
+      "t": "08:23",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:08",
+      "button": "Modify"
+     },
+     {
+      "t": "07:09",
+      "button": "General tab"
+     },
+     {
+      "t": "07:18",
+      "button": "Modify"
+     },
+     {
+      "t": "07:26",
+      "button": "Modify"
+     },
+     {
+      "t": "07:32",
+      "button": "Modify"
+     },
+     {
+      "t": "08:02",
+      "button": "Bolts tab"
+     },
+     {
+      "t": "08:24",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "07:05",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     },
+     {
+      "t": "08:35",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "07:05",
+      "colour": "green",
+      "selected": true,
+      "how": "Green cone component symbol selected in 3D view",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate (29) joint connecting horizontal beam to column flange with upper/lower stiffeners and 5 rows of M20 A325N bolts spaced at 120mm.",
+    "notes": "Demonstrates setting stiffener thickness, testing stiffener offsets in General tab, and configuring bolt diameter, standard, shop/site setting, and spacing array on the Bolts tab."
+   }
+  },
+  {
+   "seconds": [
+    510,
+    600
+   ],
+   "span": [
+    "08:30",
+    "10:00"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 1129,
+    "totalTokenCount": 28207,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 645,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Column",
+       "profile": "I-profile / Column",
+       "t": "08:30",
+       "how": "Primary member in 3D model",
+       "sure": true
+      },
+      {
+       "role": "Beam",
+       "profile": "I-profile / Beam",
+       "t": "08:30",
+       "how": "Secondary member connected via end plate",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolts",
+       "label": "Bolt size",
+       "value": "20",
+       "t": "08:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt standard",
+       "value": "8.8X",
+       "t": "08:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Tolerance",
+       "value": "2.00",
+       "t": "08:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Edge distance Top",
+       "value": "45.00",
+       "t": "08:33",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal bolt spacing",
+       "value": "120.00",
+       "t": "08:33",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Edge distance Side",
+       "value": "45.00",
+       "t": "08:45",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Gap between beam and column",
+       "value": "0.00",
+       "t": "09:08",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End Plate thickness",
+       "value": "20.00",
+       "t": "09:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End Plate width",
+       "value": "180.00",
+       "t": "09:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End Plate height",
+       "value": "560.00",
+       "t": "09:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Stiffeners thickness",
+       "value": "10.00",
+       "t": "09:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Upper front stiffener thickness",
+       "value": "10.00",
+       "t": "09:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Lower front stiffener thickness",
+       "value": "10.00",
+       "t": "09:18",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "09:01",
+       "button": "Notch tab"
+      },
+      {
+       "t": "09:07",
+       "button": "Picture tab"
+      },
+      {
+       "t": "09:17",
+       "button": "Parts tab"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "08:30",
+       "text": "1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "08:30",
+       "colour": "green",
+       "selected": true,
+       "how": "Green component symbol displayed in 3D view at connection location",
+       "sure": true
+      }
+     ],
+     "geometry": "End plate connection (component 29) connecting a beam to a column flange, featuring stiffeners on the column web and beam flanges, with multiple bolt rows.",
+     "notes": "The presenter compares End plate (29) with End plate (144), highlighting differences in stiffeners and notch details."
+    }
+   ]
   }
- ]
+ ],
+ "rotations": []
 }

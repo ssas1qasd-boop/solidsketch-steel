@@ -1,0 +1,1179 @@
+{
+ "url": "https://www.youtube.com/watch?v=G7ILRDoE0GU",
+ "component": "End plate (29)",
+ "model_asked": "gemini-3.8-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    170
+   ],
+   "span": [
+    "00:00",
+    "02:50"
+   ],
+   "ask": "the members: which profiles (property pane, labels, typed text, narration), the column / beam positions and rotations, which face the beam frames into (column flange or web), the slope / skew.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 49555,
+    "candidatesTokenCount": 720,
+    "totalTokenCount": 51688,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 49131
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 424
+     }
+    ],
+    "thoughtsTokenCount": 1413,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "UC305*305*118",
+      "t": "01:23",
+      "how": "pdf drawing detail Section 2-2 label UC305*305*118",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "UB203*102*23",
+      "t": "01:23",
+      "how": "pdf drawing detail Section 2-2 label UB203*102*23",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "\ubd80\uc7ac (Parts)",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 (End plate) t",
+      "value": "10.00",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac (Parts)",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 (End plate) b",
+      "value": "120.00",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac (Parts)",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 (End plate) h",
+      "value": "230.00",
+      "t": "02:47",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:06",
+      "button": "\uc751\uc6a9 \ud504\ub85c\uadf8\ub7a8 \ubc0f \ucef4\ud3ec\ub10c\ud2b8 (Applications & Components panel button)"
+     },
+     {
+      "t": "02:42",
+      "button": "End plate (29) component icon"
+     },
+     {
+      "t": "02:47",
+      "button": "\ubd80\uc7ac (Parts) tab in End plate (29) properties dialog"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:00",
+      "text": "\uc774\ub3d9(\uc120 \ud604\uc7ac \ud398\uc774\uc988: 1, \ud398\uc774\uc988 1; 1 \uac1d\uccb4 \ubc0f 0 \ud578\ub4e4 \uc120\ud0dd\ub428",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:03",
+      "colour": "green",
+      "selected": false,
+      "how": "green component symbol visible at connection joint in 3D view",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate joint connecting beam UB203*102*23 to column UC305*305*118 flange using 10mm thick end plate (120 x 230 mm) and 6 M16 bolts.",
+    "notes": "Demonstration of configuring End plate (29) macro component in Tekla Structures for Pipe Rack BIM model."
+   }
+  },
+  {
+   "seconds": [
+    160,
+    250
+   ],
+   "span": [
+    "02:40",
+    "04:10"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26463,
+    "candidatesTokenCount": 1477,
+    "totalTokenCount": 30122,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 453
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 2182,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main",
+      "profile": "UC305*305*118",
+      "t": "02:40",
+      "how": "visible in model",
+      "sure": true
+     },
+     {
+      "role": "secondary",
+      "profile": "UB203*102*23",
+      "t": "02:40",
+      "how": "visible in model",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "\uadf8\ub9bc",
+      "label": "gap",
+      "value": "1.00",
+      "t": "02:43",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 t",
+      "value": "10.00",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 b",
+      "value": "120.00",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 h",
+      "value": "230.00",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2dc\ud2b8 t",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2dc\ud2b8 b",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2dc\ud2b8 h",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "L \uc2dc\ud2b8 t",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "L \uc2dc\ud2b8 b",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "L \uc2dc\ud2b8 h",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8 t",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8 b",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8 h",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8\uc758 \uac1c\uc218(DEF=1)",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc6e8\ube0c \ud50c\ub808\uc774\ud2b8",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2a4\ud2f0\ud504\ub108",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc0c1\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud558\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108",
+      "value": "",
+      "t": "02:47",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:43",
+      "button": "End plate (29) double-click"
+     },
+     {
+      "t": "02:47",
+      "button": "\ubd80\uc7ac tab click"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:40",
+      "text": "\uba54\uc778 \ubd80\uc7ac \uc120\ud0dd",
+      "sure": true
+     },
+     {
+      "t": "02:43",
+      "text": "\ubcf4\uc870 \ubd80\uc7ac \uc120\ud0dd",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:40",
+      "colour": "not visible",
+      "selected": false,
+      "how": "component not yet applied",
+      "sure": true
+     }
+    ],
+    "geometry": "The model shows a column (UC305*305*118) and a beam (UB203*102*23) meeting at a joint. A diagonal brace is also connected to the column. The presenter is preparing to add an end plate connection (29) between the beam and the column flange.",
+    "notes": "The presenter refers to a PDF drawing (PipeRack_Detail.pdf) from 03:04 to 04:10, which specifies the end plate dimensions as 120x230mm with a 10mm thickness, and 6 M16 bolts with specific vertical (60, 55, 55, 60) and horizontal (30, 60, 30) spacing."
+   }
+  },
+  {
+   "seconds": [
+    245,
+    335
+   ],
+   "span": [
+    "04:05",
+    "05:35"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26463,
+    "candidatesTokenCount": 1132,
+    "totalTokenCount": 28269,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 453
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 674,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "UC",
+       "t": "04:14",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "beam",
+       "profile": "I-beam",
+       "t": "04:14",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 t",
+       "value": "10.00",
+       "t": "04:14",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 b",
+       "value": "120.00",
+       "t": "04:14",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 h",
+       "value": "230.00",
+       "t": "04:14",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc2a4\ud2f0\ud504\ub108 t",
+       "value": "10",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \ud06c\uae30",
+       "value": "16",
+       "t": "04:56",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \ud45c\uc900",
+       "value": "T.S.B",
+       "t": "04:59",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ud5c8\uc6a9\uc624\ucc28",
+       "value": "2.00",
+       "t": "05:02",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \uc218 (\uc218\uc9c1)",
+       "value": "3",
+       "t": "05:13",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \uac04\uaca9 (\uc218\uc9c1)",
+       "value": "55.00",
+       "t": "05:13",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \uc218 (\uc218\ud3c9)",
+       "value": "2",
+       "t": "05:13",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ubcfc\ud2b8 \uac04\uaca9 (\uc218\ud3c9)",
+       "value": "60.00",
+       "t": "05:13",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\uc0c1\ub2e8 \uc5f0\ub2e8 \uac70\ub9ac",
+       "value": "60.00",
+       "t": "05:31",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\ud558\ub2e8 \uc5f0\ub2e8 \uac70\ub9ac",
+       "value": "60.00",
+       "t": "05:33",
+       "sure": true
+      },
+      {
+       "tab": "\ubcfc\ud2b8",
+       "label": "\uc88c\uce21 \uc5f0\ub2e8 \uac70\ub9ac",
+       "value": "30.00",
+       "t": "05:13",
+       "sure": true
+      }
+     ],
+     "presses": [],
+     "status_bar": [
+      {
+       "t": "04:14",
+       "text": "0 \uc774\ub3d9(\uc740)\ud604\uc7ac \ud398\uc774\uc9c0: 1, \ud398\uc774\uc9c0 1",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "04:14",
+       "colour": "green",
+       "selected": true,
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "geometry": "An end plate connection between a beam and a column flange. The end plate is 120x230x10mm. There are 6 bolts (2 columns of 3) with 60mm horizontal and 55mm vertical spacing. Stiffeners are added to the column web.",
+     "notes": "The user is configuring the End plate (29) component based on a detail drawing shown at the beginning of the clip."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    330,
+    420
+   ],
+   "span": [
+    "05:30",
+    "07:00"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26463,
+    "candidatesTokenCount": 2398,
+    "totalTokenCount": 34983,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 453
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 6122,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "H-profile",
+      "t": "06:40",
+      "how": "mouse click",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "H-profile",
+      "t": "06:42",
+      "how": "mouse click",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8 \ud06c\uae30",
+      "value": "16",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8 \ud45c\uc900",
+      "value": "7.5.8",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ud5c8\uc6a9\uc624\ucc28",
+      "value": "2.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc7ac\uc9c8\uc758 \uc2a4\ub808\ub4dc",
+      "value": "\uc608",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ud604\uc7a5/\uacf5\uc7a5",
+      "value": "\ud604\uc7a5",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc218\uc9c1",
+      "value": "\uc911\uac04",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ud68c\uc804",
+      "value": "\uc704",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc218\ud3c9",
+      "value": "\uc911\uac04",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc2ac\ub86f \uc704\uce58",
+      "value": "\uc5c6\uc74c",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8",
+      "value": "checked",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ub108\ud2b8",
+      "value": "checked",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8 \uadf8\ub8f9",
+      "value": "\uae30\ubcf8\uac12",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "6",
+      "value": "60.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "7",
+      "value": "60.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "8",
+      "value": "60.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "9",
+      "value": "2",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "2",
+      "value": "30.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "3",
+      "value": "30.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "4",
+      "value": "30.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "5",
+      "value": "30.00",
+      "t": "05:30",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8",
+      "value": "unchecked",
+      "t": "06:02",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "unchecked",
+      "t": "06:03",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "unchecked",
+      "t": "06:04",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ub108\ud2b8",
+      "value": "unchecked",
+      "t": "06:05",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "unchecked",
+      "t": "06:06",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ubcfc\ud2b8",
+      "value": "checked",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\ub108\ud2b8",
+      "value": "checked",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "\ubcfc\ud2b8",
+      "label": "\uc640\uc154",
+      "value": "checked",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "header",
+      "label": "\ub2e4\ub978 \uc774\ub984\uc73c\ub85c \uc800\uc7a5",
+      "value": "UC_END",
+      "t": "06:13",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "06:16",
+      "button": "\ub2e4\ub978 \uc774\ub984\uc73c\ub85c \uc800\uc7a5"
+     },
+     {
+      "t": "06:35",
+      "button": "\uc218\uc815"
+     },
+     {
+      "t": "06:36",
+      "button": "\uc801\uc6a9"
+     },
+     {
+      "t": "06:36",
+      "button": "\ud655\uc778"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "05:30",
+      "text": "0 \uc774\ub3d9(\uc21c \ud604\uc7ac \ud398\uc774\uc9c0: 1, \ud398\uc774\uc9c0 1 1 \uac1d\uccb4 \ubc0f 0 \ud578\ub4e4 \uc120\ud0dd\ub428",
+      "sure": true
+     },
+     {
+      "t": "06:37",
+      "text": "\uba54\uc778 \ubd80\uc7ac \uc120\ud0dd",
+      "sure": true
+     },
+     {
+      "t": "06:40",
+      "text": "\ubcf4\uc870 \ubd80\uc7ac \uc120\ud0dd(\ucd5c\ub300 1\uac1c\uc5d0\uc11c)",
+      "sure": true
+     },
+     {
+      "t": "06:43",
+      "text": "0 \uc774\ub3d9(\uc21c \ud604\uc7ac \ud398\uc774\uc9c0: 1, \ud398\uc774\uc9c0 1 1 \uac1d\uccb4 \ubc0f 0 \ud578\ub4e4 \uc120\ud0dd\ub428",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "06:44",
+      "colour": "green",
+      "selected": false,
+      "how": "component creation",
+      "sure": true
+     }
+    ],
+    "geometry": "The End plate (29) component creates a rectangular plate welded to the end of a beam and bolted to a column flange. The bolt group consists of 6 bolts in a 2x3 array (2 columns, 3 rows). The vertical spacing between bolts is 60mm, and the horizontal spacing is 60mm. Edge distances from the plate edges to the bolt centers are 30mm on all sides.",
+    "notes": "The user configures the bolt group parameters in the 'Bolts' tab, saves the configuration as 'UC_END', and then applies the component by selecting the column as the main part and the beam as the secondary part."
+   }
+  },
+  {
+   "seconds": [
+    415,
+    505
+   ],
+   "span": [
+    "06:55",
+    "08:25"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26463,
+    "candidatesTokenCount": 1215,
+    "totalTokenCount": 29931,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 453
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 2253,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "sure: false",
+      "t": "06:55",
+      "how": "visible",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "sure: false",
+      "t": "06:55",
+      "how": "visible",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "\uadf8\ub9bc",
+      "label": "gap",
+      "value": "1.00",
+      "t": "07:11",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 t",
+      "value": "10.00",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 b",
+      "value": "120.00",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 h",
+      "value": "230.00",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2ec t",
+      "value": "",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "L \uc2dc\ud2b8 t",
+      "value": "",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8 t",
+      "value": "",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud53c\ud305 \ud50c\ub808\uc774\ud2b8\uc758 \uac1c\uc218(DEF=1)",
+      "value": "",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ucef4\ubc18 \ud50c\ub808\uc774\ud2b8 t",
+      "value": "",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2a4\ud2f0\ud504\ub108 t",
+      "value": "10.00",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc2a4\ud2f0\ud504\ub108 t",
+      "value": "",
+      "t": "07:22",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\uc0c1\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108 t",
+      "value": "10.00",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "\ubd80\uc7ac",
+      "label": "\ud558\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108 t",
+      "value": "10.00",
+      "t": "07:14",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:11",
+      "button": "double click component symbol"
+     },
+     {
+      "t": "07:14",
+      "button": "\ubd80\uc7ac"
+     },
+     {
+      "t": "07:23",
+      "button": "\uc218\uc815(M)"
+     },
+     {
+      "t": "07:32",
+      "button": "X"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "06:55",
+      "text": "\uba54\uc778 \ubd80\uc7ac \uc120\ud0dd",
+      "sure": true
+     },
+     {
+      "t": "07:11",
+      "text": "0 \uc774\ub3d9(\uc18c\ud604\uc7ac \ud398\uc774\uc9c0: 1, \ud398\uc774\uc9c0 1",
+      "sure": true
+     },
+     {
+      "t": "07:11",
+      "text": "0 \uac1d\uccb4 \ubc0f 0 \ud578\ub4e4 \uc120\ud0dd\ub428",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "06:55",
+      "colour": "green",
+      "selected": false,
+      "how": "visible",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection between a column and a beam. The column has horizontal stiffeners aligned with the beam flanges. A vertical stiffener on the column web is removed during the clip.",
+    "notes": "The user modifies the End plate (29) component to remove the vertical stiffener by clearing its thickness value in the Parts tab."
+   }
+  },
+  {
+   "seconds": [
+    500,
+    590
+   ],
+   "span": [
+    "08:20",
+    "09:50"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26463,
+    "candidatesTokenCount": 900,
+    "totalTokenCount": 28379,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 453
+     }
+    ],
+    "thoughtsTokenCount": 1016,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Main part",
+       "profile": "H-300x300x10/15",
+       "t": "09:37",
+       "how": "picked column",
+       "sure": true
+      },
+      {
+       "role": "Secondary part",
+       "profile": "H-250x125x6/9",
+       "t": "09:39",
+       "how": "picked beam",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "\uadf8\ub9bc",
+       "label": "Attribute file dropdown",
+       "value": "UC_END",
+       "t": "09:24",
+       "sure": true
+      },
+      {
+       "tab": "\uadf8\ub9bc",
+       "label": "1.00",
+       "value": "1.00",
+       "t": "09:16",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 t",
+       "value": "10.00",
+       "t": "09:30",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 b",
+       "value": "120.00",
+       "t": "09:30",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc5d4\ub4dc \ud50c\ub808\uc774\ud2b8 h",
+       "value": "230.00",
+       "t": "09:30",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\uc0c1\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108 t",
+       "value": "10.00",
+       "t": "09:30",
+       "sure": true
+      },
+      {
+       "tab": "\ubd80\uc7ac",
+       "label": "\ud558\ubd80 \uc218\ud3c9 \uc2a4\ud2f0\ud504\ub108 t",
+       "value": "10.00",
+       "t": "09:30",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "09:27",
+       "button": "\ubd88\ub7ec\uc624\uae30"
+      },
+      {
+       "t": "09:30",
+       "button": "\ubd80\uc7ac tab"
+      },
+      {
+       "t": "09:33",
+       "button": "\uc801\uc6a9"
+      },
+      {
+       "t": "09:34",
+       "button": "\ud655\uc778"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "09:14",
+       "text": "\uba54\uc778 \ubd80\uc7ac \uc120\ud0dd",
+       "sure": true
+      },
+      {
+       "t": "09:36",
+       "text": "\ubcf4\uc870 \ubd80\uc7ac \uc120\ud0dd(\ucd5c\ub300 1\uac1c\uc5d0\uc11c)",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "09:40",
+       "colour": "green",
+       "selected": false,
+       "how": "created",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of an end plate welded to the beam and bolted to the column flange. Two horizontal stiffeners are added to the column web, aligned with the beam flanges.",
+     "notes": "The user loads a saved attribute 'UC_END' for the End plate (29) component before applying it to the column-beam intersection."
+    }
+   ]
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.8-flash",
+   "daily quota used up"
+  ],
+  [
+   "gemini-3.6-flash",
+   "daily quota used up"
+  ]
+ ]
+}

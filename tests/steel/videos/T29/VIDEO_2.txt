@@ -1,0 +1,20 @@
+T29 · End plate (29) · VIDEO 2 (docs/steel/PARITY.md "Group 1 Tekla parity: the two-video method"; "Video reading (free tier only)")
+
+URL:      https://www.youtube.com/watch?v=G7ILRDoE0GU  · channel YounghoSsam ("Tekla Structures 배우기 - End Plate29 컴포넌트"), Korean UI, mm.
+Found:    YouTube Data API (youtube_search.json); screening gemini-3-flash-preview (screen.json): End plate (29) 02:44-09:31, values typed;
+          End plate (144) 15:00-16:36.
+Reads:    static, 1 fps, high resolution (read_v2_G7ILRDoE0GU.json, job tools/video/jobs/t29_v2.json): 00:00-02:50 gemini-3.6-flash;
+          02:40-09:50 gemini-3-flash-preview (3.8 and 3.6 daily quota used up: rotation recorded). No frames.
+Example (first pass; values from one model per piece, to be confirmed by a second static read after the 08:00 UTC quota reset)
+  Members   column UC305*305*118, beam UB203*102*23 (01:23, the drawing detail "Section 2-2" the presenter models from); the beam on the
+            column FLANGE; a brace also meets the column (not part of the 29).
+  Picture   gap 1 (02:43, 07:11).
+  Parts     End plate t 10, b 120, h 230 (02:47, 07:14); seat / L seat / fitting / folded plate blank; stiffeners t 10, upper and lower
+            horizontal stiffeners t 10 (07:14; the column stiffener box cleared at 07:22, Modify 07:23).
+  Bolts     M16, standard "7.5.8" (unclear), tolerance 2, thread in mat Yes, Site (05:30); vertical Middle, horizontal Middle;
+            boxes 6 / 7 / 8 = 60, 9 = 2, 2 / 3 / 4 / 5 = 30 (05:30): read as 3 rows x 2 at 60 / 60, edge distances 30 (model's geometry
+            note: "6 bolts in a 2 x 3 array"). Saved as attributes "UC_END" (06:13), Modify / Apply / OK 06:35-06:36.
+  Result    6 bolts M16 (2 x 3); end plate 120 x 230; symbol green (06:44, 06:55). 09:37: the saved UC_END applied to another joint
+            (H-300x300x10/15 column, H-250x125x6/9 beam).
+Not settled: the box numbering of the Bolts tab (which of 6 / 7 / 8 is the vertical spacing / edge), the bolt standard, the stiffener
+  creation after 07:22. Needs the second read or the owner's frames: 05:30 (Bolts tab), 07:14 / 07:22 (Parts tab).
