@@ -38,3 +38,14 @@ run cost USD 0.632; tests/steel/videos/T29/frames_apify/; a standard run first g
     from Top, edge 40), so the end plate and the bolt group of the two tests can be compared directly.
   Still NOT SETTLED: the profiles (not shown in these frames) and which Parts / Parameters options were left on at the end (the 3D view shows
     column stiffeners and horizontal plates; the Parts tab was not open in 08:26-09:08).
+
+APIFY FRAMES 2 (HD 854 x 480, 00:30-07:09 every 57 s, 8 frames, USD 0.632; frames_apify/-rjRW7J65oA_0-0*.jpg, crop_0709_parts.png).
+  00:30: the presenter's End plate (144) dialog on the same joint (attributes "4M End Plate 144 Content"), M20 6914, 5 x 2 at 120, -40 Top,
+    edges 40 / 40; status bar "Clash check finished and did not detect colliding objects". 01:27: End plate (29) dialog opened, Picture tab
+    (gap 2.00). 02:24 / 03:21: Picture / Parts. 04:18 -> 07:09: the Parts tab while the options are tried.
+  07:09 (the last Parts state, crop_0709_parts.png): End Plate t 20, b 180 (blurred; "100" possible; the 03:26 read 180), h 560; Seat, L seat,
+    Fitting Plate (cleared since 04:16), Folded Plate blank; Stiffeners t 12 (column stiffeners); Upper horiz stiff t 10; Lower horiz stiff t 10
+    (beam horizontal stiffeners: Tekla "horizontal stiffeners created to the beam", positions in the Parameters tab, read 06:40-07:01:
+    offset 40, positions 120 / 120, then 30 / 30 cleared; to be confirmed from frames).
+  The profiles are not in any frame so far (the same column / beam as this presenter's T144 video 1: HEA360 / IPE400 there, NOT confirmed here).
+  NEEDED for video 1: the beam horizontal stiffeners (not built by SolidSketch's T29 yet) and the Parameters tab values (frames 06:35-07:05).
