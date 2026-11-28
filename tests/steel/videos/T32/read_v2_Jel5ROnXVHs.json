@@ -1,0 +1,496 @@
+{
+ "url": "https://www.youtube.com/watch?v=Jel5ROnXVHs",
+ "component": "Welded tee (32)",
+ "model_asked": "gemini-3-flash-preview",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    105
+   ],
+   "span": [
+    "00:00",
+    "01:45"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text, narration), which face the beam frames into, slope / skew.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 30707,
+    "candidatesTokenCount": 2854,
+    "totalTokenCount": 40315,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 362
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 30345
+     }
+    ],
+    "thoughtsTokenCount": 6754,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "primary",
+      "profile": "W16X40",
+      "t": "01:41",
+      "how": "label",
+      "sure": true
+     },
+     {
+      "role": "secondary",
+      "profile": "W12X40",
+      "t": "01:41",
+      "how": "label",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "top left box",
+      "value": "",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "middle right box",
+      "value": "",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom left box",
+      "value": "",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top right box",
+      "value": "",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom right box",
+      "value": "",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom left box",
+      "value": "1/2",
+      "t": "02:06",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top right box",
+      "value": "1/2",
+      "t": "02:11",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom right box",
+      "value": "1/2",
+      "t": "02:16",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top right box",
+      "value": "1",
+      "t": "04:21",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom right box",
+      "value": "1",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Tee Profile",
+      "value": "",
+      "t": "01:45",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Tee Profile",
+      "value": "WT4X9",
+      "t": "02:28",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Tee Name",
+      "value": "TEE",
+      "t": "02:33",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Tee Material",
+      "value": "A36",
+      "t": "02:38",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Tee Class",
+      "value": "3",
+      "t": "02:43",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Plate Profile",
+      "value": "PL1/4",
+      "t": "02:48",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Plate Name",
+      "value": "PLATE",
+      "t": "02:53",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Plate Material",
+      "value": "A36",
+      "t": "02:58",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Plate Class",
+      "value": "4",
+      "t": "03:03",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Tee location",
+      "value": "Both sides",
+      "t": "01:48",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Fitting",
+      "value": "Yes",
+      "t": "01:48",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Cut",
+      "value": "Yes",
+      "t": "01:48",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Clearance",
+      "value": "1/2",
+      "t": "03:15",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt size",
+      "value": "3/4",
+      "t": "01:54",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt standard",
+      "value": "A325N",
+      "t": "01:54",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts",
+      "value": "2",
+      "t": "03:27",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt spacing",
+      "value": "3",
+      "t": "03:32",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Edge dist X",
+      "value": "1 1/2",
+      "t": "03:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Edge dist Y",
+      "value": "1 1/2",
+      "t": "03:42",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts",
+      "value": "3",
+      "t": "04:38",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt size",
+      "value": "3/4",
+      "t": "01:57",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt standard",
+      "value": "A325N",
+      "t": "01:57",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Number of bolts",
+      "value": "3",
+      "t": "03:54",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt spacing",
+      "value": "3",
+      "t": "03:59",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Edge dist X",
+      "value": "1 1/2",
+      "t": "04:04",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Edge dist Y",
+      "value": "1 1/2",
+      "t": "04:09",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Number of bolts",
+      "value": "2",
+      "t": "04:50",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:45",
+      "button": "Parts"
+     },
+     {
+      "t": "01:48",
+      "button": "Parameters"
+     },
+     {
+      "t": "01:51",
+      "button": "General"
+     },
+     {
+      "t": "01:54",
+      "button": "Primary bolts"
+     },
+     {
+      "t": "01:57",
+      "button": "Secondary bolts"
+     },
+     {
+      "t": "02:00",
+      "button": "Design"
+     },
+     {
+      "t": "02:03",
+      "button": "Picture"
+     },
+     {
+      "t": "02:21",
+      "button": "Modify"
+     },
+     {
+      "t": "02:25",
+      "button": "Parts"
+     },
+     {
+      "t": "03:08",
+      "button": "Modify"
+     },
+     {
+      "t": "03:12",
+      "button": "Parameters"
+     },
+     {
+      "t": "03:20",
+      "button": "Modify"
+     },
+     {
+      "t": "03:24",
+      "button": "Primary bolts"
+     },
+     {
+      "t": "03:47",
+      "button": "Modify"
+     },
+     {
+      "t": "03:51",
+      "button": "Secondary bolts"
+     },
+     {
+      "t": "04:14",
+      "button": "Modify"
+     },
+     {
+      "t": "04:18",
+      "button": "Picture"
+     },
+     {
+      "t": "04:31",
+      "button": "Modify"
+     },
+     {
+      "t": "04:35",
+      "button": "Primary bolts"
+     },
+     {
+      "t": "04:43",
+      "button": "Modify"
+     },
+     {
+      "t": "04:47",
+      "button": "Secondary bolts"
+     },
+     {
+      "t": "04:55",
+      "button": "Modify"
+     },
+     {
+      "t": "05:00",
+      "button": "Apply"
+     },
+     {
+      "t": "05:05",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:41",
+      "text": "0 objects selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:41",
+      "colour": "green",
+      "selected": false,
+      "how": "visible in model",
+      "sure": true
+     }
+    ],
+    "geometry": "Welded tee connection. A WT4X9 tee is welded to the primary beam web. A PL1/4 plate is bolted to the tee flange and the secondary beam web. Primary bolts (tee to plate) are 3 bolts at 3\" vertical spacing. Secondary bolts (plate to secondary web) are 2 bolts at 3\" vertical spacing.",
+    "notes": "The user adjusts offsets, profiles, and bolt counts throughout the segment."
+   }
+  },
+  {
+   "seconds": [
+    98,
+    188
+   ],
+   "span": [
+    "01:38",
+    "03:08"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "error": "Gemini 429 [day GenerateRequestsPerDayPerProjectPerModel-FreeTier]: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16h5m42.364673392s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3.8-flash"
+  },
+  {
+   "seconds": [
+    183,
+    273
+   ],
+   "span": [
+    "03:03",
+    "04:33"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "error": "Gemini 429 [day GenerateRequestsPerDayPerProjectPerModel-FreeTier]: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16h4m31.976545488s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3-flash\"\n  "
+  },
+  {
+   "seconds": [
+    268,
+    330
+   ],
+   "span": [
+    "04:28",
+    "05:30"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "error": "Gemini 429 [day GenerateRequestsPerDayPerProjectPerModel-FreeTier]: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16h3m21.590132519s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3-flash\"\n  "
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3-flash-preview",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3-flash-preview",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3-flash-preview",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

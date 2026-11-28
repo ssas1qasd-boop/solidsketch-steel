@@ -1,0 +1,1071 @@
+{
+ "url": "https://www.youtube.com/watch?v=YQsLNA3kXNM",
+ "component": "Welded tee (32)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    90
+   ],
+   "span": [
+    "00:00",
+    "01:30"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text, narration), which face the beam frames into, slope / skew.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26396,
+    "candidatesTokenCount": 2553,
+    "totalTokenCount": 32612,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 386
+     }
+    ],
+    "thoughtsTokenCount": 3663,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main beam",
+      "profile": "UB406*140*39",
+      "t": "00:37",
+      "how": "property pane",
+      "sure": true
+     },
+     {
+      "role": "secondary beam",
+      "profile": "UB178*102*19",
+      "t": "00:42",
+      "how": "property pane",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "1",
+      "value": "",
+      "t": "01:24",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "2",
+      "value": "",
+      "t": "01:24",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "gap between beams",
+      "value": "",
+      "t": "01:24",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "T-profile length",
+      "value": "",
+      "t": "01:24",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Part No",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Assembly No",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Profile",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Material",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Name",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "T-profile Class",
+      "value": "",
+      "t": "01:31",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Connection type",
+      "value": "Bolted",
+      "t": "01:33",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "T-profile orientation",
+      "value": "Web to web",
+      "t": "01:33",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Weld type",
+      "value": "Fillet",
+      "t": "01:33",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Weld size",
+      "value": "6.00",
+      "t": "01:33",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Up-direction",
+      "value": "Auto",
+      "t": "01:35",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt size",
+      "value": "20.00",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Thread in material",
+      "value": "Yes",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "horizontal distance from web",
+      "value": "50.00",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "vertical distance from top",
+      "value": "50.00",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "number of bolts",
+      "value": "2",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "bolt spacing",
+      "value": "100.00",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt size",
+      "value": "20.00",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Thread in material",
+      "value": "Yes",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "horizontal distance from web",
+      "value": "50.00",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "vertical distance from top",
+      "value": "50.00",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "number of bolts",
+      "value": "2",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "bolt spacing",
+      "value": "100.00",
+      "t": "01:39",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "Check design",
+      "value": "No",
+      "t": "01:41",
+      "sure": true
+     },
+     {
+      "tab": "Analysis",
+      "label": "Connection type",
+      "value": "Rigid",
+      "t": "01:43",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:31",
+      "button": "Parts tab"
+     },
+     {
+      "t": "01:33",
+      "button": "Parameters tab"
+     },
+     {
+      "t": "01:35",
+      "button": "General tab"
+     },
+     {
+      "t": "01:37",
+      "button": "Primary bolts tab"
+     },
+     {
+      "t": "01:39",
+      "button": "Secondary bolts tab"
+     },
+     {
+      "t": "01:41",
+      "button": "Design tab"
+     },
+     {
+      "t": "01:43",
+      "button": "Analysis tab"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:00",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     },
+     {
+      "t": "00:21",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "00:28",
+      "text": "Pick second position",
+      "sure": true
+     },
+     {
+      "t": "00:32",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "00:34",
+      "text": "Pick second position",
+      "sure": true
+     },
+     {
+      "t": "00:54",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:55",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "00:56",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:56",
+      "colour": "green",
+      "selected": false,
+      "how": "cone symbol at joint",
+      "sure": true
+     }
+    ],
+    "geometry": "The secondary beam frames into the web of the main beam at a 90-degree angle. A T-profile is welded to the main beam web and bolted to the secondary beam web.",
+    "notes": "The video segment ends while the dialog is still open."
+   }
+  },
+  {
+   "seconds": [
+    80,
+    170
+   ],
+   "span": [
+    "01:20",
+    "02:50"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26445,
+    "candidatesTokenCount": 1253,
+    "totalTokenCount": 28632,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 435
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 934,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "I-beam",
+      "t": "01:20",
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "I-beam",
+      "t": "01:20",
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "top edge distance",
+      "value": "50.00",
+      "t": "01:51",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top edge distance",
+      "value": "20.00",
+      "t": "02:01",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top edge distance",
+      "value": "",
+      "t": "02:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom edge distance",
+      "value": "50",
+      "t": "01:53",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom edge distance",
+      "value": "10.00",
+      "t": "02:02",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom edge distance",
+      "value": "30.00",
+      "t": "02:14",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "bottom edge distance",
+      "value": "",
+      "t": "02:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "gap between tee and secondary beam",
+      "value": "30",
+      "t": "02:24",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "gap between tee and secondary beam",
+      "value": "",
+      "t": "02:35",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile",
+      "value": "UB178*102*19",
+      "t": "02:46",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:55",
+      "button": "Modify"
+     },
+     {
+      "t": "02:04",
+      "button": "Modify"
+     },
+     {
+      "t": "02:15",
+      "button": "Modify"
+     },
+     {
+      "t": "02:26",
+      "button": "Modify"
+     },
+     {
+      "t": "02:38",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:55",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     },
+     {
+      "t": "02:04",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     },
+     {
+      "t": "02:15",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     },
+     {
+      "t": "02:26",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     },
+     {
+      "t": "02:38",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:24",
+      "colour": "yellow",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "geometry": "A T-shaped profile (tee) is welded to the flange of the main beam and bolted to the web of the secondary beam with two bolts.",
+    "notes": "The user is adjusting the edge distances and gaps of the welded tee component."
+   }
+  },
+  {
+   "seconds": [
+    165,
+    255
+   ],
+   "span": [
+    "02:45",
+    "04:15"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26445,
+    "candidatesTokenCount": 1410,
+    "totalTokenCount": 28953,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 435
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 1098,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "primary",
+       "profile": "unknown",
+       "t": "02:45",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "secondary",
+       "profile": "unknown",
+       "t": "02:45",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Profile",
+       "value": "UB178*102*19",
+       "t": "02:45",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile",
+       "value": "H-200X100X5.5X8",
+       "t": "03:01",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "1",
+       "value": "1",
+       "t": "03:13",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "1",
+       "value": "2",
+       "t": "03:25",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Up direction",
+       "value": "auto",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Locked",
+       "value": "No",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Class",
+       "value": "99",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "AutoDefaults rule group",
+       "value": "None",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "AutoConnection rule group",
+       "value": "None",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Bolt size",
+       "value": "default",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Bolt size",
+       "value": "16",
+       "t": "03:44",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Bolt standard",
+       "value": "default",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Tolerance",
+       "value": "default",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Tolerance",
+       "value": "5.00",
+       "t": "03:48",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "Thread in mat",
+       "value": "yes",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "10",
+       "value": "2",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Primary bolts",
+       "label": "10",
+       "value": "1",
+       "t": "04:10",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:01",
+       "button": "Apply"
+      },
+      {
+       "t": "03:01",
+       "button": "OK"
+      },
+      {
+       "t": "03:25",
+       "button": "Modify"
+      },
+      {
+       "t": "03:44",
+       "button": "Modify"
+      },
+      {
+       "t": "03:48",
+       "button": "Modify"
+      },
+      {
+       "t": "04:11",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "02:45",
+       "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+       "sure": true
+      },
+      {
+       "t": "02:45",
+       "text": "0 Pan Current phase: 1, Phase 1 1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "02:45",
+       "colour": "green",
+       "selected": true,
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "geometry": "A welded tee connection where a T-profile is welded to the primary beam and bolted to the secondary beam web. The number of bolts is adjusted from 2 to 1.",
+     "notes": "The user navigates through Parts, Parameters, General, and Primary bolts tabs to adjust the connection properties."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    250,
+    340
+   ],
+   "span": [
+    "04:10",
+    "05:40"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26445,
+    "candidatesTokenCount": 1647,
+    "totalTokenCount": 29174,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 435
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 1082,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [],
+    "fields": [
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt size",
+      "value": "16",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Tolerance",
+      "value": "5.00",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Thread in mat",
+      "value": "Default",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Site/Workshop",
+      "value": "Default",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Hole type",
+      "value": "Slotted",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Rotate Slots",
+      "value": "Parallel",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Slots in",
+      "value": "Default",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts (horizontal)",
+      "value": "1",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts (vertical)",
+      "value": "2",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts (vertical)",
+      "value": "1",
+      "t": "04:15",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Number of bolts (vertical)",
+      "value": "2",
+      "t": "05:03",
+      "sure": true
+     },
+     {
+      "tab": "Primary bolts",
+      "label": "Connect to primary",
+      "value": "Default",
+      "t": "04:10",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt size",
+      "value": "10",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt size",
+      "value": "16",
+      "t": "04:44",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Tolerance",
+      "value": "0.00",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Tolerance",
+      "value": "5",
+      "t": "05:07",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Rotate Slots",
+      "value": "Parallel",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Slots in",
+      "value": "Default",
+      "t": "04:26",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Number of bolts (horizontal)",
+      "value": "2",
+      "t": "05:22",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Bolt spacing (horizontal)",
+      "value": "22",
+      "t": "05:23",
+      "sure": true
+     },
+     {
+      "tab": "Secondary bolts",
+      "label": "Number of bolts (vertical)",
+      "value": "2",
+      "t": "05:24",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:11",
+      "button": "Modify"
+     },
+     {
+      "t": "04:17",
+      "button": "Modify"
+     },
+     {
+      "t": "04:28",
+      "button": "Modify"
+     },
+     {
+      "t": "05:24",
+      "button": "Modify"
+     },
+     {
+      "t": "05:28",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:10",
+      "text": "29b455-34a5-469a-877e-b0d7b73c324d is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:10",
+      "colour": "yellow",
+      "selected": true,
+      "how": "clicked",
+      "sure": true
+     }
+    ],
+    "geometry": "A T-shaped plate (welded tee) is welded to the top flange of a primary beam and bolted to the web of a secondary beam using two rows of bolts.",
+    "notes": "The user is adjusting bolt parameters for both primary and secondary connections within the Welded tee (32) component."
+   }
+  },
+  {
+   "seconds": [
+    335,
+    390
+   ],
+   "span": [
+    "05:35",
+    "06:30"
+   ],
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "error": "Gemini 429 [day GenerateRequestsPerDayPerProjectPerModel-FreeTier]: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16h7m30.997322202s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3-flash\"\n  "
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3-flash-preview",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

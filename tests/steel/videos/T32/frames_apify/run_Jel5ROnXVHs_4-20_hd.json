@@ -1,0 +1,118 @@
+{
+ "component": "T32",
+ "video": "Jel5ROnXVHs",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=Jel5ROnXVHs",
+  "start": "4:20",
+  "end": "5:12",
+  "every": 7,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "WTfoDtRpqbN2hNW8J",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 3.84825775619614,
+ "items": [
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 260,
+   "ts": "0:04:20",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-20.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 267,
+   "ts": "0:04:27",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-27.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 274,
+   "ts": "0:04:34",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-34.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 281,
+   "ts": "0:04:41",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-41.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 288,
+   "ts": "0:04:48",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-48.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 295,
+   "ts": "0:04:55",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-04-55.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 302,
+   "ts": "0:05:02",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-05-02.jpg"
+  },
+  {
+   "videoId": "Jel5ROnXVHs",
+   "t": 309,
+   "ts": "0:05:09",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "Jel5ROnXVHs_0-05-09.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "Jel5ROnXVHs",
+   "title": "Tekla Structures Tutorial 38 | How to Create Welded Tee connection in Tekla Structures",
+   "frames": 8,
+   "every": 7,
+   "source": "media",
+   "resolution": "640x350",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 3991512,
+   "proxy": "datacenter",
+   "variableCostUsd": 0.000998,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

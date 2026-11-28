@@ -1,0 +1,118 @@
+{
+ "component": "T32",
+ "video": "YQsLNA3kXNM",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=YQsLNA3kXNM",
+  "start": "5:20",
+  "end": "6:20",
+  "every": 8,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "x1oYStL0STqy8Ys0u",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 3.216217376589059,
+ "items": [
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 320,
+   "ts": "0:05:20",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-05-20.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 328,
+   "ts": "0:05:28",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-05-28.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 336,
+   "ts": "0:05:36",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-05-36.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 344,
+   "ts": "0:05:44",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-05-44.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 352,
+   "ts": "0:05:52",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-05-52.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 360,
+   "ts": "0:06:00",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-06-00.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 368,
+   "ts": "0:06:08",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-06-08.jpg"
+  },
+  {
+   "videoId": "YQsLNA3kXNM",
+   "t": 376,
+   "ts": "0:06:16",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "YQsLNA3kXNM_0-06-16.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "YQsLNA3kXNM",
+   "title": "Tekla Structures 2021 - Component Welded tee (32)",
+   "frames": 8,
+   "every": 8,
+   "source": "media",
+   "resolution": "640x360",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 8396766,
+   "proxy": "residential",
+   "variableCostUsd": 0.084594,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

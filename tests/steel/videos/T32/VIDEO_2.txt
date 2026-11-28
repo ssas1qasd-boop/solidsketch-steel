@@ -1,0 +1,13 @@
+T32 · Welded tee (32) · VIDEO 2
+URL: https://www.youtube.com/watch?v=Jel5ROnXVHs · Gani sk ("How to Create Welded Tee connection in Tekla Structures"), Tekla 2020, inch,
+English. Screening (3-flash-preview): Welded tee (32) 01:41-05:12, values typed.
+Reads: static, gemini-3-flash-preview for 00:00-01:45 only (then every daily quota used: read_v2_Jel5ROnXVHs.json). Apify HD 04:20-05:09 (8 frames,
+640 x 350, USD 0.632; frames_apify/Jel5ROnXVHs_*).
+Members: primary W16X40, secondary W12X40 (labels in the model, 01:41).
+Read (one model): Parts tee WT4X9 (TEE, A36, class 3), plate PL1/4 (PLATE, A36, class 4); Parameters tee location Both sides, fitting Yes, cut Yes,
+  clearance 1/2"; Picture boxes 1/2" (02:06-02:16), then 1" (04:21 / 04:26); Primary bolts 3/4" A325N, 2 -> 3 bolts at 3", edges 1 1/2";
+  Secondary bolts 3/4" A325N, 3 -> 2 bolts at 3", edges 1 1/2".
+Frames 04:20-05:09: the Secondary bolts tab: 3/4", standard Default, tolerance 1/16, thread Yes, Site; slotted 0 / 0; horizontal Middle;
+  vertical Top 4"; right: edge 1 1/2", 3 at 2 1/2", edge 1 1/2"; bottom: 2 across at 2 1/2" (boxes small at 640 x 350). The finished joint: a tee with
+  2 x 3 bolts on its face against the secondary web; the main part W16X40.
+NOT SETTLED (frames needed): the final Picture / Parts / Parameters / Primary bolts values; whether the plate PL1/4 is made.
