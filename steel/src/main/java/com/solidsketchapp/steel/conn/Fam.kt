@@ -126,6 +126,8 @@ object Fam {
 
     /** EP · end plates (live v48 L15547): one plate per secondary, flush on the main part's face. */
     fun ep(x: FamCtx) {
+        val t29c = x.conn?.type == "T29" && optNum(x, "t29") == 1.0
+        val refV = x.s("refV").let { if (t29c && (it == "Default" || it.isEmpty())) "Middle" else it }   // v70 T29: vertical Default = centred
         if (FamT142.applies(x) && FamT142.gen(x)) return   // v70 T142: Tekla's one bolt group through the three parts (web web/v70/t142.js)
         fun one(bm: JsonObject, bmId: String, sharedGrip: Double) {
             val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val (u, o) = epFace(j); val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
@@ -140,7 +142,8 @@ object Fam {
             val n0 = gp + fr + sh; val n1 = n0 + tp
             // v70 T101 (web web/v70/t101.js): Picture 2 blank = the plate's upper / lower edge from the bolt group (uppermost / lowest bolt +
             // the edge distance 3); the bolts are measured from the secondary part. Only components saved after v70 ('t101' = 1).
-            val t101 = x.conn?.type == "T101" && optNum(x, "t101") == 1.0 && x.b2 == null
+            val t29 = x.conn?.type == "T29" && optNum(x, "t29") == 1.0   // v70 T29 (web web/v70/t29.js): the same Picture rule, Default = centred
+            val t101 = ((x.conn?.type == "T101" && optNum(x, "t101") == 1.0) || t29) && x.b2 == null
             val bT = t101 && optNum(x, "ext").isNaN(); val bB = t101 && optNum(x, "extb").isNaN()
             var yh = yT + (if (bT) 0.0 else x.n("ext")); var yl = yB - (if (bB) 0.0 else x.n("extb"))
             if (j.cope) { val k = max(0.2, abs(j.y dot fy)); val cg = max(10.0, j.m.r + 1)   // v70 T101: a blank side measures its bolts from the plate's limit clear of the flanges and web rounding
@@ -157,8 +160,8 @@ object Fam {
             if (x.s("pitches").trim().isNotEmpty()) nr = ps.size + 1
             var top = yh - x.n("e")
             run { val sp = span(ps, nr, x); val pvE = x.q["posV"]; val pv = if (pvE == null || pvE is JsonNull || (pvE as? JsonPrimitive)?.content == "") Double.NaN else StBuild.jsNum(pvE)
-                if (x.s("refV") == "Middle") top = (yh + yl) / 2 + sp / 2 + (if (pv.isFinite()) pv else 0.0)
-                else if (x.s("refV") == "Below") top = yl + (if (pv.isFinite()) pv else x.n("e")) + sp }
+                if (refV == "Middle") top = (yh + yl) / 2 + sp / 2 + (if (pv.isFinite()) pv else 0.0)
+                else if (refV == "Below") top = yl + (if (pv.isFinite()) pv else x.n("e")) + sp }
             val ys = ArrayList<Double>()
             if (x.s("pitches").trim().isEmpty() && !x.t("pitch")) { for (i in 0 until nr) ys += top - (top - (yl + x.n("e"))) * i / max(1, nr - 1) }
             else { var y = top; for (i in 0 until nr) { ys += y; y -= (ps.getOrNull(i)?.takeIf { it != 0.0 } ?: ps.lastOrNull()?.takeIf { it != 0.0 } ?: 70.0) } }
@@ -199,7 +202,9 @@ object Fam {
         one(x.b!!, x.bId!!, 0.0)
         if (x.b2 != null) one(x.b2, x.b2Id!!, if (x.t("shared")) x.n("tp") + x.n("gap") else 0.0)
         val hpc = x.s("hpc"); if (hpc == "auto" || hpc == "both") { haunchPlates(x, x.b!!, hpc); x.b2?.let { haunchPlates(x, it, hpc) } }
-        val scr = x.s("scr"); if (scr == "auto" || scr == "both") { stiffeners(x, x.b!!, scr); x.b2?.let { stiffeners(x, it, scr) } }
+        val scr0 = x.s("scr")   // v70 T29: 'tk29' = Tekla's "Stiffeners" row: created when one of t / b / h is given, all four from that row
+        val scr = if (scr0 == "tk29") (if (listOf("stt1", "stb1", "sth1").any { optNum(x, it) > 0 }) "both" else "") else scr0
+        if (scr == "auto" || scr == "both") { stiffeners(x, x.b!!, scr); x.b2?.let { stiffeners(x, it, scr) } }
     }
 
     /**
@@ -213,7 +218,9 @@ object Fam {
     private fun stiffeners(x: FamCtx, bm: JsonObject, scr: String) {
         val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val m = j.m; if (!j.flange) return
         if (scr == "auto" && abs(m.a.z) <= 0.9) return
-        fun num(k: String, d: Double): Double { val v = optNum(x, k); return if (v.isFinite()) v else d }
+        val tk29 = x.s("scr") == "tk29"   // v70 T29: one t / b / h row for all four stiffeners; t 20 when only b / h is given (Tekla)
+        fun num(k: String, d: Double): Double { val kk = if (tk29) k.replace(Regex("^(st[tbh])[1-4]$"), "$11") else k; val v = optNum(x, kk)
+            return if (v.isFinite()) v else if (tk29 && kk == "stt1") 20.0 else d }
         val o = j.e.add(j.x, j.xFace); val hb = bp.h / 2
         var de = m.eh
         if (x.s("sor") != "perp") { val a = j.x.add(m.es, -(j.x dot m.es)); if (a.length() > 1e-6) { val an = a.normalize(); de = if ((an dot m.eh) < 0) -an else an } }

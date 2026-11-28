@@ -14,7 +14,7 @@
   {
     const ep101 = FAM.EP, blank = v => v === '' || v === undefined || v === null;
     FAM.EP = X => {
-      const q0 = X.c && X.c.q; if (!(X.c && X.c.type === 'T101' && q0 && +q0.t101 === 1 && X.B && !X.B2)) return ep101(X);
+      const q0 = X.c && X.c.q; if (!(X.c && q0 && X.B && !X.B2 && ((X.c.type === 'T101' && +q0.t101 === 1) || (X.c.type === 'T29' && +q0.t29 === 1)))) return ep101(X);   // T29 too (web/v70/t29.js)
       const q = X.q, U = X.U, bT = blank(q.ext), bB = blank(q.extb); if (!bT && !bB) return ep101(X);
       const holes = []; let pend = null, F = null, y0 = 0, y1 = 0; const e = (+q.e || 0) * U;
       const J = stJoint(X.A, X.B), Bp = J.B, { u, O } = ep70Face(J);   // skewed beams: the plate on the face (owner 2026-11-28)
