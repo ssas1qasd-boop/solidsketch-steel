@@ -1,6 +1,88 @@
 {
  "source": "web v70: tkStatus on the video-faithful cases (tools/golden/video_status.js)",
  "cases": {
+  "t101_v1": {
+   "k": "T101",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEB200",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       6000,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tp": 10,
+    "gap": 2,
+    "ext": "",
+    "extb": "",
+    "bolt": 16,
+    "grade": "8.8",
+    "tol": 0,
+    "thr": 1,
+    "sw": "Site",
+    "e": 60,
+    "rows": 3,
+    "pitch": 90,
+    "pitches": "",
+    "refV": "Middle",
+    "posV": "",
+    "side": 30,
+    "cols": 2,
+    "gauge": 90,
+    "refH": "Middle",
+    "posH": 0,
+    "blrule": "tekla"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    5850
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "02:40-03:04",
+      "where": "status bar (gemini-3.6-flash reread_focus_GhD-Ba6Mr2s.json; gemini-3.8-flash read_x_GhD-Ba6Mr2s.json; no frame)",
+      "text": "\"1 + 0 object(s) selected\" only: no warning"
+     }
+    ],
+    "expect": [],
+    "level": 1,
+    "symbol": "green (00:18 not selected, both models; 02:40 selected, gemini-3.6-flash and gemini-3.8-flash)",
+    "noWarning": "Tekla shows no warning after the Modify at 02:44 / OK at 02:58."
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [

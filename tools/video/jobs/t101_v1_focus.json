@@ -1,0 +1,13 @@
+{
+ "url": "https://www.youtube.com/watch?v=GhD-Ba6Mr2s",
+ "component": "End plate (101)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures Educational, mm. From 00:12 the presenter adds End plate (101) between a column and a beam that frames into the column flange, then edits the End plate and Bolts tabs and presses Modify several times (01:51, 01:55, 02:01, 02:10, 02:44).",
+ "pieces": [
+  {"start": "01:36", "end": "02:20", "ask": "the Bolts tab only. Read every box with its label: bolt size, standard, tolerance, thread in material, site/workshop; the VERTICAL bolt group (reference Top/Middle/Below and its dimension, edge distance, number of bolts, spacing) and the HORIZONTAL bolt group (reference Left/Middle/Right and its dimension, edge distance, NUMBER OF BOLTS, spacing). For the two number-of-bolts boxes give the exact digits shown at each time. Also the property pane values of the end plate if visible (profile PL..*.., material)."},
+  {"start": "02:38", "end": "03:05", "ask": "the finished joint in the model: how many bolt COLUMNS (side by side across the beam web) and how many bolt ROWS; is the bolt line on the beam web or are there two columns either side of the web; the end plate's width vs the beam flange; the status bar text; the component symbol colour."}
+ ],
+ "pause": 70
+}

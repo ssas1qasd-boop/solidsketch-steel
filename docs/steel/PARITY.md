@@ -1216,3 +1216,30 @@ and reported before the delivery. Web `web/v70/rulecheck.js` (tkStatus70), app `
 | status.json | clash_t25_heights | None -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | - |
 | status.json | clash_none_t25 | None -> 1 | - | - |
 | video_status.json | t144_v1 | 2 -> 1 | - | Bolt edge distance of the bolts 1, 2, 9, 10 (M20) in STIFFENER is too small: 0 mm < 30 mm (1.5·d) |
+
+## T101 · End plate (101): one video + Tekla's help page (Group 1, main session, 2026-11-28)
+- **References:** video 1 `GhD-Ba6Mr2s` (Dizar Smart, Tekla Educational, mm; `tests/steel/videos/T101/VIDEO_1.txt`, 3.6 + 3.8 reads and a focused
+  3.6 re-read of the Bolts tab and the joint). **No second video exists** (34 YouTube queries, 20 videos screened: the others use 144, 141, 10,
+  40 or PEB tools), so Tekla's help page `conn_101_help` (`help_101_2025.txt`) is the second reference, as the method allows: its dialog
+  layout and defaults (no worked example with values).
+- **Settings check (video 1 + help), fixed in web `web/v70/t101.js` and the app (`tk_ui.json` regenerated, `Fam.ep`):**
+  - v69 showed End plate 144's layout (Stiffeners, Haunch, Holes, Angle box, fitting / front / seat plates). Now Tekla's tabs: Picture (1 gap,
+    default 2; 2 the plate edge distance to the secondary flange, top / bottom, blank), End plate (t, h; edge type and adapt to slope listed,
+    not used), Notch (listed, not used), Bolts with Tekla's 101 numbering (1 / 2 horizontal reference and position, 3 edge distance, 4 number,
+    5 spacing, 6 / 7 vertical reference and position), General, Design, Analysis, Welds.
+  - Picture 2 blank (Tekla's default; the video leaves it): the plate's upper / lower edge = the uppermost / lowest bolt + the vertical edge
+    distance 3; the bolts are measured from the secondary part (Tekla's help). v69 made the plate 10 mm inside the flanges (ext / extb -10).
+    Coped beams (into a beam web): the plate stays max(10, r + 1) clear of the main part's flanges (as T142). Only components saved after v70
+    (`t101: 1`); older models keep v69's plate.
+- **Video 1 case `t101_v1` (video-faithful):** M16 (H.T.B not in the list: 8.8), tolerance 0, thread in mat Yes, Site; vertical Middle, 3 at 90,
+  edge 60; horizontal 2 at 90 (assumed, see below), edge 30; gap 2; t 10 -> PL10 300 x 150, 6 bolts M16 L50 (Tekla length), status green as the
+  video (`video_status.js`). Rule B (information, not gated): 6 x 2.0 mm air = the video's gap 2.
+- **NOT SETTLED (frames needed; the screenshot API cannot show YouTube from here):** the profiles (one 3.6 read "HEB200 / IPE200"; HEB200 / IPE300
+  stand in: with the video's own bolts an IPE200 would put the outer nuts in the beam flanges while Tekla is green) and the horizontal bolt
+  count (model reads: "one vertical line", seen from the side; built with 2 at 90 = the PL10*150 of the property pane). Owner screenshots asked:
+  01:23 (property pane), 01:45 / 02:10 (Bolts tab), 02:45 (the joint).
+- **Goldens:** `tools/golden/cases/t101.js`: std / odd / sloped / beam web (rule B 0 each; gated cases use gap 0: Tekla's default gap 2 is 2 mm
+  of air, on rule B's limit, as T142) and skew; `t101_v1`. App = web (`S7T144Test`). Recording test `T101V1RecordingTest`.
+- **Open:** the skewed case (beam 10 deg in plan into the column flange) overlaps the flange (121 cm³): the EP family's plate is square to the
+  beam, not on the face (v69, also T144: 135 cm³); T142 has its own face frame. Not gated; changing the shared EP frame moves T144's goldens and
+  R13 matches (owner item).

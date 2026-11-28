@@ -1,0 +1,264 @@
+{
+ "url": "https://www.youtube.com/watch?v=GhD-Ba6Mr2s",
+ "component": "End plate (101)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    96,
+    140
+   ],
+   "span": [
+    "01:36",
+    "02:20"
+   ],
+   "ask": "the Bolts tab only. Read every box with its label: bolt size, standard, tolerance, thread in material, site/workshop; the VERTICAL bolt group (reference Top/Middle/Below and its dimension, edge distance, number of bolts, spacing) and the HORIZONTAL bolt group (reference Left/Middle/Right and its dimension, edge distance, NUMBER OF BOLTS, spacing). For the two number-of-bolts boxes give the exact digits shown at each time. Also the property pane values of the end plate if visible (profile PL..*.., material).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 13211,
+    "candidatesTokenCount": 930,
+    "totalTokenCount": 15062,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 495
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 12716
+     }
+    ],
+    "thoughtsTokenCount": 921,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "unknown",
+      "t": "01:36",
+      "how": "attached via end plate connection",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "I-profile",
+      "t": "01:36",
+      "how": "connected to column flange with End plate (101)",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "16",
+      "t": "01:36",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "H.T.B",
+      "t": "01:36",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "0.00",
+      "t": "01:36",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "01:36",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "01:36",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical edge distance",
+      "value": "60.00",
+      "t": "01:42",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical bolt group spacing",
+      "value": "3 90",
+      "t": "01:44",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical position reference",
+      "value": "Middle",
+      "t": "02:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Horizontal edge distance",
+      "value": "30.00",
+      "t": "02:08",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:51",
+      "button": "Modify"
+     },
+     {
+      "t": "01:55",
+      "button": "Modify"
+     },
+     {
+      "t": "02:01",
+      "button": "Modify"
+     },
+     {
+      "t": "02:10",
+      "button": "Modify"
+     },
+     {
+      "t": "02:17",
+      "button": "Close"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:36",
+      "text": "1 + 0 object(s) selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:36",
+      "colour": "green",
+      "selected": true,
+      "how": "component symbol displayed at beam end connection",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection (101) connecting secondary beam to main column flange with 3 vertical rows of M16 bolts.",
+    "notes": "User modifies bolt group edge distances, vertical spacing, vertical positioning reference to Middle, and horizontal edge distance in the End plate (101) dialog."
+   }
+  },
+  {
+   "seconds": [
+    158,
+    185
+   ],
+   "span": [
+    "02:38",
+    "03:05"
+   ],
+   "ask": "the finished joint in the model: how many bolt COLUMNS (side by side across the beam web) and how many bolt ROWS; is the bolt line on the beam web or are there two columns either side of the web; the end plate's width vs the beam flange; the status bar text; the component symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 8249,
+    "candidatesTokenCount": 513,
+    "totalTokenCount": 9546,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 446
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7803
+     }
+    ],
+    "thoughtsTokenCount": 784,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "unknown",
+      "t": "02:40",
+      "how": "visible in model view",
+      "sure": true
+     },
+     {
+      "role": "main beam",
+      "profile": "unknown",
+      "t": "02:40",
+      "how": "visible in model view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Display / Settings",
+      "label": "Welds - In model",
+      "value": "unchecked",
+      "t": "02:55",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:44",
+      "button": "Modify"
+     },
+     {
+      "t": "02:56",
+      "button": "Modify"
+     },
+     {
+      "t": "02:58",
+      "button": "OK"
+     },
+     {
+      "t": "03:00",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "03:00",
+      "text": "1 + 0 object(s) selected",
+      "sure": true
+     },
+     {
+      "t": "03:04",
+      "text": "0 object(s) selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:40",
+      "colour": "green",
+      "selected": true,
+      "how": "clicked in 3D view",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection (101) connecting a beam web to a column flange, featuring 1 vertical line of 3 hex-head bolts.",
+    "notes": "The video shows adjusting display properties for welds and component symbols in Tekla Structures, turning off weld display to clean up the 3D view representation."
+   }
+  }
+ ],
+ "rotations": []
+}

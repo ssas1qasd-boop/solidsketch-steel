@@ -30,3 +30,15 @@ Result: one vertical line of 3 bolts M16 through the end plate and the column fl
 Then: saved as attributes "a" (04:18), loaded 04:36 and the joint copied to the other beams (Copy special 04:51-05:26).
 Not settled / not used: the profiles, the horizontal bolt number (1 column seen in the model), the tolerance, b / h.
 Screenshots asked (owner): 01:23 (property pane), 01:45 (Bolts tab), 02:10 (Bolts tab, horizontal), 02:45 (the joint).
+
+FOCUSED RE-READ 2026-11-28 (main session, gemini-3.6-flash served as asked, static, 1 fps high resolution; reread_focus_GhD-Ba6Mr2s.json,
+job tools/video/jobs/t101_v1_focus.json; 2 requests)
+  01:36-02:20 Bolts tab: bolt size 16, standard H.T.B, tolerance 0.00, thread in mat Yes, Site (01:36); vertical edge distance 60.00 (01:42);
+    vertical spacing "3 90" (01:44); vertical reference Middle (02:00); horizontal edge distance 30.00 (02:08). Modify 01:51 / 01:55 / 02:01 /
+    02:10, Close 02:17. Status bar "1 + 0 object(s) selected"; symbol green (selected). The horizontal number / spacing boxes were not read.
+  02:38-03:05 the joint: "1 vertical line of 3 hex-head bolts"; status bar "1 + 0 object(s) selected" / "0 object(s) selected"; symbol green.
+  -> every value agrees with the reads above. The column count stays NOT SETTLED: the model reads describe one line, but the views are from
+     the side (two columns overlap), one line on the web line would put the nuts in the beam web, and the plate PL10*150 (property pane, 01:23)
+     with edge 30 fits exactly 2 columns at 90. Built with 2 columns; the owner's screenshots 02:10 / 02:45 settle it.
+  Second reference: Tekla's help page conn_101_help (help_101_2025.txt; no worked example): the dialog layout and its defaults (gap 2,
+  Picture 2 blank, references Top / Middle). No second video exists (34 YouTube queries, 20 videos screened; youtube_search2.json, screen.json).

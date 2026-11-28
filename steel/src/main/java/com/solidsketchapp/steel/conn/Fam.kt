@@ -124,8 +124,13 @@ object Fam {
             val tp = x.n("tp"); val gp = x.n("gap"); val sh = x.n("shim")
             val fr = if (x.t("front") || x.t("double") || x.t("stub") || x.t("stiffT")) max(x.n("tp"), 10.0) else 0.0
             val n0 = gp + fr + sh; val n1 = n0 + tp
-            var yh = yT + x.n("ext"); var yl = yB - x.n("extb")
-            if (j.cope) { val k = max(0.2, abs(j.y dot fy)); yh = min(yh, (j.yTop - 10) / k); yl = max(yl, (j.yBot + 10) / k) }
+            // v70 T101 (web web/v70/t101.js): Picture 2 blank = the plate's upper / lower edge from the bolt group (uppermost / lowest bolt +
+            // the edge distance 3); the bolts are measured from the secondary part. Only components saved after v70 ('t101' = 1).
+            val t101 = x.conn?.type == "T101" && optNum(x, "t101") == 1.0 && x.b2 == null
+            val bT = t101 && optNum(x, "ext").isNaN(); val bB = t101 && optNum(x, "extb").isNaN()
+            var yh = yT + (if (bT) 0.0 else x.n("ext")); var yl = yB - (if (bB) 0.0 else x.n("extb"))
+            if (j.cope) { val k = max(0.2, abs(j.y dot fy)); val cg = max(10.0, j.m.r + 1)   // v70 T101: a blank side measures its bolts from the plate's limit clear of the flanges and web rounding
+                yh = min(yh, (j.yTop - (if (bT) cg else 10.0)) / k); yl = max(yl, (j.yBot + (if (bB) cg else 10.0)) / k) }
             val nc = if (jsInt(x.n("cols")) == 4) 4 else 2
             // v70 T144: Bolts tab 5 blank = the plate width b less 2 x the edge distance 3 (2 bolts across), else the default 90
             val g = if (optNum(x, "gauge").isNaN()) optNum(x, "epb").let { b0 -> val sd = x.n("side").let { if (it.isNaN()) 0.0 else it }; if (b0 > 0 && nc != 4 && b0 - 2 * sd > 0) b0 - 2 * sd else 90.0 } else x.n("gauge"); val g2 = x.n("gauge2").takeIf { it != 0.0 && !it.isNaN() } ?: g
@@ -133,12 +138,7 @@ object Fam {
             val zw = (if (nc == 4) g / 2 + g2 else g / 2) + x.n("side")
             run { val ph = x.n("posH"); val gw = zw - x.n("side")
                 zC = when (x.s("refH")) { "Left" -> zC - bp.b / 2 + ph + gw; "Right" -> zC + bp.b / 2 - ph - gw; else -> zC + ph } }
-            val ep = ff.box(n0, n1, yl, yh, zC - zw, zC + zw); val hh = yh - yl
-            // v70 T144 (web web/v70/t144.js): Plates tab End plate b / h; blank = as above. b centred on the plate, h down from its top edge;
-            // the bolts stay where the Bolts tab puts them; the shim plates follow the end plate.
-            val pb = optNum(x, "epb").takeIf { it > 0 }; val pH = optNum(x, "eph").takeIf { it > 0 }
-            val epY0 = if (pH != null) yh - pH else yl; val epZ0 = if (pb != null) zC - pb / 2 else zC - zw; val epZ1 = if (pb != null) zC + pb / 2 else zC + zw
-            val epBox = if (pb != null || pH != null) ff.box(n0, n1, epY0, yh, epZ0, epZ1) else ep
+            val hh = yh - yl
             var nr = if (x.t("rows")) jsInt(x.n("rows")) else tkRows(hh); val ps = pitches(x, nr)
             if (x.s("pitches").trim().isNotEmpty()) nr = ps.size + 1
             var top = yh - x.n("e")
@@ -148,6 +148,14 @@ object Fam {
             val ys = ArrayList<Double>()
             if (x.s("pitches").trim().isEmpty() && !x.t("pitch")) { for (i in 0 until nr) ys += top - (top - (yl + x.n("e"))) * i / max(1, nr - 1) }
             else { var y = top; for (i in 0 until nr) { ys += y; y -= (ps.getOrNull(i)?.takeIf { it != 0.0 } ?: ps.lastOrNull()?.takeIf { it != 0.0 } ?: 70.0) } }
+            var pTop = if (bT) ys.max() + x.n("e") else yh; var pBot = if (bB) ys.min() - x.n("e") else yl   // v70 T101: the plate from the bolt group
+            if ((bT || bB) && j.cope) { val k = max(0.2, abs(j.y dot fy)); val cg = max(10.0, j.m.r + 1); pTop = min(pTop, (j.yTop - cg) / k); pBot = max(pBot, (j.yBot + cg) / k) }   // coped: clear of the main part's flanges and web rounding (as T142)
+            val ep = ff.box(n0, n1, pBot, pTop, zC - zw, zC + zw)
+            // v70 T144 (web web/v70/t144.js): Plates tab End plate b / h; blank = as above. b centred on the plate, h down from its top edge;
+            // the bolts stay where the Bolts tab puts them; the shim plates follow the end plate.
+            val pb = optNum(x, "epb").takeIf { it > 0 }; val pH = optNum(x, "eph").takeIf { it > 0 }
+            val epY0 = if (pH != null) pTop - pH else pBot; val epZ0 = if (pb != null) zC - pb / 2 else zC - zw; val epZ1 = if (pb != null) zC + pb / 2 else zC + zw
+            val epBox = if (pb != null || pH != null) ff.box(n0, n1, epY0, pTop, epZ0, epZ1) else ep
             val tkL = x.s("blrule") == "tekla"   // v70 C02 / C09: Tekla's grip = the plate stack and Tekla's bolt length
             val bl = ArrayList<D3>(); for (y in ys) for (z in zs) bl += ff.p(n1 + (if (tkL) 0.0 else 0.1), y, zC + z)
             val grip = if (tkL) tp + max(0.0, gp) + sh + fr + j.tPrim + sharedGrip else n1 + j.tPrim + sharedGrip + 2
@@ -158,7 +166,7 @@ object Fam {
                 if (hb > j.yTop - 10) x.cut(bmId, j.box(-BIG, j.xFace + j.copeL, j.yTop - 10, BIG / 10, -BIG / 10, BIG / 10))
                 if (-hb < j.yBot + 10) x.cut(bmId, j.box(-BIG, j.xFace + j.copeL, -BIG / 10, j.yBot + 10, -BIG / 10, BIG / 10)) }
             x.plate("END PLATE", epBox, x.n("tp"), minus = bb.holes); x.bolts(bb, bl.size, if (tkL) tkBoltLen(x.n("bolt"), grip) else grip + 2 * x.n("bolt"))
-            if (sh != 0.0) x.plate("SHIM", ff.box(n0 - sh, n0, epY0, yh, epZ0, epZ1), x.n("shim"), minus = bb.holes)
+            if (sh != 0.0) x.plate("SHIM", ff.box(n0 - sh, n0, epY0, pTop, epZ0, epZ1), x.n("shim"), minus = bb.holes)
             if (fr != 0.0) { val mr2 = j.m.r + 1
                 val f = ff.box(gp, gp + fr, max(yl - 20, if (j.yBot.isFinite()) j.yBot + mr2 else -BIG), min(yh + 20, if (j.yTop.isFinite()) j.yTop - mr2 else BIG), zC - zw - 10, zC + zw + 10)
                 x.plate(if (x.t("stub")) "STUB PLATE" else "FRONT PLATE", f, fr, minus = bb.holes); x.weld("Front plate to main part", x.n("a"), 2 * (yh - yl + 2 * zw)) }

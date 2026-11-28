@@ -1,0 +1,78 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T101",
+   [
+    0,
+    1
+   ],
+   {
+    "blrule": "tekla",
+    "bolt": 16,
+    "cols": 2,
+    "e": 60,
+    "ext": "",
+    "extb": "",
+    "gap": 2,
+    "gauge": 90,
+    "grade": "8.8",
+    "pitch": 90,
+    "pitches": "",
+    "posH": 0,
+    "posV": "",
+    "refH": "Middle",
+    "refV": "Middle",
+    "rows": 3,
+    "side": 30,
+    "sw": "Site",
+    "thr": 1,
+    "tol": 0,
+    "tp": 10
+   }
+  ]
+ ],
+ "description": "Video 1 (GhD-Ba6Mr2s, Dizar Smart, Tekla Educational, mm): column and beam framing into its FLANGE, square, level. Profiles NOT settled (one gemini-3.6-flash read \"HEB200 / IPE200, visual inspection\"; gemini-3.8-flash: not shown): HEB200 / IPE300 stand in (with the video's own bolts, 3 at 90 centred and edge 60, Picture 2 blank gives a 300 mm plate; on an IPE200 the outer nuts would sit in the beam flanges while Tekla shows green). Picture as Tekla's defaults (gap 2, 2 blank); End plate t 10 (00:54); Bolts M16 H.T.B (not in SolidSketch's list: 8.8), tolerance 0 (01:30-01:36, both models), thread in mat Yes, Site; vertical: edge 60 (01:42), 3 bolts at 90 (01:44-01:45), reference Top -> Middle (02:00); horizontal: edge 30 (02:08); 2 bolts across at 90 (b 150 = the PL10*150 of the property pane at 01:23; the \"one vertical line\" of the model reads is the view from the side). Tekla bolt length.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB200",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t101_v1",
+ "pageErrors": []
+}
