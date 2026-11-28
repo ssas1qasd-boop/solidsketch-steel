@@ -17,7 +17,7 @@
       const q0 = X.c && X.c.q; if (!(X.c && X.c.type === 'T101' && q0 && +q0.t101 === 1 && X.B && !X.B2)) return ep101(X);
       const q = X.q, U = X.U, bT = blank(q.ext), bB = blank(q.extb); if (!bT && !bB) return ep101(X);
       const holes = []; let pend = null, F = null, y0 = 0, y1 = 0; const e = (+q.e || 0) * U;
-      const J = stJoint(X.A, X.B), Bp = J.B, u = J.u.clone(); const O = J.E.clone().addScaledVector(J.X, J.xFace);
+      const J = stJoint(X.A, X.B), Bp = J.B, { u, O } = ep70Face(J);   // skewed beams: the plate on the face (owner 2026-11-28)
       let FY = Bp.eh.clone().addScaledVector(u, -Bp.eh.dot(u)); if (FY.length() < 1e-6) FY = J.Y.clone().addScaledVector(u, -J.Y.dot(u)); FY.normalize(); F = stFrame3(O, u, FY);
       const ext = man => { const m = man.getMesh(), v = m.vertProperties, np = m.numProp, lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity];
         for (let i = 0; i < v.length; i += np) { const p = new THREE.Vector3(v[i], v[i + 1], v[i + 2]).sub(F.O); const c = [p.dot(F.X), p.dot(F.Y), p.dot(F.Z)];

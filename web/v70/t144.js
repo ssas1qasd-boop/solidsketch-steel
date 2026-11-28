@@ -12,7 +12,7 @@
       const q = X.q, pb = +q.epb, ph = +q.eph;
       if (!((isFinite(pb) && pb > 0) || (isFinite(ph) && ph > 0)) || !X.B) return ep144(X);
       const U = X.U, holes = [];
-      const frameOf = Bm => { const J = stJoint(X.A, Bm), Bp = J.B, u = J.u.clone(); const O = J.E.clone().addScaledVector(J.X, J.xFace);
+      const frameOf = Bm => { const J = stJoint(X.A, Bm), Bp = J.B, { u, O } = ep70Face(J);   // skewed beams: the plate on the face (owner 2026-11-28)
         let FY = Bp.eh.clone().addScaledVector(u, -Bp.eh.dot(u)); if (FY.length() < 1e-6) FY = J.Y.clone().addScaledVector(u, -J.Y.dot(u)); FY.normalize();
         return stFrame3(O, u, FY); };
       const frames = [X.B, X.B2].filter(Boolean).map(frameOf); let k = 0;   // the end plate being made (FAM_EP70 makes the end plate, then its shim, per secondary)

@@ -315,7 +315,7 @@
       groups: [['Haunch plate chamfers', [TKF('hc1', '1 · Width of the top haunch plate chamfer'), TKF('hc2', '2 · Height of the top haunch plate chamfer'), TKF('hc3', '3 · Height of the bottom haunch plate chamfer'), TKF('hc4', '4 · Width of the bottom haunch plate chamfer'), TKF('hct', 'Chamfer type', { type: 'sel', dv: 'line', opts: [tkOpt('none', 'No chamfer'), tkOpt('line', 'Line chamfer'), tkOpt('convex', 'Convex arc chamfer'), tkOpt('concave', 'Concave arc chamfer')] })]],
         ['Haunch plate creation', [TKF('hpc', 'Haunch plate creation', { type: 'sel', dv: '', opts: [tkOpt('', 'Not created (v69)', 'off'), tkOpt('auto', 'Automatic', 'auto'), tkOpt('both', 'Top and bottom haunch plates are created', 'on'), tkOpt('none', 'Haunch plates are not created', 'off')], note: 'Automatic: a plate on each side where the end plate reaches past the flange. Thickness 0 = no plate on that side.' })]]] }; }
   const hp70 = (X, Bm) => {   // the haunch plates of one secondary (same frame as FAM.EP)
-    const { U, q, A, plate, weld } = X; const J = stJoint(A, Bm), Bp = J.B; const u = J.u.clone(); const xu = J.X.dot(u) || 1; const O = J.E.clone().addScaledVector(J.X, J.xFace);
+    const { U, q, A, plate, weld } = X; const J = stJoint(A, Bm), Bp = J.B; const { u, O } = ep70Face(J); const xu = J.X.dot(u) || 1;
     let FY = Bp.eh.clone().addScaledVector(u, -Bp.eh.dot(u)); if (FY.length() < 1e-6) FY = J.Y.clone().addScaledVector(u, -J.Y.dot(u)); FY.normalize();
     const onFace = p => { const s = p.clone().sub(O).dot(u) / xu; return p.clone().addScaledVector(J.X, -s); };
     const ys = []; for (const sy of [-1, 1]) for (const sz of [-1, 1]) ys.push(onFace(O.clone().addScaledVector(Bp.eh, sy * Bp.h / 2 * U).addScaledVector(Bp.es, sz * Bp.b / 2 * U)).sub(O).dot(FY));
@@ -345,10 +345,21 @@
   ST_LBL.blrule = 'Bolt length';
   { const bt = TKD.T144.tabs.find(t => t.name === 'Bolts'); const g = bt && bt.groups.find(x => x[0] === 'Bolt assembly'); if (g && !g[1].some(f => f.k === 'blrule')) { g[1] = g[1].slice(); g[1].push(TKF('blrule', 'Bolt length', { type: 'sel', dv: '', opts: [tkOpt('', 'v69 (grip + 2 d)'), tkOpt('tekla', 'Tekla (grip + nut + washer + 5, up to 5 mm)')] })); } }
   CONN.T144.def.blrule = '';
+  // owner 2026-11-28 (PARITY.md "Skewed beams"): a beam skewed in plan gets its end plate ON the main part's face (flange or web), as Tekla,
+  // and its end is cut to the skew by the plate's back face. stJoint's u is the beam direction less its part along the main part's axis:
+  // for a beam square to the face (also a sloped rafter) that is the face normal, so nothing changes; for a skewed beam it is not, and
+  // v69 made the plate square to the beam, into the flange. Then the frame takes the face normal and the point where the beam's axis
+  // meets the face.
+  const ep70Face = J => {
+    const M = J.M, N0 = (J.flange ? M.eh : M.es).clone(); const n = N0.multiplyScalar(J.u.dot(N0) >= 0 ? 1 : -1).normalize();
+    if (Math.abs(J.u.dot(n)) > 1 - 1e-9) return { u: J.u.clone(), O: J.E.clone().addScaledVector(J.X, J.xFace), skew: false };
+    const F = J.Pc.clone().addScaledVector(n, J.fOff); const xn = J.X.dot(n) || 1; const s = F.clone().sub(J.E).dot(n) / xn;
+    return { u: n, O: J.E.clone().addScaledVector(J.X, s), skew: true };
+  };
   const FAM_EP70 = X => {   // v69 live FAM.EP (L15931658 of the v69 file) with the v70 bolt length (marked)
     const { U, q, A, cut, plate, bolts, weld } = X; const BIG = v49Big();
     const one = (Bm, sharedGrip) => {
-      const J = stJoint(A, Bm), Bp = J.B; const u = J.u.clone(); const xu = J.X.dot(u) || 1; const O = J.E.clone().addScaledVector(J.X, J.xFace);
+      const J = stJoint(A, Bm), Bp = J.B; const { u, O } = ep70Face(J); const xu = J.X.dot(u) || 1;
       let FY = Bp.eh.clone().addScaledVector(u, -Bp.eh.dot(u)); if (FY.length() < 1e-6) FY = J.Y.clone().addScaledVector(u, -J.Y.dot(u)); FY.normalize(); const FZ = new THREE.Vector3().crossVectors(u, FY).normalize(); const Ff = stFrame3(O, u, FY);
       const onFace = p => { const s = p.clone().sub(O).dot(u) / xu; return p.clone().addScaledVector(J.X, -s); };   // carry a point along the beam onto the face plane
       const cs = []; for (const sy of [-1, 1]) for (const sz of [-1, 1]) { const p = onFace(O.clone().addScaledVector(Bp.eh, sy * Bp.h / 2 * U).addScaledVector(Bp.es, sz * Bp.b / 2 * U)); cs.push([p.clone().sub(O).dot(FY), p.clone().sub(O).dot(FZ), p]); }

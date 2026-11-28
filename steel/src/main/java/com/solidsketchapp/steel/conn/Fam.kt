@@ -109,12 +109,23 @@ object Fam {
 
     private const val BIG = 60000.0   // v69 v49Big
 
+    /**
+     * v70 ep70Face (web web/v70_tekla_parity.js; owner 2026-11-28, PARITY.md "Skewed beams"): the end plate's frame. A beam square to the face
+     * (also a sloped rafter) keeps stJoint's u and its face point; a beam skewed in plan gets the face normal (flange or web) and the point
+     * where its axis meets the face, so the plate lies on the face and the beam end is cut to the skew.
+     */
+    internal fun epFace(j: Joints.Joint): Pair<D3, D3> {
+        val n0 = if (j.flange) j.m.eh else j.m.es; val n = (if ((j.uDir dot n0) >= 0) n0 else -n0).normalize()
+        if (abs(j.uDir dot n) > 1 - 1e-9) return j.uDir to j.e.add(j.x, j.xFace)
+        val f = j.pc.add(n, if (j.flange) j.m.h / 2 else j.m.tw / 2); val xn = (j.x dot n).let { if (it == 0.0) 1.0 else it }
+        return n to j.e.add(j.x, ((f - j.e) dot n) / xn)
+    }
+
     /** EP · end plates (live v48 L15547): one plate per secondary, flush on the main part's face. */
     fun ep(x: FamCtx) {
         if (FamT142.applies(x) && FamT142.gen(x)) return   // v70 T142: Tekla's one bolt group through the three parts (web web/v70/t142.js)
         fun one(bm: JsonObject, bmId: String, sharedGrip: Double) {
-            val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val u = j.uDir; val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
-            val o = j.e.add(j.x, j.xFace)
+            val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val (u, o) = epFace(j); val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
             var fy = bp.eh.add(u, -(bp.eh dot u)); if (fy.length() < 1e-6) fy = j.y.add(u, -(j.y dot u)); fy = fy.normalize()
             val fz = (u cross fy).normalize(); val ff = Joints.Frame3(o, u, fy)
             fun onFace(p: D3): D3 { val s = ((p - o) dot u) / xu; return p.add(j.x, -s) }
@@ -240,8 +251,7 @@ object Fam {
      * 4 / 3 bottom plate; line, convex or concave arc), inner corner cut 15 x 15. Blank b = the end plate's reach past the flange, blank h = b.
      */
     internal fun haunchPlates(x: FamCtx, bm: JsonObject, hpc: String) {
-        val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val u = j.uDir; val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
-        val o = j.e.add(j.x, j.xFace)
+        val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val (u, o) = epFace(j); val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
         var fy = bp.eh.add(u, -(bp.eh dot u)); if (fy.length() < 1e-6) fy = j.y.add(u, -(j.y dot u)); fy = fy.normalize()
         fun onFace(p: D3): D3 { val s = ((p - o) dot u) / xu; return p.add(j.x, -s) }
         val ys = ArrayList<Double>(); for (sy in listOf(-1, 1)) for (sz in listOf(-1, 1)) ys += (onFace(o.add(bp.eh, sy * bp.h / 2).add(bp.es, sz * bp.b / 2)) - o) dot fy
