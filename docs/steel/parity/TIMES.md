@@ -8,7 +8,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T142 | End plates (EP) | g1-t142 | 2026-11-27 23:33 | 2026-11-28 00:46 | 0.9 | 0.3 | 2 | v1: 2, v2: 1 (+3 on the default cases) | Gemini full-model quota and Apify limit gone: lite-model reads only, no frames (video 2's profiles stand-ins); CI wait. Merged 2026-11-28 (5f8378f), CI on main green (run 46091133130); delivery held for the owner's decision on re-reading the videos with the new Gemini key |
 | T101 | End plates (EP) | main session | 2026-11-28 12:36 | 2026-11-28 13:20 | 0.6 | 0.2 | 1 (+ Tekla help page) | v1: 3 | delivered from 64f0c85 (CI 46147687451); no second video (34 queries, 20 screened); profiles and the horizontal bolt count not readable without frames (screenshot API blocked by YouTube: Error 153 / Video unavailable) |
 
-| T29 | End plates (EP) | main session | 2026-11-28 13:20 | (open) | | | 2 | | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
+| T29 | End plates (EP) | main session | 2026-11-28 13:20 | 2026-11-28 15:45 | 1.6 | 0.8 | 2 | v1: 3, v2: 1 | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
 
 ## Apify Frameskim ledger
 (owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
