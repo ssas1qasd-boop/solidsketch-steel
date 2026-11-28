@@ -12,3 +12,16 @@ Values tried 01:51-05:24: Picture top 50 -> 20 -> blank, bottom 50 -> 10 -> 30 -
   Status bar "...is too small" (an edge distance warning) from 01:55; symbol yellow at 01:24 / 04:10, green at 02:45.
 Frames 05:20-06:16: the Secondary bolts tab, then Design / Analysis; the finished tee: two bolt pairs on the secondary web (2 x 2).
 NOT SETTLED (frames needed): the final Picture / Parts / Parameters values, the Primary bolts final values, which face the tee is welded to.
+
+OWNER FRAMES 2026-11-28 (tests/steel/videos/T32/owner_frames/YQsL_*.png; read by the main session)
+  05:30 Secondary bolts tab: size 16, standard Default, tolerance 5.00, thread in mat Yes, Site; slots 0.00 / 0.00 (Slotted, Parallel, Default);
+    horizontal reference (top) Middle, box blank; vertical reference (left) Top, box blank; right column: top edge blank, number 2, spacing blank,
+    bottom edge blank; bottom: edges blank / blank, number 2, spacing blank.
+  ~05:45: the vertical spacing box being typed ("3" next to number 2).
+  06:00: the vertical reference list open (Default / Top / Middle / Below) and set to Middle; vertical number 2, spacing 50.00; horizontal
+    number 2, spacing 50.00; edge boxes blank.
+  ~06:20 final 3D: a small tee on the secondary web, its flange against the main beam, 2 x 2 bolts M16 through the stem and the secondary web;
+    status bar "... is too small" (an edge distance warning) still shown at the bottom.
+  CHANGED / SETTLED: Secondary bolts final = M16, tolerance 5, vertical Middle, 2 rows at 50, 2 columns at 50, edges blank (defaults); the
+    reads' "2 x 2 at 100, M20" were the defaults at 01:39. The status bar keeps an edge-distance warning: the final symbol is yellow.
+  Still NOT SETTLED: Picture (tee edges / gap) and Primary bolts final values; the tee profile (UB178*102*19 or H-200X100X5.5X8).
