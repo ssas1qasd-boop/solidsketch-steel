@@ -396,6 +396,133 @@
     0,
     7321.15
    ]
+  },
+  "clash_t25_heights": {
+   "k": "T25",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE500",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE270",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       -6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {},
+   "ok": true,
+   "status": 3,
+   "msgs": [
+    "Two sided angle cleat (25) #1: Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them",
+    "Two sided angle cleat (25) #1: Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them"
+   ],
+   "symPos": [
+    0,
+    0,
+    6800
+   ]
+  },
+  "clash_none_t25": {
+   "k": "T25",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE500",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       -6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {},
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6800
+   ]
   }
  }
 }

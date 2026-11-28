@@ -1155,3 +1155,64 @@ Emulator result (CI 46087555492 on f2a1483, both recording tests rc 0; also CI 4
 
 ### Status
 Reported to the main session (branch `agent/g1-t142`); accepted (pending phone OK) only after its merge and delivery.
+
+## Rule checks: the bolt's own hole and the bolt-through-plate clash (main session, 2026-11-28)
+Owner decisions 2026-11-28: (1) the bolt edge distance is measured only in plates where the bolt has its own hole (approved after T144
+video 1: Tekla is green after the Modify at 24:31; ours was yellow from bolts 1, 2, 9, 10 in a STIFFENER they have no hole in);
+(2) a bolt shank passing through a plate with no hole for it is a red error, in web and app, with a golden case, run on t25 / t33 / t117
+and reported before the delivery. Web `web/v70/rulecheck.js` (tkStatus70), app `steel/.../comp/TkCheck.kt`.
+- **Own hole:** a cylinder of radius min(d, d0) / 2 - 1 (inside any drilled hole; tapped too; v69 keeps d0 22 for an M24 bolt in
+  t46_bolt24) over the bolt's way through the plate holds no plate material (> 1 mm³ = no hole). Booleans, not the mesh outline: a
+  count of hole-outline segments and the ring's angle both depended on the triangulation (t143_skewed: 2 segments in web, 3 in the app).
+  A plate without the bolt's hole still counts as one the bolt passes through ("outside the plates" unchanged).
+- **Clash (red, deep check):** each plate is intersected with the bolt solid; a bolt is named when the intersection lies on its shank
+  (within d / 2 + 0.5 of its axis, after the head, before its washer / nut found on the bolt's own mesh) and the plate's intersection
+  is over 100 mm³ per named bolt (a tapped hole, radius d / 2, touches the shank's 10-gon by a few mm³: bo_tapped 175 mm³ for 8 bolts).
+  Message: "Bolts 1, 2 (M20) pass through CLIP ANGLE with no hole for them" (no volume: web and app volumes differ up to 8 % on sloped cases).
+- **Golden cases:** `tools/golden/s7_status.js` clash_t25_heights (T25, IPE300 / IPE270 on an IPE500: red) and clash_none_t25 (equal
+  heights: green).
+- **t25 / t33 / t117 (asked by the owner):** _odd_profile (IPE300 and IPE270 on one IPE500): yellow 10 mm edge -> RED, bolts 1-4 of each
+  side pass 15 mm off the other side's holes through its CLIP ANGLE (no hole for them); _sloped: yellow 12 mm (bolts 1-6) -> RED, bolts 1, 2.
+- **Every golden that changed (36; web = app, host tests 131 / 131):** most new reds are v69's own geometry, e.g. t30 / t36n / t39_cross: the
+  SEATING PLATE is not drilled (the 4 bolts pass the upper flange, the PL20 and the lower flange); t27 / t37: the bolts at x 131.25 sit under
+  the STIFFENERS at x 133-143 (washer, nut and the last 2 mm of shank inside them); t1066 / t1044 / t1014: stiffeners over anchor / bolts;
+  t143: CLIP ANGLE legs without holes for the other side's bolts; t18: CENTRE GUSSET. Not changed in geometry (the checks only report).
+
+| golden | case | status | added | gone |
+|---|---|---|---|---|
+| s8_boltopts.json | bo_nohole | 3 -> 3 | Bolts 1, 2, 3, 4, 5, 6, 7, 8 (M20) pass through END PLATE with no hole for them | - |
+| s8_bp.json | t1066_standard | 2 -> 3 | Bolts 2, 4, 5, 7 (M24) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1066_odd_profile | 2 -> 3 | Bolts 2, 4, 5, 7 (M24) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1066_sloped | 2 -> 3 | Bolts 2, 4, 5, 7 (M24) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1066_rhs | 2 -> 3 | Bolts 2, 4, 5, 7 (M24) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1044_column | 1 -> 3 | Bolts 1, 2 (M24) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1014_box_ext | 1 -> 3 | Bolts 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_bp.json | t1014_steep_box | 1 -> 3 | Bolts 1, 4, 5, 8 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t27_standard | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t27_odd_profile | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t37_standard | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t37_odd_profile | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t27_stiff_ts | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t14_skewed | 2 -> 3 | Bolts 1, 2 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t30_standard | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through SEATING PLATE with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t30_skewed | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through SEATING PLATE with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t36n_standard | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through SEATING PLATE with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t36n_odd_profile | 1 -> 3 | Bolts 1, 2, 3, 4 (M16) pass through SEATING PLATE with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t36n_skewed | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through SEATING PLATE with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t39_stiff | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through STIFFENER with no hole for them | - |
+| s8_cp_cl_sr_tg.json | t39_cross | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through SEATING PLATE with no hole for them | - |
+| s9_ep_ca_be.json | t25_odd_profile | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4 (M20) in CLIP ANGLE is too small: 10 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t25_sloped | 2 -> 3 | Bolts 1, 2 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in CLIP ANGLE is too small: 12 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t33_odd_profile | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4 (M20) in CLIP ANGLE is too small: 10 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t33_sloped | 2 -> 3 | Bolts 1, 2 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in CLIP ANGLE is too small: 12 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t117_odd_profile | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4 (M20) in CLIP ANGLE is too small: 10 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t117_sloped | 2 -> 3 | Bolts 1, 2 (M20) pass through CLIP ANGLE with no hole for them | Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in CLIP ANGLE is too small: 12 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t143_standard | 1 -> 3 | Bolts 1, 2, 3, 4, 5, 6 (M20) pass through CLIP ANGLE with no hole for them | - |
+| s9_ep_ca_be.json | t143_odd_profile | 1 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | - |
+| s9_ep_ca_be.json | t143_skewed | 2 -> 2 | - | Bolt edge distance of the bolts 1, 3 (M20) in CLIP ANGLE is too small: 8 mm < 30 mm (1.5·d) |
+| s9_ep_ca_be.json | t143_sloped | 2 -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | - |
+| s9_gu.json | t18_standard | 1 -> 3 | Bolt 1 (M20) passes through CENTRE GUSSET with no hole for it | - |
+| s9_gu.json | t18_skewed | 1 -> 3 | Bolt 1 (M20) passes through CENTRE GUSSET with no hole for it | - |
+| status.json | clash_t25_heights | None -> 3 | Bolts 1, 2, 3, 4 (M20) pass through CLIP ANGLE with no hole for them | - |
+| status.json | clash_none_t25 | None -> 1 | - | - |
+| video_status.json | t144_v1 | 2 -> 1 | - | Bolt edge distance of the bolts 1, 2, 9, 10 (M20) in STIFFENER is too small: 0 mm < 30 mm (1.5·d) |

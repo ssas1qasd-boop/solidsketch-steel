@@ -13,10 +13,13 @@ import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
+import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.acos
 import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.sqrt
 
 /**
  * v69 (v58 L16017–16110) rule checks per component and the symbol place: `tkStatus` (bolt edge distance ≥ 1.5·d in the
@@ -91,17 +94,40 @@ class TkCheck(private val comps: Components, private val doc: DocumentApi, priva
                 for (pl in plates) { val sr = pierce(pl.mesh, p0, ax, hr + slot) ?: continue; pierced++
                     val o = p0.add(ax, (sr[0] + sr[1]) / 2)
                     // the bolt's own hole outline: both ends on the hole's ring (web v70/rulecheck.js; a midpoint test depended on the
-                    // triangulation). Plates without this bolt's own hole (< 3 ring segments) get no edge distance (owner, 2026-11-28, T144 v1).
+                    // triangulation). Plates without this bolt's own hole get no edge distance (owner, 2026-11-28, T144 v1).
                     val segs = slice(pl.mesh, o, ax)
                     fun near(q: D3, a: D3, bb: D3, rin: Double): Boolean { val qo = q.add(ax, (o - q) dot ax); val da = qo.distanceTo(a); val db = qo.distanceTo(bb)
                         return da < hr + slot + 1.5 && db < hr + slot + 1.5 && da > rin && db > rin }
-                    if (segs.count { (a, bb) -> near(p0, a, bb, hr - 1.0) } < 3) continue
+                    // no hole of this bolt in this plate: plate material inside a cylinder of radius min(d, d0) / 2 - 1 over the bolt's way through it
+                    // (web v70/rulecheck.js; a segment count or the ring's angle depended on the triangulation, t143_skewed)
+                    val beH = booleans
+                    if (beH != null) { val cy = com.solidsketchapp.steel.conn.stCyl(p0.add(ax, sr[0]), ax, min(d, d0) / 2 - 1, sr[1] - sr[0], 16)
+                        if (abs(runCatching { beH.volume(beH.intersect(pl.mesh!!, cy)) }.getOrDefault(0.0)) > 1.0) continue
+                    } else { val qo = p0.add(ax, (o - p0) dot ax); var ang = 0.0   // no booleans: the ring's angle (< 10 deg = no hole)
+                        for ((a, bb) in segs) if (near(p0, a, bb, hr - 1.0)) { val u = a - qo; val w = bb - qo; ang += acos(((u dot w) / max(1e-12, u.length() * w.length())).coerceIn(-1.0, 1.0)) }
+                        if (ang < PI / 18) continue }
                     for ((a, bb) in segs) {
                         val own = P.any { q -> near(q, a, bb, -1.0) }; if (own) continue
                         val dd = segDist(o, a, bb); if (dd < minE) { minE = dd; minPl = pl } } }
                 if (pierced == 0) nOut++ else if (minE < Rule.EDGE * d - 0.5) { val k = s(minPl!!.st, "name"); val e = edge.getOrPut(k) { mutableListOf<Int>() to doubleArrayOf(Double.POSITIVE_INFINITY) }; e.first += i + 1; e.second[0] = min(e.second[0], minE) } }
             for ((nm, o) in edge) msgs += "Bolt edge distance of the bolt${if (o.first.size > 1) "s" else ""} ${o.first.joinToString(", ")} (M${Js.str(Js.n(d))}) in $nm is too small: ${jsRound(o.second[0])} mm < ${jsRound(Rule.EDGE * d)} mm (${Rule.EDGE}·d)"
             if (nOut == P.size && plates.isNotEmpty()) { if (P.any { p0 -> mems.any { m -> pierce(m.mesh, p0, ax, hr + slot) != null } }) nOut = 0 }
+            // bolt shank through a plate with no hole for it (owner, 2026-11-28): red (web v70/rulecheck.js). The plate is intersected with the
+            // bolt solid; a bolt is named when the intersection lies on its shank (within d / 2 + 0.5 of its axis, after the head, before its washer / nut).
+            val be0 = booleans; val bm = b.mesh
+            if (deep && be0 != null && bm != null && plates.isNotEmpty()) {
+                fun sR(p0: D3, x: D3): DoubleArray { val v = x - p0; val s0 = v dot ax; return doubleArrayOf(s0, sqrt(max(0.0, (v dot v) - s0 * s0))) }
+                fun verts(m: Mesh): List<D3> { val v = m.positions; return (0 until v.size / 3).map { D3(v[it * 3].toDouble(), v[it * 3 + 1].toDouble(), v[it * 3 + 2].toDouble()) } }
+                val bv = verts(bm); val bbx = box(bm); val rS = d / 2 + 0.5
+                val ends = P.map { p0 -> var nut = Double.POSITIVE_INFINITY; var sh = Double.NEGATIVE_INFINITY
+                    for (x in bv) { val (s0, r) = sR(p0, x).let { it[0] to it[1] }; if (r <= rS) { if (s0 > sh) sh = s0 } else if (r <= 1.05 * d && s0 > 0.5 && s0 < nut) nut = s0 }; min(nut, sh) }
+                val clash = LinkedHashMap<String, Pair<java.util.TreeSet<Int>, DoubleArray>>()
+                for (pl in plates) { val pm = pl.mesh ?: continue; val pb = box(pm); if ((0..2).any { k -> pb[k] > bbx[k + 3] || bbx[k] > pb[k + 3] }) continue
+                    val im = runCatching { be0.intersect(pm, bm) }.getOrNull() ?: continue; val iv = abs(runCatching { be0.volume(im) }.getOrDefault(0.0)); if (iv <= 1.0) continue
+                    val hit = java.util.TreeSet<Int>(); for (x in verts(im)) P.forEachIndexed { i, p0 -> val r = sR(p0, x); if (r[1] < rS && r[0] > 0.5 && r[0] < ends[i] - 0.5) hit += i + 1 }
+                    if (hit.isNotEmpty() && iv > 100.0 * hit.size) { val e = clash.getOrPut(s(pl.st, "name")) { java.util.TreeSet<Int>() to doubleArrayOf(0.0) }; e.first += hit; e.second[0] += iv } }
+                for ((nm, o) in clash) { val n = o.first.size; errs += "Bolt${if (n > 1) "s" else ""} ${o.first.joinToString(", ")} (M${Js.str(Js.n(d))}) pass${if (n > 1) "" else "es"} through $nm with no hole for ${if (n > 1) "them" else "it"}" }
+            }
             if (nOut > 0 && plates.isNotEmpty()) errs += "$nOut bolt${if (nOut > 1) "s are" else " is"} outside the plates (${s(b.st, "name")} M${Js.str(Js.n(d))})"
             var minP = Double.POSITIVE_INFINITY
             for (i in P.indices) for (j in i + 1 until P.size) { var v = P[j] - P[i]; v = v.add(ax, -(v dot ax)); minP = min(minP, v.length()) }

@@ -60,7 +60,7 @@
    }
   ]
  ],
- "description": "Video 1 (_Au1wpEDNzw, Bangladesh Civil Engineering, Tekla 2017): HEB300 column, two IPE300 beams on its flanges; Picture 1-4 blank, 5 = 2 / 2; Plates 1 and 2: end plate 16 x 150 x 450; Bolts M16, Middle, 5 x 2, spacing 90, edge 45 / 35, horizontal spacing 80; Haunch: 4 plates 6 x 75 x 75, chamfers 75.",
+ "description": "Video 1 (_Au1wpEDNzw, Bangladesh Civil Engineering, Tekla 2017): HEB300 column, two IPE300 beams on its WEB (full-model re-read 2026-11-28: gemini-3.6-flash twice and gemini-3.8-flash; the lite reads had the flanges); Picture 1-4 blank, 5 = 2 / 2; Plates 1 and 2: end plate 16 x 150 x 450; Bolts M16, Middle, 5 x 2 (row count not settled by the reads: the number box reads 1), spacing 90, edge 45 / 35, horizontal spacing 80; Haunch: 4 plates 6 x 75 x 75, chamfers 75.",
  "members": [
   {
    "extra": {
@@ -74,8 +74,7 @@
      0,
      7500
     ],
-    "prof": "HEB300",
-    "rot": "Top"
+    "prof": "HEB300"
    },
    "set": "COLUMN"
   },

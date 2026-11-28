@@ -373,3 +373,11 @@ Chosen while the owner was away (owner rule 2026-11-23: pick what matches v69, n
 - Two sided end plate (142) as Tekla: one bolt group through both end plates and the main part, plates on the main part's face; dialog TKD.T142 (Picture 1-5 per side, Plates 1 / Plates 2, Haunch 4 plates, Bolts with 142's numbering, sort secondaries); web `web/v70/t142.js`, app `FamT142` (PARITY.md "T142").
 - Goldens `t142_v1` (video-faithful, rule B 10 from the video's own long bolts), `t142_v2` and 5 default cases (rule B 0), web = app (`S7T144Test`); S9 comp goldens regenerated.
 - Emulator: `T142V1RecordingTest`, `T142V2RecordingTest` (base `T142RecordingBase`).
+
+## T144 rule check + clash check + T142 goldens · 2026-11-28 (main session, work branch `claude/steel-handoff-continuation-vn4lw5`, 0.27.0-parity-t142-t144)
+- Container restored: v69 DEV HTML from the owner (git-ignored), Android SDK 35 / NDK 30.0.16248370 / CMake 4.1.2, `local.properties`, `/home/user/m2local/robolectric-deps` (Android 14 + 15 jars from Google's mirror of Maven Central; Maven Central answered 429).
+- Rule checks (PARITY.md "Rule checks: the bolt's own hole and the bolt-through-plate clash"): edge distance only in plates with the bolt's own hole (t144_v1 green, level 1); bolt shank through a plate with no hole = red; 36 goldens changed (listed there), web = app, host tests 131 / 131.
+- T142 v1 (beams on the column web): golden + case.json + NC regenerated; rule B on the video-faithful dump (`node tools/golden/c09_cases.js --video t142_v1`): the 263.8 mm air is gone, 10 findings of 4.0 mm = the video's own two 2 mm gaps (Picture 5 = 2), not gated. `video_status.js`: t142_v1 1, t144_v1 1, t144_v2 2 (END PLATE bolts 7, 8, lowest row), all as the videos.
+- Full suite: every step ok except (a) rule B case t20g_r13_gable_vl_lead 2 findings and (b) R13_app 4 Ttg bolts with 2.3 mm air (conn 810 / 820) not on the baseline: both the parked gable / end-frame node items (PARITY.md "Open" C06), geometry unchanged by this work.
+- Screenshot API: Geekflare on the embed page gives YouTube "Error 153" (no Referer; the API cannot send one; `delay` 5 s same image); the container's own Chromium with a Referer gets "Video unavailable". Frames stay with the owner's phone screenshots.
+- NOT VERIFIED: emulator recordings and the phone (CI run below); nothing marked ✓.

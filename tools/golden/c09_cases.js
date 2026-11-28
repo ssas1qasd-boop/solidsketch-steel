@@ -6,7 +6,9 @@ const fs = require('fs'), path = require('path');
 const { REPO, openV69 } = require('./lib/v69');
 const CASES = require('./cases/t144.js').filter(c => /^t144_c(0[29]|13)_/.test(c.name)).concat(require('./cases/teh.js'), require('./cases/t186.js'), require('./cases/t20.js'), require('./cases/t20g.js'), require('./cases/t20x.js'), require('./cases/t1042.js'), require('./cases/t18.js'), require('./cases/t19.js'), require('./cases/t106.js'), require('./cases/t146h.js'), require('./cases/t142.js'));
 // Video-faithful cases (the video's own values) are not gated by rule B; tools/golden/video_status.js checks their warnings instead.
-const GATED = CASES.filter(c => !c.videoFaithful);
+// `--video <name> [...]` dumps those video-faithful cases instead, to build/c09_video/ (rule B for information only, never gated).
+const VI = process.argv.indexOf('--video'), VIDEO = VI >= 0 ? process.argv.slice(VI + 1) : null;
+const GATED = VIDEO ? CASES.filter(c => c.videoFaithful && VIDEO.includes(c.name)) : CASES.filter(c => !c.videoFaithful);
 (async () => {
   const { browser, page } = await openV69({ log: false });
   try {
@@ -19,7 +21,7 @@ const GATED = CASES.filter(c => !c.videoFaithful);
         return { bodies: S.bodies.map(b => ({ id: b.id, name: b.st && b.st.name, kind: b.st && b.st.kind, st: Object.fromEntries(Object.entries(b.st || {}).filter(([k]) => ['prof', 'p1', 'p2', 'conn', 'pts', 'ax', 'd', 'L', 'n', 'grade', 'grip', 'hole'].includes(k))), m: mesh(b) })),
           conns: S.stConns.map(c => ({ id: c.id, type: c.type, parts: c.parts, q: c.q })) };
       }, c);
-      const f = path.join(REPO, 'build', 'c09', `case_${c.name}-web.json`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(out)); console.log(f, out.bodies.length, 'bodies');
+      const f = path.join(REPO, 'build', VIDEO ? 'c09_video' : 'c09', `case_${c.name}-web.json`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(out)); console.log(f, out.bodies.length, 'bodies');
     }
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exit(1); });

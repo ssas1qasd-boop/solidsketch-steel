@@ -17,6 +17,10 @@ const CASES = {
   overlap: { k: 'T144', members: STD, q: { gap: -5 } },
   sloped: { k: 'T144', members: SLOPED, q: {} },
   sloped_edge_weld: { k: 'T144', members: SLOPED, q: { side: 20, a: 9, e: 25 } },
+  // bolt shank through a plate with no hole for it (owner, 2026-11-28; web v70/rulecheck.js): beams of two heights on one main beam,
+  // so one side's bolts pass 15 mm off the other side's holes (red); the same with equal heights as the control (no clash).
+  clash_t25_heights: { k: 'T25', members: [['BEAM', { prof: 'IPE500', p1: [0, -3000, 7000], p2: [0, 3000, 7000] }], ['BEAM', { prof: 'IPE300', p1: [0, 0, 7000], p2: [6000, 0, 7000] }], ['BEAM', { prof: 'IPE270', p1: [0, 0, 7000], p2: [-6000, 0, 7000] }]], q: {} },
+  clash_none_t25: { k: 'T25', members: [['BEAM', { prof: 'IPE500', p1: [0, -3000, 7000], p2: [0, 3000, 7000] }], ['BEAM', { prof: 'IPE300', p1: [0, 0, 7000], p2: [6000, 0, 7000] }], ['BEAM', { prof: 'IPE300', p1: [0, 0, 7000], p2: [-6000, 0, 7000] }]], q: {} },
 };
 
 (async () => {
