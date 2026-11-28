@@ -407,6 +407,89 @@
     ],
     "level": 2
    }
+  },
+  "t29_v2": {
+   "k": "T29",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI314.5-12-307.4-18.7",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI203.2-5.4-101.8-9.3",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       6000,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tp": 10,
+    "epb": 120,
+    "eph": 230,
+    "gap": 1,
+    "ext": "",
+    "extb": "",
+    "stt1": 10,
+    "bolt": 16,
+    "grade": "8.8",
+    "tol": 2,
+    "sw": "Site",
+    "refV": "Default",
+    "posV": "",
+    "e": 60,
+    "rows": 3,
+    "pitch": 55,
+    "pitches": "",
+    "refH": "Middle",
+    "posH": 0,
+    "side": 30,
+    "cols": 2,
+    "gauge": 60,
+    "blrule": "tekla"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    5898.4
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "06:44 / 06:55",
+      "where": "status bar (gemini-3-flash-preview reads; no message beyond the pick prompts)",
+      "text": "(no warning)"
+     }
+    ],
+    "expect": [],
+    "level": 1,
+    "symbol": "green (06:44, 06:55)"
+   }
   }
  }
 }

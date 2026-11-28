@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T29",
+   [
+    0,
+    1
+   ],
+   {
+    "e": 40,
+    "pitch": 70,
+    "rows": 3,
+    "stt1": 12
+   }
+  ]
+ ],
+ "description": "HEB200 column, IPE270 beam on its flange, 3 rows at 70, edge 40, Stiffeners t 12 (column stiffeners, full width / depth).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB200",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t29_odd_heb200_ipe270_stiff",
+ "pageErrors": []
+}

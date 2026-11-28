@@ -1,0 +1,80 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T29",
+   [
+    0,
+    1
+   ],
+   {
+    "blrule": "tekla",
+    "bolt": 16,
+    "cols": 2,
+    "e": 60,
+    "epb": 120,
+    "eph": 230,
+    "ext": "",
+    "extb": "",
+    "gap": 1,
+    "gauge": 60,
+    "grade": "8.8",
+    "pitch": 55,
+    "pitches": "",
+    "posH": 0,
+    "posV": "",
+    "refH": "Middle",
+    "refV": "Default",
+    "rows": 3,
+    "side": 30,
+    "stt1": 10,
+    "sw": "Site",
+    "tol": 2,
+    "tp": 10
+   }
+  ]
+ ],
+ "description": "Video 2 (G7ILRDoE0GU, YounghoSsam, Korean UI): UC305*305*118 column, UB203*102*23 beam on its flange (read from the detail drawing the presenter models from, 01:23 / 03:23; not in the catalog: built-up equivalents BI314.5-12-307.4-18.7 / BI203.2-5.4-101.8-9.3, the real dimensions without the root radius). Picture: gap 1 (02:43 / 07:11 reads), 1 / 2 blank; Parts: End plate t 10, b 120, h 230 (owner frames), Stiffeners t 10 after Modify (column stiffeners); Bolts: M16 T.S.B (not in the list: 8.8), tolerance 2, thread Yes, Site; vertical Default (centred), edges 60 / 60, 3 at 55; horizontal Middle, edges 30 / 30, 2 at 60 (owner frame G7IL_bolts.png; the drawing 60 / 55 / 55 / 60 and 30 / 60 / 30, 6 x Ø18 for M16). Tekla bolt length.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "BI314.5-12-307.4-18.7",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "BI203.2-5.4-101.8-9.3"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t29_v2",
+ "pageErrors": []
+}
