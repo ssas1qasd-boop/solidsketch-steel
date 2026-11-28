@@ -1,0 +1,25 @@
+T32 · Welded tee (32) · VIDEO 2
+URL: https://www.youtube.com/watch?v=Jel5ROnXVHs · Gani sk ("How to Create Welded Tee connection in Tekla Structures"), Tekla 2020, inch,
+English. Screening (3-flash-preview): Welded tee (32) 01:41-05:12, values typed.
+Reads: static, gemini-3-flash-preview for 00:00-01:45 only (then every daily quota used: read_v2_Jel5ROnXVHs.json). Apify HD 04:20-05:09 (8 frames,
+640 x 350, USD 0.632; frames_apify/Jel5ROnXVHs_*).
+Members: primary W16X40, secondary W12X40 (labels in the model, 01:41).
+Read (one model): Parts tee WT4X9 (TEE, A36, class 3), plate PL1/4 (PLATE, A36, class 4); Parameters tee location Both sides, fitting Yes, cut Yes,
+  clearance 1/2"; Picture boxes 1/2" (02:06-02:16), then 1" (04:21 / 04:26); Primary bolts 3/4" A325N, 2 -> 3 bolts at 3", edges 1 1/2";
+  Secondary bolts 3/4" A325N, 3 -> 2 bolts at 3", edges 1 1/2".
+Frames 04:20-05:09: the Secondary bolts tab: 3/4", standard Default, tolerance 1/16, thread Yes, Site; slotted 0 / 0; horizontal Middle;
+  vertical Top 4"; right: edge 1 1/2", 3 at 2 1/2", edge 1 1/2"; bottom: 2 across at 2 1/2" (boxes small at 640 x 350). The finished joint: a tee with
+  2 x 3 bolts on its face against the secondary web; the main part W16X40.
+NOT SETTLED (frames needed): the final Picture / Parts / Parameters / Primary bolts values; whether the plate PL1/4 is made.
+
+OWNER FRAMES 2026-11-28 (tests/steel/videos/T32/owner_frames/Jel5_*.png; read by the main session)
+  03:15 Secondary bolts tab (before typing): size Default, standard Default, tolerance 1/16, thread Yes, Site; slots 0" / 0"; horizontal Middle
+    (blank); vertical Top 3"; right: edge blank, number blank, spacing 3", edge blank; bottom: edges blank, number / spacing blank.
+  ~03:20 final Secondary bolts: size 3/4, standard Default, tolerance 1/16, thread Yes, Site; vertical Top 4"; right: top edge 1 1/2", 3 rows at
+    2 1/2", bottom edge 1 1/2"; bottom: 2" (the plate edge to the first bolt, the narrator: "plate to first bolt distance") and a blank box;
+    2 columns at 2 1/2".
+  04:50 selected and final 3D: a tee on the secondary (W12X40) web under the W16X40 main beam's top flange: flange against the main beam,
+    stem with 2 x 3 bolts (3/4") into the secondary web; no bolts seen in the tee flange (welded to the main part).
+  CHANGED / SETTLED: Secondary bolts = 3 rows at 2 1/2" (not 3 at 3"), edges 1 1/2", 2 columns at 2 1/2", vertical Top 4", horizontal edge 2",
+    tolerance 1/16. The tee flange is welded (no primary bolts in the final 3D).
+  Still NOT SETTLED: Picture (1 / 2 boxes: 1/2" -> 1" read once), Parts (WT4X9 and the PL1/4 plate: is the plate made?), Primary bolts.

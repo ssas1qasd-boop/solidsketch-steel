@@ -9,6 +9,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T101 | End plates (EP) | main session | 2026-11-28 12:36 | 2026-11-28 13:20 | 0.6 | 0.2 | 1 (+ Tekla help page) | v1: 3 | delivered from 64f0c85 (CI 46147687451); no second video (34 queries, 20 screened); profiles and the horizontal bolt count not readable without frames (screenshot API blocked by YouTube: Error 153 / Video unavailable) |
 
 | T29 | End plates (EP) | main session | 2026-11-28 13:20 | 2026-11-28 15:45 | 1.6 | 0.8 | 2 | v1: 3, v2: 1 | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
+| T32 | End plates (EP) | main session | 2026-11-28 15:50 | (open) | | | 2 | | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new geometry); every Gemini daily quota used; Apify at the USD 4 stop (3.85): owner frames needed |
 
 ## Apify Frameskim ledger
 (owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
@@ -20,3 +21,5 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-28 14:52 | T29 | G7ILRDoE0GU | 2:43-7:23 / 40 s / 8 | hd | 0.65 | 0.6320 | 1.3241 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:07 | T29 | -rjRW7J65oA | 0:30-7:09 / 57 s / 8 | hd | 0.65 | 0.6320 | 1.9561 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:09 | T29 | -rjRW7J65oA | 6:35-7:05 / 5 s / 7 | hd | 0.65 | 0.6320 (posted late; Apify month total 2.5842) | 2.5842 | 2026-11-28 - 2026-12-27 |
+| 2026-11-28 15:58 | T32 | YQsLNA3kXNM | 5:20-6:20 / 8 s / 8 | hd | 0.65 | 0.6320 | 3.2162 | 2026-11-28 - 2026-12-27 |
+| 2026-11-28 15:58 | T32 | Jel5ROnXVHs | 4:20-5:12 / 7 s / 8 | hd | 0.65 | 0.6320 | 3.8483 | 2026-11-28 - 2026-12-27 |

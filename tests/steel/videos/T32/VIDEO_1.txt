@@ -1,0 +1,27 @@
+T32 · Welded tee (32) · VIDEO 1
+URL: https://www.youtube.com/watch?v=YQsLNA3kXNM · Tritio Darma ("Tekla Structures 2021 - Component Welded tee (32)"), Tekla Educational, mm,
+Indonesian. Screening (3-flash-preview): Welded tee (32) 01:24-06:20, values typed.
+Reads: static, gemini-3-flash-preview served (3.6 / 3.7 daily quota used up, rotations in read_v1_YQsLNA3kXNM.json); 05:35-06:30 not read
+(all daily quotas used). Apify HD 05:20-06:20 (8 frames, 640 x 360, USD 0.632; frames_apify/YQsLNA3kXNM_*).
+Members: main beam UB406*140*39 (00:37), secondary UB178*102*19 (00:42); the secondary frames into the main beam (web or flange: reads differ).
+Dialog defaults seen 01:24-01:43: tabs Picture, Parts, Parameters, General, Primary bolts, Secondary bolts, Design, Analysis; Parameters:
+  connection type Bolted, orientation "web to web", fillet weld 6; Primary / Secondary bolts M20 7990, tolerance 2, thread Yes, Site, 2 bolts at
+  100, 50 / 50 (one read).
+Values tried 01:51-05:24: Picture top 50 -> 20 -> blank, bottom 50 -> 10 -> 30 -> blank, gap 30 -> blank; tee profile UB178*102*19 -> H-200X100X5.5X8;
+  Primary bolts M16, tolerance 5, slotted, 2 -> 1 -> 2 vertical; Secondary bolts M16, tolerance 5, 2 x 2 (horizontal spacing "22" read once).
+  Status bar "...is too small" (an edge distance warning) from 01:55; symbol yellow at 01:24 / 04:10, green at 02:45.
+Frames 05:20-06:16: the Secondary bolts tab, then Design / Analysis; the finished tee: two bolt pairs on the secondary web (2 x 2).
+NOT SETTLED (frames needed): the final Picture / Parts / Parameters values, the Primary bolts final values, which face the tee is welded to.
+
+OWNER FRAMES 2026-11-28 (tests/steel/videos/T32/owner_frames/YQsL_*.png; read by the main session)
+  05:30 Secondary bolts tab: size 16, standard Default, tolerance 5.00, thread in mat Yes, Site; slots 0.00 / 0.00 (Slotted, Parallel, Default);
+    horizontal reference (top) Middle, box blank; vertical reference (left) Top, box blank; right column: top edge blank, number 2, spacing blank,
+    bottom edge blank; bottom: edges blank / blank, number 2, spacing blank.
+  ~05:45: the vertical spacing box being typed ("3" next to number 2).
+  06:00: the vertical reference list open (Default / Top / Middle / Below) and set to Middle; vertical number 2, spacing 50.00; horizontal
+    number 2, spacing 50.00; edge boxes blank.
+  ~06:20 final 3D: a small tee on the secondary web, its flange against the main beam, 2 x 2 bolts M16 through the stem and the secondary web;
+    status bar "... is too small" (an edge distance warning) still shown at the bottom.
+  CHANGED / SETTLED: Secondary bolts final = M16, tolerance 5, vertical Middle, 2 rows at 50, 2 columns at 50, edges blank (defaults); the
+    reads' "2 x 2 at 100, M20" were the defaults at 01:39. The status bar keeps an edge-distance warning: the final symbol is yellow.
+  Still NOT SETTLED: Picture (tee edges / gap) and Primary bolts final values; the tee profile (UB178*102*19 or H-200X100X5.5X8).

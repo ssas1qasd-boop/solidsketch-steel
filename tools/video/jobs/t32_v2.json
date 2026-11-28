@@ -1,0 +1,31 @@
+{
+ "url": "https://www.youtube.com/watch?v=Jel5ROnXVHs",
+ "component": "Welded tee (32)",
+ "model": "gemini-3-flash-preview",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures 2020, inches (imperial), English (Gani sk). Welded tee (32); dialog open about 01:41-05:12.",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "01:45",
+   "ask": "the members: profiles (property pane, labels, typed text, narration), which face the beam frames into, slope / skew."
+  },
+  {
+   "start": "01:38",
+   "end": "03:08",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "03:03",
+   "end": "04:33",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "04:28",
+   "end": "05:30",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  }
+ ],
+ "pause": 70
+}

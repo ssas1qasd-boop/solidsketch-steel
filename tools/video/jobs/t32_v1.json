@@ -1,0 +1,36 @@
+{
+ "url": "https://www.youtube.com/watch?v=YQsLNA3kXNM",
+ "component": "Welded tee (32)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures 2017i, mm, Indonesian (Tritio Darma). Welded tee (32): a T-shaped piece of an I-profile welded to the main part and bolted to the secondary beam web; dialog open about 01:24-06:20.",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "01:30",
+   "ask": "the members: profiles (property pane, labels, typed text, narration), which face the beam frames into, slope / skew."
+  },
+  {
+   "start": "01:20",
+   "end": "02:50",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "02:45",
+   "end": "04:15",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "04:10",
+   "end": "05:40",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "05:35",
+   "end": "06:30",
+   "ask": "every Welded tee (32) dialog tab shown in this piece: each field's label and exact value as typed (the tee profile, its length / cut, bolt size, rows, spacing, edge distances, gaps, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  }
+ ],
+ "pause": 70
+}
