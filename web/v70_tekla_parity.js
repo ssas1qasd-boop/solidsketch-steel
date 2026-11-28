@@ -352,7 +352,11 @@
   // meets the face.
   const ep70Face = J => {
     const M = J.M, N0 = (J.flange ? M.eh : M.es).clone(); const n = N0.multiplyScalar(J.u.dot(N0) >= 0 ? 1 : -1).normalize();
-    if (Math.abs(J.u.dot(n)) > 1 - 1e-9) return { u: J.u.clone(), O: J.E.clone().addScaledVector(J.X, J.xFace), skew: false };
+    // skewed IN PLAN only: the horizontal parts of u and of the face normal differ. A sloped secondary (a rafter on a column, a stair
+    // stringer into a landing beam's web) is not skewed and keeps v69's frame (owner: non-skewed goldens unchanged).
+    const uh = new THREE.Vector3(J.u.x, J.u.y, 0), nh = new THREE.Vector3(n.x, n.y, 0);
+    const plan = uh.length() > 1e-6 && nh.length() > 1e-6 && Math.abs(uh.normalize().dot(nh.normalize())) < 1 - 1e-9;
+    if (!plan) return { u: J.u.clone(), O: J.E.clone().addScaledVector(J.X, J.xFace), skew: false };
     const F = J.Pc.clone().addScaledVector(n, J.fOff); const xn = J.X.dot(n) || 1; const s = F.clone().sub(J.E).dot(n) / xn;
     return { u: n, O: J.E.clone().addScaledVector(J.X, s), skew: true };
   };

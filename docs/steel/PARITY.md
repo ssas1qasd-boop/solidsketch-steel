@@ -85,15 +85,17 @@ For EACH component:
    - If it still differs after 5 loops, stop and report the cause to the owner.
 4. **Video 2.** Repeat steps 2–3 on the second video; fixing video 2 must not break video 1. Both examples become golden regression tests, alongside the existing std / odd / skew goldens and the R13 golden. All goldens stay green.
 5. **Final check on the emulator** (GitHub Actions CI): build each example through the real dialog, and orbit front / end / top / 3D.
-6. **Record, don't deliver (owner decision 2026-11-28, replaces the per-component delivery).** No per-component APK or file delivery. Commit and
-   push to main: the goldens, the cases, `VIDEO_1.txt` / `VIDEO_2.txt`, the emulator recordings' result (CI run id), `docs/steel/parity/<code>_v1.png`
-   / `_v2.png` (video frame | app, the same view, labelled, with dimensions), and a short entry in this file (settings differences found and
-   fixed, loops, rule-B results, golden status, before -> after). Keep the running list in `docs/steel/R13-REPORT.md` -> owner-status.
-7. **Acceptance (owner decision 2026-11-28).** A component gets **✓** when ALL of these pass: its goldens at 0.1 mm, rule B (0 on every gated case;
-   video-faithful cases reported), the full suite (`tools/ci/full_suite.sh`), CI (unit tests + its recording tests), and its emulator recording
-   and parity PNGs match both reference videos (or the one video and Tekla's help page, said in its entry). Then go straight to the next
-   component. **One phone test for the whole group at the end of Group 1** (one APK with every component); a problem found then reopens that
-   component, which is fixed first.
+6. **Deliver and move on (owner decision 2026-11-28).** Send each component's delivery as files in the chat: the APK (apk-phone artifact,
+   unzipped) and `solidsketch_v70.html` from the same commit (the HTML never inside the APK), the `<code>_v1` / `_v2` recordings and `.ss`
+   models, `<code>_v1.png` / `_v2.png` (video frame | app, the same view, labelled, with dimensions), `VIDEO_1.txt` / `VIDEO_2.txt` and a short
+   report (settings differences found and fixed, loops, rule-B results, golden status, before -> after, TIMES.md rows, Apify cost). Push to
+   main. **Never stop or wait for the owner's reply between components:** go straight to the next one in the order above.
+7. **Acceptance (owner decision 2026-11-28).** A component gets **✓** (in `docs/steel/R13-REPORT.md` -> owner-status, the running list) when ALL
+   pass: its goldens at 0.1 mm, rule B (0 on every gated case; video-faithful cases reported), the full suite (`tools/ci/full_suite.sh`), CI
+   (unit tests + its recording tests), and its emulator recording and parity PNGs match both reference videos (or the one video and Tekla's
+   help page, said in its report). If the owner later reports a problem in a separate message: reopen that component, fix it, redeliver,
+   then continue where the work was. Ask the owner only for decisions that cannot be made here (e.g. a change to shared code that alters
+   other goldens or R13 matches).
 
 **Time tracking (owner, 2026-11-28).**
 1. **One row per component** in `docs/steel/parity/TIMES.md`: code, family, agent, start (UTC), end (UTC), hours, wait hours, videos found (0/1/2), loops, blocked by. "Blocked by" is what cost the most time (no video, engine change, CI queue, rule B...).
@@ -197,7 +199,7 @@ Sent as files in the chat, in one message:
 - the comparison images (orthographic, labelled, R12 | Tekla drawing | app);
 - the emulator recording `<code>_recording.mp4`: 30–60 s, made by `<Code>RecordingTest` in its own pass of `tools/ci/emulator_run.sh`.
 
-Mark ✓ in `docs/steel/R12-REPORT.md` only after the owner's "OK" from the phone. One connection at a time. (Group 1 on: see "Group 1" step 7, owner decision 2026-11-28.)
+Mark ✓ in `docs/steel/R12-REPORT.md` only after the owner's "OK" from the phone. One connection at a time. (Group 1 on: no phone OK; see "Group 1" step 7, owner decision 2026-11-28.)
 
 ## Standing rule B: measured checks, never images (owner, 2026-11-25; rule 3 amended 2026-11-26)
 **Never mark a connection OK from looking at images.** Images are for the owner; the checks are measured. Every connection case gets automatic geometry checks (`python3 tools/golden/geom_checks.py <model.ss | case dump>`), and the case fails on any of them:
@@ -1264,8 +1266,8 @@ and reported before the delivery. Web `web/v70/rulecheck.js` (tkStatus70), app `
 ## Skewed beams (owner decision 2026-11-28)
 A beam skewed in plan gets its end plate ON the main part's face (flange or web), the Tekla way, and its end is cut to the skew by the
 plate's back face. Web `ep70Face` in `web/v70_tekla_parity.js` (used by FAM_EP70, the haunch plates hp70, T144's b / h resize and T101's
-wrapper), app `Fam.epFace`. Only when the beam is skewed: for a beam square to the face (also a sloped rafter) stJoint's u already is the
-face normal and nothing changes; the owner's condition: non-skewed T144 goldens and R13 matches must stay unchanged (checked by the full
+wrapper), app `Fam.epFace`. Only when the beam is skewed IN PLAN (the horizontal parts of u and the face normal differ): a sloped secondary (a rafter on a column,
+a stair stringer into a landing beam's web) keeps v69's frame (a first version also caught the stringers: s10_stairs changed, narrowed); the owner's condition: non-skewed T144 goldens and R13 matches must stay unchanged (checked by the full
 suite's golden list after the change). Before: the plate square to the beam ran into the flange (t101 skew 121 cm³, T144 135 cm³).
 
 ## Rule B: the component's own configured gap (owner decision 2026-11-28)

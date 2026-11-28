@@ -14,14 +14,13 @@
    ],
    {
     "ext": 10,
-    "gap": 0,
     "pitch": 80,
     "refV": "Middle",
     "rows": 3
    }
   ]
  ],
- "description": "HEA300 column, IPE300 beam skewed 10 deg in plan into its flange, Middle 3 rows at 80, Picture 2 top 10 (given) / bottom blank.",
+ "description": "HEA300 column, IPE300 beam skewed 10 deg in plan into its flange, Middle 3 rows at 80, Picture 2 top 10 (given) / bottom blank: the plate on the column face, the beam end cut to the skew (owner 2026-11-28).",
  "members": [
   {
    "extra": {

@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T101",
+   [
+    0,
+    1
+   ],
+   {
+    "gap": 5
+   }
+  ]
+ ],
+ "description": "Rule B golden for the configured gap (owner 2026-11-28): HEA300 column, IPE360 beam, End plate (101) with gap 5: 5 mm of air between the plate and the flange on every bolt, subtracted by rule B (0 failures); any other air still fails.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t101_gap5_hea300_ipe360",
+ "pageErrors": []
+}

@@ -12,12 +12,10 @@
     0,
     1
    ],
-   {
-    "gap": 0
-   }
+   {}
   ]
  ],
- "description": "HEA300 column, IPE360 beam on its flange, End plate (101) with the defaults (Picture 2 blank: the plate from the bolt group) and gap 0.",
+ "description": "HEA300 column, IPE360 beam on its flange, End plate (101) with the defaults (Picture 2 blank: the plate from the bolt group; gap 2).",
  "members": [
   {
    "extra": {

@@ -116,7 +116,10 @@ object Fam {
      */
     internal fun epFace(j: Joints.Joint): Pair<D3, D3> {
         val n0 = if (j.flange) j.m.eh else j.m.es; val n = (if ((j.uDir dot n0) >= 0) n0 else -n0).normalize()
-        if (abs(j.uDir dot n) > 1 - 1e-9) return j.uDir to j.e.add(j.x, j.xFace)
+        // skewed IN PLAN only (the horizontal parts differ); a sloped secondary keeps v69's frame (web ep70Face)
+        val uh = D3(j.uDir.x, j.uDir.y, 0.0); val nh = D3(n.x, n.y, 0.0)
+        val plan = uh.length() > 1e-6 && nh.length() > 1e-6 && abs(uh.normalize() dot nh.normalize()) < 1 - 1e-9
+        if (!plan) return j.uDir to j.e.add(j.x, j.xFace)
         val f = j.pc.add(n, if (j.flange) j.m.h / 2 else j.m.tw / 2); val xn = (j.x dot n).let { if (it == 0.0) 1.0 else it }
         return n to j.e.add(j.x, ((f - j.e) dot n) / xn)
     }

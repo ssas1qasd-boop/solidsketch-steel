@@ -12,12 +12,10 @@
     0,
     1
    ],
-   {
-    "gap": 0
-   }
+   {}
   ]
  ],
- "description": "IPE500 main beam, IPE300 floor beam into its web (coped), End plate (101) with the defaults and gap 0 (the plate kept 10 mm clear of the main beam's flanges).",
+ "description": "IPE500 main beam, IPE300 floor beam into its web (coped), End plate (101) with the defaults (the plate kept 10 mm clear of the main beam's flanges).",
  "members": [
   {
    "extra": {
