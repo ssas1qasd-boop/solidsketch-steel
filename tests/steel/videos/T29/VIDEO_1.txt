@@ -49,3 +49,8 @@ APIFY FRAMES 2 (HD 854 x 480, 00:30-07:09 every 57 s, 8 frames, USD 0.632; frame
     offset 40, positions 120 / 120, then 30 / 30 cleared; to be confirmed from frames).
   The profiles are not in any frame so far (the same column / beam as this presenter's T144 video 1: HEA360 / IPE400 there, NOT confirmed here).
   NEEDED for video 1: the beam horizontal stiffeners (not built by SolidSketch's T29 yet) and the Parameters tab values (frames 06:35-07:05).
+APIFY FRAMES 3 (HD, 06:35-07:05 every 5 s, 7 frames): the Parameters tab: the column stiffener box (top left, position 5) 40 -> 400 -> cleared;
+  the upper beam-stiffener box 120.00 at 07:00 (blank at 06:55); then the Parts tab at 07:05 with Lower horiz stiff 20 (Upper 10, Stiffeners 12).
+  The presenter tries each value and clears most of them again: no single final Parameters state; the beam horizontal stiffeners are built
+  with Tekla's help defaults (t as typed, width = the beam flange, height 300, position 0.25 x beam height from the flange) unless a frame
+  shows otherwise.

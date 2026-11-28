@@ -1,0 +1,109 @@
+{
+ "component": "T29",
+ "video": "-rjRW7J65oA",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=-rjRW7J65oA",
+  "start": "6:35",
+  "end": "7:05",
+  "every": 5,
+  "maxFrames": 7,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "V72t6jOaRjwMfrbiR",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 7,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 1.9561728148562905,
+ "items": [
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 395,
+   "ts": "0:06:35",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-06-35.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 400,
+   "ts": "0:06:40",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-06-40.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 405,
+   "ts": "0:06:45",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-06-45.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 410,
+   "ts": "0:06:50",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-06-50.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 415,
+   "ts": "0:06:55",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-06-55.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 420,
+   "ts": "0:07:00",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-07-00.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 425,
+   "ts": "0:07:05",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-07-05.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "-rjRW7J65oA",
+   "title": "02I End Plate 29 in Tekla Structures",
+   "frames": 7,
+   "every": 5,
+   "source": "media",
+   "resolution": "854x480",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 19812972,
+   "proxy": "residential",
+   "variableCostUsd": 0.175924,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}
