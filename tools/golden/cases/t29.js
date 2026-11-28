@@ -18,6 +18,19 @@ module.exports = [
   { name: 't29_skew_hea300_ipe300_10deg', description: 'HEA300 column, IPE300 beam skewed 10 deg in plan into its flange, 3 rows at 80: the plate on the column face, the beam end cut to the skew (owner 2026-11-28).',
     members: [COL, member('BEAM', { prof: 'IPE300', p1: [0, 0, 7000], p2: [5908.8, 1041.9, 7000] })], conns: [['T29', [0, 1], { rows: 3, pitch: 80 }]] },
   {
+    name: 't29_v1',
+    description: 'Video 1 (-rjRW7J65oA, Mohamed Magdi, Tekla 2026): a tour of the 29 options on one joint; built from its last states (HD frames 07:09 Parts, 08:50 Bolts, 09:08 Picture). Profiles never shown: HEA360 / IPE400 stand in (NOT FROM THE VIDEO; this presenter\'s End plate 144 video VLQiysAuEr4 shows that joint, and h 560 = 400 + 2 x 80 fits an IPE400). Picture 1 / 2 blank, gap 0 (09:08); Parts End plate t 20, b 180 (blurred, 03:26 read), h 560, Fitting plate cleared, Stiffeners t 12, Upper / Lower horiz stiff t 10 / 10 (07:09); Parameters mostly cleared (06:35-07:05): help defaults; Bolts M20 6914 (not in the list: 8.8), tolerance 2, Site; vertical Top, -40, 5 at 120; horizontal edges 40 / 40, spacing blank (= b - 2 x 40 = 100); Tekla bolt length.',
+    videoFaithful: true,
+    videoStatus: {
+      tekla: [{ t: '00:30', where: 'status bar (HD frame; the 144 state before the 29)', text: 'Clash check finished and did not detect colliding objects' }],
+      expect: [],
+      symbol: 'green cone at 08:38-08:56 (HD frames), selected',
+      noWarning: 'No warning on the status bar in the 29 frames (08:26-09:08).',
+    },
+    members: [member('COLUMN', { prof: 'HEA360', rot: 'Top', p1: [0, 0, 0], p2: [0, 0, 9000] }), member('BEAM', { prof: 'IPE400', p1: [0, 0, 6000], p2: [6000, 0, 6000] })],
+    conns: [['T29', [0, 1], { tp: 20, epb: 180, eph: 560, gap: 0, ext: '', extb: '', shim: 0, stt1: 12, hst1: 10, hst2: 10, bolt: 20, grade: '8.8', tol: 2, sw: 'Site', refV: 'Top', posV: -40, e: 40, rows: 5, pitch: 120, pitches: '', refH: 'Middle', posH: 0, side: 40, cols: 2, gauge: '', blrule: 'tekla' }]],
+  },
+  {
     name: 't29_v2',
     description: 'Video 2 (G7ILRDoE0GU, YounghoSsam, Korean UI): UC305*305*118 column, UB203*102*23 beam on its flange (read from the detail drawing the presenter models from, 01:23 / 03:23; not in the catalog: built-up equivalents BI314.5-12-307.4-18.7 / BI203.2-5.4-101.8-9.3, the real dimensions without the root radius). Picture: gap 1 (02:43 / 07:11 reads), 1 / 2 blank; Parts: End plate t 10, b 120, h 230 (owner frames), Stiffeners t 10 after Modify (column stiffeners); Bolts: M16 T.S.B (not in the list: 8.8), tolerance 2, thread Yes, Site; vertical Default (centred), edges 60 / 60, 3 at 55; horizontal Middle, edges 30 / 30, 2 at 60 (owner frame G7IL_bolts.png; the drawing 60 / 55 / 55 / 60 and 30 / 60 / 30, 6 x Ø18 for M16). Tekla bolt length.',
     videoFaithful: true,

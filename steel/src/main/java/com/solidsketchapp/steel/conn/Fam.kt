@@ -201,6 +201,7 @@ object Fam {
         }
         one(x.b!!, x.bId!!, 0.0)
         if (x.b2 != null) one(x.b2, x.b2Id!!, if (x.t("shared")) x.n("tp") + x.n("gap") else 0.0)
+        if (t29c) beamHorizStiffeners29(x)
         val hpc = x.s("hpc"); if (hpc == "auto" || hpc == "both") { haunchPlates(x, x.b!!, hpc); x.b2?.let { haunchPlates(x, it, hpc) } }
         val scr0 = x.s("scr")   // v70 T29: 'tk29' = Tekla's "Stiffeners" row: created when one of t / b / h is given, all four from that row
         val scr = if (scr0 == "tk29") (if (listOf("stt1", "stb1", "sth1").any { optNum(x, it) > 0 }) "both" else "") else scr0
@@ -215,6 +216,27 @@ object Fam {
      * radius for the 'gap' shape) to the flange edge (b, blank = to the edge), thickness t (blank = the secondary's flange); web / flange
      * corner chamfer 1 (along the depth) x 2 (across), default the root radius; near side = the main part's +es side.
      */
+    /**
+     * v70 T29 (web web/v70/t29.js): Upper / Lower horiz stiff, Tekla's horizontal stiffeners in the beam (thickness 20, width = the beam
+     * flange, height 300 when blank): two plates per level, one each side of the web, from the end plate's back face + Parameters 1 / 4
+     * (blank 0), Parameters 2 / 3 (blank 0.25 x beam height) below / above the flange's inner face; made when one of t / b / h is given.
+     */
+    private fun beamHorizStiffeners29(x: FamCtx) {
+        val bm = x.b ?: return
+        for ((k, sg, pe, pf) in listOf(listOf(1, 1, "hp1", "hp2"), listOf(2, -1, "hp4", "hp3")).map { Quad(it[0] as Int, (it[1] as Int).toDouble(), it[2] as String, it[3] as String) }) {
+            val tT = optNum(x, "hst$k"); val b0 = optNum(x, "hsb$k"); val h0 = optNum(x, "hsh$k")
+            if (!(tT > 0 || b0 > 0 || h0 > 0)) continue
+            val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val (u, _) = epFace(j); val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
+            fun nz(k2: String) = optNum(x, k2).let { if (it.isNaN()) 0.0 else it }
+            val n1 = nz("gap") + nz("shim") + nz("tp"); val x0 = j.xFace + n1 / xu + nz(pe); val len = if (h0.isNaN()) 300.0 else h0
+            val t = if (tT.isNaN()) 20.0 else tT; val dF = optNum(x, pf).let { if (it.isNaN()) 0.25 * bp.h else it }
+            val yIn = sg * (bp.h / 2 - bp.tf); val y1 = yIn - sg * dF; val y0 = y1 - sg * t; val w = if (b0.isNaN()) (bp.b - bp.tw) / 2 else b0
+            for (sz in listOf(1.0, -1.0)) { val z0 = sz * bp.tw / 2; val z1 = z0 + sz * w
+                x.plate("STIFFENER", j.box(x0, x0 + len, min(y0, y1), max(y0, y1), min(z0, z1), max(z0, z1)), t) }
+        }
+    }
+    private data class Quad(val a: Int, val b: Double, val c: String, val d: String)
+
     private fun stiffeners(x: FamCtx, bm: JsonObject, scr: String) {
         val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val m = j.m; if (!j.flange) return
         if (scr == "auto" && abs(m.a.z) <= 0.9) return
