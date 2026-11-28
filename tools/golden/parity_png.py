@@ -598,7 +598,8 @@ def twovideo(code, which, shots, video, src):
     lines += [f"bolts: {', '.join(f'M{st(b)["d"]:g} L{st(b)["L"]:g} x {st(b).get("n")}' for b in bo)}; rows z {zs}; across y {ys}",
               'rule B on the emulator model: ' + rule_b(f).split(';')[0]]
     app3, _ = shot(shots, f'{which}_3d'); end, _ = shot(shots, f'ortho_end_{which}'); front, _ = shot(shots, f'ortho_front_{which}')
-    label(end, (40, 140), 'end plate 1 from the beam side'); label(front, (40, 140), 'along the frame line: both end plates, one bolt group')
+    two = code in ('T142', 'T115', 'T24', 'T34', 'T112')   # two-sided End plates: both end plates on one bolt group
+    label(end, (40, 140), 'end plate 1 from the beam side' if two else 'end plate from the beam side'); label(front, (40, 140), 'along the frame line: both end plates, one bolt group' if two else 'along the frame line: end plate, bolts, main part')
     vid = Image.open(video).convert('RGB'); vid = vid.resize((vid.width * 2, vid.height * 2))
     return compose(f'{c}_{which}', [(f'video {src}', vid), ('app on the emulator, 3D', app3), ('app, orthographic front', front), ('app, orthographic end', end)],
                    f'{code} two-video test, video {which[1]}: video | app (built through the dialog with the video\'s values)', [f'Measured on {c}_{which}.ss (the model the emulator built and saved):'] + ['! ' + m for m in lines])
@@ -607,4 +608,4 @@ T142_SRC = {'v1': '_Au1wpEDNzw (Bangladesh Civil Engineering) ~09:1x: the HEB300
 
 if __name__ == '__main__':
     os.makedirs(os.path.join(REPO, 'build'), exist_ok=True)
-    {'C04': c04, 'C14': c14, 'C02': c02, 'C09': c09, 'C13': c13, 'C20': c20, 'C05': c05, 'C06': c06, 'C07': c07, 'C01': c01, 'C18': c18, 'C03': c03, 'C17': c17, 'X01': x01, 'X02': x02, 'C08': c08, 'C19': c19, 'T144_V1': lambda *a: t144('v1', *a), 'T144_V2': lambda *a: t144('v2', *a), 'T142_V1': lambda sh, v: twovideo('T142', 'v1', sh, v, T142_SRC['v1']), 'T142_V2': lambda sh, v: twovideo('T142', 'v2', sh, v, T142_SRC['v2'])}[sys.argv[1]](*sys.argv[2:])
+    {'C04': c04, 'C14': c14, 'C02': c02, 'C09': c09, 'C13': c13, 'C20': c20, 'C05': c05, 'C06': c06, 'C07': c07, 'C01': c01, 'C18': c18, 'C03': c03, 'C17': c17, 'X01': x01, 'X02': x02, 'C08': c08, 'C19': c19, 'T144_V1': lambda *a: t144('v1', *a), 'T144_V2': lambda *a: t144('v2', *a), 'T101_V1': lambda sh, v: twovideo('T101', 'v1', sh, v, 'GhD-Ba6Mr2s (Dizar Smart) still: the frame the 101 joints are made in (YouTube still; no frame of the Bolts tab)'), 'T142_V1': lambda sh, v: twovideo('T142', 'v1', sh, v, T142_SRC['v1']), 'T142_V2': lambda sh, v: twovideo('T142', 'v2', sh, v, T142_SRC['v2'])}[sys.argv[1]](*sys.argv[2:])
