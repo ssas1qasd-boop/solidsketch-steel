@@ -111,6 +111,21 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
 - **Record in `VIDEO_*.txt` which model (as served, the response's model version) read what**, value by value or piece by piece, with the mode (agentic / static).
 - **Before any Gemini call,** pick the videos with the YouTube Data API (`YOUTUBE_API_KEY`) and the Tekla User Assistance page of the component. Call Gemini only on the time range of the component, never on a whole video for values.
 - **Exact frames:** give the owner a short list of timestamps (at most ~10) per component. His phone screenshots count as frames.
+- **Frames through Apify Frameskim (owner standing rule, 2026-11-28; every component from T29 on):** use `tools/video/frameskim.py` (actor
+  `emttn/frameskim`, the ORIGINAL Apify account, `APIFY_TOKEN`; never print it):
+  - only the timestamps the component needs (dialog tabs, Modify, status bar, symbol, the final 3D view); never whole videos;
+  - every run sets `maxTotalChargeUsd` (the tool's `--cap`, by default the expected cost + 0.02);
+  - quality: `standard` (USD 0.06) returns YouTube's storyboard (320 x 180), NOT readable for dialog values (2026-11-28, -rjRW7J65oA);
+    dialog values need `--hd` (USD 0.60 per run, charged even if YouTube blocks the download, + 0.004 per frame), so put all of one
+    video's timestamps into ONE run (start / end / every chosen to hit them);
+  - every run's cost goes to `docs/steel/parity/TIMES.md` "Apify Frameskim ledger" (per component, with the month's running total; the tool
+    writes it) and the component's TIMES.md row;
+  - **budget:** when the month's usage would pass USD 4.00 of the 5.00 plan, the tool refuses: stop using Apify and ask the owner for phone
+    screenshots instead (the cycle restarts on the plan's monthly date, 2026-11-28 -> 2026-12-27).
+- **Gemini errors (`tools/video/vlib.py`, `quota_kind`, fixed 2026-11-28):** a 429 is a per-DAY quota only when a violated quotaId is per day
+  (or the retry delay is over 10 minutes); any other 429 is the per-minute limit: wait the RetryInfo delay and retry the same model. 500 /
+  503 ("high demand") = busy: retry later (60 / 120 / 180 s), never counted as a quota. The old test ("PerDay" anywhere in the error)
+  marked a per-minute limit as daily and skipped gemini-3.6-flash on 2026-11-28 while it still had requests.
 - **Quota used up mid-component:** work on code, goldens and CI until the daily reset at 10:00 Cairo time (08:00 UTC), then continue the reads.
 - **Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
 - **Screenshot API (owner, 2026-11-28):** a screenshot of the YouTube EMBED page (`https://www.youtube.com/embed/<id>?start=<s>`) through the screenshot API key in the environment is allowed: it is not a download. Test the key with one call first; never print it.

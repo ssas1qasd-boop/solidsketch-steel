@@ -24,3 +24,17 @@ OWNER FRAMES 2026-11-28 (tests/steel/videos/T29/owner_frames/rjRW_*.png). Read b
     Design, Analysis.
   CHANGED: the read's "Top bolt edge -40 / Bottom -40" is the vertical position box -40 (reference Top); thread in mat Default (not Yes).
   Still NOT SETTLED: the final values after 08:24 (spacing, edges) and the profiles; video 2 is the cleaner example and is built first.
+
+APIFY FRAMES 2026-11-28 (tools/video/frameskim.py, emttn/frameskim, HD 854 x 480 from the video itself, 08:26-09:08 every 6 s, 8 frames,
+run cost USD 0.632; tests/steel/videos/T29/frames_apify/; a standard run first gave storyboard 320 x 180, unreadable, USD 0.00).
+  08:26-08:50 Bolts tab (crop_0850_bolts.png): size 20, standard 6914, tolerance 2.00, thread in mat Default, Site; slot boxes blank, hole type /
+    rotate / slots in Default; horizontal reference (top) Middle, box blank; vertical reference (left) Top, -40.00; right column: top edge blank,
+    number 5, spacing 120.00, lower box -40.00; bottom: horizontal edges 40.00 / 40.00, number / spacing blank (Tekla's default).
+  08:38-08:56 the joint after Modify: an end plate on the column flange with 5 rows x 2 bolts, the column stiffeners and horizontal plates (seat /
+    haunch stiffeners) at several levels; the symbol (green cone) at the joint.
+  09:02 Notch tab (blank), 09:08 Picture tab (1 / 2 and the gap 2.00 box).
+  SETTLED (CHANGED from the reads): vertical 5 bolts at 120 measured from Top at -40, the lower box -40; horizontal edges 40 / 40 (the reads had
+    "top / bottom edge -40" and no horizontal edges). The same Bolts values as this presenter's T144 video 1 (VLQiysAuEr4: M20, 5 at 120, -40
+    from Top, edge 40), so the end plate and the bolt group of the two tests can be compared directly.
+  Still NOT SETTLED: the profiles (not shown in these frames) and which Parts / Parameters options were left on at the end (the 3D view shows
+    column stiffeners and horizontal plates; the Parts tab was not open in 08:26-09:08).

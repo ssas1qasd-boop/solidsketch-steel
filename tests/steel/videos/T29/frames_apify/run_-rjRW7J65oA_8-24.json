@@ -1,0 +1,65 @@
+{
+ "video": "-rjRW7J65oA",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=-rjRW7J65oA",
+  "start": "8:24",
+  "end": "9:05",
+  "every": 41,
+  "maxFrames": 2,
+  "quality": "standard"
+ },
+ "cap": "0.15",
+ "run": "8gj5WFBjZs1kpTvk0",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 0,
+  "frame-media": 0,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "items": [
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 505.333,
+   "ts": "0:08:25",
+   "imageUrl": "https://api.apify.com/v2/key-value-stores/BCrmlCmZsbpIqwmx6/records/frame-000-505333.jpg?signature=1R7XbruXLcNIH1UUyN5vw",
+   "width": 320,
+   "height": 180,
+   "source": "storyboard",
+   "file": "-rjRW7J65oA_505.333.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 544.967,
+   "ts": "0:09:04",
+   "imageUrl": "https://api.apify.com/v2/key-value-stores/BCrmlCmZsbpIqwmx6/records/frame-001-544967.jpg?signature=zeyfj02aZDwknaUb0wI6",
+   "width": 320,
+   "height": 180,
+   "source": "storyboard",
+   "file": "-rjRW7J65oA_544.967.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "-rjRW7J65oA",
+   "title": "02I End Plate 29 in Tekla Structures",
+   "frames": 2,
+   "every": 41,
+   "source": "storyboard",
+   "resolution": "320x180",
+   "lowResolutionFallback": true,
+   "downloadedBytes": 117486,
+   "proxy": "datacenter",
+   "variableCostUsd": 0.008883,
+   "stoppedByBudget": false,
+   "quality": "standard",
+   "hdAttempted": false,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed",
+   "alignmentToleranceSeconds": 4.954248366013072
+  }
+ ]
+}

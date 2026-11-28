@@ -1,0 +1,118 @@
+{
+ "component": "T29",
+ "video": "-rjRW7J65oA",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=-rjRW7J65oA",
+  "start": "8:26",
+  "end": "9:08",
+  "every": 6,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "Hp0ezYeRCbUBdxLoH",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 0.06002707644219398,
+ "items": [
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 506,
+   "ts": "0:08:26",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-26.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 512,
+   "ts": "0:08:32",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-32.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 518,
+   "ts": "0:08:38",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-38.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 524,
+   "ts": "0:08:44",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-44.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 530,
+   "ts": "0:08:50",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-50.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 536,
+   "ts": "0:08:56",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-08-56.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 542,
+   "ts": "0:09:02",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-09-02.jpg"
+  },
+  {
+   "videoId": "-rjRW7J65oA",
+   "t": 548,
+   "ts": "0:09:08",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "-rjRW7J65oA_0-09-08.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "-rjRW7J65oA",
+   "title": "02I End Plate 29 in Tekla Structures",
+   "frames": 8,
+   "every": 6,
+   "source": "media",
+   "resolution": "854x480",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 19812972,
+   "proxy": "residential",
+   "variableCostUsd": 0.175924,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}
