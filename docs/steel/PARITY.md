@@ -1231,10 +1231,11 @@ and reported before the delivery. Web `web/v70/rulecheck.js` (tkStatus70), app `
     distance 3; the bolts are measured from the secondary part (Tekla's help). v69 made the plate 10 mm inside the flanges (ext / extb -10).
     Coped beams (into a beam web): the plate stays max(10, r + 1) clear of the main part's flanges (as T142). Only components saved after v70
     (`t101: 1`); older models keep v69's plate.
-- **Video 1 case `t101_v1` (video-faithful):** M16 (H.T.B not in the list: 8.8), tolerance 0, thread in mat Yes, Site; vertical Middle, 3 at 90,
+- **Video 1 case `t101_v1` (video-faithful):** M16 (H.T.B not in the list: 8.8), tolerance blank = default 2 (owner frames 01:45 / 02:10; was 0 from the model reads, which had read the slot boxes), thread in mat Yes, Site; vertical Middle, 3 at 90,
   edge 60; horizontal 2 at 90 (assumed, see below), edge 30; gap 2; t 10 -> PL10 300 x 150, 6 bolts M16 L50 (Tekla length), status green as the
   video (`video_status.js`). Rule B (information, not gated): 6 x 2.0 mm air = the video's gap 2.
-- **NOT SETTLED (frames needed; the screenshot API cannot show YouTube from here):** the profiles (one 3.6 read "HEB200 / IPE200"; HEB200 / IPE300
+- **Owner frames 2026-11-28 (01:23, 01:45, 02:10, 02:45):** settled: tolerance blank, horizontal number / spacing blank (Tekla's default, the dialog picture 2 columns) -> 2 at 90 kept, plate PL10*150 SS400 about as tall as the beam (about 300). Still open: the profile names.
+- **Earlier NOT SETTLED list:** the profiles (one 3.6 read "HEB200 / IPE200"; HEB200 / IPE300
   stand in: with the video's own bolts an IPE200 would put the outer nuts in the beam flanges while Tekla is green) and the horizontal bolt
   count (model reads: "one vertical line", seen from the side; built with 2 at 90 = the PL10*150 of the property pane). Owner screenshots asked:
   01:23 (property pane), 01:45 / 02:10 (Bolts tab), 02:45 (the joint).

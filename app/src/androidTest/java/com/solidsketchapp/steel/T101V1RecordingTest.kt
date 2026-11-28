@@ -10,7 +10,7 @@ import org.junit.runner.RunWith
 /**
  * T101 video 1 (tests/steel/videos/T101/VIDEO_1.txt: GhD-Ba6Mr2s, Dizar Smart, 00:12-03:00), rebuilt through the real dialog: a column
  * and a beam on its flange (profiles not settled: HEB200 / IPE300 stand in, docs/steel/PARITY.md "T101"); End plate (101) Picture as
- * Tekla's defaults (1 gap 2, 2 blank: the plate from the bolt group); End plate t 10; Bolts M16, tolerance 0, vertical: reference
+ * Tekla's defaults (1 gap 2, 2 blank: the plate from the bolt group); End plate t 10; Bolts M16, tolerance blank (default 2), vertical: reference
  * Middle, 3 bolts at 90, edge 60; horizontal: 2 at 90, edge 30; Tekla bolt length. Pick parts, orbit, orthographic stills, saved
  * (t101v1/t101_v1.ss); then the Bolts tab's vertical reference back to Top (Tekla's default), Modify, orbit again. /sdcard/t101v1_rec.mp4.
  */
@@ -28,7 +28,7 @@ class T101V1RecordingTest : T142RecordingBase() {
             openCatalog("End plate (101)")
             tab("Picture"); field("gap", "2"); field("ext", ""); field("extb", ""); shot("dialog101_picture")
             tab("End plate"); field("tp", "10"); field("eph", ""); shot("dialog101_endplate")
-            tab("Bolts"); pick("bolt", "M16"); field("tol", "0"); pick("refV", "Middle"); field("posV", ""); field("e", "60"); field("rows", "3"); field("pitches", "90")
+            tab("Bolts"); pick("bolt", "M16"); field("tol", ""); pick("refV", "Middle"); field("posV", ""); field("e", "60"); field("rows", "3"); field("pitches", "90")
             field("side", "30"); field("gauge", "90"); pick("blrule", "Tekla (grip + nut + washer + 5, up to 5 mm)"); shot("dialog101_bolts")
             // picks on the web faces, square to the camera: the column's web above the joint, the beam's web near it
             val cam = { look(Vec3(1200.0, 0.0, 6300.0), Vec3(-0.12, -1.0, 0.22), 8000.0) }

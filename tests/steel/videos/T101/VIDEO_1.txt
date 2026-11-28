@@ -42,3 +42,20 @@ job tools/video/jobs/t101_v1_focus.json; 2 requests)
      with edge 30 fits exactly 2 columns at 90. Built with 2 columns; the owner's screenshots 02:10 / 02:45 settle it.
   Second reference: Tekla's help page conn_101_help (help_101_2025.txt; no worked example): the dialog layout and its defaults (gap 2,
   Picture 2 blank, references Top / Middle). No second video exists (34 YouTube queries, 20 videos screened; youtube_search2.json, screen.json).
+
+OWNER FRAMES 2026-11-28 (phone screenshots; tests/steel/videos/T101/owner_frames/). Values read by the main session from the frames.
+  01:23 (GhD_0123_endplate_pane.png): End plate tab t 10.00, b blank, h blank, Pos_No blank, material blank; End plate Edge Type Rolled/Sawn;
+        tabs Picture, End plate, General, Notch, Bolts, Design, Analysis. Property pane of the plate: Name PLATE, Profile PL10*150, Material
+        SS400, Class 99, prefix F / P.
+  01:45 (GhD_0145_bolts_top.png): Bolts tab: size 16, standard H.T.B, Tolerance BLANK, thread in mat Yes, Site; slots 0.00 / 0.00, hole type
+        Slotted, rotate Parallel, slots in Default; bolt length increase 0.00. Horizontal reference (top) Middle, its box blank; vertical
+        reference (left) Top, its box blank; vertical edge 60.00 (right); vertical number 3, spacing 90; horizontal: edge boxes blank,
+        number / spacing blank. The dialog's bolt picture shows 2 columns. Model: a "220.00" measuring line beside the plate.
+  02:10 (GhD_0210_bolts_middle.png): the same with vertical reference Middle, vertical spacing 90.00, horizontal edge 30.00 (left box),
+        horizontal number / spacing blank; Modify pressed.
+  02:45 (GhD_0245_joint_display.png): the joint after OK: the plate about as tall as the beam (edge about 60 above and below 3 bolts at 90:
+        about 300 high), 3 bolts in a line on the near side of the beam web; the far side is behind the web from this view.
+  CHANGED from the model reads: Tolerance is BLANK (the default, 2 for M16), not 0 (the "0.00" boxes were the slot sizes). Material SS400.
+  SETTLED: horizontal number / spacing blank = Tekla's default; the dialog picture shows 2 columns; b 150 = 30 + 90 + 30 -> 2 bolts across at
+    90 (kept). The beam depth is about the plate's 300 (IPE300 stand-in kept). NOT SETTLED: the profile names (never shown); the "220.00"
+    measure (not the plate height by the view's own scale).

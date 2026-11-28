@@ -14,3 +14,13 @@ Character: a tour of the 29's options on one column / beam joint, each tried and
 Members: profiles NOT read (column / beam I-sections, the beam on the column flange).
 Not settled: the final state (the last Modify after 08:24 and which options were left on), the profiles. A second static read of
   08:00-09:10 and the owner's frames (08:24, 09:05) are needed before this becomes a golden case.
+
+OWNER FRAMES 2026-11-28 (tests/steel/videos/T29/owner_frames/rjRW_*.png). Read by the main session.
+  08:24 (rjRW_0824_bolts.png): Bolts tab: size 20, standard 6914 (DIN 6914, not in SolidSketch's list), tolerance 2.00, thread in mat Default,
+    Site; slot boxes blank; horizontal reference (top) Middle; vertical reference (left) Top, its box -40.00 (the minus sign faint);
+    the right-hand edge / number / spacing boxes and the bottom boxes are blank at this moment (the read's "5*120" came after 08:23).
+    The joint: an end plate on the column flange with several horizontal plates (seat / stiffeners) and the beam below.
+  ~09:05 (rjRW_0905_notch.png): Notch tab, four boxes blank. Tabs (Tekla 2026): Picture, Parts, Parameters, General, Bolts, Notch, Holes,
+    Design, Analysis.
+  CHANGED: the read's "Top bolt edge -40 / Bottom -40" is the vertical position box -40 (reference Top); thread in mat Default (not Yes).
+  Still NOT SETTLED: the final values after 08:24 (spacing, edges) and the profiles; video 2 is the cleaner example and is built first.

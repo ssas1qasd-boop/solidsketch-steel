@@ -18,3 +18,14 @@ Example (first pass; values from one model per piece, to be confirmed by a secon
             (H-300x300x10/15 column, H-250x125x6/9 beam).
 Not settled: the box numbering of the Bolts tab (which of 6 / 7 / 8 is the vertical spacing / edge), the bolt standard, the stiffener
   creation after 07:22. Needs the second read or the owner's frames: 05:30 (Bolts tab), 07:14 / 07:22 (Parts tab).
+
+OWNER FRAMES 2026-11-28 (phone screenshots, timer not visible; tests/steel/videos/T29/owner_frames/G7IL_*.png). Read by the main session.
+  Parts tab (G7IL_parts_before.png / G7IL_parts_after_modify.png): End plate t 10.00, b 120.00, h 230.00; Seat, L seat, Fitting plate, Number of
+    fitting plates, Folded plate blank; Stiffeners blank -> 10.00 after Modify; Upper / Lower horizontal stiffener blank. Attributes "UC_END".
+    The 3D view after Modify: column stiffeners at the beam flange levels (welds shown).
+  Bolts tab (G7IL_bolts.png): size 16, standard T.S.B, tolerance 2.00, thread in mat Yes, Site; slots 0.00 / 0.00 (Slotted, Parallel, Default);
+    horizontal reference (top) Middle, box blank; vertical reference (left) Default, box blank; right column: top edge 60.00, number 3,
+    spacing 55.00, bottom edge 60.00; bottom: horizontal edges 30.00 / 30.00, number 2, spacing 60.00.
+  SETTLED (CHANGED from the read): vertical 3 bolts at 55 with edges 60 / 60 (h = 60 + 2 x 55 + 60 = 230), horizontal 2 at 60 with edges 30 / 30
+    (b = 30 + 60 + 30 = 120); the stiffener row is the column stiffeners, t 10 (the read's "horizontal stiffeners t 10" was wrong); the
+    bolt standard is T.S.B.
