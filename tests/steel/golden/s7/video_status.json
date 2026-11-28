@@ -408,6 +408,92 @@
     "level": 2
    }
   },
+  "t29_v1": {
+   "k": "T29",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA360",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       9000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       6000,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tp": 20,
+    "epb": 180,
+    "eph": 560,
+    "gap": 0,
+    "ext": "",
+    "extb": "",
+    "shim": 0,
+    "stt1": 12,
+    "hst1": 10,
+    "hst2": 10,
+    "bolt": 20,
+    "grade": "8.8",
+    "tol": 2,
+    "sw": "Site",
+    "refV": "Top",
+    "posV": -40,
+    "e": 40,
+    "rows": 5,
+    "pitch": 120,
+    "pitches": "",
+    "refH": "Middle",
+    "posH": 0,
+    "side": 40,
+    "cols": 2,
+    "gauge": "",
+    "blrule": "tekla"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    5800
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:30",
+      "where": "status bar (HD frame; the 144 state before the 29)",
+      "text": "Clash check finished and did not detect colliding objects"
+     }
+    ],
+    "expect": [],
+    "symbol": "green cone at 08:38-08:56 (HD frames), selected",
+    "noWarning": "No warning on the status bar in the 29 frames (08:26-09:08)."
+   }
+  },
   "t29_v2": {
    "k": "T29",
    "members": [

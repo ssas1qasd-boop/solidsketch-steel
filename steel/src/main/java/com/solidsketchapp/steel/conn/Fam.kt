@@ -201,11 +201,11 @@ object Fam {
         }
         one(x.b!!, x.bId!!, 0.0)
         if (x.b2 != null) one(x.b2, x.b2Id!!, if (x.t("shared")) x.n("tp") + x.n("gap") else 0.0)
-        if (t29c) beamHorizStiffeners29(x)
         val hpc = x.s("hpc"); if (hpc == "auto" || hpc == "both") { haunchPlates(x, x.b!!, hpc); x.b2?.let { haunchPlates(x, it, hpc) } }
         val scr0 = x.s("scr")   // v70 T29: 'tk29' = Tekla's "Stiffeners" row: created when one of t / b / h is given, all four from that row
         val scr = if (scr0 == "tk29") (if (listOf("stt1", "stb1", "sth1").any { optNum(x, it) > 0 }) "both" else "") else scr0
         if (scr == "auto" || scr == "both") { stiffeners(x, x.b!!, scr); x.b2?.let { stiffeners(x, it, scr) } }
+        if (t29c) beamHorizStiffeners29(x)   // after the column stiffeners, as web v70/t29.js (its wrapper adds them after the chain)
     }
 
     /**

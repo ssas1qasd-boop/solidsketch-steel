@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T29",
+   [
+    0,
+    1
+   ],
+   {
+    "blrule": "tekla",
+    "bolt": 20,
+    "cols": 2,
+    "e": 40,
+    "epb": 180,
+    "eph": 560,
+    "ext": "",
+    "extb": "",
+    "gap": 0,
+    "gauge": "",
+    "grade": "8.8",
+    "hst1": 10,
+    "hst2": 10,
+    "pitch": 120,
+    "pitches": "",
+    "posH": 0,
+    "posV": -40,
+    "refH": "Middle",
+    "refV": "Top",
+    "rows": 5,
+    "shim": 0,
+    "side": 40,
+    "stt1": 12,
+    "sw": "Site",
+    "tol": 2,
+    "tp": 20
+   }
+  ]
+ ],
+ "description": "Video 1 (-rjRW7J65oA, Mohamed Magdi, Tekla 2026): a tour of the 29 options on one joint; built from its last states (HD frames 07:09 Parts, 08:50 Bolts, 09:08 Picture). Profiles never shown: HEA360 / IPE400 stand in (NOT FROM THE VIDEO; this presenter's End plate 144 video VLQiysAuEr4 shows that joint, and h 560 = 400 + 2 x 80 fits an IPE400). Picture 1 / 2 blank, gap 0 (09:08); Parts End plate t 20, b 180 (blurred, 03:26 read), h 560, Fitting plate cleared, Stiffeners t 12, Upper / Lower horiz stiff t 10 / 10 (07:09); Parameters mostly cleared (06:35-07:05): help defaults; Bolts M20 6914 (not in the list: 8.8), tolerance 2, Site; vertical Top, -40, 5 at 120; horizontal edges 40 / 40, spacing blank (= b - 2 x 40 = 100); Tekla bolt length.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     9000
+    ],
+    "prof": "HEA360",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t29_v1",
+ "pageErrors": []
+}
