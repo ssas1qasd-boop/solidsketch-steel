@@ -70,7 +70,9 @@ def main():
     run = api(f'acts/emttn~frameskim/runs?maxTotalChargeUsd={cap}&waitForFinish=240', inp)['data']
     while run['status'] in ('READY', 'RUNNING'):
         time.sleep(10); run = api(f"actor-runs/{run['id']}")['data']
-    time.sleep(5); run = api(f"actor-runs/{run['id']}")['data']   # the charges post when the run ends
+    for _ in range(12):   # the charges post when the run ends, sometimes a minute later (2026-11-28: logged 0, Apify charged 0.632)
+        time.sleep(5); run = api(f"actor-runs/{run['id']}")['data']
+        if float(run.get('usageTotalUsd') or 0) > 0: break
     items = api(f"datasets/{run['defaultDatasetId']}/items?clean=true")
     os.makedirs(o.out, exist_ok=True); rec = []
     for it in items if isinstance(items, list) else []:
