@@ -1,0 +1,325 @@
+{
+ "component": "End plate (29)",
+ "videos": {
+  "zujNm-zbVNY": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "00:44",
+      "end": "01:15",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "catalog and dialog title"
+     },
+     {
+      "number": "1016",
+      "name": "Grid plate",
+      "start": "01:16",
+      "end": "05:19",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "05:20",
+      "end": "06:00",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "06:31",
+      "end": "07:15",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "1016",
+      "name": "Grid plate",
+      "start": "07:16",
+      "end": "08:07",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "08:08",
+      "end": "08:29",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": false,
+    "target_evidence": "End plate (29) is visible in the Applications & components catalog at 00:40 but is not used.",
+    "tekla_version": "Not specified",
+    "units": "mm",
+    "language": "English"
+   }
+  },
+  "-rjRW7J65oA": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "00:19",
+      "end": "00:35",
+      "tabs": [
+       "Picture",
+       "Plates",
+       "Stiffeners",
+       "General",
+       "Haunch",
+       "Notch",
+       "Bolts",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "29",
+      "name": "End plate",
+      "start": "00:48",
+      "end": "01:00",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Holes",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "29",
+      "name": "End plate",
+      "start": "01:28",
+      "end": "09:08",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Holes",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "29",
+      "name": "End plate",
+      "start": "11:19",
+      "end": "11:30",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Holes",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "29",
+      "name": "End plate",
+      "start": "12:00",
+      "end": "12:08",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Notch",
+       "Holes",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The presenter adds the 'End plate (29)' component at 01:20 and configures its properties in the dialog from 01:28 to 09:08.",
+    "tekla_version": "2020",
+    "units": "mm",
+    "language": "Arabic"
+   }
+  },
+  "G7ILRDoE0GU": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": [
+    {
+     "components": [
+      {
+       "number": "29",
+       "name": "End plate",
+       "start": "02:44",
+       "end": "09:31",
+       "tabs": [
+        "\uadf8\ub9bc",
+        "\ubd80\uc7ac",
+        "\ub9e4\uac1c\ubcc0\uc218",
+        "\uc2a4\ud2f0\ud504\ub108",
+        "\ub178\uce58",
+        "\ubcfc\ud2b8",
+        "\uc124\uacc4"
+       ],
+       "values_typed": true,
+       "how_seen": "dialog title / catalog"
+      },
+      {
+       "number": "144",
+       "name": "End plate",
+       "start": "15:00",
+       "end": "16:36",
+       "tabs": [
+        "\uadf8\ub9bc",
+        "\uc2a4\ud2f0\ud504\ub108",
+        "\ud50c\ub808\uc774\ud2b8",
+        "\ubcfc\ud2b8",
+        "\ub178\uce58",
+        "\uc124\uacc4"
+       ],
+       "values_typed": true,
+       "how_seen": "dialog title / catalog"
+      }
+     ],
+     "uses_target": true,
+     "target_evidence": "The presenter selects 'End plate (29)' from the catalog at 02:40 and applies it to the column-beam connection in the model at 06:45.",
+     "tekla_version": "2020",
+     "units": "mm",
+     "language": "Korean"
+    }
+   ]
+  },
+  "sjCx6kCCVnY": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "00:24",
+      "end": "00:31",
+      "tabs": [
+       "Picture",
+       "Plates",
+       "Stiffeners",
+       "General",
+       "Haunch",
+       "Notch",
+       "Bolts",
+       "Design type",
+       "Holes",
+       "Angle box",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "00:35",
+      "end": "00:52",
+      "tabs": [
+       "Picture",
+       "Plates",
+       "Stiffeners",
+       "General",
+       "Haunch",
+       "Notch",
+       "Bolts",
+       "Design type",
+       "Holes",
+       "Angle box",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": false,
+    "target_evidence": "The catalog and dialogs show 'End plate (144)' being used, not 'End plate (29)'.",
+    "tekla_version": "2021",
+    "units": "mm",
+    "language": "English"
+   }
+  }
+ }
+}

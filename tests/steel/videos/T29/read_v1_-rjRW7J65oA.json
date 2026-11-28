@@ -1,0 +1,93 @@
+{
+ "url": "https://www.youtube.com/watch?v=-rjRW7J65oA",
+ "component": "End plate (29)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    90
+   ],
+   "span": [
+    "00:00",
+    "01:30"
+   ],
+   "ask": "the members: which profiles (property pane, labels, typed text, narration), the column / beam positions and rotations, which face the beam frames into (column flange or web), the slope / skew.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26404,
+    "candidatesTokenCount": 448,
+    "totalTokenCount": 27607,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 393
+     }
+    ],
+    "thoughtsTokenCount": 755,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Column (Main part)",
+       "profile": "I-section / Steel column",
+       "t": "01:18",
+       "how": "Clicked left column flange in 3D view",
+       "sure": true
+      },
+      {
+       "role": "Beam (Secondary part)",
+       "profile": "I-section / Steel beam",
+       "t": "01:20",
+       "how": "Clicked blue beam in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "Gap between column web/flange and end plate",
+       "value": "1.00",
+       "t": "01:27",
+       "sure": true
+      }
+     ],
+     "presses": [],
+     "status_bar": [
+      {
+       "t": "01:14",
+       "text": "Pick main part",
+       "sure": true
+      },
+      {
+       "t": "01:19",
+       "text": "Pick secondary part",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "01:23",
+       "colour": "green",
+       "selected": true,
+       "how": "Created automatically upon picking main and secondary parts; highlighted yellow/green when selected",
+       "sure": true
+      }
+     ],
+     "geometry": "End plate connection (29) connecting the end of a steel beam to the flange of a steel column, with standard bolts through the end plate and column flange.",
+     "notes": "The video demonstrates selecting and applying Tekla Structures End Plate connection component 29 to join a beam to a column flange, followed by opening its properties dialog window."
+    }
+   ]
+  }
+ ]
+}

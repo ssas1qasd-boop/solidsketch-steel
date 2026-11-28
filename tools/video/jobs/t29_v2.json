@@ -1,0 +1,41 @@
+{
+ "url": "https://www.youtube.com/watch?v=G7ILRDoE0GU",
+ "component": "End plate (29)",
+ "model": "gemini-3.8-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures, Korean UI and speech (YounghoSsam). The presenter adds End plate (29) between a column and a beam; its dialog is open about 02:44-09:31 with values typed (screening). Korean tab names: 그림 Picture, 부재 Parts, 매개변수 Parameters, 스티프너 Stiffeners, 노치 Notch, 볼트 Bolts, 설계 Design.",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "02:50",
+   "ask": "the members: which profiles (property pane, labels, typed text, narration), the column / beam positions and rotations, which face the beam frames into (column flange or web), the slope / skew."
+  },
+  {
+   "start": "02:40",
+   "end": "04:10",
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "04:05",
+   "end": "05:35",
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "05:30",
+   "end": "07:00",
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "06:55",
+   "end": "08:25",
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "08:20",
+   "end": "09:50",
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  }
+ ],
+ "pause": 70
+}
