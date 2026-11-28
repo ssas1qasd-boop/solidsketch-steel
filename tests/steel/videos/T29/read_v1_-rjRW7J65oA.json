@@ -88,6 +88,297 @@
      "notes": "The video demonstrates selecting and applying Tekla Structures End Plate connection component 29 to join a beam to a column flange, followed by opening its properties dialog window."
     }
    ]
+  },
+  {
+   "seconds": [
+    85,
+    175
+   ],
+   "span": [
+    "01:25",
+    "02:55"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 835,
+    "totalTokenCount": 28229,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 961,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-profile (Red)",
+      "t": "01:25",
+      "how": "Main member (1 in dialog diagram)",
+      "sure": true
+     },
+     {
+      "role": "Beam",
+      "profile": "I-profile (Blue)",
+      "t": "01:25",
+      "how": "Secondary member (2 in dialog diagram)",
+      "sure": true
+     },
+     {
+      "role": "End plate",
+      "profile": "Plate",
+      "t": "01:25",
+      "how": "Connected to beam end with bolts to column flange",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Gap between column flange and end plate",
+      "value": "1.00",
+      "t": "01:27",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Gap between column flange and end plate",
+      "value": "0",
+      "t": "01:57",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Gap between column flange and end plate",
+      "value": "20",
+      "t": "02:02",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Gap between column flange and end plate",
+      "value": "0",
+      "t": "02:10",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End Plate Pos No",
+      "value": "p1",
+      "t": "02:53",
+      "sure": false
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:57",
+      "button": "Modify"
+     },
+     {
+      "t": "02:02",
+      "button": "Modify"
+     },
+     {
+      "t": "02:10",
+      "button": "Modify"
+     },
+     {
+      "t": "02:34",
+      "button": "Modify (Display properties)"
+     },
+     {
+      "t": "02:35",
+      "button": "OK (Display properties)"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:25",
+      "text": "0 objects and 0 handles selected",
+      "sure": true
+     },
+     {
+      "t": "02:15",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:25",
+      "colour": "green",
+      "selected": true,
+      "how": "Green cone component symbol visible at connection point",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection (component 29) attaching a blue I-beam to the flange of a red I-column using a bolted end plate.",
+    "notes": "The video demonstrates adjusting the gap distance parameter on the Picture tab of the End plate (29) dialog, creating component views, and hiding weld visualizations."
+   }
+  },
+  {
+   "seconds": [
+    170,
+    260
+   ],
+   "span": [
+    "02:50",
+    "04:20"
+   ],
+   "ask": "every End plate (29) dialog tab shown in this piece (Picture, Parts, Parameters, Stiffeners, Notch, Bolts, General, Design ...): each field's label and exact value as typed, with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26433,
+    "candidatesTokenCount": 952,
+    "totalTokenCount": 29396,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 422
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 2011,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main",
+      "profile": "Column",
+      "t": "02:50",
+      "how": "Red vertical column profile",
+      "sure": true
+     },
+     {
+      "role": "secondary",
+      "profile": "Beam",
+      "t": "02:50",
+      "how": "Blue horizontal I-beam connected to column flange",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top end plate projection",
+      "value": "-40",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom end plate projection",
+      "value": "-80",
+      "t": "03:03",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End Plate t",
+      "value": "20",
+      "t": "03:18",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End Plate b",
+      "value": "180",
+      "t": "03:26",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End Plate h",
+      "value": "560",
+      "t": "03:29",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Seat t",
+      "value": "12",
+      "t": "03:39",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "L seat Profile",
+      "value": "PL300*10",
+      "t": "03:50",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Fitting Plate t",
+      "value": "12",
+      "t": "04:16",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:05",
+      "button": "Modify"
+     },
+     {
+      "t": "03:13",
+      "button": "Modify"
+     },
+     {
+      "t": "03:30",
+      "button": "Modify"
+     },
+     {
+      "t": "03:40",
+      "button": "Modify"
+     },
+     {
+      "t": "03:53",
+      "button": "Modify"
+     },
+     {
+      "t": "04:16",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:50",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:50",
+      "colour": "green",
+      "selected": true,
+      "how": "Green cone component symbol visible near top of beam-to-column connection with yellow selection bounding frame",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate (29) joint connecting a horizontal blue I-beam to a vertical red column flange. Parameters tested include top/bottom offset projections, End plate thickness/width/height (20x180x560 mm), seat plate thickness (12 mm), L seat profile specification (PL300*10), and filler/fitting plate thickness (12 mm).",
+    "notes": "Video tutorial demonstrating parameter inputs in End plate (29) component properties within Tekla Structures 2020."
+   }
   }
  ]
 }
