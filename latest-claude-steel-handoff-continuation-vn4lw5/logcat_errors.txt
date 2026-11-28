@@ -1,300 +1,300 @@
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 7 milliseconds, 74906 nanoseconds delay) for pxi@9733ab3[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@b64b870]]]
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kef.e(PG:15)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kfm.A(PG:21)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at joy.A(PG:3)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at jhz.g(PG:17)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at jov.a(PG:3)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at joy.I(PG:49)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at jos.k(PG:30)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at dia.q(PG:11)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kfm.onFinishInputView(PG:75)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.finishViews(InputMethodService.java:3245)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.hideWindow(InputMethodService.java:3284)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInput(InputMethodService.java:967)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at kfl.hideSoftInput(PG:67)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInputWithToken(InputMethodService.java:927)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:247)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:16.947  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 5 milliseconds, 946738 nanoseconds delay) for pxi@ab3fcb5[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@e9fef4a]]]
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInput(PG:473)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3390)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:21.187  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 3 milliseconds, 96839 nanoseconds delay) for pxi@e75b616[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@9d6b97]]]
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kfm.en(PG:15)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at joy.en(PG:3)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at fto.j(PG:9)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at jow.a(PG:13)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at jos.w(PG:141)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at jos.y(PG:7)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at jos.c(PG:49)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:128)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:21.539  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:29.939   577  1969 E WindowManager: Unknown window type: 1002
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 17 milliseconds, 896322 nanoseconds delay) for pxi@cfaf60a[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@38dfe7b]]]
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kef.e(PG:15)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kfm.A(PG:21)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at joy.A(PG:3)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at fto.g(PG:9)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at jov.a(PG:3)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at joy.I(PG:49)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at jos.k(PG:30)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at dia.q(PG:11)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kfm.onFinishInputView(PG:75)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.finishViews(InputMethodService.java:3245)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.hideWindow(InputMethodService.java:3284)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInput(InputMethodService.java:967)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at kfl.hideSoftInput(PG:67)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInputWithToken(InputMethodService.java:927)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:247)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:32.983  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:34.501   577  1778 E WindowManager: Unknown window type: 1002
-11-28 15:20:37.192  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
-11-28 15:20:37.871 17077 17077 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
-11-28 15:20:38.140  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
-11-28 15:20:38.962  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 760525 nanoseconds delay) for pxi@2219dbb[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@152d8]]]
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kfm.en(PG:15)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at joy.en(PG:3)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at fto.j(PG:9)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at jow.a(PG:13)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at jos.w(PG:141)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at jos.y(PG:7)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at jos.c(PG:49)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:128)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:39.146  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 1 milliseconds, 166047 nanoseconds delay) for pxi@3fe9d9e[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@da3707f]]]
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kef.e(PG:15)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kfm.A(PG:21)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at joy.A(PG:3)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at jhz.g(PG:17)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at jov.a(PG:3)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at joy.I(PG:49)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at jos.k(PG:30)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at dia.q(PG:11)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kfm.onFinishInputView(PG:75)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.finishViews(InputMethodService.java:3245)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.hideWindow(InputMethodService.java:3284)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInput(InputMethodService.java:967)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at kfl.hideSoftInput(PG:67)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInputWithToken(InputMethodService.java:927)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:247)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-11-28 15:20:41.280  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-11-28 15:20:41.920 17077 17077 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.solidsketchapp.steel>
-11-28 15:20:42.566   577  1964 E WindowManager: Unknown window type: 1002
-11-28 15:20:46.030 17077 17077 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.solidsketchapp.steel>
-11-28 15:21:45.508  1310 17140 E WakeLock: GCM_HB_ALARM release without a matched acquire!
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:22:15.291  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-11-28 15:22:16.403  1448  7782 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:22:25.068  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-11-28 15:22:26.804  1448  7805 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-11-28 15:22:33.549   577  1964 E WindowManager: Unknown window type: 1002
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:24:00.131  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-11-28 15:24:01.054  1448  7805 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-11-28 15:24:09.939  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-11-28 15:24:10.563  1448  7781 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-11-28 15:24:17.334 17066 17066 I AndroidRuntime: VM exiting with result code 0.
-11-28 15:24:17.334   577  1580 E ActivityManager: Unable to freeze binder for 17077: -11
-11-28 15:24:19.431   577  2754 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-11-28 15:24:19.443   577  2754 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-11-28 15:24:19.488   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-11-28 15:24:19.490   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-11-28 15:24:19.530  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-11-28 15:24:19.531  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-11-28 15:24:19.538   577  2754 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-11-28 15:24:19.559   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
-11-28 15:24:19.694   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
-11-28 15:24:19.726   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-11-28 15:24:19.738  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-11-28 15:24:19.739  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-11-28 15:24:19.908   577  2754 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-11-28 15:24:19.963   577  2754 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-11-28 15:24:19.973   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-11-28 15:24:20.002  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-11-28 15:24:20.007  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-11-28 15:24:20.469   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-11-28 15:24:20.495   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
-11-28 15:24:20.498   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+11-28 15:41:16.518 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349355
+11-28 15:41:16.533 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349356
+11-28 15:41:16.772 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349357
+11-28 15:41:16.773 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349358
+11-28 15:41:16.814 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349360
+11-28 15:41:16.832 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349359
+11-28 15:41:16.881 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349361
+11-28 15:41:16.899 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349362
+11-28 15:41:16.932 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349363
+11-28 15:41:16.939 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349364
+11-28 15:41:16.978 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349365
+11-28 15:41:16.981 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349366
+11-28 15:41:17.032 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349367
+11-28 15:41:17.044 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349368
+11-28 15:41:17.115 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349369
+11-28 15:41:17.116 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349370
+11-28 15:41:17.201 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349371
+11-28 15:41:17.543 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349372
+11-28 15:41:17.669 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349373
+11-28 15:41:17.715 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349374
+11-28 15:41:17.735 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349375
+11-28 15:41:17.795 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349376
+11-28 15:41:17.803 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349377
+11-28 15:41:18.357 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349379
+11-28 15:41:18.362 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349378
+11-28 15:41:18.451 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349381
+11-28 15:41:18.511 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349380
+11-28 15:41:18.606 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349382
+11-28 15:41:18.622 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349383
+11-28 15:41:18.660 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349384
+11-28 15:41:18.668 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349385
+11-28 15:41:18.690 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349386
+11-28 15:41:18.729 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349387
+11-28 15:41:18.749 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349388
+11-28 15:41:18.789 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349389
+11-28 15:41:18.817 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349390
+11-28 15:41:18.852 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349391
+11-28 15:41:18.870 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349392
+11-28 15:41:19.338 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349394
+11-28 15:41:19.339 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349393
+11-28 15:41:19.763 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349395
+11-28 15:41:19.764 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349396
+11-28 15:41:19.822 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349397
+11-28 15:41:19.845 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349398
+11-28 15:41:20.115 10453 10490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349399
+11-28 15:41:20.153 10453 10482 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349400
+11-28 15:41:20.447 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349402
+11-28 15:41:20.448 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349401
+11-28 15:41:20.492 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349403
+11-28 15:41:20.499 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349404
+11-28 15:41:20.527 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349405
+11-28 15:41:20.539 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349406
+11-28 15:41:20.567 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349407
+11-28 15:41:20.608 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349408
+11-28 15:41:20.629 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349409
+11-28 15:41:20.662 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349410
+11-28 15:41:20.684 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349411
+11-28 15:41:20.778 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348979
+11-28 15:41:20.801 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349412
+11-28 15:41:20.866 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348980
+11-28 15:41:20.876 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348981
+11-28 15:41:20.937 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348983
+11-28 15:41:20.940 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348982
+11-28 15:41:20.982 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348984
+11-28 15:41:21.024 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348985
+11-28 15:41:21.065 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348986
+11-28 15:41:21.094 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348987
+11-28 15:41:21.129 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349419
+11-28 15:41:21.166 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349420
+11-28 15:41:21.189 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349421
+11-28 15:41:21.236 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349425
+11-28 15:41:21.253 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349430
+11-28 15:41:21.286 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349432
+11-28 15:41:21.309 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349438
+11-28 15:41:21.344 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349440
+11-28 15:41:21.354 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349442
+11-28 15:41:21.408 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348978_db989a6348a79f88359bcaf1740203754be6f8d3
+11-28 15:41:21.451 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348996_8c4f9a5469b22fd2c9db484174d189afb553cac4
+11-28 15:41:21.501 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348997
+11-28 15:41:21.522 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348965
+11-28 15:41:21.566 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348967
+11-28 15:41:21.581 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348966
+11-28 15:41:22.128 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348969
+11-28 15:41:22.144 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880348968
+11-28 15:41:22.589 10453 10590 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349484
+11-28 15:41:22.589 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349485
+11-28 15:41:22.647 10453 10593 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349487
+11-28 15:41:22.665 10453 10594 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795880349486
+11-28 15:41:22.816 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.816 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.817 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.820 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.820 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.821 10453 10490 E dqod    : RuntimeException while executing runnable dqra{dkqj@52b6446} with executor MoreExecutors.directExecutor()
+11-28 15:41:22.821 10453 10490 E dqod    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cwru.b' on a null object reference in method 'void cyar.b(java.lang.Object)'
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cyar.b(PG:11)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dkqj.b(PG:13)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqra.run(PG:30)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqqd.execute(PG:1)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqod.o(PG:1)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqod.b(PG:41)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqrh.s(PG:9)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dksz.l(PG:5)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cyat.a(PG:138)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at bilp.a(PG:29)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cwzc.r(PG:24)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cwws.a(PG:5)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dkqe.a(PG:13)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqoh.d(PG:3)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqoj.run(PG:42)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqso.run(PG:76)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at crzm.run(PG:3)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cryq.run(PG:6)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at csaw.run(PG:64)
+11-28 15:41:22.821 10453 10490 E dqod    : RuntimeException while executing runnable dqra{dkqj@d465334} with executor MoreExecutors.directExecutor()
+11-28 15:41:22.821 10453 10490 E dqod    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cwru.b' on a null object reference in method 'void cyar.b(java.lang.Object)'
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cyar.b(PG:11)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dkqj.b(PG:13)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqra.run(PG:30)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqqd.execute(PG:1)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqod.o(PG:1)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqod.b(PG:41)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqrh.s(PG:9)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dksz.l(PG:5)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cyat.a(PG:138)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at bilp.a(PG:29)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cwzc.r(PG:24)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cwws.a(PG:5)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dkqe.a(PG:13)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqoh.d(PG:3)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqoj.run(PG:42)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at dqso.run(PG:76)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at crzm.run(PG:3)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at cryq.run(PG:6)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+11-28 15:41:22.821 10453 10490 E dqod    : 	at csaw.run(PG:64)
+11-28 15:41:22.822 10453 10490 E dqod    : RuntimeException while executing runnable dqra{dkqj@2a97ed2} with executor MoreExecutors.directExecutor()
+11-28 15:41:22.822 10453 10490 E dqod    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cwru.b' on a null object reference in method 'void cyar.b(java.lang.Object)'
+11-28 15:41:22.822 10453 10490 E dqod    : 	at cyar.b(PG:11)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dkqj.b(PG:13)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqra.run(PG:30)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqqd.execute(PG:1)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqod.o(PG:1)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqod.b(PG:41)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqrh.s(PG:9)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dksz.l(PG:5)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at cyat.a(PG:138)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at bilp.a(PG:29)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at cwzc.r(PG:24)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at cwws.a(PG:5)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dkqe.a(PG:13)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqoh.d(PG:3)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqoj.run(PG:42)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at dqso.run(PG:76)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at crzm.run(PG:3)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at cryq.run(PG:6)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+11-28 15:41:22.822 10453 10490 E dqod    : 	at csaw.run(PG:64)
+11-28 15:41:22.823 10453 10490 E PhFileGroupPop: Failed to add file group 
+11-28 15:41:22.825 10453 10490 E MDD     : FileGroupManager: Trying to add expired group webref-model-local-index.
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: Failed to add file group
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: cxev
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at cxns.a(PG:941)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at dkqe.a(PG:13)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at dqoh.d(PG:3)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at dqoj.run(PG:42)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at dqso.run(PG:76)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at crzm.run(PG:3)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at cryq.run(PG:6)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at java.lang.Thread.run(Thread.java:1012)
+11-28 15:41:22.826 10453 10490 E PhFileGroupPop: 	at csaw.run(PG:64)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+11-28 15:42:10.919  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+11-28 15:42:12.071  1448  7805 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+11-28 15:42:20.992  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: AbstractOpenableExtension$1.onFailure():143 failed to parse keyboard group def : 2132214040 -> 0_resource_name_obfuscated. 
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: java.util.concurrent.CancellationException: Task was cancelled.
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.r(PG:33)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.get(PG:3)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at a.i(PG:2)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at npy.t(PG:10)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pvy.run(PG:88)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pvh.execute(PG:1)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.h(PG:1)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:101)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.m(PG:17)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at puk.a(PG:3)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:30)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at euu.i(PG:60)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at euu.D(PG:1)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at euu.E(PG:1)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at jos.h(PG:33)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at kfm.aJ(PG:20)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at dia.c(PG:34)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at kfm.onConfigurationChanged(PG:211)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChangedInner(WindowTokenClient.java:211)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:155)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:112)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClientController.onWindowContextInfoChanged(WindowTokenClientController.java:207)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.handleWindowContextInfoChanged(ActivityThread.java:6595)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.WindowContextInfoChangeItem.execute(WindowContextInfoChangeItem.java:45)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loopOnce(Looper.java:232)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loop(Looper.java:317)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at java.lang.reflect.Method.invoke(Native Method)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+11-28 15:42:21.001  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+11-28 15:42:22.007  1448  1693 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+11-28 15:42:28.470  9815  9815 I AndroidRuntime: VM exiting with result code 0.
+11-28 15:42:28.484   577  1969 E ActivityManager: Unable to freeze binder for 9825: -11
+11-28 15:42:31.464   577  2705 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-28 15:42:31.477   577  2705 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-28 15:42:31.504  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+11-28 15:42:31.505   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+11-28 15:42:31.525  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+11-28 15:42:31.573 12254 12254 E .apps.wellbeing: Not starting debugger since process cannot load the jdwp agent.
+11-28 15:42:31.603   577  2705 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-28 15:42:31.614   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-28 15:42:31.751   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+11-28 15:42:31.836   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+11-28 15:42:31.878   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+11-28 15:42:31.886  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+11-28 15:42:31.887  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+11-28 15:42:31.969   577  2705 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-28 15:42:32.062   577  2705 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-28 15:42:32.088   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+11-28 15:42:32.091  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+11-28 15:42:32.118  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+11-28 15:42:32.540   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-28 15:42:32.562   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+11-28 15:42:32.569   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
