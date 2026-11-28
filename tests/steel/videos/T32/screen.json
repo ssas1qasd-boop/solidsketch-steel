@@ -1,0 +1,66 @@
+{
+ "component": "Welded tee (32)",
+ "videos": {
+  "YQsLNA3kXNM": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "32",
+      "name": "Welded tee",
+      "start": "01:24",
+      "end": "06:20",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Primary bolts",
+       "Secondary bolts",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The component 'Welded tee (32)' is selected from the catalog at 00:55 and its dialog is open from 01:24 to 06:20.",
+    "tekla_version": "2017i",
+    "units": "mm",
+    "language": "Indonesian"
+   }
+  },
+  "Jel5ROnXVHs": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "32",
+      "name": "Welded tee",
+      "start": "01:41",
+      "end": "05:12",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Primary bolts",
+       "Secondary bolts",
+       "Design"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The component 'Welded tee (32)' is selected from the Applications & components catalog at 01:08 and its properties dialog is opened at 01:41.",
+    "tekla_version": "2020",
+    "units": "inch",
+    "language": "English"
+   }
+  }
+ }
+}
