@@ -29,3 +29,12 @@ OWNER FRAMES 2026-11-28 (phone screenshots, timer not visible; tests/steel/video
   SETTLED (CHANGED from the read): vertical 3 bolts at 55 with edges 60 / 60 (h = 60 + 2 x 55 + 60 = 230), horizontal 2 at 60 with edges 30 / 30
     (b = 30 + 60 + 30 = 120); the stiffener row is the column stiffeners, t 10 (the read's "horizontal stiffeners t 10" was wrong); the
     bolt standard is T.S.B.
+
+APIFY FRAMES 2026-11-28 (tools/video/frameskim.py, HD 640 x 360 from the video, 02:43-07:23 every 40 s, 8 frames, USD 0.632;
+tests/steel/videos/T29/frames_apify/G7ILRDoE0GU_*.jpg).
+  03:23 / 04:03: the detail drawing the presenter models from (PipeRack_Detail.pdf, page 7): end plate 120 wide = 30 + 60 + 30, 230 high =
+    60 + 55 + 55 + 60, "6 Nos Ø18 HOLES for M16 BOLTS", "10mm thk plate"; the plate centred on the beam (it reaches past both beam flanges).
+  04:43 / 05:23: the Bolts tab (as the owner's frame); 06:43: the joint without the dialog; 07:23: the Parts tab after Modify.
+  SETTLED: the plate is the bolt group + its edge distances (Tekla's help: "If no value is entered, bolts and bolt edge distances define the
+    size of the end plate"), centred (vertical reference Default); holes Ø18 = M16 + tolerance 2. Picture tab not in these frames: gap 1 from
+    the 3-flash-preview reads (02:43, 07:11), Picture 1 / 2 taken as blank (the plate size above needs no position values).

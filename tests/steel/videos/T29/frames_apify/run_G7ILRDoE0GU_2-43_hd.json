@@ -1,0 +1,118 @@
+{
+ "component": "T29",
+ "video": "G7ILRDoE0GU",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=G7ILRDoE0GU",
+  "start": "2:43",
+  "end": "7:23",
+  "every": 40,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "EZp8GZNu1VRx4s4rx",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 1.3240748264155864,
+ "items": [
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 163,
+   "ts": "0:02:43",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-02-43.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 203,
+   "ts": "0:03:23",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-03-23.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 243,
+   "ts": "0:04:03",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-04-03.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 283,
+   "ts": "0:04:43",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-04-43.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 323,
+   "ts": "0:05:23",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-05-23.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 363,
+   "ts": "0:06:03",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-06-03.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 403,
+   "ts": "0:06:43",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-06-43.jpg"
+  },
+  {
+   "videoId": "G7ILRDoE0GU",
+   "t": 443,
+   "ts": "0:07:23",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "G7ILRDoE0GU_0-07-23.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "G7ILRDoE0GU",
+   "title": "Tekla Structures \ubc30\uc6b0\uae30 - End Plate29 \ucef4\ud3ec\ub10c\ud2b8",
+   "frames": 8,
+   "every": 40,
+   "source": "media",
+   "resolution": "640x360",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 10466699,
+   "proxy": "residential",
+   "variableCostUsd": 0.101154,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}
