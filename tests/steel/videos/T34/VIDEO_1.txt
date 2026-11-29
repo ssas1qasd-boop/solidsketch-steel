@@ -45,3 +45,7 @@ Scrape.do frames 3:45 / 4:05 / 4:30 (2026-11-29):
   end plate 2, the web and end plate 1. The bolt column on the other side of the beam web is hidden by the beam. Status bar: "1 objects and
   0 handles selected" (no warning); green component lines.
 Still read without frames: the profile names (no property pane in any frame): stand-ins HEB200 / IPE270 in t34_v1 (NOT from the video).
+
+Gemini check (2026-11-29 08:20, gemini-3-flash-preview served, static read 1:35-3:50, high resolution; gemini_check.json): bolt 15.88
+A325N (1:36-1:39), rows 2 (1:59), spacing 65.00 (2:01), horizontal 50.00 (1:52), Picture outer 50.00 / 50.00 (2:23 / 2:27), inner
+45.00 / 45.00 (3:26 / 3:31): every value read from the frames is CONFIRMED.
