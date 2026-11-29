@@ -62,6 +62,10 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
   - T144, T146 and T14 already match R13, but still go through the two-video test.
+  - **Already fixed in R13 (owner, 2026-11-29): T146 (Shear plate simple) = C12 / C14 / C17, T186 (Column with stiffeners) = C20.** When
+    the list reaches them, do NOT rebuild: start from the existing fix, keep every R13 golden and R13 match unchanged, and only add the
+    two-video check (videos, VIDEO_*.txt, the video cases as goldens, recordings, parity PNGs). If a video needs a change that would alter
+    an R13 match, STOP and ask the owner before changing anything.
 - **One component at a time, by one agent** going down the list. Groups 2–4 come later, the same way.
 - **Combined delivery:** at least 2 accepted components, or once a day (integration rule 5).
 
