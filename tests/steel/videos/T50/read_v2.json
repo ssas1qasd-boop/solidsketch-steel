@@ -1,0 +1,185 @@
+{
+ "url": "https://www.youtube.com/watch?v=l_J6fReQnSI",
+ "component": "Double plate (50)",
+ "model_asked": "gemini-3.8-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    180
+   ],
+   "span": [
+    "00:00",
+    "03:00"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text), which part is the main part and the secondary, slope / skew.",
+   "model_asked": "gemini-3.8-flash",
+   "model_served": "gemini-3.8-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 52414,
+    "candidatesTokenCount": 909,
+    "totalTokenCount": 53323,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 393
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 52021
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "I-beam (column)",
+      "t": "02:26",
+      "how": "picked column first per prompt 'Pick main part'",
+      "sure": true
+     },
+     {
+      "role": "secondary part 1",
+      "profile": "I-beam (sloped rafter beam)",
+      "t": "02:28",
+      "how": "picked first beam per prompt 'Pick secondary part'",
+      "sure": true
+     },
+     {
+      "role": "secondary part 2",
+      "profile": "I-beam (sloped rafter beam)",
+      "t": "02:29",
+      "how": "picked second beam per prompt 'Pick secondary part'",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "top",
+      "label": "Save/Load",
+      "value": "standard",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "top",
+      "label": "ignore other types",
+      "value": "checked",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "shim plate thickness left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "shim plate thickness right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "plate horizontal clearance left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "plate horizontal clearance right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "vertical dimension from top of column to plate bottom",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "stiffener plate type dropdown",
+      "value": "default option (stiffener image)",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "column web gap/thickness left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "column web gap/thickness right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:20",
+      "button": "Double plate (50) component icon in Applications & components panel"
+     },
+     {
+      "t": "02:30",
+      "button": "Middle mouse click (finish selection)"
+     },
+     {
+      "t": "02:57",
+      "button": "Double-click on component green cone symbol"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:22",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "02:26",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "02:29",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:37",
+      "colour": "green",
+      "selected": false,
+      "how": "green cone visible at apex of column/beams",
+      "sure": true
+     },
+     {
+      "t": "02:56",
+      "colour": "green",
+      "selected": true,
+      "how": "highlighted / selected when clicked",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate connection (component 50) connecting two sloping roof beams to the web and flanges of an extended central column. End plates welded to beam ends, bolted to column flanges with cap/base plate seated on column top/shelf.",
+    "notes": "Dialog 'Tekla Structures Double plate (50)' opens at 02:59 with Picture tab displayed by default."
+   }
+  }
+ ]
+}
