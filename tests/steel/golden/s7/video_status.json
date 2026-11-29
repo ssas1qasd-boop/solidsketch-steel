@@ -162,6 +162,97 @@
     "noWarning": "Tekla shows only the information line on the status bar, no warning"
    }
   },
+  "t119_v2": {
+   "k": "T119",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI400-8.9-140-16",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI150-4.8-80-7.6",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       5000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "d1": 150,
+    "d2": 0,
+    "ttp": 12,
+    "tbp": 12,
+    "tmp": 12,
+    "tp": 12,
+    "tp2": 12,
+    "pb1": 250,
+    "ph1": 250,
+    "pb2": 200,
+    "ph2": 200,
+    "cht": "line",
+    "ch1": 10,
+    "ch2": 10,
+    "cm1": 10,
+    "cm2": 10,
+    "bolt": 20,
+    "tol": 2,
+    "refV": "Middle",
+    "posV": "",
+    "rows": 2,
+    "pitch": 75,
+    "pitches": "",
+    "cols": 2,
+    "gauge": 75,
+    "bdel": "2 3"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6925
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "09:25",
+      "where": "status bar (gemini-3.8-flash static read, read_v2.json)",
+      "text": "Polygon depth value put as zero"
+     },
+     {
+      "t": "11:09",
+      "where": "status bar, during the bolt-deletion test",
+      "text": "Beam too short"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (09:25 / 11:40; gemini-3.8-flash / gemini-3.6-flash)",
+    "noWarning": "Tekla shows only the information line (and a passing \"Beam too short\" while the presenter deletes bolts); no warning at the end"
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [

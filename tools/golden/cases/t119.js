@@ -31,4 +31,18 @@ module.exports = [
     members: [member('COLUMN', { prof: 'BI413-9.7-179.6-16', p1: [0, 0, 0], p2: [0, 0, 7500] }), member('BEAM', { prof: 'BI413-9.7-179.6-16', p1: [0, 0, 7000], p2: [6000, 0, 7000] })],
     conns: [['T119', [0, 1], { d1: 254, ttp: 6.35, tbp: 6.35, tmp: 6.35, tp: 12.7, tp2: 12.7, bolt: 16, tol: 1.5875, refV: 'Middle', posV: '', rows: 3, pitch: 127, pitches: '', e: 101.6, eb: 101.6, cols: 2, gauge: 101.6, side: 50.8 }]],
   },
+  {
+    name: 't119_v2',
+    description: 'Video 2 (zm2QFxS07Xs, Engr Maidul, Tekla 2021, mm): ISMB400 column, ISMB150 beam on its flange (built-up equivalents BI400-8.9-140-16 / BI150-4.8-80-7.6 with the ISMB dimensions, NOT the catalog sections); Picture stub 150, end plates 0 apart, offsets 0; Parts top / bottom / middle plate 12, end plate 1 12 x 250 x 250, end plate 2 12 x 200 x 200; Parameters chamfers 10 x 10 (top / bottom and middle plates); Bolts M20 8.8XOX, tolerance 2, Middle, 2 x 2 at 75, bolts "2 3" deleted (12:37). The upper haunch (t 12 typed at 06:21) is NOT built: no frame of its shape (read without frames).',
+    videoFaithful: true,
+    videoStatus: {
+      tekla: [{ t: '09:25', where: 'status bar (gemini-3.8-flash static read, read_v2.json)', text: 'Polygon depth value put as zero' }, { t: '11:09', where: 'status bar, during the bolt-deletion test', text: 'Beam too short' }],
+      expect: [],
+      symbol: 'green (09:25 / 11:40; gemini-3.8-flash / gemini-3.6-flash)',
+      noWarning: 'Tekla shows only the information line (and a passing "Beam too short" while the presenter deletes bolts); no warning at the end',
+    },
+    members: [member('COLUMN', { prof: 'BI400-8.9-140-16', rot: 'Top', p1: [0, 0, 0], p2: [0, 0, 7500] }), member('BEAM', { prof: 'BI150-4.8-80-7.6', p1: [0, 0, 7000], p2: [5000, 0, 7000] })],
+    conns: [['T119', [0, 1], { d1: 150, d2: 0, ttp: 12, tbp: 12, tmp: 12, tp: 12, tp2: 12, pb1: 250, ph1: 250, pb2: 200, ph2: 200, cht: 'line', ch1: 10, ch2: 10, cm1: 10, cm2: 10,
+      bolt: 20, tol: 2, refV: 'Middle', posV: '', rows: 2, pitch: 75, pitches: '', cols: 2, gauge: 75, bdel: '2 3' }]],
+  },
 ];

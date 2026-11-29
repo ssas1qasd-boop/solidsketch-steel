@@ -8,10 +8,10 @@
   //   end plate 1 / 2 t, b, h (blank: t = the End plate value, b = the secondary's width, h = its depth). Parameters: stiffener creation
   //   (Full = the column stiffeners of End plate 144, C13). Bolts: through both end plates, vertical reference Top / Middle / Below, rows,
   //   spacing, edge distance; horizontal spacing (2 or 4 across), edge. Only components saved after v70 ('t119: 1'); older models keep v69.
-  Object.assign(CONN.T119.def, { t119: 1, d1: 100, d2: 0, off: '', tsl: 88.9, p5: '', pw: '', ttp: '', tbp: '', tmp: '', tp: 20, tp2: '', pb1: '', ph1: '', pb2: '', ph2: '',
+  Object.assign(CONN.T119.def, { t119: 1, d1: 100, d2: 0, off: '', tsl: 88.9, cht: 'line', ch1: '', ch2: '', cm1: '', cm2: '', p5: '', pw: '', ttp: '', tbp: '', tmp: '', tp: 20, tp2: '', pb1: '', ph1: '', pb2: '', ph2: '',
     refV: 'Middle', posV: '', rows: 0, pitch: 70, pitches: '', e: 35, eb: '', cols: 2, gauge: 90, side: 30, scr: 'auto', blrule: 'tekla' });
   Object.assign(ST_LBL, { t119: 'Stub connection (119) as Tekla (welded stub, two end plates)', d1: 'Distance from the main part to the first end plate', d2: 'Distance between the end plates',
-    p5: 'Stub size from the main part centre line', off: 'Offset of the top and bottom plate from the main part web', tsl: 'Straight length of the top / bottom plate before end plate 1 (stub on a web)', pw: 'Top / bottom plate width', ttp: 'Top plate thickness', tbp: 'Bottom plate thickness', tmp: 'Middle plate thickness',
+    p5: 'Stub size from the main part centre line', off: 'Offset of the top and bottom plate from the main part web', tsl: 'Straight length of the top / bottom plate before end plate 1 (stub on a web)', cht: 'Chamfer type', ch1: 'Top / bottom plate chamfer, horizontal', ch2: 'Top / bottom plate chamfer, vertical', cm1: 'Middle plate chamfer, horizontal', cm2: 'Middle plate chamfer, vertical', pw: 'Top / bottom plate width', ttp: 'Top plate thickness', tbp: 'Bottom plate thickness', tmp: 'Middle plate thickness',
     tp2: 'End plate 2 thickness', pb1: 'End plate 1 width (b)', ph1: 'End plate 1 height (h)', pb2: 'End plate 2 width (b)', ph2: 'End plate 2 height (h)' });
   {
     const T4 = TKD.T144.tabs, tab = n => T4.find(t => t.name === n);
@@ -31,7 +31,9 @@
         groups: [offG('Not used', ['Upper haunches', 'Lower haunches', 'Top stiffener', 'Bottom stiffener', 'Middle stiffener', 'End plate 1 vertical offset'])] },
       { name: 'Parameters', groups: [['Stiffeners', [TKF('scr', 'Stiffener creation', { type: 'sel', dv: 'auto', opts: [tkOpt('auto', 'Full', 'on'), tkOpt('both', 'Full, both sides of the main part', 'on'), tkOpt('none', 'No stiffeners', 'off')],
         note: 'Full: the column stiffeners at the stub\'s flange levels (End plate 144\'s Stiffeners, C13), for a column with the stub on its flange' })]],
-        offG('Not used', ['Stiffener gap 1 / 2', 'Stiffener positions 1 / 2', 'Chamfer dimensions', 'Chamfer type'])] },
+        ['Chamfers (at the main part)', [TKF('cht', 'Chamfer type', { type: 'sel', dv: 'line', opts: [tkOpt('line', 'Line chamfer'), tkOpt('none', 'No chamfer')] }),
+          TKF('ch1', 'Top and bottom plates: 1 horizontal'), TKF('ch2', 'Top and bottom plates: 2 vertical'), TKF('cm1', 'Middle plate: 1 horizontal'), TKF('cm2', 'Middle plate: 2 vertical')]],
+        offG('Not used', ['Stiffener gap 1 / 2', 'Stiffener positions 1 / 2', 'Convex / concave arc chamfer'])] },
       tab('General'),
       { name: 'Top/bottom plate', groups: [offG('Not used', ['1 · Distance from the beam\'s exterior face to the front stiffener', '2 · Front stiffener angle'])] },
       { name: 'Bolts', pic: 'bolts', dims: [
@@ -44,7 +46,8 @@
         TKF('cols', '6', { at: [30, 95], tip: 'Number of bolts, horizontal', type: 'sel', opts: [tkOpt(2, '2'), tkOpt(4, '4')] }),
         TKF('gauge', '7', { at: [64, 95], tip: 'Bolt spacing, horizontal' }),
         TKF('side', '5', { at: [83, 95], tip: 'Bolt edge distance, horizontal' })],
-        groups: [['Bolt group', [TKF('refV', '1 · Vertical measurement', { type: 'sel', dv: 'Middle', opts: [tkOpt('Top', 'Top', 'top'), tkOpt('Middle', 'Middle', 'mid'), tkOpt('Below', 'Below', 'bot')] })]],
+        groups: [['Bolt group', [TKF('refV', '1 · Vertical measurement', { type: 'sel', dv: 'Middle', opts: [tkOpt('Top', 'Top', 'top'), tkOpt('Middle', 'Middle', 'mid'), tkOpt('Below', 'Below', 'bot')] }),
+          TKF('bdel', '8 · Bolts to be deleted', { type: 'list', ph: 'e.g. 2 3' })]],
           ['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
       { name: 'Analysis', groups: [offG('Analysis', ['Use UDL', '% of UDL', 'Connection code'])] }].filter(Boolean) };
   }
@@ -93,7 +96,16 @@
       // the flanges (inside the root radius) at the web and taper to their own width, straight for 'tsl' before end plate 1
       const onWeb = !J.flange && !J.cope, W0 = onWeb ? Math.max(bw, (M.h - 2 * (M.tf + (M.r || 0))) * U) : bw, xt = Math.max(xo, d1 - num(q.tsl, 88.9) * U);
       const PF = stFrame3(O, u, FZ), outline = W0 > bw + 1e-6 ? [[xo, zC - W0 / 2], [xt, zC - bw / 2], [d1, zC - bw / 2], [d1, zC + bw / 2], [xt, zC + bw / 2], [xo, zC + W0 / 2]] : [[xo, zC - bw / 2], [d1, zC - bw / 2], [d1, zC + bw / 2], [xo, zC + bw / 2]];
-      let top1 = PF.poly(outline, -yT, -(yT - tT)), bot1 = PF.poly(outline, -(yB + tB), -yB), mid1 = Ff.box(xo, d1, yB + tB, yT - tT, zC - tM / 2, zC + tM / 2);   // PF: z = -FY
+      // Parameters chamfers (line chamfer; blank = none): the top / bottom plates' two corners at the main part (1 along the stub, 2 across), the
+      // middle plate's two corners at the main part (1 along the stub, 2 up / down; video 2: 10 x 10 each)
+      const chm = (poly, i, a, b) => { const n = poly.length, P = poly[i], N = poly[(i + 1) % n], Q = poly[(i + n - 1) % n];
+        const to = (R, d) => { const dx = R[0] - P[0], dy = R[1] - P[1], L = Math.hypot(dx, dy) || 1; return [P[0] + dx / L * Math.min(d, L / 2), P[1] + dy / L * Math.min(d, L / 2)]; };
+        return poly.slice(0, i).concat([to(Q, b), to(N, a)], poly.slice(i + 1)); };
+      const lc = q.cht !== 'none', c1 = lc ? num(q.ch1, 0) * U : 0, c2 = lc ? num(q.ch2, 0) * U : 0, m1 = lc ? num(q.cm1, 0) * U : 0, m2 = lc ? num(q.cm2, 0) * U : 0;
+      let out2 = outline; if (c1 > 0 && c2 > 0) { out2 = chm(out2, out2.length - 1, c2, c1); out2 = chm(out2, 0, c1, c2); }
+      let top1 = PF.poly(out2, -yT, -(yT - tT)), bot1 = PF.poly(out2, -(yB + tB), -yB);   // PF: z = -FY
+      const MF = stFrame3(O, u, FY); let mo = [[xo, yB + tB], [d1, yB + tB], [d1, yT - tT], [xo, yT - tT]]; if (m1 > 0 && m2 > 0 && xo === 0) { mo = chm(mo, 3, m2, m1); mo = chm(mo, 0, m1, m2); }
+      let mid1 = MF.poly(mo, zC - tM / 2, zC + tM / 2);   // MF: z = FZ
       if (xo > 0) { const m0 = J.cope ? Math.max(yB + tB, (J.yBot + cg) / k) : yB + tB, m1 = J.cope ? Math.min(yT - tT, (J.yTop - cg) / k) : yT - tT; if (m1 > m0) mid1 = stUnion([mid1, Ff.box(0, xo, m0, m1, zC - tM / 2, zC + tM / 2)]); }
       let ep1 = Ff.box(d1, x1, yc1 - h1 / 2, yc1 + h1 / 2, zC - b1 / 2, zC + b1 / 2), ep2 = Ff.box(x2, x3, yc2 - h2 / 2, yc2 + h2 / 2, zC - b2 / 2, zC + b2 / 2);
       for (const hc of BB.holes) { ep1 = ep1.subtract(hc); ep2 = ep2.subtract(hc); }

@@ -80,8 +80,19 @@ object FamT119 {
         val pf = Joints.Frame3(o, u, fz)
         val outline = if (w0 > bw + 1e-6) listOf(doubleArrayOf(xo, zC - w0 / 2), doubleArrayOf(xt, zC - bw / 2), doubleArrayOf(d1, zC - bw / 2), doubleArrayOf(d1, zC + bw / 2), doubleArrayOf(xt, zC + bw / 2), doubleArrayOf(xo, zC + w0 / 2))
             else listOf(doubleArrayOf(xo, zC - bw / 2), doubleArrayOf(d1, zC - bw / 2), doubleArrayOf(d1, zC + bw / 2), doubleArrayOf(xo, zC + bw / 2))
-        val top1 = pf.poly(outline, -yT, -(yT - tT)); val bot1 = pf.poly(outline, -(yB + tB), -yB)   // pf: z = -fy
-        val mids = ArrayList(listOf(ff.box(xo, d1, yB + tB, yT - tT, zC - tM / 2, zC + tM / 2)))
+        // Parameters chamfers (line chamfer; blank = none): the top / bottom plates' corners at the main part (1 along the stub, 2 across), the
+        // middle plate's corners at the main part (1 along the stub, 2 up / down)
+        fun chm(poly: List<DoubleArray>, i: Int, a: Double, b: Double): List<DoubleArray> { val n = poly.size; val p = poly[i]; val nx = poly[(i + 1) % n]; val pv = poly[(i + n - 1) % n]
+            fun to(r: DoubleArray, d: Double): DoubleArray { val dx = r[0] - p[0]; val dy = r[1] - p[1]; val l = Math.hypot(dx, dy).let { if (it == 0.0) 1.0 else it }; val dd = min(d, l / 2); return doubleArrayOf(p[0] + dx / l * dd, p[1] + dy / l * dd) }
+            return poly.subList(0, i) + listOf(to(pv, b), to(nx, a)) + poly.subList(i + 1, n) }
+        val lc = x.s("cht") != "none"; val c1 = if (lc) num(x, "ch1", 0.0) else 0.0; val c2 = if (lc) num(x, "ch2", 0.0) else 0.0
+        val m1 = if (lc) num(x, "cm1", 0.0) else 0.0; val m2 = if (lc) num(x, "cm2", 0.0) else 0.0
+        var out2 = outline; if (c1 > 0 && c2 > 0) { out2 = chm(out2, out2.size - 1, c2, c1); out2 = chm(out2, 0, c1, c2) }
+        val top1 = pf.poly(out2, -yT, -(yT - tT)); val bot1 = pf.poly(out2, -(yB + tB), -yB)   // pf: z = -fy
+        val mf = Joints.Frame3(o, u, fy)
+        var mo = listOf(doubleArrayOf(xo, yB + tB), doubleArrayOf(d1, yB + tB), doubleArrayOf(d1, yT - tT), doubleArrayOf(xo, yT - tT))
+        if (m1 > 0 && m2 > 0 && xo == 0.0) { mo = chm(mo, 3, m2, m1); mo = chm(mo, 0, m1, m2) }
+        val mids = ArrayList(listOf(mf.poly(mo, zC - tM / 2, zC + tM / 2)))   // mf: z = fz
         if (xo > 0) { val m0 = if (j.cope) max(yB + tB, (j.yBot + cg) / k) else yB + tB; val m1 = if (j.cope) min(yT - tT, (j.yTop - cg) / k) else yT - tT
             if (m1 > m0) mids += ff.box(0.0, xo, m0, m1, zC - tM / 2, zC + tM / 2) }
         // the secondary ends on end plate 2's back face; coped into a beam web
