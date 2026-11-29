@@ -271,7 +271,11 @@ goldens, the report). Never sit idle waiting for CI.
   our weld-size check (a 6 on a 6.35 plate), Tekla green (it has no such check): reported. App = web (`S7T144Test`).
 - **S9 component goldens:** the four t119 cases of `s9_ep_ca_be` are now stubs (green); every other case unchanged except body ids.
 - **Recording tests** `T119V1RecordingTest` (parity option: stub 2', the presenter's try at 03:45, Modify), `T119V2RecordingTest` (parity
-  option: bolts 2 3 deleted, 12:37, Modify).
+  option: bolts 2 3 deleted, 12:37, Modify). The first CI run (46245675124) reported green although both recordings failed: the dialog's
+  tab strip scrolls and the Bolts tab was off-screen (fixed: no Top/bottom plate tab, and the recording helper `tab()` scrolls the tab into
+  view). **CI's recording step does not fail the job:** always check each recording's own result (screenshots + saved .ss).
+- **✓ 2026-11-29:** full suite on 55d7bd9 (only the parked C06 items), CI 46247400264 green with both recordings to the end, parity
+  images t119_v1.png / t119_v2.png (rule B 0 on both emulator models).
 
 ## T48 · Spacer plate (48): BLOCKED, no video (2026-11-29): Data API 5 queries + vsearch.py 4 (EN, ZH, RU); the one hit, o8RGX6I_DM8, uses
    Batten plates (S85) (gemini-3-flash-preview screen). T50: videos J3GIZNzDbNE (Mohamed Magdi) and l_J6fReQnSI (Tritio Darma) use 50.
