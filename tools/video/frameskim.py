@@ -13,12 +13,12 @@ Quality: standard ($0.06 per run) gives YouTube's storyboard frames (320 x 180) 
 dialog values (seen 2026-11-28, -rjRW7J65oA). Dialog values need --hd ($0.60 per run, charged even if YouTube blocks the download, plus
 $0.004 per frame), so batch every timestamp of one video into ONE run (start / end / every chosen to hit them).
 """
-import argparse, base64, datetime, json, os, sys, time, urllib.request
+import re, argparse, base64, datetime, json, os, sys, time, urllib.request
 
 LIMIT, PLAN = 4.00, 5.00
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 TIMES = os.path.join(REPO, 'docs', 'steel', 'parity', 'TIMES.md')
-HDR = '## Apify Frameskim ledger'
+HDR = '## Apify Frameskim ledger (account 2)'   # owner 2026-11-29: new APIFY_TOKEN, own USD 4.00 budget; the first account's ledger stays above as history
 
 
 def api(path, data=None):
@@ -49,11 +49,14 @@ def month_usage():
 def log(component, vid, inp, run, usage_after, cycle):
     s = open(TIMES).read() if os.path.exists(TIMES) else ''
     if HDR not in s:
-        s = s.rstrip('\n') + f'\n\n{HDR}\n(owner rule 2026-11-28: stop at USD {LIMIT:.2f} of {PLAN:.2f} a month, then phone screenshots; tools/video/frameskim.py writes this)\n\n' \
+        s = s.rstrip('\n') + f'\n\n{HDR}\n(owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD {LIMIT:.2f}; at {LIMIT:.2f} continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)\n\n' \
             '| date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |\n|---|---|---|---|---|---|---|---|---|\n'
     row = (f"| {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} | {component} | {vid} | {inp['start']}-{inp['end']} / {inp['every']} s / {inp['maxFrames']} | "
            f"{inp['quality']} | {inp['_cap']:.2f} | {run.get('usageTotalUsd') or 0:.4f} | {usage_after:.4f} | {cycle.get('startAt', '')[:10]} - {cycle.get('endAt', '')[:10]} |\n")
-    open(TIMES, 'w').write(s.rstrip('\n') + '\n' + row if HDR in s else s + row)
+    i = s.index(HDR); j = s.find('\n## ', i + len(HDR))   # end of this section (the Scrape.do ledger follows it)
+    s = (s.rstrip('\n') + '\n' + row) if j < 0 else (s[:j].rstrip('\n') + '\n' + row + s[j:])
+    s = re.sub(r'(\*\*Running total, cycle [^:]*: USD )[\d.]+( of)', lambda m: m.group(1) + f'{usage_after:.2f}' + m.group(2), s, count=1) if HDR in s else s
+    open(TIMES, 'w').write(s)
 
 
 def main():

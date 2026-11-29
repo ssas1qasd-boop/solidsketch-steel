@@ -1,0 +1,118 @@
+{
+ "component": "T34",
+ "video": "837yJ6xiNrQ",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=837yJ6xiNrQ",
+  "start": "0:45",
+  "end": "3:26",
+  "every": 23,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "ISkaVNmbuevbr72ee",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 0.6320039525330067,
+ "items": [
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 45,
+   "ts": "0:00:45",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-00-45.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 68,
+   "ts": "0:01:08",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-01-08.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 91,
+   "ts": "0:01:31",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-01-31.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 114,
+   "ts": "0:01:54",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-01-54.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 137,
+   "ts": "0:02:17",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-02-17.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 160,
+   "ts": "0:02:40",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-02-40.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 183,
+   "ts": "0:03:03",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-03-03.jpg"
+  },
+  {
+   "videoId": "837yJ6xiNrQ",
+   "t": 206,
+   "ts": "0:03:26",
+   "width": 640,
+   "height": 342,
+   "source": "media",
+   "file": "837yJ6xiNrQ_0-03-26.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "837yJ6xiNrQ",
+   "title": "Day 9 - Two Sided End Plate Connection (Column to Beam Connection)",
+   "frames": 8,
+   "every": 23,
+   "source": "media",
+   "resolution": "640x342",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 7984768,
+   "proxy": "residential",
+   "variableCostUsd": 0.081298,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

@@ -27,3 +27,13 @@ Values (time = frame):
 - Parts / Parameters / General / Copes / Design: not opened in the frames taken.
 Read without frames: the profiles (column / beams), the plates' final sizes, the 3D result (frames 2:42 / 2:55 / 3:10 failed: no frame
 returned twice); to confirm with frames or Gemini after 08:00 UTC.
+
+Apify HD run (account 2, 2026-11-29, USD 0.632; frames 837yJ6xiNrQ_0-0M-SS.jpg, 640x342 = the media Apify got):
+- 0:45: an earlier end plate on the column flange (Day 7/8 work), bolts M? (not readable); Applications & components panel open.
+- 1:08: catalog search "two side": Kingspan Autoform two sided (22), Two Side Clip Angle (33), Two Side Endplate (34) selected, Two sided
+  angle cleat (25), Two sided clip angle (117), (121).
+- 1:31 / 1:54: picking in the model: column (pink) with the two main beams (green) framing into its web; status "Pick main part".
+- 2:17: Picture tab, values 50.00 / 40.00 (beam 3 side) and 40.00 / 50.00 (beam 2 side), as the Scrape.do frames.
+- 2:40: status "Maximum number of secondary items picked. To finish, press the middle mouse button" (main + 2 secondaries picked again).
+- 3:03 / 3:26: Picture tab again with blank fields (the dialog reopened with defaults).
+Still read without frames: the profile names (no property pane in any frame) and the final 3D result (after 3:26).

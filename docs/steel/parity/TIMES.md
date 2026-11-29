@@ -12,10 +12,10 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T32 | End plates (EP) | main session | 2026-11-28 15:50 | 2026-11-29 01:20 | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items); CI 46208334018 green; ✓ |
 | T24 | End plates (EP) | main session | 2026-11-29 01:45 | 2026-11-29 02:05 | 0.3 | 0 | 0 | - | BLOCKED: no T24 video (20 queries, 4 screened: 34 / 142); moved to the end of EP |
 
-## Apify Frameskim ledger
+## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.85 of 4.00 (Apify STOP since 2026-11-29: 0.15 left, an HD run needs 0.62).**
+**Account 1 final, cycle 2026-11-28 - 2026-12-27: USD 3.85 of 4.00 (stopped). Owner 2026-11-29: use the new token (account 2, ledger below).**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -26,6 +26,16 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-28 15:09 | T29 | -rjRW7J65oA | 6:35-7:05 / 5 s / 7 | hd | 0.65 | 0.6320 (posted late; Apify month total 2.5842) | 2.5842 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | YQsLNA3kXNM | 5:20-6:20 / 8 s / 8 | hd | 0.65 | 0.6320 | 3.2162 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | Jel5ROnXVHs | 4:20-5:12 / 7 s / 8 | hd | 0.65 | 0.6320 | 3.8483 | 2026-11-28 - 2026-12-27 |
+
+
+## Apify Frameskim ledger (account 2)
+(owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
+
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 0.63 of 4.00.**
+
+| date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 02:41 | T34 | 837yJ6xiNrQ | 0:45-3:26 / 23 s / 8 | hd | 0.65 | 0.6320 | 0.6320 | 2026-11-28 - 2026-12-27 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)

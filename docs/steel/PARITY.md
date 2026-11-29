@@ -134,6 +134,8 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
   - 2026-11-29: the ledger's sum also counted the Scrape.do ledger's rows (USD 278.79 reported); fixed (only the Apify section is summed).
     This session's `APIFY_TOKEN` reports USD 0.00 for the cycle (free plan, USD 5 cap) while the ledger holds USD 3.85 from the earlier
     runs; the ledger total counts, so Apify stays stopped this cycle (0.15 left, an HD run needs 0.62).
+  - **Owner 2026-11-29: use the new token** (account 2): its own USD 4.00 budget and its own ledger section in TIMES.md ("Apify Frameskim
+    ledger (account 2)", with the running total line the tool updates); account 1's ledger stays as history (USD 3.85).
 - **Gemini errors (`tools/video/vlib.py`, `quota_kind`, fixed 2026-11-28):** a 429 is a per-DAY quota only when a violated quotaId is per day
   (or the retry delay is over 10 minutes); any other 429 is the per-minute limit: wait the RetryInfo delay and retry the same model. 500 /
   503 ("high demand") = busy: retry later (60 / 120 / 180 s), never counted as a quota. The old test ("PerDay" anywhere in the error)
