@@ -403,6 +403,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Owner question (not changed):** Tekla's tee is shop-welded to the MAIN part ("welded to the main part and bolted to the secondary
   beam web"), so Tekla puts it in the main part's assembly; v70 T32 (and so T32t) puts it in the secondary's (the EP family rule). Changing
   it would alter T32's accepted goldens (assembly marks / weights per assembly), so it waits for the owner.
+- **Status: ✓ (2026-11-29 17:15)** PR #14: CI 46286267685 (T32tV1 / T32tV2 to the end, models saved), docs/steel/parity/t32t_v1.png / t32t_v2.png; app = web; T32t = T32.
 
 ## T35 · Shear Pl Simple (35) (main session, 2026-11-29)
 - **Videos:** 1 `4fnkuZZYnjs` (Tritio Darma, Tekla 2021, mm: Parts Shear Plate t 10, Btm Web Ext 10 x 100; Bolts size 12, 1 row),
