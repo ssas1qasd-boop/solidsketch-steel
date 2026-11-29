@@ -7,7 +7,7 @@
   // between the beam end plates (0), 5 between the column end plates (0), 6 the lower column end plate's edge beyond the column (10).
   // Not built: stiffeners and ear plates (no frame shows their shape; video 1 removes its ear plate, t 0). Only components saved after v70
   // ('t50: 1', three parts); older models keep v69's end plate.
-  Object.assign(CONN.T50, { parts: ['main part (column)', 'first rafter', 'second rafter'] });
+  Object.assign(CONN.T50, { parts: CONN.T142.parts.slice() });   // the standard 'mss' pick prompts (main part, secondary part 1, secondary part 2)
   { const e = TK.find(x => x.n === '50'); if (e) e.pk = 'mss'; }
   Object.assign(CONN.T50.def, { t50: 1, tb: 10, tc: 10, cpb: '', cph: '', ts: 10, p2: -20, p4: 0, p5: 0, p6: 10, pw: '',
     rows: 0, pitch: 70, pitches: '', e: 35, side: 30, wbolt: '', wnx: 2, wsx: '', wny: 2, wsy: '' });   // gauge (90) and the grip rule stay v69's: the one-secondary path (older / two-part T50) is unchanged
