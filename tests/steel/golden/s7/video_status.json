@@ -730,6 +730,88 @@
     "level": 1,
     "symbol": "green (01:41 read; the final frames show the selected tee)"
    }
+  },
+  "t34_v1": {
+   "k": "T34",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEB200",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE270",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE270",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       -6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "posV": 50,
+    "etop": 45,
+    "etop2": 45,
+    "bolt": 16,
+    "rows": 2,
+    "pitch": 65,
+    "gauge": 50
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6865
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "4:30",
+      "where": "final 3D (frame sd_837yJ6xiNrQ_4-30.png)",
+      "text": "no warning on the status bar (\"1 objects and 0 handles selected\")"
+     }
+    ],
+    "expect": [],
+    "symbol": "green cone lines on the connection (frame 4:30); colour of the symbol itself not readable",
+    "noWarning": "Tekla shows no warning after the component is made (frame 4:30)"
+   }
   }
  }
 }

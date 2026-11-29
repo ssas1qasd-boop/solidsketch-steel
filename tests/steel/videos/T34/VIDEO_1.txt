@@ -1,0 +1,47 @@
+T34 · Two Side Endplate (34) · VIDEO 1
+URL: https://www.youtube.com/watch?v=837yJ6xiNrQ  (Builder's Code MM, "Day 9 - Two Sided End Plate Connection (Column to Beam Connection)",
+Tekla Structures 2020, mm, Burmese narration; max 720p)
+Dialog title (frame 1:13, 1:31): "Tekla Structures  Two Side Endplate (34)". Catalog search "two side" lists "Two Side Endplate (34)" (frame 2:34).
+Tabs: Picture, Parts, Parameters, General, Bolts, Copes 2, Copes 3, Design, Analysis; Welds... button; "modify connection type".
+RENAME (catalog: T34 = "Two side end plate", EP; T34s = "Shear plate (34)", ST): Tekla's current help (2023 / 2025 conn_34_help) is "Shear plate (34)", a renamed reuse of number 34 (our T34s);
+(2017-2022 conn_34_help = 404). This dialog comes from the video's (2020, older / regional) environment.
+
+Frames: tests/steel/videos/T34/frames/sd_837yJ6xiNrQ_*.png (Scrape.do canvas capture, 1280x684). All values below were
+READ FROM FRAMES BY CLAUDE (Gemini's daily quota was used up; a Gemini 3-flash-preview static read, read_v1.json, invented values outside
+its clip and is NOT used).
+
+Layout (Picture, frame 1:31): column (1) in the middle, web towards the beams; beam 3 on the left, beam 2 on the right, each with its own
+end plate against the column web. Picture fields per side: outer top field (plate top above / below beam top), inner top field (plate top
+edge distance), bottom field, gap field under each plate, a horizontal field at the bottom (offset from the column centre).
+
+Values (time = frame):
+- Picture 1:31: all fields empty (defaults).
+- Bolts 1:35: bolt standard drop-down open (list 4.6CSK ... 8.8XOX, 10.9CSK, 933, 6914, 7968, 7990, A307, A325M, A325MT, A325N, ...).
+- Bolts 1:40-2:09: Bolt size 15.88 (5/8"); Bolt standard A325N; Tolerance blank; Thread in mat Default; Hole type Slotted;
+  Rotate slots Parallel; Slots in Default; slot sizes 0.00 / 0.00; "If slots, place slots thru" Default; Effect in modify checked.
+  Bolt group 1 (beam 1 side): vertical: count 2, spacing 65.00 (typed "65" at 1:46, count "2" at 2:03, 65.00 at 2:09);
+  horizontal: spacing 50.00 (typed 1:52; its count box blank = default); other edge / position boxes blank.
+  Bolt group 2: all blank (Tekla: blank = same as group 1).
+- Picture 2:20-2:34: beam 3 side: outer top field 50.00, inner top field 40.00; beam 2 side: inner top 40.00, outer top 50 (typed 2:34)
+  (final values at 3:45: inner 45 on both sides);
+  bottom fields, gaps and the bottom offset blank.
+- Parts / Parameters / General / Copes / Design: not opened in the frames taken.
+Read without frames: the profiles (column / beams), the plates' final sizes, the 3D result (frames 2:42 / 2:55 / 3:10 failed: no frame
+returned twice); to confirm with frames or Gemini after 08:00 UTC.
+
+Apify HD run (account 2, 2026-11-29, USD 0.632; frames 837yJ6xiNrQ_0-0M-SS.jpg, 640x342 = the media Apify got):
+- 0:45: an earlier end plate on the column flange (Day 7/8 work), bolts M? (not readable); Applications & components panel open.
+- 1:08: catalog search "two side": Kingspan Autoform two sided (22), Two Side Clip Angle (33), Two Side Endplate (34) selected, Two sided
+  angle cleat (25), Two sided clip angle (117), (121).
+- 1:31 / 1:54: picking in the model: column (pink) with the two main beams (green) framing into its web; status "Pick main part".
+- 2:17: Picture tab, values 50.00 / 40.00 (beam 3 side) and 40.00 / 50.00 (beam 2 side), as the Scrape.do frames.
+- 2:40: status "Maximum number of secondary items picked. To finish, press the middle mouse button" (main + 2 secondaries picked again).
+- 3:03 / 3:26: Picture tab again with blank fields (the dialog reopened with defaults).
+Scrape.do frames 3:45 / 4:05 / 4:30 (2026-11-29):
+- 3:45: Picture tab: beam 3 side outer 50.00, inner 45.00; beam 2 side inner 45.00, outer 50.00 (the inner value changed 40 -> 45).
+- 4:05: the whole model (columns and beams, several connections).
+- 4:30: FINAL 3D of the Two Side Endplate (34): a beam into the column web between the flanges, its end plate showing two bolt rows with
+  NUTS and washers and the thread standing out -> the bolts come from the far end plate through the column web: ONE bolt group through
+  end plate 2, the web and end plate 1. The bolt column on the other side of the beam web is hidden by the beam. Status bar: "1 objects and
+  0 handles selected" (no warning); green component lines.
+Still read without frames: the profile names (no property pane in any frame): stand-ins HEB200 / IPE270 in t34_v1 (NOT from the video).

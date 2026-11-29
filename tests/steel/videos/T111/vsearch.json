@@ -1,0 +1,1236 @@
+{
+ "component": "T111",
+ "names": [
+  "End plate with compensating flange plates",
+  "compensating flange plate",
+  "compensation flange plate"
+ ],
+ "queries": [
+  "tekla \"compensating flange plates\"",
+  "tekla end plate compensating flange plates 111",
+  "tekla \"(111)\" end plate",
+  "tekla 补偿翼缘板 端板",
+  "tekla compensation plate end plate"
+ ],
+ "scrapedo_credits": 10,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"compensating flange plates\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"compensating flange plates\"",
+   "status": 412,
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"compensating flange plates\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"compensating flange plates\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla end plate compensating flange plates 111",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla end plate compensating flange plates 111",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla end plate compensating flange plates 111",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla end plate compensating flange plates 111",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"(111)\" end plate",
+   "status": 200,
+   "hits": 13
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"(111)\" end plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"(111)\" end plate",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"(111)\" end plate",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 补偿翼缘板 端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 补偿翼缘板 端板",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 补偿翼缘板 端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 补偿翼缘板 端板",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla compensation plate end plate",
+   "status": 200,
+   "hits": 13
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla compensation plate end plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla compensation plate end plate",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla compensation plate end plate",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"compensating flange plates\"",
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate",
+    "tekla 补偿翼缘板 端板",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vA411P7ny",
+   "url": "https://www.bilibili.com/video/BV1vA411P7ny",
+   "title": "Tekla节点插件视频-ST709系杆组件",
+   "by": "Tekla石头哥",
+   "len": "2:41",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hz4y1S7SJ",
+   "url": "https://www.bilibili.com/video/BV1Hz4y1S7SJ",
+   "title": "4.Tekla定尺提料软件_计算方法",
+   "by": "bili_93713581853",
+   "len": "37:16",
+   "desc": "4.Tekla定尺提料软件_计算方法\n网站:www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate",
+    "tekla 补偿翼缘板 端板",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sN411h7E6",
+   "url": "https://www.bilibili.com/video/BV1sN411h7E6",
+   "title": "Tekla Structures 2023安装演示",
+   "by": "纸飞资",
+   "len": "6:22",
+   "desc": "-----------------------------------------------------\n\n\n一、下载链接：\n\n※注意将下载链接复制到『浏览器地址栏』打开，无提取码，安装包无解压密码，不明白哪个是浏览器地址栏自行百度一下\n\n1.百度网盘分享链接\nhttps://pan.baidu.com/s/1WI6Vq4FsepDeDB2b9HdP6Q?pwd=0404\n\n2.其他网盘分享通道\nhttps://wanluoziyuan.mikecrm.com/8wHyMhf\n\n※注意将下载链接复制到『",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11h411z7HD",
+   "url": "https://www.bilibili.com/video/BV11h411z7HD",
+   "title": "Tekla多边形板拆分",
+   "by": "梦缘97",
+   "len": "0:29",
+   "desc": "Tekla建模中多边形板的拆分。",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla 补偿翼缘板 端板",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11w411p75r",
+   "url": "https://www.bilibili.com/video/BV11w411p75r",
+   "title": "Tekla节点插件视频教程-ST104梁与柱弱轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "11:17",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mu4y1t7uU",
+   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
+   "title": "Tekla节点插件视频教程-ST008预埋件",
+   "by": "Tekla石头哥",
+   "len": "3:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ah4y157XF",
+   "url": "https://www.bilibili.com/video/BV1Ah4y157XF",
+   "title": "tekla软件安装tekla软件插件",
+   "by": "账号已注销",
+   "len": "0:49",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hb42177tk",
+   "url": "https://www.bilibili.com/video/BV1Hb42177tk",
+   "title": "Tekla节点插件视频教程-ST408B 直衍架",
+   "by": "Tekla石头哥",
+   "len": "5:0",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HV4y1175J",
+   "url": "https://www.bilibili.com/video/BV1HV4y1175J",
+   "title": "极简工具（Tekla调图插件）-箱型柱标注详细介绍",
+   "by": "极简工具",
+   "len": "2:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Pg411j7qY",
+   "url": "https://www.bilibili.com/video/BV1Pg411j7qY",
+   "title": "Tekla节点插件视频教程-ST506栏杆与梁连接",
+   "by": "Tekla石头哥",
+   "len": "2:52",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Co4y1B7AG",
+   "url": "https://www.bilibili.com/video/BV1Co4y1B7AG",
+   "title": "Tekla2022 最新版本讲解片段",
+   "by": "Tekla插件商店",
+   "len": "32:36",
+   "desc": "联系我们 小鱼老师：18920129397   小V老师：18920159397",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gj411X79W",
+   "url": "https://www.bilibili.com/video/BV1gj411X79W",
+   "title": "Clement Delcamp ｜ Closing String-Like Excitations in (3+1)D Topological Phases",
+   "by": "费兹克斯的编年史",
+   "len": "15:49",
+   "desc": "https://www.youtube.com/watch?v=v-omLSpl4LA&ab_channel=SimonsCenterforGeometryandPhysics",
+   "names_component": false,
+   "queries": [
+    "tekla end plate compensating flange plates 111"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XDYtiitrNZU",
+   "url": "https://www.youtube.com/watch?v=XDYtiitrNZU",
+   "title": "Tekla 2021 Tutorial 6 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "15:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nee0fJC15Rc",
+   "url": "https://www.youtube.com/watch?v=nee0fJC15Rc",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Tekla Software",
+   "len": "6:48",
+   "desc": "Tekla Structures 2019i introduces a new part type called Lofted Plate. It allows you to model transitions, rolled plates, warped ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g8ih3LksHWA",
+   "url": "https://www.youtube.com/watch?v=g8ih3LksHWA",
+   "title": "Create steel lofted plates in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "4:08",
+   "desc": "Learn how to create steel lofted plates. You can create rolled plates with varying shapes and plates with double-curved form, ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QZvvN0L7eZY",
+   "url": "https://www.youtube.com/watch?v=QZvvN0L7eZY",
+   "title": "Tekla Structures Tutorial 10- Create Different Types of Plates in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:01",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wwBZoy0p4Ek",
+   "url": "https://www.youtube.com/watch?v=wwBZoy0p4Ek",
+   "title": "Tekla Structures Basics - Working with Different Types of Cuts",
+   "by": "Tekla Software",
+   "len": "18:55",
+   "desc": "This video gets back to some basics of working in Tekla Structures. Ever wonder about all the different cut types in Tekla and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BxENoKO9VOA",
+   "url": "https://www.youtube.com/watch?v=BxENoKO9VOA",
+   "title": "What's new in Tekla Structures 2026",
+   "by": "Constructive Greg",
+   "len": "14:35",
+   "desc": "Tekla Structures 2026 is here, and it brings a handful of changes that actually matter. Let's go through them. ⏱️ Timestamps: ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q8g75lsPN6E",
+   "url": "https://www.youtube.com/watch?v=Q8g75lsPN6E",
+   "title": "Tekla Structures Complete Batch - Day 2 | Start Learning from Scratch",
+   "by": "Unique Civil Academy ",
+   "len": "59:56",
+   "desc": "BIM GURUKUL New Batch is going to start soon call seat confirmation call us ♢ ➡Call on: +91 95801 45601 Join the Batch ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Vyi9-6fkSYE",
+   "url": "https://www.youtube.com/watch?v=Vyi9-6fkSYE",
+   "title": "Physics | 1920 Intake 2 | Cantilevers and Further Support | 29-01-2020",
+   "by": "Maths Grinds",
+   "len": "43:43",
+   "desc": "(C) Stephen Easley Walsh. All rights reserved. https://MathsGrinds.ie/",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "K7wmRkhPYGk",
+   "url": "https://www.youtube.com/watch?v=K7wmRkhPYGk",
+   "title": "KIP'S FIVE STAR HOTEL PROMO",
+   "by": "Siddiq Pasha",
+   "len": "1:42",
+   "desc": "DESIGN BY SIDDIQ PASHA P BELIEVES IN NATURAL CONCEPTS.",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hz0O10wYPEc",
+   "url": "https://www.youtube.com/watch?v=hz0O10wYPEc",
+   "title": "The Old Polish Farm / Episode 111 / Farming Simulator 22 PS5 Let's Play FS22",
+   "by": "Nebraska Jim",
+   "len": "59:33",
+   "desc": "The Old Polish Farm / Episode 111 / Farming Simulator 22 PS5 Let's Play FS22. KOLONIA Map By: Rajot GPLAY. GIANTS ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11k4y1j79X",
+   "url": "https://www.bilibili.com/video/BV11k4y1j79X",
+   "title": "tekla导出step obj ifc等格式",
+   "by": "Mryuan奶盖",
+   "len": "0:13",
+   "desc": "Multi converter\nTekla输出导出IFC Step IGES OBJ STL DGN DWG DXF\n SKP格式完美运行 永久使用 要的看发留言到下面邮箱！",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1et411r7xU",
+   "url": "https://www.bilibili.com/video/BV1et411r7xU",
+   "title": "Boss katana 箱头卡塔娜固件更新教程",
+   "by": "艾鲲仁波切",
+   "len": "3:22",
+   "desc": "本视频教程由愤怒的麻旦乐队制作并分享",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J8411o7kG",
+   "url": "https://www.bilibili.com/video/BV1J8411o7kG",
+   "title": "tekla基础操作：添加状态一",
+   "by": "tekla文远",
+   "len": "3:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1T94y1i78x",
+   "url": "https://www.bilibili.com/video/BV1T94y1i78x",
+   "title": "tekla基础操作：选择过滤1",
+   "by": "tekla文远",
+   "len": "7:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H4411k7GK",
+   "url": "https://www.bilibili.com/video/BV1H4411k7GK",
+   "title": "重兽测评-BOSS Katana 系列音箱V3版本固件介绍以及Katana Head/箱体展示",
+   "by": "重兽测评",
+   "len": "22:32",
+   "desc": "Boss Katana系列音箱更新的V3版本的固件，新增了3个效果模块，以及一些实用的功能。\n视频中选择了Katana Head以及箱体作为演示，也展示下一个非常高性价比的现场组合。\n\n拍摄设备：\n拾音：Shure SM57\n话放：Cloud CL1\n声卡：RME Babyface Pro\nDAW: Cubase 10 Pro\n吉他：LTD AS1 FR\n\n拍摄：佳能M6\n收音：Deity V3 Mic Pro\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12Q4y187bV",
+   "url": "https://www.bilibili.com/video/BV12Q4y187bV",
+   "title": "Tekla节点插件视频教程-ST009A十字柱与箱形柱拼接节点",
+   "by": "Tekla石头哥",
+   "len": "4:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate",
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fV4y1q7mA",
+   "url": "https://www.bilibili.com/video/BV1fV4y1q7mA",
+   "title": "tekla基础操作：隐藏零件",
+   "by": "tekla文远",
+   "len": "1:0",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nmAnzQEGQ",
+   "url": "https://www.bilibili.com/video/BV1nmAnzQEGQ",
+   "title": "Tekla安装+解决本地服务许可问题",
+   "by": "知鹿嘚吧嘚",
+   "len": "3:42",
+   "desc": "Tekla安装+解决本地服务许可问题，一键三连给大家发安装包哦",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iv4y137BF",
+   "url": "https://www.bilibili.com/video/BV1iv4y137BF",
+   "title": "Tekla二次开发插件---创建杆件",
+   "by": "Tekla石头哥",
+   "len": "30:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UH4y1B71J",
+   "url": "https://www.bilibili.com/video/BV1UH4y1B71J",
+   "title": "Tekla节点插件视频教程-ST009十字柱",
+   "by": "Tekla石头哥",
+   "len": "14:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(111)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV168411W7NE",
+   "url": "https://www.bilibili.com/video/BV168411W7NE",
+   "title": "Tekla节点插件视频教程-ST106B箱形柱与钢梁连接",
+   "by": "Tekla石头哥",
+   "len": "7:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18u411S7ZT",
+   "url": "https://www.bilibili.com/video/BV18u411S7ZT",
+   "title": "tekla怎么创建QQ355B和花纹板材质",
+   "by": "晴天跑路",
+   "len": "8:52",
+   "desc": "欢迎加入tekla学习交流群：371712980。进行交流学习",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GuWkzDEmv",
+   "url": "https://www.bilibili.com/video/BV1GuWkzDEmv",
+   "title": "GX501b-边柱中-端板竖放",
+   "by": "果芯数创",
+   "len": "4:42",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1auWkzSESz",
+   "url": "https://www.bilibili.com/video/BV1auWkzSESz",
+   "title": "GX501d-中柱-端板竖放",
+   "by": "果芯数创",
+   "len": "2:47",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ja41177HG",
+   "url": "https://www.bilibili.com/video/BV1Ja41177HG",
+   "title": "Tekla二次开发插件---对象去重",
+   "by": "Tekla石头哥",
+   "len": "1:54",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mntg62EJc",
+   "url": "https://www.bilibili.com/video/BV1mntg62EJc",
+   "title": "GX810:柱翼缘/腹板支撑",
+   "by": "果芯数创",
+   "len": "3:23",
+   "desc": "GX810:柱翼缘/腹板支撑\n支持场景:H型/箱型直梁，H型斜梁\n使用方法:先选直梁，再选斜梁",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1h3WkzEE1E",
+   "url": "https://www.bilibili.com/video/BV1h3WkzEE1E",
+   "title": "GX501c-边柱-端板竖放",
+   "by": "果芯数创",
+   "len": "3:54",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16u4y117qB",
+   "url": "https://www.bilibili.com/video/BV16u4y117qB",
+   "title": "tekla2020自定义组件---柱顶板",
+   "by": "时程分析小菜鸡",
+   "len": "13:13",
+   "desc": "初学tekla2020，记录学习过程中所遇到的一些小困难，欢迎志同道合者一起讨论。",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X341137MS",
+   "url": "https://www.bilibili.com/video/BV1X341137MS",
+   "title": "Tekla二次开发插件---多边形板拆分合并",
+   "by": "Tekla石头哥",
+   "len": "3:15",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rCaRzWE3d",
+   "url": "https://www.bilibili.com/video/BV1rCaRzWE3d",
+   "title": "501 边柱-端板竖放",
+   "by": "果芯数创",
+   "len": "9:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11B4y1D7A2",
+   "url": "https://www.bilibili.com/video/BV11B4y1D7A2",
+   "title": "Tekla二次开发插件---对齐延伸",
+   "by": "Tekla石头哥",
+   "len": "2:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jWRDB3ErF",
+   "url": "https://www.bilibili.com/video/BV1jWRDB3ErF",
+   "title": "钢结构厂房吊车梁翼缘板焊接变形控制",
+   "by": "蔚蓝钢结构仓库造价",
+   "len": "0:36",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pt4y1t7QJ",
+   "url": "https://www.bilibili.com/video/BV1pt4y1t7QJ",
+   "title": "Tekla-GH之一键做钢梁吊耳",
+   "by": "钢构小九锅",
+   "len": "7:5",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 补偿翼缘板 端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XQK80mdxKY4",
+   "url": "https://www.youtube.com/watch?v=XQK80mdxKY4",
+   "title": "How to Create PEB Connections manually in Tekla Structures (Part - 1)",
+   "by": "Civil Engineering with ARAS",
+   "len": "19:07",
+   "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GTEllBic1K8",
+   "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+   "title": "how to create Stiffened Base Plate in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:35",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Opo-UPv_isk",
+   "url": "https://www.youtube.com/watch?v=Opo-UPv_isk",
+   "title": "SDS2 Toolbox: Dimension Clearance",
+   "by": "SDS2 by ALLPLAN",
+   "len": "0:56",
+   "desc": "The dimension clearance tool allows you to visually display dimensions between materials in the 3D model quickly and easily, ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e5GVlJ_N68I",
+   "url": "https://www.youtube.com/watch?v=e5GVlJ_N68I",
+   "title": "How to Read Construction Drawings | Beginners Guide to Blueprint Reading | Architectural Drawings",
+   "by": "Kienen Koga",
+   "len": "16:18",
+   "desc": "Reading construction drawings is such a big part of being in the construction and engineering industry. Construction drawings or ...",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SX7bff6Y6UM",
+   "url": "https://www.youtube.com/watch?v=SX7bff6Y6UM",
+   "title": "CNC pipe cutting machine Large diameter pipe cutting, cutting range 35-1620mm",
+   "by": "Kasry Shandong",
+   "len": "0:41",
+   "desc": "KR-XG series CNC pipe cutting machine is a kind of equipment that automatically calculates and cuts the joints of steel pipe ends.",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rdsEeyEfi",
+   "url": "https://www.bilibili.com/video/BV1rdsEeyEfi",
+   "title": "手机秒看tekla模型教程",
+   "by": "Aaron8118",
+   "len": "4:45",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HhWaeLEyZ",
+   "url": "https://www.bilibili.com/video/BV1HhWaeLEyZ",
+   "title": "Tekla模型格式转换",
+   "by": "葛兰岱尔",
+   "len": "3:40",
+   "desc": "葛兰岱尔数字孪生3D/BIM/GIS模型格式转换器，将工程领域应用最广泛的钢结构设计软件Tekla导出的模型格式，转换为gltf/glb、3Dtiles、fbx、obj格式，实现网页端、移动端的加载使用。",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ss4y1Q77f",
+   "url": "https://www.bilibili.com/video/BV1ss4y1Q77f",
+   "title": "板材加工中的径向和圆锥形弯曲 Radial and Conical Bends in Plate Work",
+   "by": "Big_Dipper2",
+   "len": "2:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y1F7UY",
+   "url": "https://www.bilibili.com/video/BV1WX4y1F7UY",
+   "title": "Tekla节点插件视频教程-ST707螺栓节点",
+   "by": "Tekla石头哥",
+   "len": "3:50",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GVMoznENY",
+   "url": "https://www.bilibili.com/video/BV1GVMoznENY",
+   "title": "Tekla预埋件和后埋件",
+   "by": "钢结构tekla教学黄老师",
+   "len": "1:3",
+   "desc": "分清预埋和后埋件，两种埋件对现场构件长度要求不同",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cp4y1L7K2",
+   "url": "https://www.bilibili.com/video/BV1cp4y1L7K2",
+   "title": "tekla基础操作：查询重量",
+   "by": "tekla文远",
+   "len": "1:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lv4y1N7Uj",
+   "url": "https://www.bilibili.com/video/BV1Lv4y1N7Uj",
+   "title": "7 齿轮托架成形分析Gear Carrier",
+   "by": "小义明",
+   "len": "31:38",
+   "desc": "deform 例题",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wP411U7gh",
+   "url": "https://www.bilibili.com/video/BV1wP411U7gh",
+   "title": "Tekla插件演示-抗风柱和系杆模型的创建",
+   "by": "春柳恋秋枫",
+   "len": "41:17",
+   "desc": "利用插件创建Tekla模型、备料以及出图的演示",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hq8A6zEV3",
+   "url": "https://www.bilibili.com/video/BV1hq8A6zEV3",
+   "title": "Tekla模型，非涂装表面处理",
+   "by": "钢构围护深化笔记",
+   "len": "0:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla compensation plate end plate"
+   ]
+  }
+ ]
+}

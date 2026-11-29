@@ -10,9 +10,20 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 
 | T29 | End plates (EP) | main session | 2026-11-28 13:20 | 2026-11-28 15:45 | 1.6 | 0.8 | 2 | v1: 3, v2: 1 | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
 | T32 | End plates (EP) | main session | 2026-11-28 15:50 | 2026-11-29 01:20 | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items); CI 46208334018 green; ✓ |
+| T24 | End plates (EP) | main session | 2026-11-29 01:45 | 2026-11-29 02:05 | 0.3 | 0 | 0 | - | BLOCKED: no T24 video (20 queries, 4 screened: 34 / 142); moved to the end of EP |
+| T34 | End plates (EP) | main session | 2026-11-29 02:05 | 2026-11-29 03:35 | 1.0 | 0.5 | 1 (no help page: Tekla 2023+ renamed 34) | v1: 2 (rule B configured gap for T34) | one video only; Scrape.do frames (ads, 3 frames per call); Apify account 2 HD run 0.632; v69 made two bolt groups, Tekla one (frame 4:30); CI 46218892920 red on Robolectric's Maven Central download (fixed: Google's mirror), CI 46219940960 green; ✓ |
+| T115 | End plates (EP) | main session | 2026-11-29 03:10 | 2026-11-29 03:15 | 0.1 | 0 | 0 | - | BLOCKED: no T115 video (Data API 5 queries, find.py 2, vsearch.py 5 queries on YouTube / Bilibili / Vimeo / tekla.com); moved to the end of EP |
+| T27s | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T65 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T97 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T111 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T112 | End plates (EP) | main session | 2026-11-29 04:00 | 2026-11-29 04:02 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch.py, 5 queries; renamed in Tekla 2025: Concrete beam-beam) |
+| T119 | End plates (EP) | main session | 2026-11-29 04:02 | | | | 1 (+ help page) | | in progress: video 1 mSadxBSb5kM (Gani sk); UxjL9vIRb58 is a PEB extension; p_SAHyvisWU unreachable (Apify no frames, Scrape.do empty) |
 
-## Apify Frameskim ledger
-(owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
+## Apify Frameskim ledger (account 1, history)
+(owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
+
+**Account 1 final, cycle 2026-11-28 - 2026-12-27: USD 3.85 of 4.00 (stopped). Owner 2026-11-29: use the new token (account 2, ledger below).**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -23,3 +34,43 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-28 15:09 | T29 | -rjRW7J65oA | 6:35-7:05 / 5 s / 7 | hd | 0.65 | 0.6320 (posted late; Apify month total 2.5842) | 2.5842 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | YQsLNA3kXNM | 5:20-6:20 / 8 s / 8 | hd | 0.65 | 0.6320 | 3.2162 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | Jel5ROnXVHs | 4:20-5:12 / 7 s / 8 | hd | 0.65 | 0.6320 | 3.8483 | 2026-11-28 - 2026-12-27 |
+
+
+## Apify Frameskim ledger (account 2)
+(owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
+
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 1.26 of 4.00.**
+
+| date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 02:41 | T34 | 837yJ6xiNrQ | 0:45-3:26 / 23 s / 8 | hd | 0.65 | 0.6320 | 0.6320 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 07:07 | T119 | mSadxBSb5kM | 1:00-10:00 / 77 s / 8 | hd | 0.65 | 0.6320 | 1.2641 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 07:10 | T119 | p_SAHyvisWU | 1:00-13:00 / 102 s / 8 | hd | 0.65 | 0.0000 | 1.2641 | 2026-11-28 - 2026-12-27 |
+
+## Scrape.do ledger
+(owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
+
+| date (UTC) | component | video | timestamps | mode | frames | credits | credits left |
+|---|---|---|---|---|---|---|---|
+| 2026-11-29 01:39 | T32 (key test 1 of 2, page screenshot by hand) | YQsLNA3kXNM | 2:30 | shot | 1 | 25 | 975 |
+| 2026-11-29 01:39 | T32 (key test 2 of 2) | YQsLNA3kXNM | 2:30 3:40 | canvas | 2 | 25 | 950 |
+| 2026-11-29 01:56 | T34 | YQsLNA3kXNM | 1:00 | canvas | 1 | 25 | 925 |
+| 2026-11-29 02:03 | T34 | 837yJ6xiNrQ | 1:31 | canvas | 0 | 25 | 900 |
+| 2026-11-29 02:04 | T34 | 837yJ6xiNrQ | 1:31 | shot | 1 | 25 | 875 |
+| 2026-11-29 02:05 | T34 | 837yJ6xiNrQ | 1:13 1:31 1:35 | canvas | 3 | 25 | 850 |
+| 2026-11-29 02:14 | T34 | 837yJ6xiNrQ | 1:40 1:46 1:52 | canvas | 3 | 25 | 825 |
+| 2026-11-29 02:15 | T34 | 837yJ6xiNrQ | 1:58 2:05 2:12 | canvas | 0 | 25 | 800 |
+| 2026-11-29 02:17 | T34 | 837yJ6xiNrQ | 2:20 2:27 2:34 | canvas | 3 | 25 | 775 |
+| 2026-11-29 02:21 | T34 | 837yJ6xiNrQ | 1:57 2:03 2:09 | canvas | 3 | 25 | 750 |
+| 2026-11-29 02:24 | T34 | 837yJ6xiNrQ | 2:42 2:55 3:10 | canvas | 0 | 25 | 725 |
+| 2026-11-29 02:45 | T34 | 837yJ6xiNrQ | 3:45 4:05 4:30 | canvas | 3 | 25 | 700 |
+| 2026-11-29 03:55 | T27s | (search) | tekla stiffened end plate x 10 queries (EN, ZH, RU, PL, ES, VI) | search | 0 | 30 | 670 |
+| 2026-11-29 03:55 | T65 | (search) | partial stiff end plate x 6 (EN, ZH, RU) | search | 0 | 10 | 660 |
+| 2026-11-29 03:55 | T97 | (search) | HQ end plate x 6 (EN, ZH, RU) | search | 0 | 12 | 648 |
+| 2026-11-29 03:55 | T111 | (search) | compensating flange plates x 5 (EN, ZH) | search | 0 | 10 | 638 |
+| 2026-11-29 03:55 | T24 | (search) | two sided end plate (24) x 6 (EN, ZH, RU) | search | 0 | 12 | 626 |
+| 2026-11-29 03:55 | T115 | (search) | two sided end plate (115) x 5 (EN, ZH) | search | 0 | 10 | 616 |
+| 2026-11-29 03:55 | T65 (all EP) | (search) | videos.trimble.com library search "end plate", rendered | search | 0 | 5 | 611 |
+| 2026-11-29 04:51 | T119 | UxjL9vIRb58 | 1:30 3:30 5:30 | canvas | 3 | 25 | 573 |
+| 2026-11-29 04:58 | T119 | UxjL9vIRb58 | 7:30 9:30 11:30 | canvas | 3 | 25 | 548 |
+| 2026-11-29 07:13 | T119 | p_SAHyvisWU | 3:00 6:30 10:00 | canvas | 0 | 25 | 523 |

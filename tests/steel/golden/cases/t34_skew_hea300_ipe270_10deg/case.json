@@ -1,0 +1,75 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T34",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "gauge": 80,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column, two IPE270 beams skewed 10 deg in plan into its web (opposite sides), Two side end plate (34), 3 rows at 70, horizontal 80.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     5908.8,
+     1041.9,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     -5908.8,
+     -1041.9,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t34_skew_hea300_ipe270_10deg",
+ "pageErrors": []
+}

@@ -88,18 +88,18 @@
       const g = gv * U, g2 = (+q.gauge2 || gv) * U; const zs = nc === 4 ? [-g / 2 - g2, -g / 2, g / 2, g / 2 + g2] : [-g / 2, g / 2]; const zw = (nc === 4 ? g / 2 + g2 : g / 2) + sd * U;
       let zC = S1.zC; { const ph = num(q.posH, 0), gw = zw - sd * U; if (q.refH === 'Left') zC = zC - S1.Bp.b / 2 * U + ph * U + gw; else if (q.refH === 'Right') zC = zC + S1.Bp.b / 2 * U - ph * U - gw; else zC += ph * U; }
       // vertical: plate edges given by Picture 1 / 2 (internal sign: + = past the beam), else from the bolt group
-      const e = num(q.e, 35) * U, x1 = num(q.ext, NaN), x2 = num(q.extb, NaN);
+      const e = num(q.e, 35) * U, x1 = num(q.ext, NaN), x2 = num(q.extb, NaN), eB = num(q.eb, num(q.e, 35)) * U;   // v70 T34: eb = the lower edge distance (T142: = e)
       const yh0 = isFinite(x1) ? S1.cl(S1.yT + x1 * U) : NaN, yl0 = isFinite(x2) ? S1.cl(S1.yB - x2 * U) : NaN;
       const H = (isFinite(yh0) ? yh0 : S1.yT) - (isFinite(yl0) ? yl0 : S1.yB); let nr = q.rows ? q.rows | 0 : tkRows(H / U); const ps = v49Pitches(q, nr); if (String(q.pitches || '').trim()) nr = ps.length + 1;
       const sp = v58Span(ps, nr, q) * U, pv = num(q.posV, NaN);
       let top; if (q.refV === 'Middle') top = (S1.yT + S1.yB) / 2 + sp / 2 + (isFinite(pv) ? pv : 0) * U;
-      else if (q.refV === 'Below') top = (isFinite(pv) ? S1.yB + pv * U : (isFinite(yl0) ? yl0 : S1.yB) + e) + sp;
+      else if (q.refV === 'Below') top = (isFinite(pv) ? S1.yB + pv * U : (isFinite(yl0) ? yl0 : S1.yB) + eB) + sp;
       else top = isFinite(pv) ? S1.yT - pv * U : (isFinite(yh0) ? yh0 : S1.yT) - e;
-      const ys = []; if (!String(q.pitches || '').trim() && !(+q.pitch)) { const lo = (isFinite(yl0) ? yl0 : S1.yB) + e; for (let i = 0; i < nr; i++) ys.push(top - (top - lo) * i / Math.max(1, nr - 1)); }
+      const ys = []; if (!String(q.pitches || '').trim() && !(+q.pitch)) { const lo = (isFinite(yl0) ? yl0 : S1.yB) + eB; for (let i = 0; i < nr; i++) ys.push(top - (top - lo) * i / Math.max(1, nr - 1)); }
       else { let y = top; for (let i = 0; i < nr; i++) { ys.push(y); y -= (ps[i] || ps[ps.length - 1] || 70) * U; } }
       const yLo = ys[ys.length - 1], hP = num(q.eph, NaN) * U; let yh, yl;
       if (hP > 0) { yh = isFinite(yh0) ? yh0 : isFinite(yl0) ? yl0 + hP : (top + yLo) / 2 + hP / 2; yl = yh - hP; }
-      else { yh = isFinite(yh0) ? yh0 : top + e; yl = isFinite(yl0) ? yl0 : yLo - e; }
+      else { yh = isFinite(yh0) ? yh0 : top + e; yl = isFinite(yl0) ? yl0 : yLo - eB; }
       const z0 = pb > 0 ? zC - pb / 2 * U : zC - zw, z1 = pb > 0 ? zC + pb / 2 * U : zC + zw;
       // the bolt group: from end plate 1's outer face through the main part to end plate 2's outer face
       const tkL = q.blrule === 'tekla'; const bl = []; for (const y of ys) for (const z of zs) bl.push(S1.Ff.P(n1 + (tkL ? 0 : 0.1) * U, y, zC + z));
@@ -109,7 +109,8 @@
       const ax = S1.u.clone().negate(); let y2a = Infinity, y2b = -Infinity, z2a = Infinity, z2b = -Infinity;
       for (const y of ys) for (const z of zs) { const Q = S1.Ff.P(0, y, zC + z).addScaledVector(ax, Dm).sub(S2.O); const yy = Q.dot(S2.FY), zz = Q.dot(S2.FZ); y2a = Math.min(y2a, yy); y2b = Math.max(y2b, yy); z2a = Math.min(z2a, zz); z2b = Math.max(z2b, zz); }
       const x3 = num(q.extb2, NaN), x4 = num(q.ext2, NaN), hP2 = num(q.eph2, NaN) * U, pb2 = num(q.epb2, NaN);
-      let yh2 = isFinite(x4) ? S2.cl(S2.yT + x4 * U) : y2b + (yh - top), yl2 = isFinite(x3) ? S2.cl(S2.yB - x3 * U) : y2a - (yLo - yl);
+      const e2 = num(q.e2, NaN), eb2 = num(q.eb2, NaN);   // v70 T34: end plate 2's edges from the bolts (T142: as end plate 1)
+      let yh2 = isFinite(x4) ? S2.cl(S2.yT + x4 * U) : y2b + (isFinite(e2) ? e2 * U : yh - top), yl2 = isFinite(x3) ? S2.cl(S2.yB - x3 * U) : y2a - (isFinite(eb2) ? eb2 * U : yLo - yl);
       if (hP2 > 0) { if (!isFinite(x4)) yh2 = isFinite(x3) ? yl2 + hP2 : (y2a + y2b) / 2 + (yh - (top + yLo) / 2); yl2 = yh2 - hP2; }
       const zc2 = (z2a + z2b) / 2, hw2 = pb2 > 0 ? pb2 / 2 * U : (z1 - z0) / 2;
       const BB = stBolts(bl, ax.toArray(), q.bolt, grip, U);
@@ -130,4 +131,5 @@
       return X.out;
     };
     FAM.EP = X => X.c && X.c.type === 'T142' && X.c.q && X.c.q.bgrp === 'one' && X.B && X.B2 ? gen142(X) : ep142(X);
+    window.V70_GEN142 = gen142;   // v70 T34 (web/v70/t34.js): Two side end plate (34) is built by this generator
   }

@@ -1,0 +1,31 @@
+{
+ "url": "https://www.youtube.com/watch?v=837yJ6xiNrQ",
+ "component": "Two Side Endplate (34)",
+ "model": "gemini-3-flash-preview",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures 2020, mm, Burmese narration (Builder's Code MM, Day 9). Column web to two main beams (one each side) with Two Side Endplate (34); catalog pick 01:06, dialog open 01:12-02:35 (tabs Picture, Parts, Parameters, General, Bolts, Copes, Design, Analysis).",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "01:15",
+   "ask": "the members: column and the two beam profiles (property pane, labels, typed text), the column orientation (beams into the column web), levels, slope / skew."
+  },
+  {
+   "start": "01:10",
+   "end": "01:55",
+   "ask": "every Two Side Endplate (34) dialog tab shown in this piece: each field's label and exact value as typed (plate thickness / width / height, gaps, edge distances, bolt size, standard, rows / columns, spacings, edge distances, copes, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "01:50",
+   "end": "02:40",
+   "ask": "every Two Side Endplate (34) dialog tab shown in this piece: each field's label and exact value as typed (plate thickness / width / height, gaps, edge distances, bolt size, standard, rows / columns, spacings, edge distances, copes, welds), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "02:35",
+   "end": "04:00",
+   "ask": "the final 3D result of the Two Side Endplate (34): plates (count, sizes), bolts (count, size, layout), welds, copes / cuts in the beams; any later edits of the component dialog with values; status bar text; symbol colour."
+  }
+ ],
+ "pause": 40
+}

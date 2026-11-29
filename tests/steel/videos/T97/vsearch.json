@@ -1,0 +1,1799 @@
+{
+ "component": "T97",
+ "names": [
+  "HQ End plate",
+  "HQ endplate"
+ ],
+ "queries": [
+  "tekla \"HQ end plate\"",
+  "tekla HQ end plate 97",
+  "tekla \"(97)\" end plate",
+  "tekla HQ端板",
+  "tekla 97 端板",
+  "tekla HQ торцевая пластина"
+ ],
+ "scrapedo_credits": 12,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"HQ end plate\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"HQ end plate\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"HQ end plate\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"HQ end plate\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla HQ end plate 97",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla HQ end plate 97",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla HQ end plate 97",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla HQ end plate 97",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"(97)\" end plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"(97)\" end plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"(97)\" end plate",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"(97)\" end plate",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla HQ端板",
+   "status": 200,
+   "hits": 2
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla HQ端板",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla HQ端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla HQ端板",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 97 端板",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 97 端板",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 97 端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 97 端板",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla HQ торцевая пластина",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla HQ торцевая пластина",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla HQ торцевая пластина",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla HQ торцевая пластина",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XDYtiitrNZU",
+   "url": "https://www.youtube.com/watch?v=XDYtiitrNZU",
+   "title": "Tekla 2021 Tutorial 6 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "15:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QZvvN0L7eZY",
+   "url": "https://www.youtube.com/watch?v=QZvvN0L7eZY",
+   "title": "Tekla Structures Tutorial 10- Create Different Types of Plates in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:01",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wwBZoy0p4Ek",
+   "url": "https://www.youtube.com/watch?v=wwBZoy0p4Ek",
+   "title": "Tekla Structures Basics - Working with Different Types of Cuts",
+   "by": "Tekla Software",
+   "len": "18:55",
+   "desc": "This video gets back to some basics of working in Tekla Structures. Ever wonder about all the different cut types in Tekla and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nee0fJC15Rc",
+   "url": "https://www.youtube.com/watch?v=nee0fJC15Rc",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Tekla Software",
+   "len": "6:48",
+   "desc": "Tekla Structures 2019i introduces a new part type called Lofted Plate. It allows you to model transitions, rolled plates, warped ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g8ih3LksHWA",
+   "url": "https://www.youtube.com/watch?v=g8ih3LksHWA",
+   "title": "Create steel lofted plates in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "4:08",
+   "desc": "Learn how to create steel lofted plates. You can create rolled plates with varying shapes and plates with double-curved form, ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-ckqCnKhIz8",
+   "url": "https://www.youtube.com/watch?v=-ckqCnKhIz8",
+   "title": "Basic lesson 6 explode connection & clash check mp4",
+   "by": "อ.คิเคียวยะ กิมจิซัง",
+   "len": "7:58",
+   "desc": "Check a beam end plate is attached to a beam okay V pick a point so we can rotate zoom in nothing there looks good now let's ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "RjbkcrzUb3M",
+   "url": "https://www.youtube.com/watch?v=RjbkcrzUb3M",
+   "title": "BBC Cardiff building 3D steel detailing using Tekla Structures by StruServices Ltd",
+   "by": "StruServicesLtd",
+   "len": "1:07",
+   "desc": "Project: BBC Wales, headquarters Location: Cardiff, Wales 3D Steel Detailing for the commercial and residential sector.",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XkH0MS5KRnY",
+   "url": "https://www.youtube.com/watch?v=XkH0MS5KRnY",
+   "title": "Tekla Structures building animation part 2",
+   "by": "CADAPI Oy",
+   "len": "0:42",
+   "desc": "Building animation from the Tekla Structures model database. This Earth House was built in May-June 2013 to Heureka, The ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "elvyhUQU568",
+   "url": "https://www.youtube.com/watch?v=elvyhUQU568",
+   "title": "ADconX Stand Alone and Tekla - W Beam to W Column Web Shear Plate (Full Depth Extended) Part 1 of 2",
+   "by": "ADconXTeam",
+   "len": "4:20",
+   "desc": "ADconX Stand Alone and Tekla - W Beam to W Column Web Shear Plate (Full Depth Extended) Part 1 of 2.",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ToObufNSYxI",
+   "url": "https://www.youtube.com/watch?v=ToObufNSYxI",
+   "title": "Tekla Structures DrawingsProp Tool",
+   "by": "Mohamed Ali",
+   "len": "1:14",
+   "desc": "If you like this application and want it .... please contact me via my email power_aly2000@hotmail.com you can download the tool ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "t1-GBMUTcvU",
+   "url": "https://www.youtube.com/watch?v=t1-GBMUTcvU",
+   "title": "Apresentação Ligações Tekla Structures",
+   "by": "Nayara FJ",
+   "len": "26:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mVhC_yw-tHY",
+   "url": "https://www.youtube.com/watch?v=mVhC_yw-tHY",
+   "title": "Tekla Recursive sample",
+   "by": "TruHammer07",
+   "len": "2:07",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "A1i6lAOn504",
+   "url": "https://www.youtube.com/watch?v=A1i6lAOn504",
+   "title": "Redo and Modify Problem in Tekla...",
+   "by": "Joey Umlas",
+   "len": "0:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IPTMeIReT7E",
+   "url": "https://www.youtube.com/watch?v=IPTMeIReT7E",
+   "title": "ADconX Stand Alone and Tekla - W Beam to W Girder Clip Angle (Bolted-Bolted) Part 3 of 5",
+   "by": "ADconXTeam",
+   "len": "3:31",
+   "desc": "ADconX Stand Alone and Tekla - W Beam to W Girder Clip Angle (Bolted-Bolted) Part 3 of 5.",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sLbWjjGCDvY",
+   "url": "https://www.youtube.com/watch?v=sLbWjjGCDvY",
+   "title": "To tekla",
+   "by": "ENRVISION AEC",
+   "len": "1:35",
+   "desc": "From Badr structure to tekla structure. For more information contact www.enrvision.com.",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Tg1LoeOEo8M",
+   "url": "https://www.youtube.com/watch?v=Tg1LoeOEo8M",
+   "title": "Boost Sales with Tekla Structures Automation",
+   "by": "Insight Automations",
+   "len": "3:48",
+   "desc": "We are promoting the production of fully detailed, pre-engineered virtual building models during initial client consultations.",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AvzuIXJQuxc",
+   "url": "https://www.youtube.com/watch?v=AvzuIXJQuxc",
+   "title": "How to Create Staircase with Treads and the best Tool to apply in Tekla Structures",
+   "by": "Maurice Dimba",
+   "len": "15:06",
+   "desc": "How to Create Staircase with Treads and the best Tool to apply in Tekla Structures https://civilmax.com/",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11k4y1j79X",
+   "url": "https://www.bilibili.com/video/BV11k4y1j79X",
+   "title": "tekla导出step obj ifc等格式",
+   "by": "Mryuan奶盖",
+   "len": "0:13",
+   "desc": "Multi converter\nTekla输出导出IFC Step IGES OBJ STL DGN DWG DXF\n SKP格式完美运行 永久使用 要的看发留言到下面邮箱！",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Qx4y1x7tM",
+   "url": "https://www.bilibili.com/video/BV1Qx4y1x7tM",
+   "title": "手机如何打开tekla模型，速速围观",
+   "by": "tekla钢蛋儿",
+   "len": "4:31",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate",
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H4411k7GK",
+   "url": "https://www.bilibili.com/video/BV1H4411k7GK",
+   "title": "重兽测评-BOSS Katana 系列音箱V3版本固件介绍以及Katana Head/箱体展示",
+   "by": "重兽测评",
+   "len": "22:32",
+   "desc": "Boss Katana系列音箱更新的V3版本的固件，新增了3个效果模块，以及一些实用的功能。\n视频中选择了Katana Head以及箱体作为演示，也展示下一个非常高性价比的现场组合。\n\n拍摄设备：\n拾音：Shure SM57\n话放：Cloud CL1\n声卡：RME Babyface Pro\nDAW: Cubase 10 Pro\n吉他：LTD AS1 FR\n\n拍摄：佳能M6\n收音：Deity V3 Mic Pro\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rdsEeyEfi",
+   "url": "https://www.bilibili.com/video/BV1rdsEeyEfi",
+   "title": "手机秒看tekla模型教程",
+   "by": "Aaron8118",
+   "len": "4:45",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1et411r7xU",
+   "url": "https://www.bilibili.com/video/BV1et411r7xU",
+   "title": "Boss katana 箱头卡塔娜固件更新教程",
+   "by": "艾鲲仁波切",
+   "len": "3:22",
+   "desc": "本视频教程由愤怒的麻旦乐队制作并分享",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yM4m1Z7Qi",
+   "url": "https://www.bilibili.com/video/BV1yM4m1Z7Qi",
+   "title": "05三角屋架上下弦的创建",
+   "by": "tekla钢蛋儿",
+   "len": "28:10",
+   "desc": "呕心沥血推出2024版本tekla教程本套课程为入门级别从小白到大神的第一步。\n软件下载位置\n链接：https://pan.baidu.com/s/1P0ERAGYAXhALP60dgoWfOg?pwd=1111 \n提取码：1111",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11h411z7HD",
+   "url": "https://www.bilibili.com/video/BV11h411z7HD",
+   "title": "Tekla多边形板拆分",
+   "by": "梦缘97",
+   "len": "0:29",
+   "desc": "Tekla建模中多边形板的拆分。",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pD4y1P7zZ",
+   "url": "https://www.bilibili.com/video/BV1pD4y1P7zZ",
+   "title": "Tekla教学-牛腿、梁柱节点和女儿墙柱的创建",
+   "by": "春柳恋秋枫",
+   "len": "34:34",
+   "desc": "针对tekla模型和图纸创建的教学视频",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H3411z7v9",
+   "url": "https://www.bilibili.com/video/BV1H3411z7v9",
+   "title": "Tekla二次开发-ST817雨棚拉杆",
+   "by": "Tekla石头哥",
+   "len": "3:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla \"(97)\" end plate",
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12b411J7Ng",
+   "url": "https://www.bilibili.com/video/BV12b411J7Ng",
+   "title": "【5分钟学会Katana】 Katana中文教程",
+   "by": "DerrickRoseCG",
+   "len": "68:11",
+   "desc": "微信公众号：霍爷NUKE公社\nKatana是一个用于视觉效果开发和打灯光的流程软件，由于其优秀的设计，超大型的场景也会瞬间打开，目前支持的渲染插件有3Dlight、Renderman、Arnold、Redshift、V-Ray，目前最新版本的Katana已经内置了3Dlight渲染插件。\n大家知道就像NUKE一样Katana也已经逐渐成为行业的标杆，我们能数得上来的例如工业光魔、MPC、维塔工作室都在用Katana，国内的BASE、追光都在用katana。",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sf4y1f7cH",
+   "url": "https://www.bilibili.com/video/BV1sf4y1f7cH",
+   "title": "grasshopper提取Tekla钢结构模型中心线",
+   "by": "WZ911111",
+   "len": "12:23",
+   "desc": "谢谢大家的观看，看完别忘价格关注谢谢大家！",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mt411r7W3",
+   "url": "https://www.bilibili.com/video/BV1Mt411r7W3",
+   "title": "Tekla新版本教程&技巧",
+   "by": "蜡笔小Y",
+   "len": "54:46",
+   "desc": "Tekla新版本教程&技巧",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1demRBeEEp",
+   "url": "https://www.bilibili.com/video/BV1demRBeEEp",
+   "title": "怎样在手机上查看tekla模型",
+   "by": "详图小豆子",
+   "len": "3:49",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\""
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"HQ end plate\"",
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate",
+    "tekla HQ端板",
+    "tekla 97 端板",
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZoKtMFbjwZo",
+   "url": "https://www.youtube.com/watch?v=ZoKtMFbjwZo",
+   "title": "Kiss en Chile, Santiago 03 abril 2009 - Parasite - Estacio La Florida",
+   "by": "rockpcar",
+   "len": "3:09",
+   "desc": "Kiss tocando Parasite del ambul Alive!",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1v44y1m7Q1",
+   "url": "https://www.bilibili.com/video/BV1v44y1m7Q1",
+   "title": "梁梁铰接185号节点",
+   "by": "tekla文远",
+   "len": "13:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1U64y1i7K6",
+   "url": "https://www.bilibili.com/video/BV1U64y1i7K6",
+   "title": "Tekla节点插件视频教程-ST804&804A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "10:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y1F7UY",
+   "url": "https://www.bilibili.com/video/BV1WX4y1F7UY",
+   "title": "Tekla节点插件视频教程-ST707螺栓节点",
+   "by": "Tekla石头哥",
+   "len": "3:50",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QL411E7mv",
+   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
+   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
+   "by": "Tekla石头哥",
+   "len": "2:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XRyJBpEM7",
+   "url": "https://www.bilibili.com/video/BV1XRyJBpEM7",
+   "title": "QM508旋转楼梯X",
+   "by": "SST钢构人",
+   "len": "20:42",
+   "desc": "QM508旋转楼梯X",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xsXLY4EpF",
+   "url": "https://www.bilibili.com/video/BV1xsXLY4EpF",
+   "title": "Tekla节点插件视频教程-ST906 中柱座接",
+   "by": "Tekla石头哥",
+   "len": "2:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u64y1e7cn",
+   "url": "https://www.bilibili.com/video/BV1u64y1e7cn",
+   "title": "Tekla节点插件视频教程-ST508平台板",
+   "by": "Tekla石头哥",
+   "len": "6:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oo4y1k7od",
+   "url": "https://www.bilibili.com/video/BV1oo4y1k7od",
+   "title": "【乔地王最爱】Keeley Katana对比 - Clean Boost VS Mini Katana - John Mayer爱用踏板",
+   "by": "deaddogeye",
+   "len": "5:50",
+   "desc": "ytb\nKatana 始于 2002 年的 Time Machine Boost。这是一种双 A 级 JFET 设计，为播放器提供了令人难以置信的提升，而且听起来非常好，以至于他们从未关闭过。事实上，他们经常像 John Mayer 一样在舞台上跑两三个！Mini Katana 提升提供超过 35dB 的提升。足以满足最苛刻的玩家和扩声需求。想要你的语气的镜像，只是更响亮？就是这个。Katana Boost 也是一个丰满、和谐丰富的增强器，只需拉出音量旋钮，用过载的音调扩展您的想象力！您可以一直保持开启以",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12D4y1h7M9",
+   "url": "https://www.bilibili.com/video/BV12D4y1h7M9",
+   "title": "梁梁铰接184号节点",
+   "by": "tekla文远",
+   "len": "12:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zf4y1V7hV",
+   "url": "https://www.bilibili.com/video/BV1zf4y1V7hV",
+   "title": "Tekla节点插件视频教程-ST610缀钢",
+   "by": "Tekla石头哥",
+   "len": "2:52",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DN4y1D7EX",
+   "url": "https://www.bilibili.com/video/BV1DN4y1D7EX",
+   "title": "Tekla节点插件视频教程-ST001柱底板节点",
+   "by": "Tekla石头哥",
+   "len": "13:54",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97",
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NsXLY4EeR",
+   "url": "https://www.bilibili.com/video/BV1NsXLY4EeR",
+   "title": "Tekla节点插件视频教程-ST905 边柱竖接/座接",
+   "by": "Tekla石头哥",
+   "len": "3:40",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ end plate 97"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "r1aettTpC84",
+   "url": "https://www.youtube.com/watch?v=r1aettTpC84",
+   "title": "How to Create a Conical plate for Steel Silos | Tekla Structures",
+   "by": "Maurice Dimba",
+   "len": "6:21",
+   "desc": "How to Create a Conical plate for Steel Silos | Tekla Structures https://www.civilmax.com/",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GTEllBic1K8",
+   "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+   "title": "how to create Stiffened Base Plate in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:35",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QGaL3K0R2zY",
+   "url": "https://www.youtube.com/watch?v=QGaL3K0R2zY",
+   "title": "How to create round plate in tekla 21.1",
+   "by": "Engr Maidul",
+   "len": "3:32",
+   "desc": "For online tekla training call or whatsapp- 01646926963 For more video go to our channel https://www.youtube.com/c/EngrMaidul ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "raz-s0Rxj_k",
+   "url": "https://www.youtube.com/watch?v=raz-s0Rxj_k",
+   "title": "How to create steel truss using lines as a guideline in TEKLA STRUCTURES 2017",
+   "by": "Maurice Dimba",
+   "len": "48:23",
+   "desc": "How to create steel truss using lines as a guideline in TEKLA STRUCTURES 2017 https://civilmax.com/",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "j9gRSWwwiwY",
+   "url": "https://www.youtube.com/watch?v=j9gRSWwwiwY",
+   "title": "Tekla Structures 2022 India Environment Tutorial 10 with PDF Example",
+   "by": "Gani sk",
+   "len": "16:14",
+   "desc": "How to create baseplate 1042 in tekla structures 2022 India environment with PDF example Tekla Structures 2022 India ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nmjhK8H33jE",
+   "url": "https://www.youtube.com/watch?v=nmjhK8H33jE",
+   "title": "Tekla Part 3-3 View filter +Select filter",
+   "by": "HB Chanel",
+   "len": "3:14",
+   "desc": "Tekla Part 3-3 View filter +Select filter.",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BJ8G5_JbvyU",
+   "url": "https://www.youtube.com/watch?v=BJ8G5_JbvyU",
+   "title": "Capacitación Tutorial Tekla Structures Cap 05 en Español",
+   "by": "CHUTA'S COMPANY SAC",
+   "len": "1:12:16",
+   "desc": "Capacitación Tutorial Tekla Structures Cap 05 en Español CHUTA'S COMPANY SAC www.chutascompany.com ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "m_OAdH0r2Ko",
+   "url": "https://www.youtube.com/watch?v=m_OAdH0r2Ko",
+   "title": "Corebrace ASNT Part II",
+   "by": "NALTIC Industrials, LLC",
+   "len": "12:07",
+   "desc": "Earthquake proofing buildings with a Corebrace Product; a proprietary buckling restrained brace. Presentation given at the ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Favkd34KKjw",
+   "url": "https://www.youtube.com/watch?v=Favkd34KKjw",
+   "title": "China 4 Legs Transmission Tower",
+   "by": "CN Tianjin Haijinde Trading Co., Ltd. (HJDSteel)",
+   "len": "0:17",
+   "desc": "websites:http://www.hjdsteel.com/ The company is committed to the export business of the 5 subordinate enterprises of Jintong ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SttDGqYPEwo",
+   "url": "https://www.youtube.com/watch?v=SttDGqYPEwo",
+   "title": "4 Legs Transmission Tower wholesale",
+   "by": "CN Tianjin Haijinde Trading Co., Ltd. (HJDSteel)",
+   "len": "0:17",
+   "desc": "websites:http://www.hjdsteel.com/ The company is committed to the export business of the 5 subordinate enterprises of Jintong ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IKUPFjqnZ3U",
+   "url": "https://www.youtube.com/watch?v=IKUPFjqnZ3U",
+   "title": "11/13-Analysis Building next finish apply load",
+   "by": "BIM Engineer Structural",
+   "len": "33:03",
+   "desc": "RSA Modeling.",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "j2uaRNL9a4A",
+   "url": "https://www.youtube.com/watch?v=j2uaRNL9a4A",
+   "title": "HEATER BOX | BEGINNER | HOW TO MAKE DRAWING FROM 3D MODEL EASY WAY | INVENTOR",
+   "by": "CAD CAM 4 You",
+   "len": "10:01",
+   "desc": "MAKING DRAWING IN EASY WAY FROM 3D MODEL.",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wwO0H0eFWgs",
+   "url": "https://www.youtube.com/watch?v=wwO0H0eFWgs",
+   "title": "Welded Connection | Procedure & Examples | Design And Drawing Of Steel Structure | In Hindi",
+   "by": "Er Shubham Academy",
+   "len": "7:06",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cY4y1u7Lf",
+   "url": "https://www.bilibili.com/video/BV1cY4y1u7Lf",
+   "title": "Tekla参数化节点展示-十字柱",
+   "by": "夜流年ゆ",
+   "len": "2:6",
+   "desc": "这个组件创建方法与之前分享的钢束墙组件一致。\n钢束墙组件BV1XW4y1a7o7",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SU4y177Cn",
+   "url": "https://www.bilibili.com/video/BV1SU4y177Cn",
+   "title": "Tekla节点插件视频教程-ST505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "7:54",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"(97)\" end plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hrHyw23mvJ8",
+   "url": "https://www.youtube.com/watch?v=hrHyw23mvJ8",
+   "title": "111210許茹芸legacy微醺草莓夜-祕密",
+   "by": "Victor Izumi",
+   "len": "4:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "djljY_wusSc",
+   "url": "https://www.youtube.com/watch?v=djljY_wusSc",
+   "title": "France under Allied bombs: the forgotten tragedy of Royan — Historical documentary - AMP",
+   "by": "Notre Histoire",
+   "len": "52:05",
+   "desc": "Royan, 1945. A French city is devastated by Allied bombs. 👋 More history documentaries 👉 http://bit.ly/3lqyFpY 🙏 Subscribe ...",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qV411r7Tu",
+   "url": "https://www.bilibili.com/video/BV1qV411r7Tu",
+   "title": "［铁路探索20］教你单手操作端板，几节废弃的N17平车供随便研究，看看车底结构",
+   "by": "4DD-0257",
+   "len": "1:10",
+   "desc": "2020-6-7下午拍摄\n  星期天下午难得放两小时假，学累了去铁运处修理车间玩玩，爬蒸汽机车，K18，捣鼓下N17，K13",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GR4reaEcc",
+   "url": "https://www.bilibili.com/video/BV1GR4reaEcc",
+   "title": "QM631门刚柱梁节点.端板连接",
+   "by": "SST钢构人",
+   "len": "10:42",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1at4y1J7Xs",
+   "url": "https://www.bilibili.com/video/BV1at4y1J7Xs",
+   "title": "Tekla节点插件视频教程-ST316端板支撑",
+   "by": "Tekla石头哥",
+   "len": "4:37",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JG4y1a7au",
+   "url": "https://www.bilibili.com/video/BV1JG4y1a7au",
+   "title": "Tekla节点插件视频教程-ST316A端板支撑",
+   "by": "Tekla石头哥",
+   "len": "2:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rCaRzWETb",
+   "url": "https://www.bilibili.com/video/BV1rCaRzWETb",
+   "title": "502 边柱-端板平放",
+   "by": "果芯数创",
+   "len": "5:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11X4y1K7Px",
+   "url": "https://www.bilibili.com/video/BV11X4y1K7Px",
+   "title": "006-详解tekla创建门钢结构中檩条上的拉条",
+   "by": "海南BIM",
+   "len": "18:7",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14P4y1t7r8",
+   "url": "https://www.bilibili.com/video/BV14P4y1t7r8",
+   "title": "Tekla-钢结构-梁柱盖板连接（端部换板形式）",
+   "by": "艾构软件",
+   "len": "1:54",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bv411W7UU",
+   "url": "https://www.bilibili.com/video/BV1bv411W7UU",
+   "title": "007-详解tekla中创建门钢结构的檩条",
+   "by": "海南BIM",
+   "len": "13:20",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eD4y1d7eH",
+   "url": "https://www.bilibili.com/video/BV1eD4y1d7eH",
+   "title": "【朗筑结构】钢结构端板连接及计算全揭秘_钢结构设计视频教程",
+   "by": "朗筑结构",
+   "len": "64:21",
+   "desc": "1、端板连接的工作机理？\n2、端板连接的三种连接方式中采用哪一种连接方式更合理呢？\n3、端板的三种放置方式采用哪一种放置方式更合理呢？\n4、为什么外伸式端板一般都有加劲肋呢？加劲肋的构造要求？\n5、端板的厚度是如何确定的？规范为什么规定端板有最小厚度呢？\n6、端板连接为什么要采用高强螺栓呢？\n7、端板连接时的螺栓大小是如何确定的？\n8、我国规范计算得的端板厚度相比较国外规范是偏于保守还是？\n9、设计端板时我们应该如何注意哪些事项？\n完整课件下载请加Q群：929678454",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板",
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ZU4y1J799",
+   "url": "https://www.bilibili.com/video/BV1ZU4y1J799",
+   "title": "Tekla节点插件视频教程-ST611梁柱端板连接",
+   "by": "Tekla石头哥",
+   "len": "2:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11L411i7Vf",
+   "url": "https://www.bilibili.com/video/BV11L411i7Vf",
+   "title": "Tekla建模--彩板排版及包边",
+   "by": "SST钢构人",
+   "len": "1:4",
+   "desc": "钢结构详图设计，TEKLA建模好助手",
+   "names_component": false,
+   "queries": [
+    "tekla HQ端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "fba5FVjo4pI",
+   "url": "https://www.youtube.com/watch?v=fba5FVjo4pI",
+   "title": "德友建設【德友極】 20F柱牆鋼筋查驗影片-建築安全履歷認證",
+   "by": "Alfa Safe安全好宅",
+   "len": "3:32",
+   "desc": "經過建築安全履歷認證的預售屋房子，將施工過程全面透明化，讓你看的見，讓家人住得更安心。「德友建設-德友極」執行建築安全 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bG411j7rm",
+   "url": "https://www.bilibili.com/video/BV1bG411j7rm",
+   "title": "Tekla节点插件视频-ST801屋面檩条节点",
+   "by": "Tekla石头哥",
+   "len": "30:57",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQ4y127aF",
+   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
+   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
+   "by": "Tekla石头哥",
+   "len": "4:14",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y167Fr",
+   "url": "https://www.bilibili.com/video/BV1WX4y167Fr",
+   "title": "Tekla节点插件视频教程-ST818雨棚梁节点",
+   "by": "Tekla石头哥",
+   "len": "6:2",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RV41147Xo",
+   "url": "https://www.bilibili.com/video/BV1RV41147Xo",
+   "title": "005-详解tekla中应用1号节点创建檩条节点",
+   "by": "海南BIM",
+   "len": "17:19",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Dg4y1H7xT",
+   "url": "https://www.bilibili.com/video/BV1Dg4y1H7xT",
+   "title": "tekla29号端板节点",
+   "by": "tekla文远",
+   "len": "7:19",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ag411L7CZ",
+   "url": "https://www.bilibili.com/video/BV1ag411L7CZ",
+   "title": "Tekla节点插件视频-ST711吊车梁角钢支撑",
+   "by": "Tekla石头哥",
+   "len": "3:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1g84WzNEN1",
+   "url": "https://www.bilibili.com/video/BV1g84WzNEN1",
+   "title": "Tekla节点插件视频教程-ST014单轨吊支座",
+   "by": "Tekla石头哥",
+   "len": "2:8",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rCaRzWETk",
+   "url": "https://www.bilibili.com/video/BV1rCaRzWETk",
+   "title": "502a 中柱-端板平放",
+   "by": "果芯数创",
+   "len": "6:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rw411T7rg",
+   "url": "https://www.bilibili.com/video/BV1rw411T7rg",
+   "title": "Tekla节点插件视频教程-ST007电渣焊加劲",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1W5411x72g",
+   "url": "https://www.bilibili.com/video/BV1W5411x72g",
+   "title": "4月23日网络研讨会 | Tekla 在海洋平台结构的应用",
+   "by": "Tekla软件",
+   "len": "48:35",
+   "desc": "介绍各种Tekla Offshore海洋平台的应用，还会向您演示如何使用中国本地化的 offshore 海洋平台定制节点和工具。\n网络研讨会大纲：\nTekla 辅助Offshore结构的建模和施工\nTekla Structures和其它软件的整合 \nTekla Offshore模型集成到自动化机械设备加工\nTekla Offshore模型集成到焊接机器人\nTekla与Trimble三维扫描仪之间的整合和应用\nTekla开放的应用程序接口定制用户自定义工具\nTekla offshore结构模型用于",
+   "names_component": false,
+   "queries": [
+    "tekla 97 端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fc41167ME",
+   "url": "https://www.bilibili.com/video/BV1fc41167ME",
+   "title": "洗脑神曲Королева танцпола（舞池女王）   Джаро & Ханза",
+   "by": "小野寺幻雪",
+   "len": "2:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wb4y1d7cY",
+   "url": "https://www.bilibili.com/video/BV1wb4y1d7cY",
+   "title": "Джаро & Ханза — Королева танцпола 威士忌~可乐~舞池女王",
+   "by": "萬巛集海",
+   "len": "2:16",
+   "desc": "https://www.youtube.com/watch?v=NrSnk2R6Ki0&ab_channel=%D0%9D%D0%95%D0%A4%D0%9E%D0%A0%D0%9C%D0%90%D0%A2",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1br4y1k75Z",
+   "url": "https://www.bilibili.com/video/BV1br4y1k75Z",
+   "title": "【中俄双字】Tanir & Tyomcha最新单曲- Потеряли пацана（走丢的小阿飞）【格瓦斯字幕组】",
+   "by": "格瓦斯字幕组",
+   "len": "2:37",
+   "desc": "YouTube，原标题“Tanir & Tyomcha - Потеряли пацана (Lyric Video)\n为啥十月末的歌拖了这么久呢，因为第一次找来的歌词是错的……\nTyomcha的腿一如既往的活跃\n这哥俩这俩外套至少前年就在穿了，属实节俭持家好榜样",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ru411S7JS",
+   "url": "https://www.bilibili.com/video/BV1ru411S7JS",
+   "title": "【中俄双字】听起来很甜　Монеточка(Monetochka) - Пост-Пост（后的后）【格瓦斯字幕组】",
+   "by": "格瓦斯字幕组",
+   "len": "3:48",
+   "desc": "Монеточка／Monetochka　- Пост-Пост（后的后）\nhttps://youtu.be/6xr_nVyNMMY\n来还欠下小伙伴的债了\n如题，就是那种听起来很甜\n但是一看歌词就会发现好像并不是那么回事儿的歌\n2022 02 15 修正了一个翻译错误",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cbu466E9a",
+   "url": "https://www.bilibili.com/video/BV1Cbu466E9a",
+   "title": "она говорит отстань / сучка сосет достала",
+   "by": "一只野生的NIKO",
+   "len": "2:11",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18z1szQEEp",
+   "url": "https://www.bilibili.com/video/BV18z1szQEEp",
+   "title": "Пятница привет",
+   "by": "LighthouseTheory",
+   "len": "0:24",
+   "desc": "Пятница. Самое ожидаемое событие недели \n\n#LighthouseTheory #MadMax #FuryRoad #БезумныйМакс #МузыкальныйЮмор",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RxVuzYEjR",
+   "url": "https://www.bilibili.com/video/BV1RxVuzYEjR",
+   "title": "阿德林新歌Неправильно (错误) ─── 相反，我却是故意的，对我来说处处都是错误",
+   "by": "爱听phonk的男孩",
+   "len": "1:52",
+   "desc": "歌词仅供参考\n\nТы попал в мой вечный ад\n你进了我永恒的地狱\n\nОтсюда выбраться нельзя\n你不能离开这里\n\nНо ты даже сбежать и не пыталась\n但你甚至没有试图逃跑\n\nВедь тебе комфортней в моих слег руках\n你在我的怀里会更加舒服\n\nМой чёрно - серый мир тебя так сильно привлекает\n我的黑暗灰色的世界是如此的吸引你\n\nТы говоришь:《н",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hrNbeKET2",
+   "url": "https://www.bilibili.com/video/BV1hrNbeKET2",
+   "title": "好听的俄语歌：МОТ, Паша Левл - Снегопад",
+   "by": "城市无边缘",
+   "len": "3:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1MW4y1u78a",
+   "url": "https://www.bilibili.com/video/BV1MW4y1u78a",
+   "title": "【КИНО/维克多崔/4K】向前迈进的地方/Место для шага вперёд 2022新编曲",
+   "by": "ヘイアン森林",
+   "len": "3:45",
+   "desc": "YouTube\n新编曲收录于Кино乐队新专辑《12_22》中。\n关于新专：https://www.bilibili.com/read/cv20670025\n\n特邀小号手：Романа Парыгина\nКино/电影/キーノ 乐队成员：\nВиктор Цой（维克多崔，1962 - 1990）\nГеоргий Гурьянов（格奥尔基·古里亚诺夫，原乐队鼓手，1961 - 2013）\n\nАлександр Титов（亚历山大·季托夫）\nИгорь Тихомиров（伊戈尔·季霍米罗夫）\nЮрий ",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CA1TzWEkK",
+   "url": "https://www.bilibili.com/video/BV1CA1TzWEkK",
+   "title": "【双语熟肉】Фантазия на темы песен об авиации《以航空歌曲主题改编的幻想曲》（1982）",
+   "by": "鲍里斯_亚历山德罗夫",
+   "len": "1:50",
+   "desc": "视频截自1982年苏军《无敌与传奇》音乐会\n①Всё выше\n《飞得更高》\n作曲：尤里·阿布拉莫维奇·海特\n作词：帕维尔·戴维多维奇·格尔曼\n②А небо начинается с земли\n《天空始于大地》\n作曲：伊戈尔·伊万诺维奇·拉耶夫斯基\n作词：米哈伊尔·弗拉基米罗维奇·米哈尔科夫\n            （米哈伊尔·安德罗诺夫为笔名）\n合唱：苏军莫斯科军区国土防空军歌舞团\n指挥：伊戈尔·伊万诺维奇·拉耶夫斯基\n配译：@鲍里斯_亚历山德罗夫",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SXn66DEFy",
+   "url": "https://www.bilibili.com/video/BV1SXn66DEFy",
+   "title": "Иностранец(外国人) - GOARTUR",
+   "by": "Onionsan洋葱桑",
+   "len": "3:17",
+   "desc": ".\n曲名：Иностранец (外国人)\n作者：GOARTUR\n\n该曲属于翻唱，原作者为Konstantin Meladze，原由Valery Meladze演唱\n\n酷狗：https://m.kugou.com/share/song.html?chain=5m4mPcdG6V2。\n网易云：https://163cn.tv/bjboBxiZ\n\n仅分享音乐，侵权删",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JYNC6ME5k",
+   "url": "https://www.bilibili.com/video/BV1JYNC6ME5k",
+   "title": "Группа большого спокойствия-время бежит (Remix)",
+   "by": "以蓝桉赠南风",
+   "len": "3:32",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16iC3BzEsB",
+   "url": "https://www.bilibili.com/video/BV16iC3BzEsB",
+   "title": "Фортификационное оборудование позиций войск 1983г",
+   "by": "一只牛逼的哈士奇",
+   "len": "19:43",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1dBpceLERQ",
+   "url": "https://www.bilibili.com/video/BV1dBpceLERQ",
+   "title": "俄语||“希望吹过我的风，还能绕几圈去拥抱你”〖Дай Мне Минуту С Тобой〗",
+   "by": "就像那一粒沙",
+   "len": "3:26",
+   "desc": "感谢您支持我的视频，可以给个免费的赞再走吗~\n\n今日歌曲：отрава музыка - Дай Мне Минуту С Тобой\n\n图片，音频均来自网络，请支持原版创作\n若侵权，告知我会立刻删除\n\n歌单信息可以看动态，发布于2024/03/03，感谢各位的支持和喜欢",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fL41117GH",
+   "url": "https://www.bilibili.com/video/BV1fL41117GH",
+   "title": "太阳悄悄落下 Когда погаснет солнце 死亡证明 1999",
+   "by": "鸱鸺远东国际电台",
+   "len": "3:8",
+   "desc": "https://www.youtube.com/watch?v=We7bk_2tBn8\nOblomovblues发布\n\n使用翻译请标明出处\n\n\n\n为达到可以中文翻唱的效果，进行了一定程度的押韵处理，适当改变部分字词但不改变歌词大意、氛围和情感，除了最后一节的两句，其他都可以直接中文翻唱\n\n\n\n我不拥有歌曲的版权，也不拥有此视频中的图像。我不会因此获利，所有功劳归作者所有。此视频仅用于填补资料，将应合法所有者的要求删除。",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FaWi6hE4Z",
+   "url": "https://www.bilibili.com/video/BV1FaWi6hE4Z",
+   "title": "俄语/俄罗斯歌曲《Ты залип》",
+   "by": "哎呦不錯嘛",
+   "len": "2:9",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xJ1MzhEMi",
+   "url": "https://www.bilibili.com/video/BV1xJ1MzhEMi",
+   "title": "Там весенний ветер в поляхдля нас двоих. 那里春风沉醉 那里绿草如茵。",
+   "by": "狗头保命骑士",
+   "len": "0:19",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E1hxziE6r",
+   "url": "https://www.bilibili.com/video/BV1E1hxziE6r",
+   "title": "《улеталиптицамигордымиУлетали(骄傲的鸟儿飞走了)》可扒谱",
+   "by": "Zorain_零雨",
+   "len": "3:50",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CC411n7CM",
+   "url": "https://www.bilibili.com/video/BV1CC411n7CM",
+   "title": "俄语||原来俄语也可以如此凄美！〖Твои глаза〗",
+   "by": "就像那一粒沙",
+   "len": "2:42",
+   "desc": "感谢您支持我的视频，可以给个免费的赞再走吗~\n\n今日歌曲：Твои глаза \n────●────02:42\n歌手：polnalyubvi \n\n图片，音频均来自网络，请支持原版创作\n若侵权，告知我会立刻删除\n\n这首歌已经同步更新至酷狗/网易云/QQ歌单，详情可以看动态，发布于2024/03/03，感谢各位的支持和喜欢",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13Z4y1n7Lr",
+   "url": "https://www.bilibili.com/video/BV13Z4y1n7Lr",
+   "title": "兄弟的誓言Слово пацана08",
+   "by": "r4rain",
+   "len": "61:18",
+   "desc": "yt\r\n08",
+   "names_component": false,
+   "queries": [
+    "tekla HQ торцевая пластина"
+   ]
+  }
+ ]
+}

@@ -176,12 +176,12 @@ def check(path):
             groups.append((st.get('pts') or [], st.get('ax'), d, 2.0, None, Lb, everything))
         # owner 2026-11-28: the component's own configured gap (Tekla's default 2 between an end plate and the main part) is air that
         # the bolts of that component cross on purpose: subtracted from the air check for those bolts only (End plate family: gap; the
-        # Two sided end plate 142 with one bolt group: gap + gap2). Any other air still fails.
+        # Two sided end plate 142 and Two side end plate 34 with one bolt group: gap + gap2). Any other air still fails.
         def _num(v):
             try: return max(0.0, float(v))
             except (TypeError, ValueError): return 0.0
         q_ = c.get('q') or {}
-        cgap = _num(q_.get('gap')) + (_num(q_.get('gap2')) if t == 'T142' and q_.get('bgrp') == 'one' else 0.0) if t in EP_GAP else 0.0
+        cgap = _num(q_.get('gap')) + (_num(q_.get('gap2')) if t in ('T142', 'T34') and q_.get('bgrp') == 'one' else 0.0) if t in EP_GAP else 0.0
         for pts, ax, d, tol, grip, L, parts in groups:
             if not pts or ax is None: continue
             for bi, (mat, res, span) in enumerate(stack_and_holes(pts, ax, d, tol, parts, L)):

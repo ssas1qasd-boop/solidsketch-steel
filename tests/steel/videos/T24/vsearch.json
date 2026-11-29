@@ -1,0 +1,683 @@
+{
+ "component": "T24",
+ "names": [
+  "Two sided end plate",
+  "Two-sided end plate",
+  "Two side end plate"
+ ],
+ "queries": [
+  "tekla \"two-sided end plate (24)\"",
+  "tekla two sided end plate 24",
+  "tekla \"two sided end plate\" column web",
+  "tekla двусторонняя торцевая пластина",
+  "tekla 双侧端板"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"two-sided end plate (24)\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla two sided end plate 24",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"two sided end plate\" column web",
+   "status": 200,
+   "hits": 4
+  },
+  {
+   "source": "youtube",
+   "query": "tekla двусторонняя торцевая пластина",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 双侧端板",
+   "status": 200,
+   "hits": 20
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "Z1VWgy1vYnY",
+   "url": "https://www.youtube.com/watch?v=Z1VWgy1vYnY",
+   "title": "Two Sided End Plate 142 || Beam To Beam Connection In Tekla Structures || Steel Detailing",
+   "by": "Civil Raja",
+   "len": "7:21",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"two sided end plate\" column web",
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "837yJ6xiNrQ",
+   "url": "https://www.youtube.com/watch?v=837yJ6xiNrQ",
+   "title": "Day 9 - Two Sided End Plate Connection (Column to Beam Connection)",
+   "by": "Builder's Code MM",
+   "len": "8:31",
+   "desc": "Steel Column နဲ့ main beam ကို Connection ပေးတဲ့အခါ column flange ဘက်မှာ တမျိုး၊ column ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"two sided end plate\" column web"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mRSnIbVsQMA",
+   "url": "https://www.youtube.com/watch?v=mRSnIbVsQMA",
+   "title": "Day 6 -  Create Column Base Plate in Tekla Structure ( & Add Secondary Beam to Main Beam)",
+   "by": "Builder's Code MM",
+   "len": "12:16",
+   "desc": "Tekla Structure ဖြင့် Steel Column Base Plate(Auto Connection) ဆွဲသားခြင်းအကြောင်းအရာကို ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mtCa1jqvVuc",
+   "url": "https://www.youtube.com/watch?v=mtCa1jqvVuc",
+   "title": "New Bolting Method in Tekla Structures v2024",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "1:48",
+   "desc": "This video demonstrates the new process to model bolts in Tekla Structures Version 2024.",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "I8wTVoEgth0",
+   "url": "https://www.youtube.com/watch?v=I8wTVoEgth0",
+   "title": "Tekla 2021 Tutorial 25 | Connection with Example",
+   "by": "Gani sk",
+   "len": "14:49",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YyZTMtWeowU",
+   "url": "https://www.youtube.com/watch?v=YyZTMtWeowU",
+   "title": "KTS - Offset Base Plates in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "23:35",
+   "desc": "This video shows how to flex your manual modeling muscles in Tekla Structures by modeling in an asymmetrical or offset base ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "y67X0OBWeRo",
+   "url": "https://www.youtube.com/watch?v=y67X0OBWeRo",
+   "title": "Create Partially Threaded Anchor Rods with Base Plates in Tekla Structures[2022]",
+   "by": "Civil Engineering with ARAS",
+   "len": "32:28",
+   "desc": "In this video I will be teaching you how to create partially threaded anchor rods and export the drawings. Please feel free to give ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nee0fJC15Rc",
+   "url": "https://www.youtube.com/watch?v=nee0fJC15Rc",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Tekla Software",
+   "len": "6:48",
+   "desc": "Tekla Structures 2019i introduces a new part type called Lofted Plate. It allows you to model transitions, rolled plates, warped ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GTEllBic1K8",
+   "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+   "title": "how to create Stiffened Base Plate in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:35",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7zXfNy6vbiI",
+   "url": "https://www.youtube.com/watch?v=7zXfNy6vbiI",
+   "title": "Tekla Structure Create Tapered Column with Base plate connection & Anchor Bolt (Connection:1014)",
+   "by": "Tekla Learning House",
+   "len": "14:56",
+   "desc": "It is the best design, analysis and drafting software. Every famous and intelligent steel designer like this software in the world.",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "K4U_9p1kuOE",
+   "url": "https://www.youtube.com/watch?v=K4U_9p1kuOE",
+   "title": "Slab Shape Modify - Tekla API (Winforms App)",
+   "by": "Cozybim Chanel",
+   "len": "3:46",
+   "desc": "Chi tiết và tải file tại link: http://cozybim.com/cong-dong?posts=chia-se-tool-chinh-sua-slab-shape.html.",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vZ3gE5b9dpk",
+   "url": "https://www.youtube.com/watch?v=vZ3gE5b9dpk",
+   "title": "Advance steel _  How to create plate hunch at web with end plate splice connection in advance steel",
+   "by": "Plant Design",
+   "len": "7:42",
+   "desc": "In this video, I will introduce with you the way to do the Plate hunch at web with end plate splice in Advance steel. We'll know the ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hJov4Ou6-xA",
+   "url": "https://www.youtube.com/watch?v=hJov4Ou6-xA",
+   "title": "Tekla : Use Construction Plane in Custom Component",
+   "by": "Sriram Santhanam",
+   "len": "4:20",
+   "desc": "Tekla Tip : (Custom Component) Have you ever used construction plane inside the custom component to bind the objects? If not ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XQK80mdxKY4",
+   "url": "https://www.youtube.com/watch?v=XQK80mdxKY4",
+   "title": "How to Create PEB Connections manually in Tekla Structures (Part - 1)",
+   "by": "Civil Engineering with ARAS",
+   "len": "19:07",
+   "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hVDCX_trXVE",
+   "url": "https://www.youtube.com/watch?v=hVDCX_trXVE",
+   "title": "Tekla Structure | Rafter to Rafter | Ridge Connection",
+   "by": "Tekla Learning House",
+   "len": "10:04",
+   "desc": "Tekla Structures tutorial Tekla Structure Rafter to Rafter Ridge Connection. rafter Ridge Connection in tekla Structure rafter ridge ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6QBe-855ia8",
+   "url": "https://www.youtube.com/watch?v=6QBe-855ia8",
+   "title": "Tekla Structures 2024 Column Fabrication Drawings   Step by Step",
+   "by": "Dimensions",
+   "len": "25:05",
+   "desc": "\"Hey everyone, and welcome back to the channel! In this Tekla Structures 2024 tutorial, we're diving deep into creating fabrication ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\"",
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QHVImAx8X1k",
+   "url": "https://www.youtube.com/watch?v=QHVImAx8X1k",
+   "title": "Tekla Structure 2021 - Component Joining Plates (14)",
+   "by": "Tritio Darma",
+   "len": "14:54",
+   "desc": "Jangan lupa like, komen dan subscribe agar channel ini terus berkembang Teman-teman :) .",
+   "names_component": false,
+   "queries": [
+    "tekla \"two-sided end plate (24)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YsJ_rdB-L5w",
+   "url": "https://www.youtube.com/watch?v=YsJ_rdB-L5w",
+   "title": "Tekla structure : lesson #1- part #2",
+   "by": "SketchUp Lessons Made Easy",
+   "len": "18:46",
+   "desc": "Tekla basic knowlegdes about elements, commands, detailing etc.",
+   "names_component": false,
+   "queries": [
+    "tekla two sided end plate 24"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "J2OINltOa4I",
+   "url": "https://www.youtube.com/watch?v=J2OINltOa4I",
+   "title": "Tekla Structures Tutorial 109 | Two Sided Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:38",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two sided end plate\" column web"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "837yJ6xiNrQ",
+   "url": "https://www.youtube.com/watch?v=837yJ6xiNrQ",
+   "title": "Day 9 - Two Sided End Plate Connection (Column to Beam Connection)",
+   "by": "Builder's Code MM",
+   "len": "8:31",
+   "desc": "Steel Column နဲ့ main beam ကို Connection ပေးတဲ့အခါ column flange ဘက်မှာ တမျိုး၊ column ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"two sided end plate\" column web"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Z1VWgy1vYnY",
+   "url": "https://www.youtube.com/watch?v=Z1VWgy1vYnY",
+   "title": "Two Sided End Plate 142 || Beam To Beam Connection In Tekla Structures || Steel Detailing",
+   "by": "Civil Raja",
+   "len": "7:21",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"two sided end plate\" column web",
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "gSxHm6pCbZs",
+   "url": "https://www.youtube.com/watch?v=gSxHm6pCbZs",
+   "title": "Day 8 - Column flange to beam connection",
+   "by": "Builder's Code MM",
+   "len": "4:02",
+   "desc": "Steel Column နဲ့ main beam ကို Connection ပေးတဲ့အခါ column flange ဘက်မှာ တမျိုး၊ column ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"two sided end plate\" column web"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g8ih3LksHWA",
+   "url": "https://www.youtube.com/watch?v=g8ih3LksHWA",
+   "title": "Create steel lofted plates in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "4:08",
+   "desc": "Learn how to create steel lofted plates. You can create rolled plates with varying shapes and plates with double-curved form, ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SqUGlQqYIv0",
+   "url": "https://www.youtube.com/watch?v=SqUGlQqYIv0",
+   "title": "Tekla Structures AI - Apply Bent Plate Pourstop Skill",
+   "by": "Keyack Technology Solutions",
+   "len": "30:00",
+   "desc": "This video shows from the ground up how to build a skill using the Tekla Model Assistant (Trimble Assist) and artificial intelligence ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5qBj-iJra7c",
+   "url": "https://www.youtube.com/watch?v=5qBj-iJra7c",
+   "title": "Tekla Structures explained",
+   "by": "Tekla Software",
+   "len": "14:46",
+   "desc": "Tekla Structures is a Building Information Modeling (BIM) software used in the construction and infrastructure industries. It allows ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p6tkxj5kKxU",
+   "url": "https://www.youtube.com/watch?v=p6tkxj5kKxU",
+   "title": "STEEL SHED MODELING IN TEKLA STRUCTURES-COLUMN END PLATE",
+   "by": "DECODE BD",
+   "len": "6:08",
+   "desc": "STEEL SHED MODELING WITH TAPERED SECTION-PART3. WATCH MODELING CONNECTION PLATE AT TOP OF THE ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZsWnksUl-eg",
+   "url": "https://www.youtube.com/watch?v=ZsWnksUl-eg",
+   "title": "Tekla Tips & Tricks - Numbering!",
+   "by": "Construsoft Nordics",
+   "len": "27:31",
+   "desc": "CHECK OUT OUR BLOG HERE: https://buildingpoint-scandinavia.com/blog/tekla-tips-and-tricks-numbering A common question ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZZqxkSaNu_A",
+   "url": "https://www.youtube.com/watch?v=ZZqxkSaNu_A",
+   "title": "Tekla Structures 2024 Free Download and Installation",
+   "by": "Gani sk",
+   "len": "14:01",
+   "desc": "Hi friends, welcome to Gani Sk YouTube channel, In this video I am going to explain you how to free download and install Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VdIuoOniE3g",
+   "url": "https://www.youtube.com/watch?v=VdIuoOniE3g",
+   "title": "Modelling Beam To Column Connections | End Plate Connection 144 | Tekla Structures In Hindi",
+   "by": "Civil Raja",
+   "len": "8:25",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "a6oobaN_ez4",
+   "url": "https://www.youtube.com/watch?v=a6oobaN_ez4",
+   "title": "Tekla Structures Complete Batch - Day 1 | Start Learning from Scratch",
+   "by": "Unique Civil Academy ",
+   "len": "1:01:51",
+   "desc": "BIM GURUKUL New Batch is going to start soon call seat confirmation call us ♢ ➡Call on: +91 95801 45601 Join the Batch ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vUrDaObSDKk",
+   "url": "https://www.youtube.com/watch?v=vUrDaObSDKk",
+   "title": "Tekla Structures Tutorial: Mastering the Work Plane Tool for Precise Views",
+   "by": "i.e. Civil",
+   "len": "10:15",
+   "desc": "Learn how to create custom views in Tekla Structures with ease using the powerful Work Plane tool. In this tutorial, we'll guide you ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "W-HTDJm_6wE",
+   "url": "https://www.youtube.com/watch?v=W-HTDJm_6wE",
+   "title": "5 Create Staircase in Tekla Structure",
+   "by": "Daily learn Rajesh",
+   "len": "34:45",
+   "desc": "5-Create Staircase in Tekla Structure Complete Tekla Structure Udemy Course Link ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sxMKl-K5bD0",
+   "url": "https://www.youtube.com/watch?v=sxMKl-K5bD0",
+   "title": "Tekla Structures 2023 Free Download and Installation",
+   "by": "Gani sk",
+   "len": "15:59",
+   "desc": "Hi friends, welcome to Gani Sk YouTube channel, In this video I am going to explain you how to free download and install Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3zNpbMVFLcQ",
+   "url": "https://www.youtube.com/watch?v=3zNpbMVFLcQ",
+   "title": "P33 Trimble Connect 功能 資料上傳與同步",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "0:40",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "W373IyzPW0E",
+   "url": "https://www.youtube.com/watch?v=W373IyzPW0E",
+   "title": "Super Tekla & Donita Nose | Laughter in Tandem | Donekla  in Germany | Comedy show Part 2",
+   "by": "Just Neria",
+   "len": "28:22",
+   "desc": "Laughter in Tandem comedy show with Donita Nose and Super Teklavin Stuttgart, Germany. The Europe tour 2025 #donekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YZXrzJ0k-ow",
+   "url": "https://www.youtube.com/watch?v=YZXrzJ0k-ow",
+   "title": "Most Important topic need to know before learn TEKLA software || By- Akash Pandey||",
+   "by": "Unique Civil Academy ",
+   "len": "7:42",
+   "desc": "UniqueCivil #AkashPandey #CivilEngineering ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4gciWspBVHw",
+   "url": "https://www.youtube.com/watch?v=4gciWspBVHw",
+   "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
+   "by": "技术爬爬虾  TechShrimp",
+   "len": "38:13",
+   "desc": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 最近Codex APP的能力越来越全面，变成了Codex四大形态里最强一个。",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Z0C_1z_eDRI",
+   "url": "https://www.youtube.com/watch?v=Z0C_1z_eDRI",
+   "title": "胖贅婿連吃十八碗被丈母娘罵豬趕走！誰料覺醒系統獵殺四百斤野豬王，丈母娘上門討錢卻一分沒拿到，悔瘋！ #短劇 #推薦 #爽劇 #系統",
+   "by": "有夠扯爽劇",
+   "len": "1:27:16",
+   "desc": "哈囉！各位愛追劇的朋友！ 歡迎來到【有夠扯爽劇】，每天免費更新精彩短劇，讓你一次看個過癮！",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6n14rKV6oJc",
+   "url": "https://www.youtube.com/watch?v=6n14rKV6oJc",
+   "title": "ChatGPT-6.1 完整教學，全新15大功能＋所有場景實測！GPT Work、Codex、Skills 一次搞懂，從入門到進階，新手也能用 AI 賺錢、效率翻10倍！",
+   "by": "孔老師AI研習社",
+   "len": "23:22",
+   "desc": "免費下載／ 《AI × 個人品牌變現藍圖》下載地址：https://aiteacherkong.kit.com/06a13a865c ＼ 限時免費1對1咨詢／ 如果你對AI ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VFOcQ_YefSM",
+   "url": "https://www.youtube.com/watch?v=VFOcQ_YefSM",
+   "title": "My Wife Took Our Daughter Because I Was Poor… 6 Years Later I Found My Girl Living in Their Garage",
+   "by": "Regret Recaps",
+   "len": "1:11:48",
+   "desc": "☕ Enjoyed the story? You can say thanks with a coffee: https://ko-fi.com/regretrecaps\n🎧 Every story is also a free podcast on ...",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "1SdndPVWdsI",
+   "url": "https://www.youtube.com/watch?v=1SdndPVWdsI",
+   "title": "建築專家系統 for ARCHICAD 19+20：標籤-梁",
+   "by": "Archi TAI",
+   "len": "5:29",
+   "desc": "官網： https://sites.google.com/site/taigdlstudiobackup/home.",
+   "names_component": false,
+   "queries": [
+    "tekla 双侧端板"
+   ]
+  }
+ ]
+}

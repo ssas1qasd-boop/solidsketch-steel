@@ -1,0 +1,32 @@
+{
+ "component": "T119",
+ "video": "p_SAHyvisWU",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=p_SAHyvisWU",
+  "start": "1:00",
+  "end": "13:00",
+  "every": 102,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "IkogNfva62QJKPSDk",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 0,
+  "frame-media": 0,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 1.2641109493170175,
+ "items": [
+  {
+   "type": "error",
+   "videoId": "p_SAHyvisWU",
+   "error": "YouTube blocked this request; retry later. Nothing was charged."
+  }
+ ]
+}

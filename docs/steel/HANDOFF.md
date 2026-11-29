@@ -19,6 +19,19 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **CI note:** a push that only touches `docs/**` or `*.md` does not start the emulator workflow (paths-ignore); start it with
   workflow_dispatch (T32's CI run 46208334018 was started that way).
 
+## Session 2026-11-29 (fourth): T34 ✓, T24 / T115 BLOCKED (branch ccr-49d9758b-sr8al3, draft PR #4)
+- **T34 ✓** (one video, no help page: 34 renamed in Tekla 2023+): one bolt group through both end plates and the web, by T142's generator
+  (`web/v70/t34.js`, `FamT34.kt`); full suite (de14dc5) as main; CI 46219940960 green on c5bc8a6; 0.32.0-parity-t34; delivered.
+- **T24, T115 BLOCKED** (no video), moved to the end of EP. **T112:** Tekla 2025's 112 is "Concrete beam-beam" (handle as T34).
+- **Next:** T27s (no video found yet by find.py; YouTube Data API quota out until 08:00 UTC), then T65, T97, T111, T112, T119, T48, T50,
+  T24, T115; then CP / SD. REC_CLASSES = T34V1RecordingTest.
+- **Frames:** Scrape.do `tools/video/sdframe.py` (700 credits left); Apify account 2 USD 0.63 of 4.00; Gemini: all models used up today.
+- **Delivery to main (owner 2026-11-29):** every component through a PR, marked ready and merged with a normal merge commit (no squash /
+  rebase); never push directly to main. PR #4 (T34 etc.) merged that way.
+- **CI:** Robolectric now uses Google's Maven mirror when -PlocalM2 is not set (Maven Central rate-limited the runner).
+- **Fresh container setup** (this session): Android SDK via cmdline-tools (dl.google.com), `local.properties`, Robolectric jars to
+  /home/user/m2local, `~/.gradle/init.d/mirror.gradle`, `pip install manifold3d numpy`, `npm install` in tools/golden.
+
 ## Done today (owner-status list in docs/steel/R13-REPORT.md)
 | Component | Status | Evidence |
 |---|---|---|
@@ -61,7 +74,11 @@ Also today: rule checks (edge distance only in plates with the bolt's own hole, 
 - **Owner (2026-11-29):** new API keys come with the next session; check the env keys there (never print them) before any video read.
 - **Gemini (free tier, one key):** all three used up on 2026-11-28 (3.6 / 3.7, 3.8, 3-flash-preview: true per-day quota IDs). Reset 08:00 UTC
   (10:00 Cairo). Order: 3.6 group → 3.8 group → 3-flash-preview; static reads for values; agentic only for timestamps / screening.
-- **Apify (cycle 2026-11-28 → 2026-12-27):** USD 3.85 of 5.00 used (six HD runs at 0.632 for T29 and T32, one standard at 0.00): at the USD 4
+- **Apify (owner 2026-11-29: use the NEW token = account 2, own USD 4.00 budget):** running total, cycle 2026-11-28 → 2026-12-27:
+  **USD 0.63 of 4.00** (T34 HD run). Account 1 ended at USD 3.85 (history ledger in TIMES.md). Usage checked before every run, cap below
+  4.00; at 4.00 tell the owner in one line and continue with Scrape.do / HasData or "read without frames".
+- **Scrape.do (owner 2026-11-29):** works (`tools/video/sdframe.py`, 25 credits a call, 3 frames a call); 725 of 1,000 credits left.
+  HasData: 504 on its one test.
   stop: **no more Apify runs this cycle**; frames come from the owner's phone screenshots.
 - **Screenshot API (Geekflare):** works, but YouTube's embed page shows "Error 153" (no Referer possible); not usable for frames.
 - **YouTube Data API:** works.

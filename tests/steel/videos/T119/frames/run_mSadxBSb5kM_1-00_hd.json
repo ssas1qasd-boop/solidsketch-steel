@@ -1,0 +1,118 @@
+{
+ "component": "T119",
+ "video": "mSadxBSb5kM",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+  "start": "1:00",
+  "end": "10:00",
+  "every": 77,
+  "maxFrames": 8,
+  "quality": "hd"
+ },
+ "cap": 0.65,
+ "run": "liQBUxOwvNcWJtuHF",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.632,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 8,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 1.2640517474287183,
+ "items": [
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 60,
+   "ts": "0:01:00",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-01-00.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 137,
+   "ts": "0:02:17",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-02-17.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 214,
+   "ts": "0:03:34",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-03-34.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 291,
+   "ts": "0:04:51",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-04-51.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 368,
+   "ts": "0:06:08",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-06-08.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 445,
+   "ts": "0:07:25",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-07-25.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 522,
+   "ts": "0:08:42",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-08-42.jpg"
+  },
+  {
+   "videoId": "mSadxBSb5kM",
+   "t": 599,
+   "ts": "0:09:59",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "mSadxBSb5kM_0-09-59.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "mSadxBSb5kM",
+   "title": "Tekla Structures Tutorial 59 | How to Create Stub Connection in Tekla Structures",
+   "frames": 8,
+   "every": 77,
+   "source": "media",
+   "resolution": "640x350",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 7864266,
+   "proxy": "residential",
+   "variableCostUsd": 0.080334,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

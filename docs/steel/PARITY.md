@@ -57,11 +57,15 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T24, T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T48, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
   - T144, T146 and T14 already match R13, but still go through the two-video test.
+  - **Already fixed in R13 (owner, 2026-11-29): T146 (Shear plate simple) = C12 / C14 / C17, T186 (Column with stiffeners) = C20.** When
+    the list reaches them, do NOT rebuild: start from the existing fix, keep every R13 golden and R13 match unchanged, and only add the
+    two-video check (videos, VIDEO_*.txt, the video cases as goldens, recordings, parity PNGs). If a video needs a change that would alter
+    an R13 match, STOP and ask the owner before changing anything.
 - **One component at a time, by one agent** going down the list. Groups 2–4 come later, the same way.
 - **Combined delivery:** at least 2 accepted components, or once a day (integration rule 5).
 
@@ -89,7 +93,8 @@ For EACH component:
    unzipped) and `solidsketch_v70.html` from the same commit (the HTML never inside the APK), the `<code>_v1` / `_v2` recordings and `.ss`
    models, `<code>_v1.png` / `_v2.png` (video frame | app, the same view, labelled, with dimensions), `VIDEO_1.txt` / `VIDEO_2.txt` and a short
    report (settings differences found and fixed, loops, rule-B results, golden status, before -> after, TIMES.md rows, Apify cost). Push to
-   main. **Never stop or wait for the owner's reply between components:** go straight to the next one in the order above.
+   main **through a pull request, merged with a normal merge commit** (owner 2026-11-29: mark it ready, `merge` method, no squash or
+   rebase; never push directly to main). **Never stop or wait for the owner's reply between components:** go straight to the next one in the order above.
 7. **Acceptance (owner decision 2026-11-28).** A component gets **✓** (in `docs/steel/R13-REPORT.md` -> owner-status, the running list) when ALL
    pass: its goldens at 0.1 mm, rule B (0 on every gated case; video-faithful cases reported), the full suite (`tools/ci/full_suite.sh`), CI
    (unit tests + its recording tests), and its emulator recording and parity PNGs match both reference videos (or the one video and Tekla's
@@ -125,13 +130,134 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
     writes it) and the component's TIMES.md row;
   - **budget:** when the month's usage would pass USD 4.00 of the 5.00 plan, the tool refuses: stop using Apify and ask the owner for phone
     screenshots instead (the cycle restarts on the plan's monthly date, 2026-11-28 -> 2026-12-27).
+  - **Spend rule (owner, 2026-11-29; replaces "ask for phone screenshots"):** before EVERY run the tool checks the month's spend (the larger of
+    Apify's `users/me/limits` figure and the ledger's month total) and caps `maxTotalChargeUsd` at USD 4.00 minus that spend, so no run can
+    cross 4.00. When the spend reaches 4.00 (or the room left is less than the run's least charge: HD 0.60 + 0.004 a frame), the tool
+    stops with "APIFY STOP": tell the owner in ONE line and **do not stop the work**: continue with the frame tools that work (Scrape.do
+    `sdframe.py`; HasData when it answers), or Gemini reads marked "read without frames". The running Apify total is kept in TIMES.md
+    (ledger, month-total column) and in HANDOFF.md ("Quotas and resets").
+  - 2026-11-29: the ledger's sum also counted the Scrape.do ledger's rows (USD 278.79 reported); fixed (only the Apify section is summed).
+    This session's `APIFY_TOKEN` reports USD 0.00 for the cycle (free plan, USD 5 cap) while the ledger holds USD 3.85 from the earlier
+    runs; the ledger total counts, so Apify stays stopped this cycle (0.15 left, an HD run needs 0.62).
+  - **Owner 2026-11-29: use the new token** (account 2): its own USD 4.00 budget and its own ledger section in TIMES.md ("Apify Frameskim
+    ledger (account 2)", with the running total line the tool updates); account 1's ledger stays as history (USD 3.85).
 - **Gemini errors (`tools/video/vlib.py`, `quota_kind`, fixed 2026-11-28):** a 429 is a per-DAY quota only when a violated quotaId is per day
   (or the retry delay is over 10 minutes); any other 429 is the per-minute limit: wait the RetryInfo delay and retry the same model. 500 /
   503 ("high demand") = busy: retry later (60 / 120 / 180 s), never counted as a quota. The old test ("PerDay" anywhere in the error)
   marked a per-minute limit as daily and skipped gemini-3.6-flash on 2026-11-28 while it still had requests.
 - **Quota used up mid-component:** work on code, goldens and CI until the daily reset at 10:00 Cairo time (08:00 UTC), then continue the reads.
-- **Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
+- **(Until 2026-11-29) Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
+- **Scrape.do works for frames (owner, 2026-11-29): use it** for every frame the components need (`tools/video/sdframe.py`). Known limits:
+  some videos fail with 502 ROTATION_FAILED (not charged; the tool retries 3 times; calls longer than about 20 s of browser time always
+  fail, so the tool sends at most 3 timestamps per call); monetized videos play a pre-roll ad first (the tool skips it); some calls
+  return no frame (status 200, charged): retry those timestamps in a later call. Videos it never gets: frames from Gemini reads
+  ("read without frames") or the owner.
+- **Frames through Scrape.do (owner, 2026-11-29; replaces the line above for frames and Apify while its credits last):** the owner asked
+  for a test of the two new keys (a YouTube frame at a timestamp: JS render + residential proxy, seek, pause, screenshot), once each:
+  `SCRAPEDO_API_KEY` **works**; `HASDATA_API_KEY` answered **504 Gateway Time-out** (one call, not retried). Use `tools/video/sdframe.py`:
+  - `python3 tools/video/sdframe.py --comp <code> --video <id> --t 1:24 2:05 ...` renders the watch page (render + super = residential,
+    US), asks the player for hd1080, and for each timestamp seeks, pauses and draws the `<video>` on a canvas: true 1920 x 1080 frames,
+    no YouTube UI, no captions, several timestamps in ONE call (tested 2 per call on T32 YQsLNA3kXNM 2:30 / 3:40; keep it to about 10);
+    `--shot` = the page screenshot instead (one timestamp per call);
+  - cost: 25 credits per call of the 1,000 a month (free plan); the tool reads the remaining credits, refuses below 25 and writes every
+    call to `docs/steel/parity/TIMES.md` "Scrape.do ledger"; when the credits run out, ask the owner for phone screenshots;
+  - only the timestamps the component needs (found first from the YouTube Data API, chapters / description / captions, the Tekla help
+    page, or a Gemini timestamp read); dialog values are read from these frames (by Gemini static reads on the frames, or by Claude
+    reading the frame directly when Gemini's daily quota is used up, said per value in `VIDEO_*.txt`).
+- **Gemini quota used up before 08:00 UTC (owner, 2026-11-29):** do not wait. Find the timestamps from the YouTube Data API (chapters,
+  description, captions) and the Tekla help page, take frames with `sdframe.py`, and read the dialog values from the frames yourself
+  (marked "read from frame by Claude" in `VIDEO_*.txt`). Values with no frame at all are marked **"read without frames"** and confirmed
+  later. Use Gemini again after the reset.
 - **Screenshot API (owner, 2026-11-28):** a screenshot of the YouTube EMBED page (`https://www.youtube.com/embed/<id>?start=<s>`) through the screenshot API key in the environment is allowed: it is not a download. Test the key with one call first; never print it.
+
+## CI while working (owner, 2026-11-29)
+While a CI run is going, poll its status every 3–5 minutes (`gh run view <id>` / `gh run list`, or the GitHub MCP actions tools) and
+continue with it as soon as it finishes; meanwhile work on the next task that does not depend on it (the next component's videos,
+goldens, the report). Never sit idle waiting for CI.
+
+## T24 · Two sided end plate (24): BLOCKED, no video (main session, 2026-11-29)
+- Tekla's help `conn_24_help` read (`tests/steel/videos/T24/help_24_2025.txt`: Picture 1-6 = gap / edge distances per secondary, Parts =
+  end plate, seat, L seat, shim plates).
+- **No video found:** 20 YouTube Data API queries (English, Russian, Chinese, Vietnamese; `youtube_search.json`), `find.py`, 4 candidates
+  screened (`screen.json`): 837yJ6xiNrQ uses **34** (01:12-02:35, kept for T34), _Au1wpEDNzw and YCIyLguxW8c use **142**, J2OINltOa4I's
+  description says 142. Moved to the end of the EP list (Group 1 rule: BLOCKED). Retry later with new searches, or the owner's video.
+
+## T34 · Two side end plate (34): the catalog decides which component (owner, 2026-11-29)
+- **Catalog:** `tk_catalog.json` and v69's TK list: **T34 = "Two side end plate"** (End plates, EP, picks main + secondary + secondary,
+  `two: 1`); a separate **T34s = "Shear plate (34)"** (Shear tabs, ST). T34 therefore follows the two-sided end plate.
+- **Rename:** Tekla's current help `conn_34_help` (2023, 2025) is "Shear plate (34)": Tekla reused the number 34 for the shear plate (our
+  T34s); the 2017-2022 help pages answer 404. The two-sided end plate "Two Side Endplate (34)" is seen in Tekla 2020 (video 1: dialog title,
+  catalog entry). So T34 uses **Tekla 2020 videos**; the 2023 / 2025 help page is for the renamed component and is used for T34s, not T34.
+  The delivery report notes the rename.
+- **Video 1:** 837yJ6xiNrQ (Builder's Code MM, Tekla 2020, mm): `tests/steel/videos/T34/VIDEO_1.txt` (values read from Scrape.do frames).
+  Dialog: Picture (column 1 between beams 2 and 3; per side outer / inner top fields, bottom, gap, offset), Parts, Parameters, General,
+  Bolts (two groups, group 2 blank = group 1), Copes 2, Copes 3, Design, Analysis.
+- **Status: one video, no help page (component renamed in Tekla 2023+)** (owner 2026-11-29: go ahead with video 1 alone, v69's T34 for
+  what the video does not show, T142 as the cross-check, ✓ under the normal rules).
+- **What Tekla does (video 1, final 3D at 4:30, frame `sd_837yJ6xiNrQ_4-30.png`):** the near end plate carries the nuts with the thread
+  standing out: **one bolt group from end plate 1 through the main part's web to end plate 2** (as Tekla's 142). v69 made two bolt
+  groups at the same holes (each end plate + web, the second one overlapping the first).
+- **Change (web `web/v70/t34.js`, app `FamT34.kt`):** for components saved after v70 (`t34: 1`, `bgrp: 'one'`) the T34 dialog is turned
+  into T142's inputs and built by T142's generator (`gen142` / `FamT142.gen`, exposed as `V70_GEN142`); older models keep v69. T142's
+  generator gained three optional inputs that T142 never sets (its goldens unchanged): `eb` (the lower edge distance), `e2` / `eb2`
+  (end plate 2's edges from the bolts).
+- **Dialog (Tekla 2020's tabs, frames 1:13-2:34):** Picture, Parts, Parameters, General, Bolts, Copes 2, Copes 3, Design, Analysis; renamed
+  "Two Side Endplate (34)" (Tekla's title; the catalog name "Two side end plate" kept, so catalog searches are unchanged).
+  - Picture (dimension lines read from frame 1:31), per side: outer top field = the uppermost bolt from the secondary's top (`posV`, Top;
+    video 50 / 50); inner top field = the end plate's upper edge from that bolt (`etop` / `etop2`; video 40 at 2:20, 45 at 3:45); bottom
+    field = the lower edge from the lowest bolt (`ebot` / `ebot2`); gap fields (`gap` / `gap2`); the field under the main part = the bolt
+    group's horizontal offset (`posH`). Blank = v69 (plate edges 10 inside the secondary, `ext` / `extb` -10; edge distance 35).
+  - Bolts: bolt group 1 = rows / spacing / horizontal spacing / edge (video: 2 at 65, horizontal 50, 5/8" A325N -> M16 8.8: A325N is not in
+    the bolt catalog); bolt group 2 (blank in the video) and the second side's outer field are listed, not used (one group).
+  - Parts / Parameters / Copes / Design / Analysis: not opened in the video; v69's values (end plate t 10, gap 2, horizontal spacing 90,
+    edge 30, rows auto at 70).
+- **Cases** (`tools/golden/cases/t34.js`): std (HEA300 / 2 x IPE300 on the web), odd (HEB300 / IPE240 + IPE270), sloped (IPE270 rafters at
+  10 deg), beam web (IPE500 / 2 x IPE300, coped), skew (IPE270 at 10 deg in plan): rule B 0 each; `t34_v1` (video-faithful; HEB200 /
+  IPE270 stand in for the video's unnamed UC / UB profiles, NOT from the video): rule B 0, green with no warning (as Tekla at 4:30).
+  App = web (`S7T144Test`).
+- **Rule B:** T34's one bolt group crosses both configured gaps, so `geom_checks.py` subtracts gap + gap2 for T34 as for T142 (owner
+  decision 2026-11-28 "Rule B configured gap"); before that the skew case showed 6 x "air 4.0" (2 + 2 mm of configured gap).
+- **S9 component golden** (`comp/s9_ep_ca_be.json`): t34_standard / odd_profile / sloped / beam_web now have one bolt group (7 -> 6
+  bodies); every later case differs only in its body ids (the shared id counter), checked.
+- **Recording** `T34V1RecordingTest` (parity option: the end plates' top edge 40, the video's first value, Modify).
+
+## T115 · Two sided end plate (115): BLOCKED, no video yet (main session, 2026-11-29)
+- Tekla's help `conn_115_help` read (`tests/steel/videos/T115/help_115_2025.txt`): end plates welded to the two secondaries, bolted to the
+  main part; Picture 1 gap (2), 2 end plate edge distance to the secondary flange (50); "Move plates 2 in y-direction"; Notch tab.
+- Searched: 5 YouTube Data API queries (then the API's daily quota ran out, HTTP 429), `find.py` (YouTube's public results page, 2
+  queries). Candidates: KO1SwJk82q8 (Construsoft Polska, "Wstawka spawana (115)" = a welded insert, another component in the Polish
+  environment); YCIyLguxW8c lists 115 in the catalog at 01:44 but uses 142. Moved to the end of the EP list; search again after the Data
+  API reset (08:00 UTC).
+
+## T112 · note: another renamed number (2026-11-29)
+- The catalog's T112 is "Two-sided end plate with compensating flange plates" (EP); Tekla's 2025 help `conn_112_help` is "Concrete beam-beam
+  (112)". Handle as T34 (the catalog decides; older-version videos; the help page belongs to the renamed component).
+
+## Video search without the YouTube Data API (owner, 2026-11-29)
+- Owner: don't wait for the Data API quota; search by the component's Tekla name (old and new names, other languages) on YouTube,
+  Google video search, tekla.com / Tekla's own videos, Vimeo and Bilibili; at most ~30 Scrape.do credits per component; a video found =
+  do that component, none = BLOCKED, move on.
+- Tool `tools/video/vsearch.py --comp <code> --num <n> --names ... --queries ...` -> `tests/steel/videos/<code>/vsearch.json`:
+  YouTube's public results page (direct, free, parses every video), Bilibili's search API (direct, with the site's cookie), Vimeo and
+  tekla.com search (direct, Scrape.do 1 credit when refused); Google video search through Scrape.do's residential proxy (10 credits a
+  query) parsed nothing on T27s (30 credits), so it is off by default (`--sources` to add it). Trimble's video library
+  (videos.trimble.com) search returns the same featured webinars for any query, even rendered (5 credits).
+- **Result 2026-11-29:** no video for T27s (Stiffened end plate), T65 (Partial stiff end plate), T97 (HQ End plate), T111 (End plate with
+  compensating flange plates), T24, T115 (Two sided end plate): all BLOCKED, at the end of the EP list. Hits that name a similar
+  component (T27s: an API plugin "Stiffened End Plate"; T24: the 34 / 142 videos already screened) are not that component.
+  Scrape.do: 89 credits for the six (611 of 1,000 left). Videos found by keyless search: T119 (3), T50 (3).
+
+## T119 · Stub connection (119): videos (main session, 2026-11-29, in progress)
+- **Video 1: mSadxBSb5kM** (Gani sk, "How to Create Stub Connection in Tekla", 11:35, imperial): dialog "Tekla Structures  Stub connection
+  (119)" (Apify HD frames 1:00-9:59, account 2, USD 0.632): tabs Picture, Parts, Parameters, General, Bolts; Parts plates 1/4", stub
+  W16X50 (frame 9:59 label), Bolts 5/8", Middle, 3 rows at 3" (to read in HD), 10" stub length (Picture).
+- Not usable: UxjL9vIRb58 (titled "stub(119)", but it uses the PEB extension's "PEB Member" / "PEB Splice", frames 1:30-11:30).
+  p_SAHyvisWU (Structural Arena): Apify got no frames (YouTube blocked the download, not charged), Scrape.do returned no frame: not
+  screened. Second reference: Tekla's help page `conn_119_help` (`tests/steel/videos/T119/help_119_2025.txt`) unless p_SAHyvisWU opens.
+- Next: read video 1's dialog values (Gemini static read after 08:00 UTC, or HD frames), settings check against v69 (EP family `stub: 1,
+  stiff: 1`), then the usual method.
+
+## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).
