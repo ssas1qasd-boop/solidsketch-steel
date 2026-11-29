@@ -389,6 +389,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Catalog name clash (recordings):** "Shear plate simple" is also component 35 (our T35, next on the list); the catalog search by that
   name opens 35, whose dialog has no `tb` / `refV`. The recordings search by number ("146"). No app gap: 146's dialog has all its fields.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
+- **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
 ## Tcap · Cap plate detail (main session, 2026-11-29)
 - **Videos:** 1 `PCsGOmzmrhU` (Structural Arena, Tekla 2025: the presenter's PDF 8 THK cap plate 430 x 170, 15 typ.; Scrape.do frames);
