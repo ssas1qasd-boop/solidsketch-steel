@@ -391,6 +391,22 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T35 · Shear Pl Simple (35) (main session, 2026-11-29)
+- **Videos:** 1 `4fnkuZZYnjs` (Tritio Darma, Tekla 2021, mm: Parts Shear Plate t 10, Btm Web Ext 10 x 100; Bolts size 12, 1 row),
+  2 `0sJWxzgqeiA` (Keyack Technology Solutions, inch: "use Shear Pl Simple (35) instead of Shear plate simple (146) for skewed shear
+  tabs"; 45 deg skew, 4 rows at 3", the bolt group 4" from the girder web along the secondary); Scrape.do frames; VIDEO_1 / VIDEO_2.txt.
+- **v69 was wrong on a skew:** T35 was the generic ST tab. On a secondary skewed in plan it cut the secondary square at the gap from
+  where its axis meets the web, and coped it square, so a flange corner ran into the web and under the girder's flange (rule B overlap
+  on the skew cases; v69's own S9 skew golden had the beam at x -6.5 against a web face at 5.1). The tab started square on the axis.
+- **Fixed (v70 FAM.ST chain, marked 'v70 T35'; app `Fam.st`; only `t35 = 1`, set for components saved after v70):** skewed in plan
+  (the secondary's web normal leans to the main web's: |Zb . es| > 0.1 deg; a slope in elevation is not a skew) -> the tab reaches back
+  to the web face and ends on it; the secondary cut parallel to the web at the gap; its copes parallel too, 15 beyond the main flange.
+  New Bolts-tab field `bx`: the bolt group's distance from the main part, measured along the secondary (blank = gap + edge distance, v69).
+  Dialog `TKD.T35` (web/v70/t35.js): Picture, Parts, Parameters (off), General, Weld prep, Copes, Bolts (146's, + bx), Design (off).
+- **Cases** (`tools/golden/cases/t35.js`): standard, odd, skew 30, skew 45 + bx (rule B gated, 0), t35_v1 / t35_v2 (video-faithful).
+  S9 golden `t35_skewed` changed (the fix); every other golden unchanged.
+- **Not built:** web extension plates (Parts), slotted holes as slots, Design / Analysis.
+
 ## Tcap · Cap plate detail (main session, 2026-11-29)
 - **Videos:** 1 `PCsGOmzmrhU` (Structural Arena, Tekla 2025: the presenter's PDF 8 THK cap plate 430 x 170, 15 typ.; Scrape.do frames);
   VIDEO_1.txt; help `conn_help_cap_plate_detail`. Candidate 2: `HRcZrDHWn8E` (Gani sk, Tutorial 32 "Cap Plate detail component";

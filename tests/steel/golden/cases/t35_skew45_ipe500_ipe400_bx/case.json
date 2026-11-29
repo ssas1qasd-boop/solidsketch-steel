@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T35",
+   [
+    0,
+    1
+   ],
+   {
+    "bx": 100,
+    "pitch": 75,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "IPE500 main beam, IPE400 secondary skewed 45 deg, the bolt group 100 from the main part along the secondary, 3 rows at 75.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     4000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     4242.640687119286,
+     4242.640687119285,
+     4000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t35_skew45_ipe500_ipe400_bx",
+ "pageErrors": []
+}

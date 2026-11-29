@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T35",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 12,
+    "rows": 1,
+    "t": 10
+   }
+  ]
+ ],
+ "description": "Video 1 (4fnkuZZYnjs, Tritio Darma, Tekla 2021 Educational, mm): a beam into a column flange (profiles never named: HEA300 column / IPE300 beam stand in, NOT from the video); Shear Pl Simple (35): Parts (02:00) Shear Plate t 10 (b / h blank), Btm Web Ext 10 x 100 (NOT built); Bolts (03:30) bolt size 12, 1 bolt row (the 3D shows one bolt), the rest blank (defaults).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t35_v1",
+ "pageErrors": []
+}

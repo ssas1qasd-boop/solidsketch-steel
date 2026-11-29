@@ -1,0 +1,18 @@
+T35 · Shear Pl Simple (35) · VIDEO 2
+URL: https://www.youtube.com/watch?v=0sJWxzgqeiA  (Keyack Technology Solutions, "KTS - Skewed Shear Tab in Tekla Structures", 13:33, inch)
+Description: "how to use Shear Pl Simple (35) instead of Shear plate simple (146) to more accurately control how detailing skewed shear tabs
+copes and dimensions to the bolt"; chapters 00:25 Why 146 doesn't work, 02:27 Connection 35 works better, 06:21 checker dimensions.
+Reads: Scrape.do frames 02:50, 04:00, 05:30 (frames/sd_0sJWxzgqeiA_*.png); read from the frames (Gemini quota used up).
+02:50: plan view: a girder with two secondaries at 45 deg; dialog "Shear Pl Simple (35)", preset "Skewed" (modify connection type);
+  Picture: the tab on the main part's web, the secondary coped at the top, gap field blank; status bar "Pick main part".
+04:00: Bolts: size / standard Default (3/4"), tolerance 1/16, thread in mat Yes, Site; slotted holes (3/16 in the shear plate, not built
+  as slots); vertical Top (values blank: defaults); horizontal: the bottom-left field 4" (the bolt group's distance from the main part);
+  the 3D: 4 bolts in one column, the secondary coped at the top, its end cut parallel to the girder web.
+05:30: plan view: the measured distance "4" (2"13/16, 2"13/16, 0")" from the girder web to the bolt line along the 45 deg secondary
+  (2 13/16 x sqrt 2 = 4"); the 3D: the tabs welded on the web along the skew, 4 bolts each; the catalog shows Shear Pl Simple (35) next
+  to Shear plate simple (146).
+Profiles never named (IPE600 girder / IPE450 secondary stand in, deep enough for 4 rows at 3").
+v69 was wrong here: the secondary was cut square at the gap from where its axis meets the web and coped square, so on a skew a flange
+corner ran into the web and under the girder's flange (rule B overlap); the tab started square on the axis (one corner in the web, one off).
+Result (t35_v2): the tab ends on the web face, the secondary cut and coped parallel to the web, 4 x M20 at 76.2, 101.6 from the web along
+the secondary; rule B 0; rule check green; app = web.
