@@ -25,7 +25,7 @@ class T146V2RecordingTest : T142RecordingBase() {
             shot("members")
             openCatalog("Shear plate simple")
             tab("Picture"); field("gap", "1.5875"); tab("Plates"); field("t", "12.7"); shot("dialog146_plates")
-            tab("Bolts"); pick("bolt", "M20"); field("tol", "1.5875"); field("posV", "88.9"); field("rows", "4"); field("pitch", "76.2"); field("e", "38.1")
+            tab("Bolts"); pick("bolt", "M20"); field("tol", "1.5875"); pick("refV", "Top"); pause(500); field("posV", "88.9"); field("rows", "4"); field("pitch", "76.2"); field("e", "38.1")
             field("cols", "3"); field("pitchH", "76.2"); field("eh", "38.1"); shot("dialog146_bolts")
             val cam = { look(Vec3(1200.0, 0.0, 6800.0), Vec3(-0.12, -1.0, 0.22), 8000.0) }
             val pairs = listOf(7400.0 to 2200.0, 6200.0 to 2600.0, 7300.0 to 1900.0, 6000.0 to 3000.0).map { (cz, bx) -> Vec3(0.0, -145.0, cz) to Vec3(bx, -5.0, 6775.0) }

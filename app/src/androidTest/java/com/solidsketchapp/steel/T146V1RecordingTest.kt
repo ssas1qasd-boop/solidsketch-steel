@@ -26,8 +26,9 @@ class T146V1RecordingTest : T142RecordingBase() {
             openCatalog("Shear plate simple")
             tab("Plates"); field("t", "12"); shot("dialog146_plates")   // the 150 tab length is the default for these bolts (gap 15 + 40 + 55 + 40)
             tab("Bolts"); field("rows", "2"); field("pitch", "70"); field("e", "40"); field("cols", "2"); field("pitchH", "55"); shot("dialog146_bolts")
-            val cam = { look(Vec3(800.0, 0.0, 3800.0), Vec3(-0.1, -1.0, 0.25), 6000.0) }
-            val pairs = listOf(-1500.0 to 2000.0, -1800.0 to 2500.0, -1200.0 to 1600.0, -2100.0 to 3000.0).map { (my, bx) -> Vec3(-6.0, my, 3775.0) to Vec3(bx, -4.0, 3850.0) }
+            // seen from above: the main beam's and the secondary's top flanges
+            val cam = { look(Vec3(800.0, 0.0, 4000.0), Vec3(0.25, -0.45, 1.0), 6000.0) }
+            val pairs = listOf(-1500.0 to 2000.0, -1800.0 to 2500.0, -1200.0 to 1600.0, -2100.0 to 3000.0).map { (my, bx) -> Vec3(0.0, my, 4000.0) to Vec3(bx, 0.0, 4000.0) }
             pickParts("T146", cam, pairs)
             assertTrue("tab ${count("SHEAR TAB")}", count("SHEAR TAB") == 1)
             views(c, "v1", 1000.0)
