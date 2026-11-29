@@ -2,7 +2,8 @@
 """Exact video frames through the Apify actor emttn/frameskim (owner standing rule 2026-11-28, docs/steel/PARITY.md "Video reading"):
 only the timestamps a component needs (dialog tabs, Modify, status bar, symbol, final 3D view), never whole videos; maxTotalChargeUsd on
 every run; every run's cost logged per component in docs/steel/parity/TIMES.md ("Apify Frameskim ledger"), with the month's running total.
-When the month's usage would pass USD 4.00 of the 5.00 plan, the tool refuses: ask the owner for phone screenshots instead.
+Before every run the account usage is checked; maxTotalChargeUsd is capped so a run cannot cross USD 4.00; at 4.00 the tool stops (owner
+2026-11-29): continue with tools/video/sdframe.py (Scrape.do) / HasData, or Gemini reads marked "read without frames".
 The token comes from APIFY_TOKEN and is never printed or written.
 
     python3 tools/video/frameskim.py [--hd] [--cap USD] -- <component> <video id> <start M:SS> <end M:SS> <every s> <max frames> <out dir>
@@ -29,13 +30,14 @@ def api(path, data=None):
 def ledger_total(cycle_start):
     """The run costs logged in TIMES.md for this cycle: Apify's monthly figure lags behind a run's own charge by minutes."""
     if not os.path.exists(TIMES): return 0.0
-    tot = 0.0
-    for l in open(TIMES).read().split(HDR, 1)[-1].splitlines():
+    tot = last = 0.0
+    sec = open(TIMES).read().split(HDR, 1)[-1]; sec = sec.split('\n## ', 1)[0]   # only this ledger (the Scrape.do ledger follows it)
+    for l in sec.splitlines():
         c = [x.strip() for x in l.split('|')]
         if len(c) > 9 and c[1][:4].isdigit() and c[1][:10] >= (cycle_start or '')[:10]:
-            try: tot += float(c[7].split()[0])
+            try: tot += float(c[7].split()[0]); last = max(last, float(c[8].split()[0]))
             except ValueError: pass
-    return tot
+    return max(tot, last)   # the month-total column carries Apify's own figure (3.8483 after T32 vs 3.792 summed)
 
 
 def month_usage():
@@ -62,10 +64,15 @@ def main():
     o = ap.parse_args()
     q = 'hd' if o.hd else 'standard'
     cap = o.cap if o.cap is not None else round((0.60 if o.hd else 0.06) + 0.004 * o.maxframes + 0.02, 2)
+    # owner 2026-11-29: check the account usage before EVERY run; the cap never lets a run cross USD 4.00; at 4.00 stop Apify and
+    # carry on with Scrape.do (tools/video/sdframe.py) / HasData, or Gemini reads marked "read without frames"
     used, cycle = month_usage()
-    if used + cap > LIMIT:
-        sys.exit(f'REFUSED: this month {used:.2f} USD + this run\'s cap {cap:.2f} USD would pass {LIMIT:.2f} of {PLAN:.2f}. '
-                 'Owner rule 2026-11-28: ask the owner for phone screenshots at the needed timestamps instead.')
+    floor = (0.60 if o.hd else 0.06) + 0.004 * o.maxframes   # the least a run of this kind is charged
+    cap = round(min(cap, LIMIT - used), 2)
+    if cap < floor:
+        sys.exit(f'APIFY STOP: this month {used:.2f} USD of {LIMIT:.2f}; a {q} run needs {floor:.2f}, only {max(0, LIMIT - used):.2f} left. '
+                 'Owner rule 2026-11-29: tell the owner in one line and continue with tools/video/sdframe.py (Scrape.do) / HasData, '
+                 'or Gemini reads marked "read without frames".')
     inp = {'mode': 'frames', 'url': f'https://www.youtube.com/watch?v={o.vid}', 'start': o.start, 'end': o.end, 'every': o.every, 'maxFrames': o.maxframes, 'quality': q}
     run = api(f'acts/emttn~frameskim/runs?maxTotalChargeUsd={cap}&waitForFinish=240', inp)['data']
     while run['status'] in ('READY', 'RUNNING'):

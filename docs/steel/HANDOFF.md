@@ -61,7 +61,11 @@ Also today: rule checks (edge distance only in plates with the bolt's own hole, 
 - **Owner (2026-11-29):** new API keys come with the next session; check the env keys there (never print them) before any video read.
 - **Gemini (free tier, one key):** all three used up on 2026-11-28 (3.6 / 3.7, 3.8, 3-flash-preview: true per-day quota IDs). Reset 08:00 UTC
   (10:00 Cairo). Order: 3.6 group → 3.8 group → 3-flash-preview; static reads for values; agentic only for timestamps / screening.
-- **Apify (cycle 2026-11-28 → 2026-12-27):** USD 3.85 of 5.00 used (six HD runs at 0.632 for T29 and T32, one standard at 0.00): at the USD 4
+- **Apify running total (cycle 2026-11-28 → 2026-12-27): USD 3.85 of 4.00** (six HD runs at 0.632 for T29 and T32). Owner rule 2026-11-29: the
+  tool checks usage before every run and caps it below 4.00; at 4.00 tell the owner in one line and continue with Scrape.do / HasData or
+  "read without frames". Now: APIFY STOP (0.15 left). This session's token reports 0.00 (another account?); the ledger total counts.
+- **Scrape.do (owner 2026-11-29):** works (`tools/video/sdframe.py`, 25 credits a call, 3 frames a call); 725 of 1,000 credits left.
+  HasData: 504 on its one test.
   stop: **no more Apify runs this cycle**; frames come from the owner's phone screenshots.
 - **Screenshot API (Geekflare):** works, but YouTube's embed page shows "Error 153" (no Referer possible); not usable for frames.
 - **YouTube Data API:** works.

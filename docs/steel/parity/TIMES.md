@@ -13,7 +13,9 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T24 | End plates (EP) | main session | 2026-11-29 01:45 | 2026-11-29 02:05 | 0.3 | 0 | 0 | - | BLOCKED: no T24 video (20 queries, 4 screened: 34 / 142); moved to the end of EP |
 
 ## Apify Frameskim ledger
-(owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
+(owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
+
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.85 of 4.00 (Apify STOP since 2026-11-29: 0.15 left, an HD run needs 0.62).**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|

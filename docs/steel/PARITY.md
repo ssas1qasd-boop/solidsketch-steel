@@ -125,6 +125,15 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
     writes it) and the component's TIMES.md row;
   - **budget:** when the month's usage would pass USD 4.00 of the 5.00 plan, the tool refuses: stop using Apify and ask the owner for phone
     screenshots instead (the cycle restarts on the plan's monthly date, 2026-11-28 -> 2026-12-27).
+  - **Spend rule (owner, 2026-11-29; replaces "ask for phone screenshots"):** before EVERY run the tool checks the month's spend (the larger of
+    Apify's `users/me/limits` figure and the ledger's month total) and caps `maxTotalChargeUsd` at USD 4.00 minus that spend, so no run can
+    cross 4.00. When the spend reaches 4.00 (or the room left is less than the run's least charge: HD 0.60 + 0.004 a frame), the tool
+    stops with "APIFY STOP": tell the owner in ONE line and **do not stop the work**: continue with the frame tools that work (Scrape.do
+    `sdframe.py`; HasData when it answers), or Gemini reads marked "read without frames". The running Apify total is kept in TIMES.md
+    (ledger, month-total column) and in HANDOFF.md ("Quotas and resets").
+  - 2026-11-29: the ledger's sum also counted the Scrape.do ledger's rows (USD 278.79 reported); fixed (only the Apify section is summed).
+    This session's `APIFY_TOKEN` reports USD 0.00 for the cycle (free plan, USD 5 cap) while the ledger holds USD 3.85 from the earlier
+    runs; the ledger total counts, so Apify stays stopped this cycle (0.15 left, an HD run needs 0.62).
 - **Gemini errors (`tools/video/vlib.py`, `quota_kind`, fixed 2026-11-28):** a 429 is a per-DAY quota only when a violated quotaId is per day
   (or the retry delay is over 10 minutes); any other 429 is the per-minute limit: wait the RetryInfo delay and retry the same model. 500 /
   503 ("high demand") = busy: retry later (60 / 120 / 180 s), never counted as a quota. The old test ("PerDay" anywhere in the error)
