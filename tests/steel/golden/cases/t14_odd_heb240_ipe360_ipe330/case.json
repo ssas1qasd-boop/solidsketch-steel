@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "co3": 10,
+    "co4": 10,
+    "pitch": 80,
+    "rows": 3,
+    "t1": 15,
+    "t2": 12,
+    "t3": 20,
+    "t4": 20
+   }
+  ]
+ ],
+ "description": "HEB240 column, IPE360 and IPE330 flat beams (different depths), end plates 15 / 12, cap plates 20, 3 bolt rows at 80, cap plates 10 beyond the column edges.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7380
+    ],
+    "p2": [
+     6000,
+     0,
+     7380
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7350
+    ],
+    "p2": [
+     -6000,
+     0,
+     7350
+    ],
+    "prof": "IPE330"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14_odd_heb240_ipe360_ipe330",
+ "pageErrors": []
+}

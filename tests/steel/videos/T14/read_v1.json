@@ -1,0 +1,293 @@
+{
+ "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+ "component": "Column - 2 beam (14)",
+ "model_asked": "gemini-3-flash-preview",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 44959,
+   "candidatesTokenCount": 2142,
+   "totalTokenCount": 110011,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 421
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 44538
+    }
+   ],
+   "thoughtsTokenCount": 62910,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main part (column)",
+     "profile": "W16x50",
+     "t": "01:23",
+     "how": "picked",
+     "sure": true
+    },
+    {
+     "role": "secondary part (left beam)",
+     "profile": "W16x40",
+     "t": "01:25",
+     "how": "picked",
+     "sure": true
+    },
+    {
+     "role": "secondary part (right beam)",
+     "profile": "W16x40",
+     "t": "01:27",
+     "how": "picked",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "01:56",
+     "end": "07:17",
+     "values": "Plate 3 + 4 type: 2 plates; Plate 3 thickness: 9/16; Plate 4 thickness: 9/16; Plate 1 thickness: 5/16; Plate 2 thickness: 5/16; Gap from ridge to plate 3: 1/16; Gap from ridge to plate 4: 1/16; Gap from beam edge to plate 1: 1/16; Gap from beam edge to plate 2: 1/16; Projection outside (left): -1/8; Projection outside (right): -1/8; Projection at top (left): -1/8; Projection at top (right): -1/8"
+    },
+    {
+     "tab": "Bolts 1-2",
+     "start": "07:17",
+     "end": "09:21",
+     "values": "Bolt size: 3/4; Tolerance: 1/16; Number of bolts: 4; Spacing: 3\"; Edge distance: 2\"; Number of columns: 2; Spacing: 3 1/2\""
+    },
+    {
+     "tab": "Bolts 3",
+     "start": "09:21",
+     "end": "11:08",
+     "values": "Bolt size: 3/4; Tolerance: 1/16; Edge distance: 2\"; Number of columns: 2; Spacing: 4\"; Edge distance: 2\"; Number of bolts: 2; Spacing: 3 1/2\""
+    },
+    {
+     "tab": "Bolts 4",
+     "start": "11:08",
+     "end": "11:44",
+     "values": "Bolt size: 3/4; Tolerance: 1/16; Edge distance: 2\"; Number of bolts: 2; Spacing: 4\"; Edge distance: 2\"; Number of columns: 2; Spacing: 3.5\""
+    }
+   ],
+   "presses": [
+    {
+     "t": "01:31",
+     "button": "middle mouse button"
+    },
+    {
+     "t": "02:18",
+     "button": "Modify"
+    },
+    {
+     "t": "02:38",
+     "button": "Modify"
+    },
+    {
+     "t": "03:07",
+     "button": "Modify"
+    },
+    {
+     "t": "04:49",
+     "button": "Modify"
+    },
+    {
+     "t": "05:25",
+     "button": "Modify"
+    },
+    {
+     "t": "05:56",
+     "button": "Modify"
+    },
+    {
+     "t": "06:45",
+     "button": "Modify"
+    },
+    {
+     "t": "07:06",
+     "button": "Modify"
+    },
+    {
+     "t": "08:05",
+     "button": "Modify"
+    },
+    {
+     "t": "10:02",
+     "button": "Modify"
+    },
+    {
+     "t": "10:56",
+     "button": "Modify"
+    },
+    {
+     "t": "11:18",
+     "button": "Modify"
+    },
+    {
+     "t": "11:37",
+     "button": "Modify"
+    },
+    {
+     "t": "11:38",
+     "button": "Modify"
+    },
+    {
+     "t": "11:44",
+     "button": "Modify"
+    },
+    {
+     "t": "11:45",
+     "button": "Apply"
+    },
+    {
+     "t": "11:46",
+     "button": "OK"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "01:23",
+     "text": "Pick main part",
+     "sure": true
+    },
+    {
+     "t": "01:25",
+     "text": "Pick secondary part",
+     "sure": true
+    },
+    {
+     "t": "01:27",
+     "text": "Pick secondary part",
+     "sure": true
+    },
+    {
+     "t": "01:28",
+     "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+     "sure": true
+    },
+    {
+     "t": "01:31",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "01:35",
+     "text": "0 objects selected",
+     "sure": true
+    },
+    {
+     "t": "01:56",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "02:18",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "02:38",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "03:07",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "04:49",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "05:25",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "05:56",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "06:45",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "07:06",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "08:05",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "10:02",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "10:56",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "11:18",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "11:37",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "11:38",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "11:44",
+     "text": "1 objects selected",
+     "sure": true
+    },
+    {
+     "t": "11:47",
+     "text": "0 objects selected",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "01:32",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "01:56",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "11:47",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    }
+   ],
+   "units": "inch",
+   "notes": "The component is 'Column - 2 beam (14)'."
+  }
+ },
+ "pass2": [],
+ "rotations": []
+}

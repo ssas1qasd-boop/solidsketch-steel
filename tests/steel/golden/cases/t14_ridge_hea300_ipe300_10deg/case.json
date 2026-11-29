@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14",
+   [
+    0,
+    1,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column under a ridge: two IPE300 rafters falling 10 deg away from it, Column - 2 beams (14), 2 plates (each on its rafter's slope, the column chamfered twice).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7319.85938274401
+    ],
+    "p2": [
+     5908.846518073248,
+     0,
+     6277.970316742428
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7319.85938274401
+    ],
+    "p2": [
+     -5908.846518073248,
+     0,
+     6277.970316742428
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t14_ridge_hea300_ipe300_10deg",
+ "pageErrors": []
+}

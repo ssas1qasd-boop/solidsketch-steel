@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14",
+   [
+    0,
+    1,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column, two flat IPE300 beams resting on its top, Column - 2 beams (14) with the defaults: end plates 10, cap plates 15 (2 plates) over the column, Bolts 1-2 2 x 2, Bolts 3 / 4 2 x 2.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7315
+    ],
+    "p2": [
+     6000,
+     0,
+     7315
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7315
+    ],
+    "p2": [
+     -6000,
+     0,
+     7315
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14_std_hea300_ipe300",
+ "pageErrors": []
+}

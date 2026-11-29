@@ -1,0 +1,75 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "pitch": 100,
+    "rows": 2
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE300 rafters falling 5 and 12 deg: each cap plate on its rafter's slope; the bolt rows measured from the lower beam top.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7316.203248826155
+    ],
+    "p2": [
+     5977.168188550473,
+     0,
+     6793.268792340205
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7322.0372873824845
+    ],
+    "p2": [
+     -5868.885604402834,
+     0,
+     6074.567142475928
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t14_unequal_hea300_ipe300_5_12deg",
+ "pageErrors": []
+}
