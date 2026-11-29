@@ -380,6 +380,14 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status: ✓** (2026-11-29): CI 46266310270 on 87aa50e green, the recording to the end, parity PNG t1002_v1; delivered through PR #10
   (merge commit).
 
+## T146 · Shear plate simple (146): the two-video check of the R13 fix (main session, 2026-11-29)
+- **Owner rule (2026-11-29):** T146 is fixed in R13 (C12 / C14 / C17): no rebuild, every R13 golden and match unchanged, only the two-video
+  check. Done that way: the generator is NOT changed; the full suite shows 0 golden files changed.
+- **Videos:** 1 `LYAoWG4MWF4` (Mohamed Magdi, mm: tab 12 x 150 x 150, 2 x 2 bolts; Bolts tab not framed: spacings read without frames),
+  2 `MrhM4X9opLo` (FACE EDUCATION, inch: tab 1/2", gap 1/16", 4 rows x 3 columns at 3", Top 3 1/2", edges 1 1/2"); VIDEO_1 / VIDEO_2.txt.
+- **Cases** (`tools/golden/cases/t146v.js`, video-faithful): t146_v1 / t146_v2: rule B 0, rule check green, app = web.
+- **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
+
 ## Tcap · Cap plate detail (main session, 2026-11-29)
 - **Videos:** 1 `PCsGOmzmrhU` (Structural Arena, Tekla 2025: the presenter's PDF 8 THK cap plate 430 x 170, 15 typ.; Scrape.do frames);
   VIDEO_1.txt; help `conn_help_cap_plate_detail`. Candidate 2: `HRcZrDHWn8E` (Gani sk, Tutorial 32 "Cap Plate detail component";

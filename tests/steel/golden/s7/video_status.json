@@ -801,6 +801,143 @@
     "level": 2
    }
   },
+  "t146_v1": {
+   "k": "T146",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       -3000,
+       4000
+      ],
+      "p2": [
+       0,
+       3000,
+       4000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       4000
+      ],
+      "p2": [
+       6000,
+       0,
+       4000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t": 12,
+    "tb": 150,
+    "rows": 2,
+    "pitch": 70,
+    "e": 40,
+    "cols": 2,
+    "pitchH": 55
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    3812.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "03:00",
+      "where": "status bar (frame sd_LYAoWG4MWF4_3-00.png)",
+      "text": "Information: polygon depth value put as zero"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (03:00 / 12:30, frames)",
+    "noWarning": "Tekla shows only the information line, no warning"
+   }
+  },
+  "t146_v2": {
+   "k": "T146",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t": 12.7,
+    "gap": 1.5875,
+    "bolt": 20,
+    "tol": 1.5875,
+    "refV": "Top",
+    "posV": 88.9,
+    "rows": 4,
+    "pitch": 76.2,
+    "e": 38.1,
+    "cols": 3,
+    "pitchH": 76.2,
+    "eh": 38.1
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6775
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "19:00",
+      "where": "status bar (frame sd_MrhM4X9opLo_19-00.png)",
+      "text": "Outdated component was updated to match the current component definition."
+     }
+    ],
+    "expect": [],
+    "symbol": "not readable",
+    "noWarning": "No warning readable in the frames"
+   }
+  },
   "t2_v2": {
    "k": "T2",
    "members": [
