@@ -29,13 +29,13 @@
       { name: 'Parts', parts: [['Top plate', 'TOP PLATE', { t: 'ttp' }], ['Bottom plate', 'BOTTOM PLATE', { t: 'tbp' }], ['Middle plate', 'MIDDLE PLATE', { t: 'tmp' }],
         ['End plate 1', 'END PLATE', { t: 'tp', b: 'pb1', h: 'ph1' }], ['End plate 2', 'END PLATE', { t: 'tp2', b: 'pb2', h: 'ph2' }]],
         groups: [offG('Not used', ['Upper haunches', 'Lower haunches', 'Top stiffener', 'Bottom stiffener', 'Middle stiffener', 'End plate 1 vertical offset'])] },
+      // tabs as both videos (Tekla 2020 / 2021): no 'Top/bottom plate' tab (Tekla 2025's help adds one: front stiffener distance / angle, not built)
       { name: 'Parameters', groups: [['Stiffeners', [TKF('scr', 'Stiffener creation', { type: 'sel', dv: 'auto', opts: [tkOpt('auto', 'Full', 'on'), tkOpt('both', 'Full, both sides of the main part', 'on'), tkOpt('none', 'No stiffeners', 'off')],
         note: 'Full: the column stiffeners at the stub\'s flange levels (End plate 144\'s Stiffeners, C13), for a column with the stub on its flange' })]],
         ['Chamfers (at the main part)', [TKF('cht', 'Chamfer type', { type: 'sel', dv: 'line', opts: [tkOpt('line', 'Line chamfer'), tkOpt('none', 'No chamfer')] }),
           TKF('ch1', 'Top and bottom plates: 1 horizontal'), TKF('ch2', 'Top and bottom plates: 2 vertical'), TKF('cm1', 'Middle plate: 1 horizontal'), TKF('cm2', 'Middle plate: 2 vertical')]],
         offG('Not used', ['Stiffener gap 1 / 2', 'Stiffener positions 1 / 2', 'Convex / concave arc chamfer'])] },
       tab('General'),
-      { name: 'Top/bottom plate', groups: [offG('Not used', ['1 · Distance from the beam\'s exterior face to the front stiffener', '2 · Front stiffener angle'])] },
       { name: 'Bolts', pic: 'bolts', dims: [
         TKF('posV', '2', { at: [8, 18], ph: 'auto', tip: 'Dimension for vertical bolt group position, from the reference 1 (Top / Middle / Below)' }),
         TKF('pitches', '7', { type: 'list', at: [8, 34], tip: 'Bolt spacing, vertical (one value per space)', ph: 'e.g. 70 70' }),
