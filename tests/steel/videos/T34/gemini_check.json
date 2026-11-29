@@ -1,0 +1,24 @@
+{
+  "bolt_size": "15.88",
+  "bolt_standard": "A325N",
+  "rows": "2",
+  "pitch": "65.00",
+  "gauge": "50.00",
+  "picture": {
+    "left_outer": "50.00",
+    "left_inner": "45.00",
+    "right_inner": "45.00",
+    "right_outer": "50.00"
+  },
+  "times": {
+    "bolt_size": "01:39",
+    "bolt_standard": "01:36",
+    "rows": "01:59",
+    "pitch": "02:01",
+    "gauge": "01:52",
+    "left_outer": "02:23",
+    "left_inner": "03:26",
+    "right_inner": "03:31",
+    "right_outer": "02:27"
+  }
+}

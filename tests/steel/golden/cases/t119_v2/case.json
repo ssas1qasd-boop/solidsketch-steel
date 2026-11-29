@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T119",
+   [
+    0,
+    1
+   ],
+   {
+    "bdel": "2 3",
+    "bolt": 20,
+    "ch1": 10,
+    "ch2": 10,
+    "cht": "line",
+    "cm1": 10,
+    "cm2": 10,
+    "cols": 2,
+    "d1": 150,
+    "d2": 0,
+    "gauge": 75,
+    "pb1": 250,
+    "pb2": 200,
+    "ph1": 250,
+    "ph2": 200,
+    "pitch": 75,
+    "pitches": "",
+    "posV": "",
+    "refV": "Middle",
+    "rows": 2,
+    "tbp": 12,
+    "tmp": 12,
+    "tol": 2,
+    "tp": 12,
+    "tp2": 12,
+    "ttp": 12
+   }
+  ]
+ ],
+ "description": "Video 2 (zm2QFxS07Xs, Engr Maidul, Tekla 2021, mm): ISMB400 column, ISMB150 beam on its flange (built-up equivalents BI400-8.9-140-16 / BI150-4.8-80-7.6 with the ISMB dimensions, NOT the catalog sections); Picture stub 150, end plates 0 apart, offsets 0; Parts top / bottom / middle plate 12, end plate 1 12 x 250 x 250, end plate 2 12 x 200 x 200; Parameters chamfers 10 x 10 (top / bottom and middle plates); Bolts M20 8.8XOX, tolerance 2, Middle, 2 x 2 at 75, bolts \"2 3\" deleted (12:37). The upper haunch (t 12 typed at 06:21) is NOT built: no frame of its shape (read without frames).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "BI400-8.9-140-16",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     5000,
+     0,
+     7000
+    ],
+    "prof": "BI150-4.8-80-7.6"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t119_v2",
+ "pageErrors": []
+}

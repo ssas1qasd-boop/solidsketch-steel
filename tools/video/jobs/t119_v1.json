@@ -1,0 +1,51 @@
+{
+ "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+ "component": "Stub connection (119)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures (recent version), imperial, English (Gani sk, Tutorial 59 'How to Create Stub Connection in Tekla'). Stub connection (119): a short stub of beam welded to the column (main part) with an end plate bolted to the beam (secondary); dialog title 'Stub connection (119)' seen 2:17-9:59; tabs Picture, Parts, Parameters, General, Bolts.",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "01:30",
+   "ask": "the members: column and beam profiles (property pane, labels, typed text, narration), grid, levels, slope / skew."
+  },
+  {
+   "start": "01:30",
+   "end": "03:00",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "03:00",
+   "end": "04:30",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "04:30",
+   "end": "06:00",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "09:00",
+   "end": "10:30",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions)."
+  },
+  {
+   "start": "10:20",
+   "end": "11:35",
+   "ask": "the final 3D result of the Stub connection (119): stub length and profile, end plate size, bolts (count, size, layout), stiffeners, welds; status bar text; symbol colour; any later dialog edits."
+  }
+ ],
+ "pause": 40
+}

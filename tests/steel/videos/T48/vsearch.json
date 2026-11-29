@@ -1,0 +1,1316 @@
+{
+ "component": "T48",
+ "names": [
+  "Spacer plate"
+ ],
+ "queries": [
+  "tekla \"spacer plate\"",
+  "tekla spacer plate 48",
+  "tekla 垫板 端板 48",
+  "tekla распорная пластина 48"
+ ],
+ "scrapedo_credits": 8,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"spacer plate\"",
+   "status": 200,
+   "hits": 6
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"spacer plate\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"spacer plate\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"spacer plate\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla spacer plate 48",
+   "status": 200,
+   "hits": 15
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla spacer plate 48",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla spacer plate 48",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla spacer plate 48",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 垫板 端板 48",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 垫板 端板 48",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 垫板 端板 48",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 垫板 端板 48",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla распорная пластина 48",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla распорная пластина 48",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla распорная пластина 48",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla распорная пластина 48",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "o8RGX6I_DM8",
+   "url": "https://www.youtube.com/watch?v=o8RGX6I_DM8",
+   "title": "Tekla Structures 2016i-Tutorial-23_Sample Projects (Lean Roof Shed)-Part-7 (Spacer Plate Connection)",
+   "by": "AKSHAYAA DESIGNS",
+   "len": "54:58",
+   "desc": "Welcome to Akshayaa Designs YouTube Channel This channel does not promote or encourage any illegal activities. All contents ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "9XeQ3qmBiTk",
+   "url": "https://www.youtube.com/watch?v=9XeQ3qmBiTk",
+   "title": "Twin Angle With Spacer Plate",
+   "by": "Gaming style",
+   "len": "0:37",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nEo-rMVANBg",
+   "url": "https://www.youtube.com/watch?v=nEo-rMVANBg",
+   "title": "Cummins 6.7L Grid Air Heater Delete Installation!",
+   "by": "POINTBLANKPERFORMANCE",
+   "len": "24:48",
+   "desc": "I want to REMOVE my Grid Air Heater and install a Billet Intake Air Spacer Plate! “Grid Air Heater Delete “Today on the PBP ...",
+   "names_component": true,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "o8RGX6I_DM8",
+   "url": "https://www.youtube.com/watch?v=o8RGX6I_DM8",
+   "title": "Tekla Structures 2016i-Tutorial-23_Sample Projects (Lean Roof Shed)-Part-7 (Spacer Plate Connection)",
+   "by": "AKSHAYAA DESIGNS",
+   "len": "54:58",
+   "desc": "Welcome to Akshayaa Designs YouTube Channel This channel does not promote or encourage any illegal activities. All contents ...",
+   "names_component": true,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "9XeQ3qmBiTk",
+   "url": "https://www.youtube.com/watch?v=9XeQ3qmBiTk",
+   "title": "Twin Angle With Spacer Plate",
+   "by": "Gaming style",
+   "len": "0:37",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "h3Esq2eXzKw",
+   "url": "https://www.youtube.com/watch?v=h3Esq2eXzKw",
+   "title": "Tekla Structures Tutorial 66 | How to Create Twin Profile Connection Plate in Tekla",
+   "by": "Gani sk",
+   "len": "11:36",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 66 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "EJ6QbBgGmkU",
+   "url": "https://www.youtube.com/watch?v=EJ6QbBgGmkU",
+   "title": "Tekla Structures 2016i-Tutorial-22_Sample Projects(Lean Roof Shed)-Part-6Custom Component Connection",
+   "by": "AKSHAYAA DESIGNS",
+   "len": "19:40",
+   "desc": "Welcome to Akshayaa Designs YouTube Channel This channel does not promote or encourage any illegal activities. All contents ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HLOA9Ej79Fo",
+   "url": "https://www.youtube.com/watch?v=HLOA9Ej79Fo",
+   "title": "Learning Tekla Structures made easy by Cognitio",
+   "by": "Edu Cognitio",
+   "len": "27:40",
+   "desc": "Learning Tekla Structures made easy by Vinay Mane. Learn how to use Tekla Structures for BIM, modeling and creating views.",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "omWWqK-q1uE",
+   "url": "https://www.youtube.com/watch?v=omWWqK-q1uE",
+   "title": "Tekla Structures | CAD-ART Plugin #420. Flanged Joint with Ribs MOLODECHNO 1.460.3",
+   "by": "SAPR-ART",
+   "len": "1:06",
+   "desc": "A flange joint with ribs according to the 1.460.3 \"Molodechno\" series in Tekla Structures in one click? Learn more at: https ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1njUoBUEPk",
+   "url": "https://www.bilibili.com/video/BV1njUoBUEPk",
+   "title": "Tekla钢节点绘制-（2）柱和梁的建模",
+   "by": "设计维修保养资料",
+   "len": "15:36",
+   "desc": "视频中CAD图纸：tekla-钢结构节点07.dwg\n下载链接：https://www.123865.com/s/8YBgvd-A5CN?pwd=VMbn#\n提取码：VMbn\n通过网盘分享的文件：Tekla Structures 2025\n下载链接: https://pan.baidu.com/s/1LdZw3Z8qS-EpABPPhODiDQ?pwd=2k4g 提取码: 2k4g \n通过网盘分享的文件：tekla2025安装说明.docx\n下载链接: https://pan.baidu.com/s/1Q",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qN411V71S",
+   "url": "https://www.bilibili.com/video/BV1qN411V71S",
+   "title": "TerraMatch",
+   "by": "头画掉光光",
+   "len": "161:7",
+   "desc": "互联网",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12h4y1w72w",
+   "url": "https://www.bilibili.com/video/BV12h4y1w72w",
+   "title": "ConstellationDesign",
+   "by": "kaikai10006",
+   "len": "1:41",
+   "desc": "面向大规模星座设计分析需求，可构建Walker、Rosette等多类星座，同时支持对大规模星座多角度二维、三维可视化显示，并可通过添加传感器、接收器等附属对象，分析星座对地覆盖、星间通信等性能，支撑大规模星座构型设计及在轨任务分析。",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11L411i7Vf",
+   "url": "https://www.bilibili.com/video/BV11L411i7Vf",
+   "title": "Tekla建模--彩板排版及包边",
+   "by": "SST钢构人",
+   "len": "1:4",
+   "desc": "钢结构详图设计，TEKLA建模好助手",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12Q4y187bV",
+   "url": "https://www.bilibili.com/video/BV12Q4y187bV",
+   "title": "Tekla节点插件视频教程-ST009A十字柱与箱形柱拼接节点",
+   "by": "Tekla石头哥",
+   "len": "4:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hb42177tk",
+   "url": "https://www.bilibili.com/video/BV1Hb42177tk",
+   "title": "Tekla节点插件视频教程-ST408B 直衍架",
+   "by": "Tekla石头哥",
+   "len": "5:0",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XL411g7VE",
+   "url": "https://www.bilibili.com/video/BV1XL411g7VE",
+   "title": "如何使用tekla创建波浪板",
+   "by": "黄老师钢结构tekla教学",
+   "len": "1:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48",
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QP411g7bp",
+   "url": "https://www.bilibili.com/video/BV1QP411g7bp",
+   "title": "Tekla柱间支撑",
+   "by": "bili_64635284384",
+   "len": "82:40",
+   "desc": "BIM钢结构tekla软件实训",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zp4y1u7g6",
+   "url": "https://www.bilibili.com/video/BV1zp4y1u7g6",
+   "title": "Tekla建模.通廊（桁架）和支架的建模",
+   "by": "SST钢构人",
+   "len": "1:12",
+   "desc": "SSTekla快速建模工具和插件",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11h411z7HD",
+   "url": "https://www.bilibili.com/video/BV11h411z7HD",
+   "title": "Tekla多边形板拆分",
+   "by": "梦缘97",
+   "len": "0:29",
+   "desc": "Tekla建模中多边形板的拆分。",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11w411p75r",
+   "url": "https://www.bilibili.com/video/BV11w411p75r",
+   "title": "Tekla节点插件视频教程-ST104梁与柱弱轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "11:17",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"spacer plate\"",
+    "tekla spacer plate 48",
+    "tekla 垫板 端板 48",
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mZEAOWxL1e0",
+   "url": "https://www.youtube.com/watch?v=mZEAOWxL1e0",
+   "title": "Metastream TSKS / TSCS couplings features and benefits | John Crane",
+   "by": "John Crane",
+   "len": "2:38",
+   "desc": "John Crane's Metastream T Series metallic membrane couplings, incorporate scalloped, stainless-steel, flexible membranes.",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVct-bYjIQ0",
+   "url": "https://www.youtube.com/watch?v=WVct-bYjIQ0",
+   "title": "Top 4 Glock 43X/48 MOS Holosun Red & Green Dot Sights + Adapter Plates",
+   "by": "Freedom Gorilla",
+   "len": "8:33",
+   "desc": "In this video we cover the best Holosun Red & Green dot optics and adapter plates you can mount on your Glock 43x MOS or ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7wbG4Mj69ts",
+   "url": "https://www.youtube.com/watch?v=7wbG4Mj69ts",
+   "title": "JagerWerks MOS+, the Glock MOS improved!",
+   "by": "JagerWerks",
+   "len": "0:57",
+   "desc": "The JagerWerks MOS+ plate and upgrade were designed to make the factory Glock MOS more reliable. Better material, more ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-a7VUSK4gmM",
+   "url": "https://www.youtube.com/watch?v=-a7VUSK4gmM",
+   "title": "Avoid This Common Shimano Crank Installation Pitfall",
+   "by": "BBInfinite",
+   "len": "2:13",
+   "desc": "Rank amateurs and seasoned vets alike are lulled into complacency by the simplicity of a Shimano crank install. There are a few ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WYMuMyUd3jI",
+   "url": "https://www.youtube.com/watch?v=WYMuMyUd3jI",
+   "title": "Flanges manufacturers, Industrial Pipe Flange(ASME/ANSI B16.5/B16.47) Stockist in India",
+   "by": "Micron Steel Tubes (Micron Steel & Tubes)",
+   "len": "0:20",
+   "desc": "http://www.micronsteel.com/ Contact Us : Phone: 022 67439119 Tele fax:022 2380 4268 Email: info@micronsteel.com We ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nEo-rMVANBg",
+   "url": "https://www.youtube.com/watch?v=nEo-rMVANBg",
+   "title": "Cummins 6.7L Grid Air Heater Delete Installation!",
+   "by": "POINTBLANKPERFORMANCE",
+   "len": "24:48",
+   "desc": "I want to REMOVE my Grid Air Heater and install a Billet Intake Air Spacer Plate! “Grid Air Heater Delete “Today on the PBP ...",
+   "names_component": true,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "omppa4Zo7lE",
+   "url": "https://www.youtube.com/watch?v=omppa4Zo7lE",
+   "title": "Adapt any Engine to any Transmission with this DIY Adapter Plate Toyota C60 to Mitsubishi 3a92",
+   "by": "DirtGearTv",
+   "len": "29:05",
+   "desc": "In this vid I'm making a simple diy adapter plate to mate a Mitsubishi 3a92 to a Toyota c60 transmission. This transmission adapter ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BEWXD8CrnwQ",
+   "url": "https://www.youtube.com/watch?v=BEWXD8CrnwQ",
+   "title": "How to Install a Valve Body: 4L60E",
+   "by": "Nick's Transmissions",
+   "len": "31:49",
+   "desc": "I show the viewer how to install the valve body onto a 2001 4L60E. I also show the installation of the separator plate, gasket set, ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ePCBiJ2-oT4",
+   "url": "https://www.youtube.com/watch?v=ePCBiJ2-oT4",
+   "title": "MILSPIN How to install a Glock Slide Back Plate",
+   "by": "MILSPIN",
+   "len": "1:55",
+   "desc": "Visit milspin.com to purchase our veteran crafted products. 1. Clear your weapon 2. Remove the slide 3. Depress the spacer ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AbHZMtBLp1o",
+   "url": "https://www.youtube.com/watch?v=AbHZMtBLp1o",
+   "title": "Snowy Book Cafe: Winter Lofi Jazz Playlist",
+   "by": "soriva lofi",
+   "len": "2:51:26",
+   "desc": "Welcome to the snowy book cafe, where gentle jazz melodies fill the air as white snow softly blankets the world outside. Immerse ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3evHN2plDJA",
+   "url": "https://www.youtube.com/watch?v=3evHN2plDJA",
+   "title": "Blown Cummins ISB 6.7 Teardown Part 1 (Top End)",
+   "by": "Rydemore Heavy Duty Truck Parts Inc.",
+   "len": "16:21",
+   "desc": "In this video we will show you how to teardown the top end of a Cummins ISB 6.7 we will also show you what could have possibly ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7oWip00iXbo",
+   "url": "https://www.youtube.com/watch?v=7oWip00iXbo",
+   "title": "Not an Object. Not a Realm. Just Convenient Math.",
+   "by": "Curt Jaimungal",
+   "len": "2:14:31",
+   "desc": "In today's episode, Jacob Barandes, a physicist specializing in quantum mechanics, explores groundbreaking ideas on ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "JLtTENVLK2M",
+   "url": "https://www.youtube.com/watch?v=JLtTENVLK2M",
+   "title": "Hyundai Getz - Rear Wheel Bearing (HD)",
+   "by": "REBUILD Lab",
+   "len": "15:15",
+   "desc": "The rear bearing did made noise so it had to be replaced. Never did that before and as it went on I thought it will be possible to ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AyHiFWs4zt4",
+   "url": "https://www.youtube.com/watch?v=AyHiFWs4zt4",
+   "title": "Structure Fabrication and Erection work - CPC Plant",
+   "by": "APOGEE INDUSTRIES",
+   "len": "3:07",
+   "desc": "Products and Services: Metal Fabrication Work. • Heavy Structure Fabrication, Ladder, Stair Case and Handrail Fabrication, ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zV_S-Cv6U4k",
+   "url": "https://www.youtube.com/watch?v=zV_S-Cv6U4k",
+   "title": "Why the Sea of Azov Is the Most Dangerous Sea in the World",
+   "by": "GOLOVOLOM TV",
+   "len": "25:19",
+   "desc": "The Sea of Azov is not just a warm “kiddie pool” for family holidays. It is an ecological disaster zone filled with ...",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17b411A7x9",
+   "url": "https://www.bilibili.com/video/BV17b411A7x9",
+   "title": "Conrad Potain MDT 389 Tower Crane by Cranes Etc TV_高清",
+   "by": "账号已注销",
+   "len": "6:54",
+   "desc": "优酷\ncrane etc",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pD4y1P7zZ",
+   "url": "https://www.bilibili.com/video/BV1pD4y1P7zZ",
+   "title": "Tekla教学-牛腿、梁柱节点和女儿墙柱的创建",
+   "by": "春柳恋秋枫",
+   "len": "34:34",
+   "desc": "针对tekla模型和图纸创建的教学视频",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ca411175W",
+   "url": "https://www.bilibili.com/video/BV1ca411175W",
+   "title": "TEKLA多用户建模",
+   "by": "钢结构-冯美炫",
+   "len": "15:57",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hZ4y1g7Tk",
+   "url": "https://www.bilibili.com/video/BV1hZ4y1g7Tk",
+   "title": "Tekla节点插件视频教程---ST802A拉条节点",
+   "by": "Tekla石头哥",
+   "len": "7:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48",
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gg4y1W7Mu",
+   "url": "https://www.bilibili.com/video/BV1Gg4y1W7Mu",
+   "title": "Tekla-图纸视图对齐",
+   "by": "艾构软件",
+   "len": "0:31",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HV4y1175J",
+   "url": "https://www.bilibili.com/video/BV1HV4y1175J",
+   "title": "极简工具（Tekla调图插件）-箱型柱标注详细介绍",
+   "by": "极简工具",
+   "len": "2:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla spacer plate 48"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VFOcQ_YefSM",
+   "url": "https://www.youtube.com/watch?v=VFOcQ_YefSM",
+   "title": "My Wife Took Our Daughter Because I Was Poor… 6 Years Later I Found My Girl Living in Their Garage",
+   "by": "Regret Recaps",
+   "len": "1:11:48",
+   "desc": "☕ Enjoyed the story? You can say thanks with a coffee: https://ko-fi.com/regretrecaps\n🎧 Every story is also a free podcast on ...",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18u411S7ZT",
+   "url": "https://www.bilibili.com/video/BV18u411S7ZT",
+   "title": "tekla怎么创建QQ355B和花纹板材质",
+   "by": "晴天跑路",
+   "len": "8:52",
+   "desc": "欢迎加入tekla学习交流群：371712980。进行交流学习",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nN411e7cb",
+   "url": "https://www.bilibili.com/video/BV1nN411e7cb",
+   "title": "2-2、AB16 檩托板节点Z&C",
+   "by": "Tekla插件商店",
+   "len": "47:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gfL16sEDD",
+   "url": "https://www.bilibili.com/video/BV1gfL16sEDD",
+   "title": "906拉条垫板",
+   "by": "果芯数创",
+   "len": "1:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16u4y117qB",
+   "url": "https://www.bilibili.com/video/BV16u4y117qB",
+   "title": "tekla2020自定义组件---柱顶板",
+   "by": "时程分析小菜鸡",
+   "len": "13:13",
+   "desc": "初学tekla2020，记录学习过程中所遇到的一些小困难，欢迎志同道合者一起讨论。",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14v421k7Lc",
+   "url": "https://www.bilibili.com/video/BV14v421k7Lc",
+   "title": "Tekla节点插件视频教程-ST003A 端板节点",
+   "by": "Tekla石头哥",
+   "len": "3:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H3411z7v9",
+   "url": "https://www.bilibili.com/video/BV1H3411z7v9",
+   "title": "Tekla二次开发-ST817雨棚拉杆",
+   "by": "Tekla石头哥",
+   "len": "3:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mC4y1D7ei",
+   "url": "https://www.bilibili.com/video/BV1mC4y1D7ei",
+   "title": "柱脚底板",
+   "by": "tekla文远",
+   "len": "0:33",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cux66SE6v",
+   "url": "https://www.bilibili.com/video/BV1cux66SE6v",
+   "title": "TEKLA圆弧板，包板，喇叭板-5元（代售）",
+   "by": "天津市大橙子",
+   "len": "1:51",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GR4reaEcc",
+   "url": "https://www.bilibili.com/video/BV1GR4reaEcc",
+   "title": "QM631门刚柱梁节点.端板连接",
+   "by": "SST钢构人",
+   "len": "10:42",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14SH9zNEPn",
+   "url": "https://www.bilibili.com/video/BV14SH9zNEPn",
+   "title": "QM631门刚柱梁节点.端板BBFL",
+   "by": "SST钢构人",
+   "len": "10:42",
+   "desc": "QM631门刚柱梁节点.端板",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv411w7Yw",
+   "url": "https://www.bilibili.com/video/BV1kv411w7Yw",
+   "title": "20、Tekla添加腹板加劲肋",
+   "by": "Tekla软件",
+   "len": "2:45",
+   "desc": "在本课程中，您将学习如何在梁上添加腹板加劲肋。\n腹板加劲肋是用来增加梁腹板的抗剪承载力。\n您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Bh411q79v",
+   "url": "https://www.bilibili.com/video/BV1Bh411q79v",
+   "title": "Tekla节点插件视频教程-ST603变截面边柱",
+   "by": "Tekla石头哥",
+   "len": "13:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla 垫板 端板 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FaWi6hE4Z",
+   "url": "https://www.bilibili.com/video/BV1FaWi6hE4Z",
+   "title": "俄语/俄罗斯歌曲《Ты залип》",
+   "by": "哎呦不錯嘛",
+   "len": "2:9",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16j421U7x9",
+   "url": "https://www.bilibili.com/video/BV16j421U7x9",
+   "title": "X推歌单|JONY|《Kometa》|俄语|Там вдали падала Луна   在某个遥远的地方 月亮正在下落",
+   "by": "喜欢就杀啊",
+   "len": "2:42",
+   "desc": "Лечу к тебе я словно комета\n我向你飞去 像彗星一样\n\nБуря мглою небо кроет\n暴风雨让天空被黑暗笼罩\nВихри снежные крутя\n雪花旋转着飘落\n\nТам вдали падала Луна\n在某个遥远的地方 月亮正在下落\n\nТы просто подойди и ко мне да\n来找我吧\n\nps:视频仅用于歌曲推荐，支持正版\n听歌……自感",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kR4y1H7JJ",
+   "url": "https://www.bilibili.com/video/BV1kR4y1H7JJ",
+   "title": "【海拉提·努尔塔斯】Кайрат Нуртас концерт \"Жүрегімді махаббатым өртесін\" [Толық Нұсқа]2015",
+   "by": "舰长Booo",
+   "len": "108:28",
+   "desc": "https://m.youtube.com/watch?v=OYRQCJf7x6I\n海拉提·努尔塔斯演唱会2015",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1M34y1o7dT",
+   "url": "https://www.bilibili.com/video/BV1M34y1o7dT",
+   "title": "80年代前苏联迪斯科--София Ротару - Луна луна（1986）",
+   "by": "逍遥龙音乐",
+   "len": "3:36",
+   "desc": "YouTube\n中文名：索菲亚·罗塔鲁-月亮，月亮\n类型：Synth-pop/disco",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fc41167ME",
+   "url": "https://www.bilibili.com/video/BV1fc41167ME",
+   "title": "洗脑神曲Королева танцпола（舞池女王）   Джаро & Ханза",
+   "by": "小野寺幻雪",
+   "len": "2:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RxVuzYEjR",
+   "url": "https://www.bilibili.com/video/BV1RxVuzYEjR",
+   "title": "阿德林新歌Неправильно (错误) ─── 相反，我却是故意的，对我来说处处都是错误",
+   "by": "爱听phonk的男孩",
+   "len": "1:52",
+   "desc": "歌词仅供参考\n\nТы попал в мой вечный ад\n你进了我永恒的地狱\n\nОтсюда выбраться нельзя\n你不能离开这里\n\nНо ты даже сбежать и не пыталась\n但你甚至没有试图逃跑\n\nВедь тебе комфортней в моих слег руках\n你在我的怀里会更加舒服\n\nМой чёрно - серый мир тебя так сильно привлекает\n我的黑暗灰色的世界是如此的吸引你\n\nТы говоришь:《н",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YW411z7Ko",
+   "url": "https://www.bilibili.com/video/BV1YW411z7Ko",
+   "title": "俄式土嗨Три полоски 【三道杠】HARDBASS社会摇",
+   "by": "堵路口斯基",
+   "len": "2:9",
+   "desc": "转自俄网，歌曲名称Три полоски 【三道杠】，三道杠是指他们穿着的阿迪运动服上有三到白色条纹，这是典型的俄罗斯社会青年打扮。视频中两队看上上去要干架的人，音乐一响突然尬舞。",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vK421k7DW",
+   "url": "https://www.bilibili.com/video/BV1vK421k7DW",
+   "title": "【中俄字幕】\"Залипательно\"《纠缠》俄语歌曲mv",
+   "by": "留俄小学生",
+   "len": "4:46",
+   "desc": "【中俄字幕】\"Залипательно\"《纠缠》俄语歌曲mv\n爱情语录.Никогда не переставай улыбаться, даже когда тебе грустно, кто-то может влюбиться в твою улыбку.\n　　请永远保持微笑！甚至在你忧伤的时候——会有人爱上你的笑容的。",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zT5szREZJ",
+   "url": "https://www.bilibili.com/video/BV1zT5szREZJ",
+   "title": "Davay - Три полоски（转载）",
+   "by": "BditRepub",
+   "len": "2:6",
+   "desc": "youtobe.com",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NT411F7uJ",
+   "url": "https://www.bilibili.com/video/BV1NT411F7uJ",
+   "title": "苏联歌曲《茶炊-火绳枪-Самовары-самопалы》",
+   "by": "账号已注销",
+   "len": "2:30",
+   "desc": "苏联歌曲《茶炊-火绳枪-Самовары-самопалы》\n歌词来源于网易云\n\nНикогда не умирала，\n图拉地方有群铁匠，\nСлава тульских кузнецов, -，\n他们的美名到处扬，\nСамовары-самопалы，\n造出一种新式茶炊，\nСмастерили для бойцов.\n功能胜过火绳枪。\nВ этом хитром самоваре，\n这种茶炊能够打仗，\nКран особый, боевой:，\n它的构造不一样：，\nЗа версту врагу ошп",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GP4y1p7Y8",
+   "url": "https://www.bilibili.com/video/BV1GP4y1p7Y8",
+   "title": "【演唱会】Кайрат Нуртас концерт \"Гравитация Хитмэна\" 8 март 2020",
+   "by": "舰长Booo",
+   "len": "122:28",
+   "desc": "海拉提·努尔塔斯演唱会2020-3-8",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1M9jV6aEWC",
+   "url": "https://www.bilibili.com/video/BV1M9jV6aEWC",
+   "title": "命运的捉弄【原音中字】 Ирония судьбы, или С лёгким паром! (1975)",
+   "by": "心剑无痕1976",
+   "len": "184:12",
+   "desc": "卢卡申（安德列·米亚科夫 Andrey Myagkov 饰）是一名成功的外科医生，一次不合时宜的醉酒让本来要飞往莫斯科的他乘错了飞机，来到了列宁格勒。巧的是，在这里竟然存在着一条和卢卡申本来要去的地址完全相同的地点，在迷迷糊糊之中，卢卡申倒在了床上呼呼大睡。\n面对躺在自己床上的“白雪公主”，房子的主人嘉娜（芭芭拉·布雷尔斯卡 Barbara Brylska 饰）深感震惊，朦朦胧胧醒来的卢卡申也不知道究竟发生了什么。好在两人之间的误会很快就消解了，但他们双方的伴侣却都因为这场误会而离开了他们。面临着同样悲惨",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tAkQBhET2",
+   "url": "https://www.bilibili.com/video/BV1tAkQBhET2",
+   "title": "“露丽，露丽”Колискова -Dima PROKOPOV",
+   "by": "血链",
+   "len": "2:51",
+   "desc": "https://music.163.com/song?id=1975177831&uct2=U2FsdGVkX19m+JpL8qgxlDpYX8CyESbxR4Ur3uiYGDU=\nКолискова -Dima PROKOPOV",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DJdABaEHo",
+   "url": "https://www.bilibili.com/video/BV1DJdABaEHo",
+   "title": "今天坦克不停前进/Шли сегодня танки без привала 苏联歌曲 苏阿战争歌曲 自翻译歌曲",
+   "by": "纤弱的花楸",
+   "len": "5:33",
+   "desc": "图中坦克为苏联在苏阿战争中常见的T-62坦克",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JxUzYuEcy",
+   "url": "https://www.bilibili.com/video/BV1JxUzYuEcy",
+   "title": "【中俄字幕/宠物蜥蜴娘】子弹与傻瓜Пуля-дура_Ручной Рептилоид (Хаски cover)",
+   "by": "超絕可愛平沢唯",
+   "len": "3:26",
+   "desc": "BGM：Пуля-дура_Ручной Рептилоид\n\n-------------------\n\n“总想向别人发泄怒火的手枪还是打向了主人”\n\n-------------------\n\n蜥蜴娘翻的和原曲完全不是一个风格orz 蜥蜴娘神力（确信\n请在油管关注原博主Ручной Рептилоид！！\n蜥蜴娘bilibili账号：https://b23.tv/xU650yS",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1s4411p7Yv",
+   "url": "https://www.bilibili.com/video/BV1s4411p7Yv",
+   "title": "【俄罗斯】ST - Луи Луи 生肉MV",
+   "by": "BToo",
+   "len": "3:21",
+   "desc": "https://www.youtube.com/watch?v=reUIk6GziR4",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18m411m7S4",
+   "url": "https://www.bilibili.com/video/BV18m411m7S4",
+   "title": "положение",
+   "by": "晓音晓",
+   "len": "0:45",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17A1jBsEXY",
+   "url": "https://www.bilibili.com/video/BV17A1jBsEXY",
+   "title": "【中俄字幕】离发车还有五分钟（До отправления поезда осталось пять минут）【俄铁】",
+   "by": "卡拉干达之风",
+   "len": "4:14",
+   "desc": "https://www.youtube.com/watch?v=QhzwJ2q1-ho\nhttps://www.youtube.com/watch?v=QhzwJ2q1-ho\n1974年4月27日，第一支以共青团第十七次代表大会命名的全苏共青团突击队，从莫斯科雅罗斯拉夫尔火车站出发，前往修建贝阿铁路。\n50年后，来自各个铁路局的职工干部一同重新演绎了这首来自上世纪70年代的歌曲，展现铁路人的精神风貌与进取精神。",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cu411z7ZH",
+   "url": "https://www.bilibili.com/video/BV1Cu411z7ZH",
+   "title": "在村子里前行的正是游击队 (Йшли селом партизани) 电影《Залізна сотня》",
+   "by": "中欧和东欧的欣赏者",
+   "len": "4:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VjtDzQEu4",
+   "url": "https://www.bilibili.com/video/BV1VjtDzQEu4",
+   "title": "小王子回家了 中字 Маленький принц возвращался домой | 民防乐队 | 跳 Прыг-скок 1990",
+   "by": "鸱鸺远东国际电台",
+   "len": "3:24",
+   "desc": "https://www.youtube.com/watch?v=tjcodTJgBZQ\nIvan Mokretsov发布\n\n我不拥有音像的版权，也不拥有此视频中的图像。我不会因此获利，所有功劳归作者所有。此视频仅用于填补资料，将应合法所有者的要求删除。",
+   "names_component": false,
+   "queries": [
+    "tekla распорная пластина 48"
+   ]
+  }
+ ]
+}

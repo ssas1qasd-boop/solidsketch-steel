@@ -1,0 +1,1593 @@
+{
+ "url": "https://www.youtube.com/watch?v=l_J6fReQnSI",
+ "component": "Double plate (50)",
+ "model_asked": "gemini-3.8-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    180
+   ],
+   "span": [
+    "00:00",
+    "03:00"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text), which part is the main part and the secondary, slope / skew.",
+   "model_asked": "gemini-3.8-flash",
+   "model_served": "gemini-3.8-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 52414,
+    "candidatesTokenCount": 909,
+    "totalTokenCount": 53323,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 393
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 52021
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "I-beam (column)",
+      "t": "02:26",
+      "how": "picked column first per prompt 'Pick main part'",
+      "sure": true
+     },
+     {
+      "role": "secondary part 1",
+      "profile": "I-beam (sloped rafter beam)",
+      "t": "02:28",
+      "how": "picked first beam per prompt 'Pick secondary part'",
+      "sure": true
+     },
+     {
+      "role": "secondary part 2",
+      "profile": "I-beam (sloped rafter beam)",
+      "t": "02:29",
+      "how": "picked second beam per prompt 'Pick secondary part'",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "top",
+      "label": "Save/Load",
+      "value": "standard",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "top",
+      "label": "ignore other types",
+      "value": "checked",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "shim plate thickness left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "shim plate thickness right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "plate horizontal clearance left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "plate horizontal clearance right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "vertical dimension from top of column to plate bottom",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "stiffener plate type dropdown",
+      "value": "default option (stiffener image)",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "column web gap/thickness left",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "column web gap/thickness right",
+      "value": "",
+      "t": "02:59",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:20",
+      "button": "Double plate (50) component icon in Applications & components panel"
+     },
+     {
+      "t": "02:30",
+      "button": "Middle mouse click (finish selection)"
+     },
+     {
+      "t": "02:57",
+      "button": "Double-click on component green cone symbol"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:22",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "02:26",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "02:29",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:37",
+      "colour": "green",
+      "selected": false,
+      "how": "green cone visible at apex of column/beams",
+      "sure": true
+     },
+     {
+      "t": "02:56",
+      "colour": "green",
+      "selected": true,
+      "how": "highlighted / selected when clicked",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate connection (component 50) connecting two sloping roof beams to the web and flanges of an extended central column. End plates welded to beam ends, bolted to column flanges with cap/base plate seated on column top/shelf.",
+    "notes": "Dialog 'Tekla Structures Double plate (50)' opens at 02:59 with Picture tab displayed by default."
+   }
+  },
+  {
+   "seconds": [
+    170,
+    260
+   ],
+   "span": [
+    "02:50",
+    "04:20"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26474,
+    "candidatesTokenCount": 514,
+    "totalTokenCount": 28541,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 463
+     }
+    ],
+    "thoughtsTokenCount": 1553,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-profile",
+      "t": "02:50",
+      "how": "Vertical column supporting rafter beams",
+      "sure": true
+     },
+     {
+      "role": "Beam / Rafter",
+      "profile": "I-profile",
+      "t": "02:50",
+      "how": "Sloped roof rafters attached to column top connection",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Beam end plates t",
+      "value": "20.00",
+      "t": "03:58",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Column end plate t",
+      "value": "15.00",
+      "t": "04:09",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:57",
+      "button": "Double click component symbol Double plate (50)"
+     },
+     {
+      "t": "03:48",
+      "button": "Parts tab"
+     },
+     {
+      "t": "04:10",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:50",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:50",
+      "colour": "green",
+      "selected": true,
+      "how": "Component symbol visible above rafter-column apex joint",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate connection joining sloped rafter beams to vertical steel column top with end plates, stiffeners, and bolted connections.",
+    "notes": "Demonstrates opening Double plate (50) dialog and modifying plate thickness settings in Parts tab."
+   }
+  },
+  {
+   "seconds": [
+    255,
+    345
+   ],
+   "span": [
+    "04:15",
+    "05:45"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26473,
+    "candidatesTokenCount": 1081,
+    "totalTokenCount": 29357,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 463
+     }
+    ],
+    "thoughtsTokenCount": 1803,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "unknown",
+      "t": "04:15",
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "unknown",
+      "t": "04:15",
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Beam end plates (t)",
+      "value": "20.00",
+      "t": "04:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Column end plate (t)",
+      "value": "15.00",
+      "t": "04:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Stiffener plates (t)",
+      "value": "",
+      "t": "04:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates (t)",
+      "value": "",
+      "t": "04:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates (t)",
+      "value": "10.00",
+      "t": "04:43",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates (b)",
+      "value": "10",
+      "t": "04:44",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates (t)",
+      "value": "",
+      "t": "04:53",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates (b)",
+      "value": "",
+      "t": "04:53",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Stiffener plates (t)",
+      "value": "20.00",
+      "t": "05:01",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Beam end plates (t)",
+      "value": "",
+      "t": "05:03",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Column end plate (t)",
+      "value": "",
+      "t": "05:04",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Stiffener cut (bottom right)",
+      "value": "100.00",
+      "t": "05:41",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:45",
+      "button": "Modify"
+     },
+     {
+      "t": "04:54",
+      "button": "Modify"
+     },
+     {
+      "t": "05:05",
+      "button": "Modify"
+     },
+     {
+      "t": "05:42",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:15",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:15",
+      "colour": "green",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "geometry": "The joint connects two beams to a column web using double plates. It includes column web stiffeners and a base plate on a concrete pedestal. During the clip, ear plates are added to the column flange and then removed, and the column web stiffener thickness and corner cut dimensions are modified.",
+    "notes": "The dialog 'Tekla Structures Double plate (50)' is open throughout the segment. Tab names visible: Picture, Parts, Parameters, General, Flange Blt, Web Bolts, Design, Analysis."
+   }
+  },
+  {
+   "seconds": [
+    340,
+    430
+   ],
+   "span": [
+    "05:40",
+    "07:10"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26473,
+    "candidatesTokenCount": 2264,
+    "totalTokenCount": 30236,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 463
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 1499,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "I-profile",
+       "t": "05:40",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "beam",
+       "profile": "I-profile",
+       "t": "05:40",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parameters",
+       "label": "vertical distance (bottom left)",
+       "value": "100.00",
+       "t": "05:41",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "vertical distance (bottom left)",
+       "value": "",
+       "t": "05:47",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Up direction",
+       "value": "auto",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Locked",
+       "value": "No",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Class",
+       "value": "99",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Connection code",
+       "value": "",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "AutoDefaults rule group",
+       "value": "None",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "AutoConnection rule group",
+       "value": "None",
+       "t": "05:58",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Bolt size",
+       "value": "default",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Bolt standard",
+       "value": "default",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Tolerance",
+       "value": "2.00",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Hole type",
+       "value": "default",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Slotted",
+       "value": "default",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Rotate slots",
+       "value": "Parallel",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "Effect in modify",
+       "value": "checked",
+       "t": "06:00",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "number of bolts (bottom left)",
+       "value": "3",
+       "t": "06:14",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "spacing (bottom left)",
+       "value": "75.00",
+       "t": "06:23",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "spacing (bottom left)",
+       "value": "150.00",
+       "t": "06:28",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "number of bolts (bottom left)",
+       "value": "2",
+       "t": "06:43",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "number of bolts (bottom left)",
+       "value": "3",
+       "t": "06:47",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "number of bolts (bottom left)",
+       "value": "4",
+       "t": "06:49",
+       "sure": true
+      },
+      {
+       "tab": "Flange Blt",
+       "label": "number of bolts (bottom left)",
+       "value": "",
+       "t": "06:56",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Bolt size",
+       "value": "default",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Bolt standard",
+       "value": "default",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Tolerance",
+       "value": "2.00",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Hole type",
+       "value": "default",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Slotted",
+       "value": "default",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Rotate slots",
+       "value": "Parallel",
+       "t": "07:06",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Effect in modify",
+       "value": "checked",
+       "t": "07:06",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "05:42",
+       "button": "Modify"
+      },
+      {
+       "t": "05:48",
+       "button": "Modify"
+      },
+      {
+       "t": "06:15",
+       "button": "Modify"
+      },
+      {
+       "t": "06:25",
+       "button": "Modify"
+      },
+      {
+       "t": "06:30",
+       "button": "Modify"
+      },
+      {
+       "t": "06:44",
+       "button": "Modify"
+      },
+      {
+       "t": "06:48",
+       "button": "Modify"
+      },
+      {
+       "t": "06:50",
+       "button": "Modify"
+      },
+      {
+       "t": "06:57",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "05:40",
+       "text": "1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "05:40",
+       "colour": "green",
+       "selected": false,
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint is a double plate connection between a sloped beam and a column flange. It includes plates on both sides of the beam web and bolts through the column flange and beam web.",
+     "notes": "The user explores different bolt configurations on the flange bolts tab."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    425,
+    515
+   ],
+   "span": [
+    "07:05",
+    "08:35"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26473,
+    "candidatesTokenCount": 3636,
+    "totalTokenCount": 32428,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 463
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     }
+    ],
+    "thoughtsTokenCount": 2319,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "sure: false",
+       "t": "07:05",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "beam",
+       "profile": "sure: false",
+       "t": "07:05",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "General",
+       "label": "Bolt size",
+       "value": "default",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Bolt standard",
+       "value": "default",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Tolerance",
+       "value": "default",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Hole type",
+       "value": "default",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "Rotate Slots",
+       "value": "Parallel",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "vertical reference count",
+       "value": "3",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "General",
+       "label": "vertical reference spacing",
+       "value": "150.00",
+       "t": "07:05",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Bolt size",
+       "value": "default",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Bolt standard",
+       "value": "default",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Tolerance",
+       "value": "default",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Hole type",
+       "value": "default",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "Rotate Slots",
+       "value": "Parallel",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "",
+       "t": "07:07",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "3",
+       "t": "07:12",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "",
+       "t": "07:22",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "3",
+       "t": "07:37",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference right",
+       "value": "3",
+       "t": "07:37",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "1",
+       "t": "07:46",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference right",
+       "value": "",
+       "t": "07:46",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference right",
+       "value": "2",
+       "t": "07:52",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "3",
+       "t": "07:55",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "4",
+       "t": "08:04",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference right",
+       "value": "",
+       "t": "08:04",
+       "sure": true
+      },
+      {
+       "tab": "Web Bolts",
+       "label": "horizontal reference left",
+       "value": "",
+       "t": "08:10",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "External design",
+       "value": "Default",
+       "t": "08:24",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "Use UDL",
+       "value": "Default",
+       "t": "08:24",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Use analysis restraints",
+       "value": "Yes",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Member selection",
+       "value": "Primary",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Restrain combination",
+       "value": "",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Support condition",
+       "value": "Connected",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Ux",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Uy",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Uz",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Rx",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Ry",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Rz",
+       "value": "Fixed",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Longitudinal member offset",
+       "value": "0.00",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Analysis profile",
+       "value": "",
+       "t": "08:27",
+       "sure": true
+      },
+      {
+       "tab": "Analysis",
+       "label": "Analysis profile length",
+       "value": "0.00",
+       "t": "08:27",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "07:07",
+       "button": "Web Bolts tab"
+      },
+      {
+       "t": "07:13",
+       "button": "Apply"
+      },
+      {
+       "t": "07:14",
+       "button": "Modify"
+      },
+      {
+       "t": "07:24",
+       "button": "Modify"
+      },
+      {
+       "t": "07:26",
+       "button": "Modify"
+      },
+      {
+       "t": "07:30",
+       "button": "General tab"
+      },
+      {
+       "t": "07:31",
+       "button": "Web Bolts tab"
+      },
+      {
+       "t": "07:38",
+       "button": "Apply"
+      },
+      {
+       "t": "07:39",
+       "button": "Modify"
+      },
+      {
+       "t": "07:47",
+       "button": "Modify"
+      },
+      {
+       "t": "07:53",
+       "button": "Modify"
+      },
+      {
+       "t": "07:56",
+       "button": "Modify"
+      },
+      {
+       "t": "08:05",
+       "button": "Modify"
+      },
+      {
+       "t": "08:12",
+       "button": "Modify"
+      },
+      {
+       "t": "08:18",
+       "button": "Flange Blt tab"
+      },
+      {
+       "t": "08:21",
+       "button": "Web Bolts tab"
+      },
+      {
+       "t": "08:24",
+       "button": "Design tab"
+      },
+      {
+       "t": "08:27",
+       "button": "Analysis tab"
+      },
+      {
+       "t": "08:30",
+       "button": "Design tab"
+      },
+      {
+       "t": "08:31",
+       "button": "Modify"
+      },
+      {
+       "t": "08:32",
+       "button": "Apply"
+      },
+      {
+       "t": "08:32",
+       "button": "OK"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "07:05",
+       "text": "Current phase: 1 Phase 1 0 objects and 0 handles selected",
+       "sure": true
+      },
+      {
+       "t": "07:14",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "07:39",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "07:47",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "07:53",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "07:56",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "08:05",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "08:12",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      },
+      {
+       "t": "08:31",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-053a-4fbd-b05c-1f4f4e108 is too small",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "07:05",
+       "colour": "green",
+       "selected": true,
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "geometry": "Double plate connection between a column and a beam. The plates are on the web of the beam, bolted to the column flange.",
+     "notes": "The user is adjusting the bolt layout on the web bolts tab, trying different counts and spacings."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    510,
+    532
+   ],
+   "span": [
+    "08:30",
+    "08:52"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 6821,
+    "candidatesTokenCount": 754,
+    "totalTokenCount": 9677,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6358
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 463
+     }
+    ],
+    "thoughtsTokenCount": 2102,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "wide flange",
+      "t": "08:30",
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "wide flange",
+      "t": "08:30",
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Design",
+      "label": "External design",
+      "value": "Default",
+      "t": "08:30",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "Use UDL",
+      "value": "Default",
+      "t": "08:30",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "UDL%",
+      "value": "",
+      "t": "08:30",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "T",
+      "value": "",
+      "t": "08:30",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "M",
+      "value": "",
+      "t": "08:30",
+      "sure": true
+     },
+     {
+      "tab": "Design",
+      "label": "V",
+      "value": "",
+      "t": "08:30",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "08:31",
+      "button": "Modify"
+     },
+     {
+      "t": "08:32",
+      "button": "Apply"
+     },
+     {
+      "t": "08:33",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "08:30",
+      "text": "Bolt edge distance of the bolt with id 0144d94e-41b8-4fbd-b05f-1f4fa108 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "08:30",
+      "colour": "green",
+      "selected": false,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "08:49",
+      "colour": "green",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "geometry": "The Double plate (50) component connects a green beam to a purple column flange. It consists of two plates on either side of the beam web, bolted to the column flange and the beam web.",
+    "notes": "The user finishes editing the Design tab and closes the dialog. The component symbol remains green throughout the segment."
+   }
+  },
+  {
+   "seconds": [
+    512,
+    602
+   ],
+   "span": [
+    "08:32",
+    "10:02"
+   ],
+   "ask": "the final 3D result of the Double plate (50): plates (count, sizes), bolts (count, size, layout), welds; status bar text; symbol colour; any later dialog edits.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26418,
+    "candidatesTokenCount": 885,
+    "totalTokenCount": 28589,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26010
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 408
+     }
+    ],
+    "thoughtsTokenCount": 1286,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "I-profile",
+       "t": "08:33",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "horizontal beam",
+       "profile": "I-profile",
+       "t": "08:33",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "inclined beam",
+       "profile": "I-profile",
+       "t": "08:33",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Design",
+       "label": "External design",
+       "value": "Default",
+       "t": "08:32",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "Use UDL",
+       "value": "Default",
+       "t": "08:32",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "UDL%",
+       "value": "",
+       "t": "08:32",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "M",
+       "value": "",
+       "t": "08:32",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "T",
+       "value": "",
+       "t": "08:32",
+       "sure": true
+      },
+      {
+       "tab": "Design",
+       "label": "V",
+       "value": "",
+       "t": "08:32",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "08:32",
+       "button": "Apply"
+      },
+      {
+       "t": "08:32",
+       "button": "OK"
+      },
+      {
+       "t": "09:07",
+       "button": "Create"
+      },
+      {
+       "t": "09:25",
+       "button": "Close"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "08:32",
+       "text": "Bolt edge distance of the bolt with id 0144d04a-052e-41b8-afbd-505e1f4fe108 is too small",
+       "sure": true
+      },
+      {
+       "t": "09:34",
+       "text": "Crossing Selection is inactive",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "08:33",
+       "colour": "green",
+       "selected": false,
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "t": "08:49",
+       "colour": "green",
+       "selected": true,
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "geometry": "The Double plate (50) component connects a horizontal beam and an inclined beam to a central column. The beams have end plates bolted to the column flange. Additionally, double plates are welded to the column web and bolted to the webs of both beams.",
+     "notes": "The video concludes by showing the generation of a general arrangement drawing with multiple views of the connection."
+    }
+   ]
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.8-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

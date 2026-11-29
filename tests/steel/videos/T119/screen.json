@@ -1,0 +1,109 @@
+{
+ "component": "Stub connection (119)",
+ "videos": {
+  "zm2QFxS07Xs": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "144",
+      "name": "End plate",
+      "start": "03:04",
+      "end": "03:47",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     },
+     {
+      "number": "119",
+      "name": "Stub connection",
+      "start": "03:48",
+      "end": "11:54",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The presenter opens the 'Stub connection (119)' dialog and modifies several parameters across multiple tabs, including Picture, Parts, Parameters, and Bolts.",
+    "tekla_version": "2021",
+    "units": "mm",
+    "language": "English"
+   }
+  },
+  "NShXfZ5Zc_Y": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "119",
+      "name": "Stub connection",
+      "start": "01:01",
+      "end": "01:43",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts",
+       "Analysis"
+      ],
+      "values_typed": false,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The presenter searches for '119' in the Applications & components catalog, opens the 'Stub connection (119)' dialog, and applies the component to the model.",
+    "tekla_version": "2020",
+    "units": "mm",
+    "language": "Hindi"
+   }
+  },
+  "p_SAHyvisWU": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "119",
+      "name": "Stub connection",
+      "start": "04:44",
+      "end": "14:03",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Top/bottom plate",
+       "Bolts",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The user searches for '119' in the catalog at 04:00 and the dialog title 'Tekla Structures: Stub connection (119)' is visible at 04:44.",
+    "tekla_version": "Educational version",
+    "units": "mm",
+    "language": "English"
+   }
+  }
+ }
+}

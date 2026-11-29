@@ -1,0 +1,1395 @@
+{
+ "url": "https://www.youtube.com/watch?v=J3GIZNzDbNE",
+ "component": "Double plate (50)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    70
+   ],
+   "span": [
+    "00:00",
+    "01:10"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text), which part is the main part and the secondary, slope / skew.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 20622,
+    "candidatesTokenCount": 787,
+    "totalTokenCount": 22579,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 391
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 20231
+     }
+    ],
+    "thoughtsTokenCount": 1170,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main",
+      "profile": "I-profile column (End gable column)",
+      "t": "00:50",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary 1",
+      "profile": "I-profile rafter (Left rafter)",
+      "t": "00:54",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary 2",
+      "profile": "I-profile rafter (Right rafter)",
+      "t": "00:56",
+      "how": "picked in model view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top ridge clearance / gap",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Plate extension top left",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Column cap plate position",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:44",
+      "button": "Double plate (50) component icon"
+     },
+     {
+      "t": "00:58",
+      "button": "Middle mouse button (scroll wheel click)"
+     },
+     {
+      "t": "01:07",
+      "button": "Double click on component green symbol"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:44",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:52",
+      "text": "Pick secondary part (at the maximum 2 parts)",
+      "sure": true
+     },
+     {
+      "t": "00:56",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+      "sure": true
+     },
+     {
+      "t": "00:59",
+      "text": "Bolt edge distance of the bolt with id c2be0a32-92fe-46b9-b57c-ff58ebcda41 is too small -- Pick main part",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:00",
+      "colour": "green",
+      "selected": false,
+      "how": "generated automatically after middle-click creation",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate connection joining an end gable column cap to two inclined rafters meeting at the ridge with cap plate and double end plates welded/bolted.",
+    "notes": "Tekla Structures component 50 (Double plate) used to connect gable column to apex rafters."
+   }
+  },
+  {
+   "seconds": [
+    65,
+    155
+   ],
+   "span": [
+    "01:05",
+    "02:35"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 1633,
+    "totalTokenCount": 30169,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     }
+    ],
+    "thoughtsTokenCount": 2064,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "dialog": "Tekla Structures Double plate (50)",
+    "tabs_visible": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Flange Blt",
+     "Web Bolts",
+     "Design",
+     "Analysis"
+    ],
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-section / H-section",
+      "t": "01:06",
+      "how": "Visual inspection of model",
+      "sure": true
+     },
+     {
+      "role": "Beam 1 (Left)",
+      "profile": "I-section",
+      "t": "01:06",
+      "how": "Visual inspection of model",
+      "sure": true
+     },
+     {
+      "role": "Beam 2 (Right)",
+      "profile": "I-section",
+      "t": "01:06",
+      "how": "Visual inspection of model",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top plate extension/gap (top-right dimension)",
+      "value": "",
+      "t": "01:07",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top plate extension/gap (top-right dimension)",
+      "value": "0",
+      "t": "01:19",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top plate extension/gap (top-right dimension)",
+      "value": "-50",
+      "t": "01:23",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top plate extension/gap (top-right dimension)",
+      "value": "",
+      "t": "01:28",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Plate gap between double plates (bottom center-left)",
+      "value": "20",
+      "t": "01:37",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Plate gap between double plates (bottom center-left)",
+      "value": "",
+      "t": "01:42",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "-200",
+      "t": "01:55",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "-500",
+      "t": "02:00",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "-300",
+      "t": "02:12",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "300",
+      "t": "02:18",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "200",
+      "t": "02:24",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener/Plate height dimension (middle-left field)",
+      "value": "",
+      "t": "02:30",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:07",
+      "button": "Double click component object"
+     },
+     {
+      "t": "01:19",
+      "button": "Modify"
+     },
+     {
+      "t": "01:23",
+      "button": "Modify"
+     },
+     {
+      "t": "01:28",
+      "button": "Modify"
+     },
+     {
+      "t": "01:38",
+      "button": "Modify"
+     },
+     {
+      "t": "01:43",
+      "button": "Modify"
+     },
+     {
+      "t": "01:55",
+      "button": "Modify"
+     },
+     {
+      "t": "02:00",
+      "button": "Modify"
+     },
+     {
+      "t": "02:12",
+      "button": "Modify"
+     },
+     {
+      "t": "02:18",
+      "button": "Modify"
+     },
+     {
+      "t": "02:24",
+      "button": "Modify"
+     },
+     {
+      "t": "02:30",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:05",
+      "text": "Bolt edge distance of the bolt with id c2be0a32-92fe-46b9-b57c-ff58febcda41 is too small",
+      "sure": true
+     },
+     {
+      "t": "02:07",
+      "text": "Bolt edge distance of the bolt with id c05ef09f-dad2-42b8-864f-536b2f65eab9 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:06",
+      "colour": "yellow",
+      "selected": false,
+      "how": "Component cone symbol visible in 3D view",
+      "sure": true
+     },
+     {
+      "t": "01:19",
+      "colour": "yellow",
+      "selected": true,
+      "how": "Component cone symbol selected and highlighted",
+      "sure": true
+     }
+    ],
+    "geometry": "Column-to-beam connection with double end plates (Double plate 50) including cap plates, web bolts, flange bolts, and stiffener plates.",
+    "notes": "Demonstrates parameters on the Picture tab of Double plate (50): top plate offset, gap between plates, and stiffener height adjustments."
+   }
+  },
+  {
+   "seconds": [
+    150,
+    240
+   ],
+   "span": [
+    "02:30",
+    "04:00"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 688,
+    "totalTokenCount": 28232,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     }
+    ],
+    "thoughtsTokenCount": 1072,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Main beam / Column",
+      "profile": "I-section",
+      "t": "02:30",
+      "how": "Visual identification from 3D model view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Beam end plates t",
+      "value": "20.00",
+      "t": "02:56",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Column end plate t",
+      "value": "20.00",
+      "t": "03:13",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Stiffener plates t",
+      "value": "12.00",
+      "t": "03:31",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Ear plates t",
+      "value": "10.00",
+      "t": "03:52",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:38",
+      "button": "Parts tab"
+     },
+     {
+      "t": "02:58",
+      "button": "Modify"
+     },
+     {
+      "t": "03:14",
+      "button": "Modify"
+     },
+     {
+      "t": "03:32",
+      "button": "Modify"
+     },
+     {
+      "t": "03:53",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:30",
+      "text": "Bolt edge distance of the bolt with id c05e109f-dad2-42b8-864f-536b2f65eab9 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:30",
+      "colour": "yellow",
+      "selected": true,
+      "how": "Yellow component cone symbol above column top joint",
+      "sure": true
+     }
+    ],
+    "geometry": "Beam-to-column / beam end plate connection with double end plates (20mm thickness), column end plate (20mm thickness), web stiffener plates (12mm thickness), and ear plates (10mm thickness) attached to the beam web/flange joint.",
+    "notes": "Instructor demonstrates setting component part thicknesses in the Parts tab of Double plate (50) in Tekla Structures 2020."
+   }
+  },
+  {
+   "seconds": [
+    235,
+    325
+   ],
+   "span": [
+    "03:55",
+    "05:25"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 885,
+    "totalTokenCount": 28209,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 852,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "I-section",
+      "t": "03:55",
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "role": "Beam",
+      "profile": "I-section",
+      "t": "03:55",
+      "how": "3D view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Beam end plates t",
+      "value": "20.00",
+      "t": "03:55",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Column end plate t",
+      "value": "20.00",
+      "t": "03:55",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stiffener plates t",
+      "value": "12.00",
+      "t": "03:55",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Ear plates t",
+      "value": "10.00",
+      "t": "03:55",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Ear plates b",
+      "value": "100.00",
+      "t": "04:05",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Ear plates h",
+      "value": "100.00",
+      "t": "04:07",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Ear plates t",
+      "value": "0.00",
+      "t": "04:51",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:09",
+      "button": "Modify"
+     },
+     {
+      "t": "04:33",
+      "button": "Parameters tab"
+     },
+     {
+      "t": "04:50",
+      "button": "Picture tab"
+     },
+     {
+      "t": "04:54",
+      "button": "Modify"
+     },
+     {
+      "t": "04:55",
+      "button": "Parameters tab"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "03:55",
+      "text": "Bolt edge distance of the bolt with id c05ef09f-dad2-42b8-864f-536b2865eab9 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "03:55",
+      "colour": "yellow",
+      "selected": true,
+      "how": "component symbol cone displayed at connection point",
+      "sure": true
+     }
+    ],
+    "geometry": "Double end plate connection (joint 50) joining beam to column, featuring end plates, stiffeners, and optional ear plates (double plates) with bolt assemblies.",
+    "notes": "Demonstrates adjusting ear plate dimensions in Picture tab, updating geometry via Modify button, disabling ear plates by setting thickness to zero, and exploring parameters tab for hole and haunch/stiffener notch options."
+   }
+  },
+  {
+   "seconds": [
+    320,
+    410
+   ],
+   "span": [
+    "05:20",
+    "06:50"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 947,
+    "totalTokenCount": 28215,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     }
+    ],
+    "thoughtsTokenCount": 796,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Column",
+       "profile": "I-section",
+       "t": "05:20",
+       "how": "vertical central column supporting double plate joint",
+       "sure": true
+      },
+      {
+       "role": "Rafter / Beam",
+       "profile": "I-section",
+       "t": "05:20",
+       "how": "inclined beams connecting to column sides",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parameters",
+       "label": "Stiffener chamfer x",
+       "value": "0.00",
+       "t": "05:26",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "Stiffener chamfer y",
+       "value": "0.00",
+       "t": "05:28",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "Stiffener chamfer x",
+       "value": "30.00",
+       "t": "05:33",
+       "sure": true
+      },
+      {
+       "tab": "Parameters",
+       "label": "Stiffener chamfer y",
+       "value": "30.00",
+       "t": "05:34",
+       "sure": true
+      },
+      {
+       "tab": "Flange Bll",
+       "label": "Vertical bolt count & pitch",
+       "value": "2 100.00",
+       "t": "06:09",
+       "sure": true
+      },
+      {
+       "tab": "Flange Bll",
+       "label": "Horizontal bolt spacing",
+       "value": "120.00",
+       "t": "06:19",
+       "sure": true
+      },
+      {
+       "tab": "Flange Bll",
+       "label": "Left edge distance",
+       "value": "50.00",
+       "t": "06:36",
+       "sure": true
+      },
+      {
+       "tab": "Flange Bll",
+       "label": "Right edge distance",
+       "value": "50.00",
+       "t": "06:37",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "05:35",
+       "button": "Modify"
+      },
+      {
+       "t": "06:09",
+       "button": "Modify"
+      },
+      {
+       "t": "06:21",
+       "button": "Modify"
+      },
+      {
+       "t": "06:38",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "05:20",
+       "text": "Bolt edge distance of the bolt with id c05ef09f-dad2-42b8-864f-536b2f65eab9 is too small",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "05:43",
+       "colour": "yellow",
+       "selected": true,
+       "how": "component symbol cone displayed above connection point",
+       "sure": true
+      }
+     ],
+     "geometry": "Double plate connection (component 50) attaching two beams/rafters to column web and flanges, featuring stiffeners with chamfers, end plates, and configurable flange bolt arrays.",
+     "notes": "Demonstration of stiffener corner chamfer settings under Parameters tab followed by flange bolt array configuration under Flange Bll tab in Tekla Structures 2020."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    405,
+    495
+   ],
+   "span": [
+    "06:45",
+    "08:15"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 1289,
+    "totalTokenCount": 28536,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 775,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "I-section",
+      "t": "06:45",
+      "how": "connected by base plate and splice double plate connection",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "I-section",
+      "t": "06:45",
+      "how": "connected to column flange with double plate",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Flange Blt",
+      "label": "Plate width",
+      "value": "220.00",
+      "t": "06:45",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Horizontal bolt count",
+      "value": "4",
+      "t": "06:58",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Horizontal bolt spacing",
+      "value": "100.00",
+      "t": "07:01",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Horizontal bolt spacing",
+      "value": "90.00",
+      "t": "07:07",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Vertical bolt count",
+      "value": "2",
+      "t": "07:15",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Vertical bolt spacing",
+      "value": "100.00",
+      "t": "07:16",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Vertical bolt spacing",
+      "value": "120.00",
+      "t": "07:21",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Bolt size",
+      "value": "16",
+      "t": "07:48",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "07:50",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "07:53",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Bolt size",
+      "value": "16",
+      "t": "07:59",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "08:01",
+      "sure": true
+     },
+     {
+      "tab": "Web Bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "08:04",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "06:51",
+      "button": "Web Bolts tab"
+     },
+     {
+      "t": "07:03",
+      "button": "Modify"
+     },
+     {
+      "t": "07:08",
+      "button": "Modify"
+     },
+     {
+      "t": "07:17",
+      "button": "Modify"
+     },
+     {
+      "t": "07:22",
+      "button": "Modify"
+     },
+     {
+      "t": "07:44",
+      "button": "Flange Blt tab"
+     },
+     {
+      "t": "07:55",
+      "button": "Modify"
+     },
+     {
+      "t": "07:56",
+      "button": "Web Bolts tab"
+     },
+     {
+      "t": "08:06",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "06:45",
+      "text": "Bolt edge distance of the bolt with id c05ef09f-dad2-42b8-864f-536b2f65eab9 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "06:45",
+      "colour": "green",
+      "selected": true,
+      "how": "cone highlight shown at joint",
+      "sure": true
+     }
+    ],
+    "geometry": "Beam-to-column double plate connection (component 50) with flange bolts and web bolts configured on steel section.",
+    "notes": "Demonstrates adjusting bolt counts, spacings, bolt sizes, and standards in Tekla Structures connection dialog."
+   }
+  },
+  {
+   "seconds": [
+    490,
+    580
+   ],
+   "span": [
+    "08:10",
+    "09:40"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26472,
+    "candidatesTokenCount": 1264,
+    "totalTokenCount": 29270,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     }
+    ],
+    "thoughtsTokenCount": 1534,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part (column)",
+      "profile": "I-section column",
+      "t": "09:23",
+      "how": "clicked column in 3D model view",
+      "sure": true
+     },
+     {
+      "role": "secondary part 1 (rafter)",
+      "profile": "I-section rafter",
+      "t": "09:24",
+      "how": "clicked left rafter in 3D view",
+      "sure": true
+     },
+     {
+      "role": "secondary part 2 (rafter)",
+      "profile": "I-section rafter",
+      "t": "09:25",
+      "how": "clicked right rafter in 3D view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Flange Blt",
+      "label": "Bolt size",
+      "value": "M16",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Bolt standard",
+      "value": "8.8S",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Thread in mat",
+      "value": "Off",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Site/Shop",
+      "value": "Site",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Top edge distance",
+      "value": "40.00",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Number of bolt rows",
+      "value": "2",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Flange Blt",
+      "label": "Bolt spacing",
+      "value": "120.00",
+      "t": "08:10",
+      "sure": true
+     },
+     {
+      "tab": "Header / Save area",
+      "label": "Save as box",
+      "value": "4M Double plate 50 Content",
+      "t": "08:44",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "08:46",
+      "button": "Save as"
+     },
+     {
+      "t": "08:47",
+      "button": "Modify"
+     },
+     {
+      "t": "08:48",
+      "button": "OK"
+     },
+     {
+      "t": "09:36",
+      "button": "Load"
+     },
+     {
+      "t": "09:38",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "08:10",
+      "text": "Bolt edge distance of the bolt with id c05ef09f-dad2-42b8-864f-536b2f65eab9 is too small",
+      "sure": true
+     },
+     {
+      "t": "09:23",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "09:24",
+      "text": "Pick secondary parts (at the maximum 2 parts)",
+      "sure": true
+     },
+     {
+      "t": "09:26",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "08:10",
+      "colour": "green",
+      "selected": true,
+      "how": "existing connection selected in 3D model",
+      "sure": true
+     },
+     {
+      "t": "09:27",
+      "colour": "green",
+      "selected": true,
+      "how": "re-created connection component symbol at apex/column junction",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate (50) joint connecting a central column top flange to two symmetric roof rafters using double end plates and bolt groups on flange and web.",
+    "notes": "User saves preset attribute file '4M Double plate 50 Content' into the model attributes folder, deletes the connection object, reapplies Double plate (50) component, loads saved attributes, and applies modification."
+   }
+  },
+  {
+   "seconds": [
+    575,
+    600
+   ],
+   "span": [
+    "09:35",
+    "10:00"
+   ],
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 7686,
+    "candidatesTokenCount": 978,
+    "totalTokenCount": 10192,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7225
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 461
+     }
+    ],
+    "thoughtsTokenCount": 1528,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main beam",
+      "profile": "sure: false",
+      "t": "09:35",
+      "how": "already selected",
+      "sure": true
+     },
+     {
+      "role": "secondary beam 1",
+      "profile": "sure: false",
+      "t": "09:35",
+      "how": "already selected",
+      "sure": true
+     },
+     {
+      "role": "secondary beam 2",
+      "profile": "sure: false",
+      "t": "09:35",
+      "how": "already selected",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "standard",
+      "value": "4M Double plate 50 Content",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "1",
+      "value": "checked",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "2",
+      "value": "checked",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "3",
+      "value": "checked",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "gap between 2 and 3",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "gap between 1 and beam",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "horizontal offset 1",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "horizontal offset 2/3",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "vertical offset top",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "vertical offset bottom",
+      "value": "",
+      "t": "09:35",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "09:36",
+      "button": "Load"
+     },
+     {
+      "t": "09:37",
+      "button": "Modify"
+     },
+     {
+      "t": "09:38",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "09:40",
+      "text": "Calculate pour units",
+      "sure": true
+     },
+     {
+      "t": "09:41",
+      "text": "Ready",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "09:35",
+      "colour": "green",
+      "selected": true,
+      "how": "already selected",
+      "sure": true
+     }
+    ],
+    "geometry": "A double plate connection (component 50) joining two secondary beams to the web of a main beam. The main beam is supported by a column. Plates are bolted to the secondary beam webs.",
+    "notes": "The user loads a predefined attribute file '4M Double plate 50 Content' and applies it to the existing connection."
+   }
+  },
+  {
+   "seconds": [
+    580,
+    670
+   ],
+   "span": [
+    "09:40",
+    "11:10"
+   ],
+   "ask": "the final 3D result of the Double plate (50): plates (count, sizes), bolts (count, size, layout), welds; status bar text; symbol colour; any later dialog edits.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 6477,
+    "candidatesTokenCount": 307,
+    "totalTokenCount": 7896,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6071
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 406
+     }
+    ],
+    "thoughtsTokenCount": 1112,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [],
+    "fields": [],
+    "presses": [],
+    "status_bar": [
+     {
+      "t": "09:40",
+      "text": "1 objects and 0 handles selected",
+      "sure": true
+     },
+     {
+      "t": "09:41",
+      "text": "0 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "09:40",
+      "colour": "green",
+      "selected": true,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "09:41",
+      "colour": "green",
+      "selected": false,
+      "how": "3D view",
+      "sure": true
+     }
+    ],
+    "geometry": "The final state of the Double plate (50) connection shows two plates bolted to the beam web with 2 bolts and to the column flange with 4 bolts. The connection symbol is green, indicating it is correctly applied. The column also has a cap plate.",
+    "notes": "The narration concludes the tutorial on this connection. From 09:51, the video displays a YouTube subscription animation."
+   }
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

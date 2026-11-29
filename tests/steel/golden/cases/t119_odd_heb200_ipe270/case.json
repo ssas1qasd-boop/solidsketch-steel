@@ -1,0 +1,67 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T119",
+   [
+    0,
+    1
+   ],
+   {
+    "d1": 150,
+    "pitch": 70,
+    "posV": 50,
+    "refV": "Top",
+    "rows": 3,
+    "tbp": 12,
+    "tmp": 8,
+    "tp": 15,
+    "tp2": 12,
+    "ttp": 12
+   }
+  ]
+ ],
+ "description": "HEB200 column, IPE270 beam on its flange, stub 150, end plates 15 / 12, plates 12 / 12 / 8, 3 rows at 70, Top 50.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB200",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t119_odd_heb200_ipe270",
+ "pageErrors": []
+}

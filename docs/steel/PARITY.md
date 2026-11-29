@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T48, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -247,15 +247,38 @@ goldens, the report). Never sit idle waiting for CI.
   component (T27s: an API plugin "Stiffened End Plate"; T24: the 34 / 142 videos already screened) are not that component.
   Scrape.do: 89 credits for the six (611 of 1,000 left). Videos found by keyless search: T119 (3), T50 (3).
 
-## T119 · Stub connection (119): videos (main session, 2026-11-29, in progress)
-- **Video 1: mSadxBSb5kM** (Gani sk, "How to Create Stub Connection in Tekla", 11:35, imperial): dialog "Tekla Structures  Stub connection
-  (119)" (Apify HD frames 1:00-9:59, account 2, USD 0.632): tabs Picture, Parts, Parameters, General, Bolts; Parts plates 1/4", stub
-  W16X50 (frame 9:59 label), Bolts 5/8", Middle, 3 rows at 3" (to read in HD), 10" stub length (Picture).
-- Not usable: UxjL9vIRb58 (titled "stub(119)", but it uses the PEB extension's "PEB Member" / "PEB Splice", frames 1:30-11:30).
-  p_SAHyvisWU (Structural Arena): Apify got no frames (YouTube blocked the download, not charged), Scrape.do returned no frame: not
-  screened. Second reference: Tekla's help page `conn_119_help` (`tests/steel/videos/T119/help_119_2025.txt`) unless p_SAHyvisWU opens.
-- Next: read video 1's dialog values (Gemini static read after 08:00 UTC, or HD frames), settings check against v69 (EP family `stub: 1,
-  stiff: 1`), then the usual method.
+## T119 · Stub connection (119): two videos (main session, 2026-11-29)
+- **References:** video 1 `mSadxBSb5kM` (Gani sk, inch), video 2 `zm2QFxS07Xs` (Engr Maidul, Tekla 2021, mm); `tests/steel/videos/T119/`
+  VIDEO_1.txt / VIDEO_2.txt (Gemini static reads, Apify HD frames for video 1); Tekla's help `conn_119_help`. Not usable: UxjL9vIRb58
+  (a PEB extension's "PEB Splice"); p_SAHyvisWU (Structural Arena) uses 119 too but was not needed.
+- **v69 was wrong:** an End plate with one "STUB PLATE" in front (EP family, stub: 1). Tekla's 119 is a welded STUB: top / bottom / middle
+  plates on the main part, end plate 1 on the stub, end plate 2 on the beam, one bolt group through both end plates, column stiffeners
+  ("Full" = End plate 144's C13 stiffeners). New generator: web `web/v70/t119.js`, app `FamT119.kt` (dispatch in `Fam.ep`; `Fam.stiffeners`
+  made internal), only for components saved after v70 (`t119: 1`).
+- **Dialog** (Tekla 2025 help + the videos): Picture 1 distance to the first end plate (100), 2 between the end plates (0), 4 top / bottom
+  plate offset from the main part web (blank: 0 on a column; into a beam web past the flange tips + 10), 5 stub size from the main part
+  centre line, 6 top / bottom plate width, 7 (ours) the straight length before end plate 1 on a web (88.9, measured in video 1); Parts top /
+  bottom / middle plate t, end plate 1 / 2 t, b, h (own keys pb1 / ph1 / pb2 / ph2: web/v70/t144.js resizes END PLATE parts on epb / eph);
+  Parameters stiffener creation (Full / Full both sides / none), line chamfers (top / bottom and middle plates); Top/bottom plate (listed);
+  Bolts (Top / Middle / Below, rows, spacing, edges upper / lower, 2 or 4 across, spacing, edge, bolts to be deleted).
+- **Geometry:** the stub plates take the beam's flanges / web by default; end plates b / h blank = the larger of the beam and the bolt group
+  + its edge distances (video 1: 18" x 8" on a 16" W16X50); on a column web the top / bottom plates fill the clear width between the flanges
+  (inside the root radius) and taper to their width (video 1, frame 9:59); into a beam web the top / bottom plates start past the flange tips
+  and the middle plate stays clear of the flanges there; the beam ends on end plate 2's back face. Not built: haunches (video 2 types an
+  upper haunch t 12; no frame of its shape), the front stiffener angle (Top/bottom plate tab), arc chamfers.
+- **Cases** (`tools/golden/cases/t119.js`): std / odd / sloped / beam web / skew (rule B 0 each; a first version overlapped the main beam's
+  flange in the beam-web case: fixed with Picture 4) and `t119_v1` / `t119_v2` (rule B 0). Video status: v2 green as the video; v1 yellow on
+  our weld-size check (a 6 on a 6.35 plate), Tekla green (it has no such check): reported. App = web (`S7T144Test`).
+- **S9 component goldens:** the four t119 cases of `s9_ep_ca_be` are now stubs (green); every other case unchanged except body ids.
+- **Recording tests** `T119V1RecordingTest` (parity option: stub 2', the presenter's try at 03:45, Modify), `T119V2RecordingTest` (parity
+  option: bolts 2 3 deleted, 12:37, Modify). The first CI run (46245675124) reported green although both recordings failed: the dialog's
+  tab strip scrolls and the Bolts tab was off-screen (fixed: no Top/bottom plate tab, and the recording helper `tab()` scrolls the tab into
+  view). **CI's recording step does not fail the job:** always check each recording's own result (screenshots + saved .ss).
+- **✓ 2026-11-29:** full suite on 55d7bd9 (only the parked C06 items), CI 46247400264 green with both recordings to the end, parity
+  images t119_v1.png / t119_v2.png (rule B 0 on both emulator models).
+
+## T48 · Spacer plate (48): BLOCKED, no video (2026-11-29): Data API 5 queries + vsearch.py 4 (EN, ZH, RU); the one hit, o8RGX6I_DM8, uses
+   Batten plates (S85) (gemini-3-flash-preview screen). T50: videos J3GIZNzDbNE (Mohamed Magdi) and l_J6fReQnSI (Tritio Darma) use 50.
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
