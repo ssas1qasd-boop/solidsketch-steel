@@ -93,7 +93,8 @@ For EACH component:
    unzipped) and `solidsketch_v70.html` from the same commit (the HTML never inside the APK), the `<code>_v1` / `_v2` recordings and `.ss`
    models, `<code>_v1.png` / `_v2.png` (video frame | app, the same view, labelled, with dimensions), `VIDEO_1.txt` / `VIDEO_2.txt` and a short
    report (settings differences found and fixed, loops, rule-B results, golden status, before -> after, TIMES.md rows, Apify cost). Push to
-   main. **Never stop or wait for the owner's reply between components:** go straight to the next one in the order above.
+   main **through a pull request, merged with a normal merge commit** (owner 2026-11-29: mark it ready, `merge` method, no squash or
+   rebase; never push directly to main). **Never stop or wait for the owner's reply between components:** go straight to the next one in the order above.
 7. **Acceptance (owner decision 2026-11-28).** A component gets **✓** (in `docs/steel/R13-REPORT.md` -> owner-status, the running list) when ALL
    pass: its goldens at 0.1 mm, rule B (0 on every gated case; video-faithful cases reported), the full suite (`tools/ci/full_suite.sh`), CI
    (unit tests + its recording tests), and its emulator recording and parity PNGs match both reference videos (or the one video and Tekla's

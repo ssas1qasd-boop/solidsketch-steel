@@ -26,6 +26,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Next:** T27s (no video found yet by find.py; YouTube Data API quota out until 08:00 UTC), then T65, T97, T111, T112, T119, T48, T50,
   T24, T115; then CP / SD. REC_CLASSES = T34V1RecordingTest.
 - **Frames:** Scrape.do `tools/video/sdframe.py` (700 credits left); Apify account 2 USD 0.63 of 4.00; Gemini: all models used up today.
+- **Delivery to main (owner 2026-11-29):** every component through a PR, marked ready and merged with a normal merge commit (no squash /
+  rebase); never push directly to main. PR #4 (T34 etc.) merged that way.
 - **CI:** Robolectric now uses Google's Maven mirror when -PlocalM2 is not set (Maven Central rate-limited the runner).
 - **Fresh container setup** (this session): Android SDK via cmdline-tools (dl.google.com), `local.properties`, Robolectric jars to
   /home/user/m2local, `~/.gradle/init.d/mirror.gradle`, `pip install manifold3d numpy`, `npm install` in tools/golden.
