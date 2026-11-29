@@ -58,21 +58,21 @@ object FamT142 {
         val zs = if (nc == 4) listOf(-g / 2 - g2, -g / 2, g / 2, g / 2 + g2) else listOf(-g / 2, g / 2); val zw = (if (nc == 4) g / 2 + g2 else g / 2) + sd
         var zC = s1.zC; run { val ph = num(x, "posH", 0.0); val gw = zw - sd
             zC = when (x.s("refH")) { "Left" -> zC - s1.bp.b / 2 + ph + gw; "Right" -> zC + s1.bp.b / 2 - ph - gw; else -> zC + ph } }
-        val e = num(x, "e", 35.0); val x1 = num(x, "ext", Double.NaN); val x2 = num(x, "extb", Double.NaN)
+        val e = num(x, "e", 35.0); val x1 = num(x, "ext", Double.NaN); val x2 = num(x, "extb", Double.NaN); val eB = num(x, "eb", e)   // v70 T34: the lower edge distance (T142: = e)
         val yh0 = if (x1.isFinite()) s1.cl(s1.yT + x1) else Double.NaN; val yl0 = if (x2.isFinite()) s1.cl(s1.yB - x2) else Double.NaN
         val hH = (if (yh0.isFinite()) yh0 else s1.yT) - (if (yl0.isFinite()) yl0 else s1.yB)
         var nr = if (x.t("rows")) jsInt(x.n("rows")) else Fam.tkRows(hH); val ps = Fam.pitches(x, nr); if (x.s("pitches").trim().isNotEmpty()) nr = ps.size + 1
         val sp = Fam.span(ps, nr, x); val pv = num(x, "posV", Double.NaN)
         val top = when (x.s("refV")) {
             "Middle" -> (s1.yT + s1.yB) / 2 + sp / 2 + (if (pv.isFinite()) pv else 0.0)
-            "Below" -> (if (pv.isFinite()) s1.yB + pv else (if (yl0.isFinite()) yl0 else s1.yB) + e) + sp
+            "Below" -> (if (pv.isFinite()) s1.yB + pv else (if (yl0.isFinite()) yl0 else s1.yB) + eB) + sp
             else -> if (pv.isFinite()) s1.yT - pv else (if (yh0.isFinite()) yh0 else s1.yT) - e }
         val ys = ArrayList<Double>()
-        if (x.s("pitches").trim().isEmpty() && (x.n("pitch") == 0.0 || x.n("pitch").isNaN())) { val lo = (if (yl0.isFinite()) yl0 else s1.yB) + e; for (i in 0 until nr) ys += top - (top - lo) * i / max(1, nr - 1) }
+        if (x.s("pitches").trim().isEmpty() && (x.n("pitch") == 0.0 || x.n("pitch").isNaN())) { val lo = (if (yl0.isFinite()) yl0 else s1.yB) + eB; for (i in 0 until nr) ys += top - (top - lo) * i / max(1, nr - 1) }
         else { var y = top; for (i in 0 until nr) { ys += y; y -= (ps.getOrNull(i)?.takeIf { it != 0.0 } ?: ps.lastOrNull()?.takeIf { it != 0.0 } ?: 70.0) } }
         val yLo = ys.last(); val hP = num(x, "eph", Double.NaN); val yh: Double; val yl: Double
         if (hP > 0) { yh = if (yh0.isFinite()) yh0 else if (yl0.isFinite()) yl0 + hP else (top + yLo) / 2 + hP / 2; yl = yh - hP }
-        else { yh = if (yh0.isFinite()) yh0 else top + e; yl = if (yl0.isFinite()) yl0 else yLo - e }
+        else { yh = if (yh0.isFinite()) yh0 else top + e; yl = if (yl0.isFinite()) yl0 else yLo - eB }
         val z0 = if (pb > 0) zC - pb / 2 else zC - zw; val z1 = if (pb > 0) zC + pb / 2 else zC + zw
         val tkL = x.s("blrule") == "tekla"; val bl = ArrayList<D3>(); for (y in ys) for (z in zs) bl += s1.ff.p(n1 + (if (tkL) 0.0 else 0.1), y, zC + z)
         val f1 = s1.ff.p(0.0, ys[0], zC + zs[0]); val dm = ((f1 - s2.o) dot s2.u) / (s1.u dot s2.u)
@@ -80,7 +80,8 @@ object FamT142 {
         val ax = -s1.u; var y2a = Double.POSITIVE_INFINITY; var y2b = Double.NEGATIVE_INFINITY; var z2a = Double.POSITIVE_INFINITY; var z2b = Double.NEGATIVE_INFINITY
         for (y in ys) for (z in zs) { val qq = s1.ff.p(0.0, y, zC + z).add(ax, dm) - s2.o; val yy = qq dot s2.fy; val zz = qq dot s2.fz; y2a = min(y2a, yy); y2b = max(y2b, yy); z2a = min(z2a, zz); z2b = max(z2b, zz) }
         val x3 = num(x, "extb2", Double.NaN); val x4 = num(x, "ext2", Double.NaN); val hP2 = num(x, "eph2", Double.NaN); val pb2 = num(x, "epb2", Double.NaN)
-        var yh2 = if (x4.isFinite()) s2.cl(s2.yT + x4) else y2b + (yh - top); var yl2 = if (x3.isFinite()) s2.cl(s2.yB - x3) else y2a - (yLo - yl)
+        val e2 = num(x, "e2", Double.NaN); val eb2 = num(x, "eb2", Double.NaN)   // v70 T34: end plate 2's edges from the bolts (T142: as end plate 1)
+        var yh2 = if (x4.isFinite()) s2.cl(s2.yT + x4) else y2b + (if (e2.isFinite()) e2 else yh - top); var yl2 = if (x3.isFinite()) s2.cl(s2.yB - x3) else y2a - (if (eb2.isFinite()) eb2 else yLo - yl)
         if (hP2 > 0) { if (!x4.isFinite()) yh2 = if (x3.isFinite()) yl2 + hP2 else (y2a + y2b) / 2 + (yh - (top + yLo) / 2); yl2 = yh2 - hP2 }
         val zc2 = (z2a + z2b) / 2; val hw2 = if (pb2 > 0) pb2 / 2 else (z1 - z0) / 2
         val bb = x.group(bl, ax, x.n("bolt"), grip)

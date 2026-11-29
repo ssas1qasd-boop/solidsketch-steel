@@ -22,7 +22,8 @@ Values (time = frame):
   Bolt group 1 (beam 1 side): vertical: count 2, spacing 65.00 (typed "65" at 1:46, count "2" at 2:03, 65.00 at 2:09);
   horizontal: spacing 50.00 (typed 1:52; its count box blank = default); other edge / position boxes blank.
   Bolt group 2: all blank (Tekla: blank = same as group 1).
-- Picture 2:20-2:34: beam 3 side: outer top field 50.00, inner top field 40.00; beam 2 side: inner top 40.00, outer top 50 (typed 2:34);
+- Picture 2:20-2:34: beam 3 side: outer top field 50.00, inner top field 40.00; beam 2 side: inner top 40.00, outer top 50 (typed 2:34)
+  (final values at 3:45: inner 45 on both sides);
   bottom fields, gaps and the bottom offset blank.
 - Parts / Parameters / General / Copes / Design: not opened in the frames taken.
 Read without frames: the profiles (column / beams), the plates' final sizes, the 3D result (frames 2:42 / 2:55 / 3:10 failed: no frame
@@ -36,4 +37,11 @@ Apify HD run (account 2, 2026-11-29, USD 0.632; frames 837yJ6xiNrQ_0-0M-SS.jpg, 
 - 2:17: Picture tab, values 50.00 / 40.00 (beam 3 side) and 40.00 / 50.00 (beam 2 side), as the Scrape.do frames.
 - 2:40: status "Maximum number of secondary items picked. To finish, press the middle mouse button" (main + 2 secondaries picked again).
 - 3:03 / 3:26: Picture tab again with blank fields (the dialog reopened with defaults).
-Still read without frames: the profile names (no property pane in any frame) and the final 3D result (after 3:26).
+Scrape.do frames 3:45 / 4:05 / 4:30 (2026-11-29):
+- 3:45: Picture tab: beam 3 side outer 50.00, inner 45.00; beam 2 side inner 45.00, outer 50.00 (the inner value changed 40 -> 45).
+- 4:05: the whole model (columns and beams, several connections).
+- 4:30: FINAL 3D of the Two Side Endplate (34): a beam into the column web between the flanges, its end plate showing two bolt rows with
+  NUTS and washers and the thread standing out -> the bolts come from the far end plate through the column web: ONE bolt group through
+  end plate 2, the web and end plate 1. The bolt column on the other side of the beam web is hidden by the beam. Status bar: "1 objects and
+  0 handles selected" (no warning); green component lines.
+Still read without frames: the profile names (no property pane in any frame): stand-ins HEB200 / IPE270 in t34_v1 (NOT from the video).

@@ -187,6 +187,34 @@ goldens, the report). Never sit idle waiting for CI.
 - **Video 1:** 837yJ6xiNrQ (Builder's Code MM, Tekla 2020, mm): `tests/steel/videos/T34/VIDEO_1.txt` (values read from Scrape.do frames).
   Dialog: Picture (column 1 between beams 2 and 3; per side outer / inner top fields, bottom, gap, offset), Parts, Parameters, General,
   Bolts (two groups, group 2 blank = group 1), Copes 2, Copes 3, Design, Analysis.
+- **Status: one video, no help page (component renamed in Tekla 2023+)** (owner 2026-11-29: go ahead with video 1 alone, v69's T34 for
+  what the video does not show, T142 as the cross-check, ✓ under the normal rules).
+- **What Tekla does (video 1, final 3D at 4:30, frame `sd_837yJ6xiNrQ_4-30.png`):** the near end plate carries the nuts with the thread
+  standing out: **one bolt group from end plate 1 through the main part's web to end plate 2** (as Tekla's 142). v69 made two bolt
+  groups at the same holes (each end plate + web, the second one overlapping the first).
+- **Change (web `web/v70/t34.js`, app `FamT34.kt`):** for components saved after v70 (`t34: 1`, `bgrp: 'one'`) the T34 dialog is turned
+  into T142's inputs and built by T142's generator (`gen142` / `FamT142.gen`, exposed as `V70_GEN142`); older models keep v69. T142's
+  generator gained three optional inputs that T142 never sets (its goldens unchanged): `eb` (the lower edge distance), `e2` / `eb2`
+  (end plate 2's edges from the bolts).
+- **Dialog (Tekla 2020's tabs, frames 1:13-2:34):** Picture, Parts, Parameters, General, Bolts, Copes 2, Copes 3, Design, Analysis; renamed
+  "Two Side Endplate (34)" (Tekla's title; the catalog name "Two side end plate" kept, so catalog searches are unchanged).
+  - Picture (dimension lines read from frame 1:31), per side: outer top field = the uppermost bolt from the secondary's top (`posV`, Top;
+    video 50 / 50); inner top field = the end plate's upper edge from that bolt (`etop` / `etop2`; video 40 at 2:20, 45 at 3:45); bottom
+    field = the lower edge from the lowest bolt (`ebot` / `ebot2`); gap fields (`gap` / `gap2`); the field under the main part = the bolt
+    group's horizontal offset (`posH`). Blank = v69 (plate edges 10 inside the secondary, `ext` / `extb` -10; edge distance 35).
+  - Bolts: bolt group 1 = rows / spacing / horizontal spacing / edge (video: 2 at 65, horizontal 50, 5/8" A325N -> M16 8.8: A325N is not in
+    the bolt catalog); bolt group 2 (blank in the video) and the second side's outer field are listed, not used (one group).
+  - Parts / Parameters / Copes / Design / Analysis: not opened in the video; v69's values (end plate t 10, gap 2, horizontal spacing 90,
+    edge 30, rows auto at 70).
+- **Cases** (`tools/golden/cases/t34.js`): std (HEA300 / 2 x IPE300 on the web), odd (HEB300 / IPE240 + IPE270), sloped (IPE270 rafters at
+  10 deg), beam web (IPE500 / 2 x IPE300, coped), skew (IPE270 at 10 deg in plan): rule B 0 each; `t34_v1` (video-faithful; HEB200 /
+  IPE270 stand in for the video's unnamed UC / UB profiles, NOT from the video): rule B 0, green with no warning (as Tekla at 4:30).
+  App = web (`S7T144Test`).
+- **Rule B:** T34's one bolt group crosses both configured gaps, so `geom_checks.py` subtracts gap + gap2 for T34 as for T142 (owner
+  decision 2026-11-28 "Rule B configured gap"); before that the skew case showed 6 x "air 4.0" (2 + 2 mm of configured gap).
+- **S9 component golden** (`comp/s9_ep_ca_be.json`): t34_standard / odd_profile / sloped / beam_web now have one bolt group (7 -> 6
+  bodies); every later case differs only in its body ids (the shared id counter), checked.
+- **Recording** `T34V1RecordingTest` (parity option: the end plates' top edge 40, the video's first value, Modify).
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).

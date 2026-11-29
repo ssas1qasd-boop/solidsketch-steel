@@ -1,0 +1,80 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T34",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 16,
+    "etop": 45,
+    "etop2": 45,
+    "gauge": 50,
+    "pitch": 65,
+    "posV": 50,
+    "rows": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (837yJ6xiNrQ, Builder's Code MM, Tekla 2020, values read from frames): column web with a main beam on each side (the video never names its profiles: HEB200 / IPE270 stand in for its UC / UB sizes, NOT from the video); Picture: uppermost bolt 50 below each beam top, end plate top 45 above that bolt (40 at 2:20, 45 at 3:45), bottom / gaps blank (v69); Bolts: 5/8\" A325N (M16 8.8 here: A325N is not in the bolt catalog), bolt group 1 = 2 rows at 65, horizontal spacing 50, group 2 blank; Parts not shown (v69 t 10).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB200"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     -6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t34_v1",
+ "pageErrors": []
+}
