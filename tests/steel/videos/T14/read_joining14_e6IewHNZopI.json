@@ -1,0 +1,143 @@
+{
+ "url": "https://www.youtube.com/watch?v=e6IewHNZopI",
+ "component": "Joining plates (14)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 3857,
+   "candidatesTokenCount": 762,
+   "totalTokenCount": 6291,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 3482
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 375
+    }
+   ],
+   "thoughtsTokenCount": 1672,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "W18X40",
+      "t": "00:14",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "W18X40",
+      "t": "00:15",
+      "how": "picked",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "00:21",
+      "end": "00:25",
+      "values": ""
+     },
+     {
+      "tab": "General",
+      "start": "00:25",
+      "end": "00:26",
+      "values": ""
+     },
+     {
+      "tab": "Bolts",
+      "start": "00:26",
+      "end": "00:59",
+      "values": "Bolt size: 3/4\"; Bolt standard: A325N; Number of bolts: 4; Bolt spacing: 3\"; Edge distance: 2\"; Horizontal spacing: 4\""
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:34",
+      "button": "Modify"
+     },
+     {
+      "t": "00:40",
+      "button": "Modify"
+     },
+     {
+      "t": "00:59",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:14",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:15",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "00:17",
+      "text": "Component 14 created.",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:17",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "00:21",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "00:34",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "00:40",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "00:59",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "The user joins two W18X40 beams using the Joining plates (14) component, adjusting bolt counts and spacing in the dialog."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

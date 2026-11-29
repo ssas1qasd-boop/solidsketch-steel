@@ -1,0 +1,19 @@
+{
+ "url": "https://www.youtube.com/watch?v=q1R-yAOSGAs",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "components": [
+   {
+    "title_as_shown": "M25_Stud",
+    "t": "00:46",
+    "parts_picked": "Post and Beam",
+    "dialog_tabs": [
+     "Parts",
+     "Bolt",
+     "Stiffener"
+    ]
+   }
+  ],
+  "notes": "The component used is likely 'IBIM Bim Stud' from the catalog, but the dialog title bar specifically shows 'M25_Stud'."
+ }
+}

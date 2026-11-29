@@ -1,0 +1,400 @@
+Bolted cap plate (27) | Trimble Help
+Skip to main content
+Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+closewebEnglish
+webchevron_leftEnglish
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+End plate connections and details
+chevron_right
+Bolted cap plate (27)
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+Apply
+Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+Seating cap plate (2)
+Column - 2 beams (14)
+Two-sided end plate (24)
+Stiffened end plate (27)
+End plate (29)
+Spacer plate (48)
+Double plate (50)
+Partial stiff end plate (65)
+HQ End plate (97)
+End plate (101)
+End plate with compensating flange plates (111)
+Two-sided end plate with compensating flange plates (112)
+Two sided end plate (115)
+Stub connection (119)
+Two sided end plate (142)
+End plate (144)
+End plate detail (1002)
+Connection plate (1026)
+Cap plate detail
+Bolted cap plate (27)
+Simple end plate (32)
+Two side end plate (34)
+LProf base detail (1020)
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+Print page
+Print page and subpages
+Bolted cap plate (27)
+Modified: 5 Jun 2025
+Tekla Structures 2025
+2025
+Tekla Structures
+Bolted cap plate
+(27) connects a column or a beam to a maximum of 10 beams using a base
+plate. Stiffeners can be created for W profiles.
+Objects created
+Base plate
+Stiffeners (for W profiles
+only)
+Bolts
+Welds
+Use for
+Situation
+Description
+Base plate
+created between column end and beams
+Selection order
+Select the main part.
+Select the secondary
+part.
+You can select a maximum of 10 secondary parts.
+Click the middle mouse button to create the connection.
+Part identification key
+Description
+1
+Base plate
+2
+Stiffener
+Picture tab
+Use the Picture tab to define the plate position and
+corner cuts.
+Dimensions
+Description
+1
+Horizontal
+corner cut dimension
+2
+Vertical
+corner cut dimension
+3
+Base plate
+offset from the secondary part edge
+4
+Base plate
+offset from the main part edge
+Parts tab
+Use the Parts tab to define the part
+properties.
+Parts
+Option
+Description
+Base plate
+Thickness, width, and height of the base plate
+Stiffeners
+Thickness, width, and height of the stiffeners
+Option
+Description
+Default
+Pos_No
+Prefix and start number for the part position number.
+Some components have a second row of fields where you can enter the assembly position number.
+The default part start number is defined in the
+Components settings in
+File menu > Settings > Options.
+Material
+Material grade.
+The default material is defined in the
+Part material box in the
+Components settings in
+File menu > Settings > Options.
+Name
+Name that is shown in drawings and reports.
+Parameters tab
+Use the
+Parameters tab to define the condensation holes and base plate
+corner shape.
+Option
+Description
+Plate wrap around
+Define how the base plate is automatically wrapped:
+Around bolts and column
+Around bolts only
+Around column only
+Around bolts and beam
+Around bolts, beam and column
+Condensation hole sides 1-4
+Define 1 - 4 condensation holes in the side walls of
+specific profiles.
+You can enter any combination using the numbers 1, 2, 3,
+4.
+The up direction of the component determines the placement of
+the first condensation hole 1 in the profile wall,
+and the following holes 2 - 4 are placed in a
+clockwise rotation in the following profile walls.
+Semi-circular holes are placed at the bottom of supported TS
+and pipe columns only.
+Condensation holes diameter
+Define the diameter of the condensation holes.
+Base plate corner shape
+Description
+1
+Define which plate corners are reshaped.
+You can enter the corner numbers in any order. Corners are
+not reshaped if you do not enter any numbers.
+2
+Define the horizontal offset of the plate from the bolt
+center line.
+This offset works when Plate wrap
+around is set to
+Automatic.
+3
+Define the vertical offset of the plate from the bolt center
+line.
+This offset works when Plate wrap
+around is set to
+Automatic.
+Bolts tab
+Use the Bolts tab to define the bolt group dimensions and
+bolt properties.
+Bolt group dimensions
+Description
+1
+Select how to measure the dimensions for vertical bolt group position.
+Top: From the upper edge of the secondary part to the uppermost bolt.
+Middle: From the center line of the bolts to the center line of the secondary part.
+Below: From the lower edge of the secondary part to the lowest bolt.
+2
+Dimension for vertical bolt group position.
+3
+Number of bolts.
+4
+Bolt spacing.
+Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values.
+5
+Select how to measure the dimensions for horizontal bolt group position.
+Left: From the left edge of the secondary part to the leftmost bolt.
+Middle: From the center line of the secondary part to the center line of the bolts.
+Right: From the right edge of the secondary part to the rightmost bolt.
+6
+Dimension for horizontal bolt group position.
+Bolt group rotation
+Description
+1
+Define the bolt group rotation around the column center line,
+measured from the column web.
+Bolt deletion
+Option
+Description
+Edge tolerance for deleting bolts
+Define the
+minimum bolt edge distance for deleting bolts. The distance
+is measured from the bolt center to the edge of the plate.
+Eliminate bolts
+Define which
+bolts are deleted.
+Enter the bolt
+numbers from the first bolt in the first row to the last
+bolt in the last row, for example, 1 3 10. Enter A or a to
+delete all bolts.
+Bolt basic properties
+Option
+Description
+Default
+Bolt size
+Bolt diameter.
+Available sizes are defined in the bolt assembly catalog.
+Bolt standard
+Bolt standard to be used inside the component.
+Available standards are defined in the bolt assembly catalog.
+Tolerance
+Gap between the bolt and the hole.
+Thread in mat
+Defines whether the thread may be within the bolted parts when bolts are used with a shaft.
+This has no effect when full-threaded bolts are used.
+Yes
+Site/Workshop
+Location where the bolts should be attached.
+Site
+Slotted holes
+You can define slotted, oversized,
+or tapped holes.
+Option
+Description
+Default
+1
+Vertical dimension of slotted hole
+0, which results in a
+round hole.
+2
+Horizontal dimension of slotted hole, or allowance for
+oversized holes
+0, which results in a
+round hole.
+Hole type
+Slotted creates slotted holes.
+Oversized creates oversized holes.
+No
+hole does not create holes.
+Tapped creates tapped holes.
+Rotate Slots
+When the hole type is Slotted, this
+option rotates the slotted holes.
+Bolt assembly
+The selected check boxes define which component objects (bolt, washers, and nuts) are used in the bolt assembly.
+If you want to create a hole only, clear all the check boxes.
+To modify the bolt assembly in an existing component, select the
+Effect in modify check box and click
+Modify.
+Bolt length increase
+Define how much the bolt length is increased. Use this option when, for example, painting requires the bolt length to be increased.
+Special holes for bolts
+You can create special holes and define the parts in which the special holes are
+created.
+Option
+Description
+Default
+Special holes are not created.
+AutoDefaults can change this option.
+Special holes are not created.
+Special holes are created in the part.
+Special holes are created in the end plate.
+Special holes are created in both the end plate and the
+part.
+Stiffeners tab
+Use the Stiffeners tab to define the stiffener dimensions
+and chamfering.
+Stiffener offset
+Description
+1
+Stiffener
+offset from the base plate
+2
+Stiffener
+offset from the column or beam
+Stiffener positions
+Description
+1
+Stiffener
+position on the base plate edge
+1
+Define on
+which sides the stiffeners are created
+Chamfer type
+Option
+Description
+Default
+No chamfer
+AutoDefaults can change this option.
+Line chamfer
+Convex chamfer
+Concave chamfer
+No chamfer
+Chamfer dimensions
+Description
+1
+Horizontal chamfer dimension
+2
+Vertical chamfer dimension
+General tab
+Click the link below to find out more:
+General tab
+Analysis tab
+Click the link below to find out more:
+Analysis tab
+Welds
+Click the link below to find out more:
+Create welds
+Was this helpful?Yes
+No
+How could we improve the content?
+Submit
+Leave this field blank
+Previous
+Next
+Table of Contents

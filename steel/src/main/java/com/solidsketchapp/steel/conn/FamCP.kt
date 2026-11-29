@@ -35,7 +35,7 @@ object FamCP {
         fun js(k: String): String = jsStr(o[k])
     }
 
-    fun gen(x: FamCtx) = gen(x, x.q)
+    fun gen(x: FamCtx) { if (FamT14.applies(x) && FamT14.gen(x)) return; gen(x, x.q) }   // v70 T14: Tekla's Column - 2 beams (web web/v70/t14.js)
 
     /** FAM.CP with the settings [q] (FAM.JO: `FAM.CP(Object.assign({}, X, { q }))`); parts, cuts, bolts and welds go to [x]. */
     fun gen(x: FamCtx, q: JsonObject) {

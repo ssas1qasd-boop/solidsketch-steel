@@ -1,0 +1,2200 @@
+{
+ "component": "T14",
+ "names": [
+  "Column - 2 beam",
+  "Stütze - 2 Träger",
+  "Columna - 2 vigas",
+  "Колонна - 2 балки",
+  "Pilar - 2 vigas",
+  "柱-2梁",
+  "Poteau - 2 poutres"
+ ],
+ "queries": [
+  "tekla \"Stütze - 2 Träger\"",
+  "tekla \"Колонна - 2 балки\"",
+  "tekla \"Columna - 2 vigas\"",
+  "tekla 柱-2梁 (14)",
+  "tekla \"Pilar - 2 vigas\""
+ ],
+ "scrapedo_credits": 10,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"Stütze - 2 Träger\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"Stütze - 2 Träger\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"Stütze - 2 Träger\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"Stütze - 2 Träger\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"Колонна - 2 балки\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"Колонна - 2 балки\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"Колонна - 2 балки\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"Колонна - 2 балки\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"Columna - 2 vigas\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"Columna - 2 vigas\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"Columna - 2 vigas\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"Columna - 2 vigas\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 柱-2梁 (14)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 柱-2梁 (14)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 柱-2梁 (14)",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 柱-2梁 (14)",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"Pilar - 2 vigas\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"Pilar - 2 vigas\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"Pilar - 2 vigas\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"Pilar - 2 vigas\"",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "jA3FmMyh1Gc",
+   "url": "https://www.youtube.com/watch?v=jA3FmMyh1Gc",
+   "title": "Tekla Structures | 14 Steel Columns creation in Tekla",
+   "by": "GEDCOM",
+   "len": "5:17",
+   "desc": "Tekla #FreeCourse #TeklaStructures Continuing with the course shows how to generate steel columns within Tekla to start using ...",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KCMpqKdv2vY",
+   "url": "https://www.youtube.com/watch?v=KCMpqKdv2vY",
+   "title": "14 Columns Layout tekla",
+   "by": "Tri O CADD 9443719880",
+   "len": "8:56",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qpRnI2CiZw8",
+   "url": "https://www.youtube.com/watch?v=qpRnI2CiZw8",
+   "title": "Tekla Structures | 14 Creation of Steel Columns in Tekla",
+   "by": "GEDCOM",
+   "len": "5:17",
+   "desc": "#Tekla #FreeCourse #TeklaStructures\n\nContinuing with the course, it is shown how to generate metal columns within Tekla in ...",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "kIpjylvNZx0",
+   "url": "https://www.youtube.com/watch?v=kIpjylvNZx0",
+   "title": "So verwenden Sie das Revit-Modell in Tekla Structure | Exportieren von Revit nach Tekla Structure",
+   "by": "IBU Learning",
+   "len": "7:32",
+   "desc": "Tekla-Tutorial: Hier erfahren Sie, wie Sie ein Revit-Modell in Tekla Structure verwenden und wie Sie ein Revit-Modell nach ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DoQssVnwYE0",
+   "url": "https://www.youtube.com/watch?v=DoQssVnwYE0",
+   "title": "Träger - Grasshopper und Tekla Structures Live Link (#4/10)",
+   "by": "BuildingPoint Schweiz AG",
+   "len": "2:21",
+   "desc": "Erstellen Sie Träger zwischen Stützen und übertragen Sie diese in Echtzeit von Grasshopper nach Tekla Structures. Durch den ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ffANVIwtwwE",
+   "url": "https://www.youtube.com/watch?v=ffANVIwtwwE",
+   "title": "Stützen - Grasshopper und Tekla Structures Live Link (#3/10)",
+   "by": "BuildingPoint Schweiz AG",
+   "len": "4:05",
+   "desc": "Erstellen Sie Stützen auf Basis des Achsrasters in Grasshopper. Durch den Tekla Live Link werden Änderungen in Grasshopper ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "a4YXBIas7rM",
+   "url": "https://www.youtube.com/watch?v=a4YXBIas7rM",
+   "title": "How to create hand rails in Tekla Structures   Stanchions S76   Railings S77",
+   "by": "Gani sk",
+   "len": "19:15",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create hand ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "t_LFHa3mqgw",
+   "url": "https://www.youtube.com/watch?v=t_LFHa3mqgw",
+   "title": "Dlubal RFEM - Datenaustausch mit Tekla Structures",
+   "by": "Dlubal Software DE",
+   "len": "22:48",
+   "desc": "RFEM 4.06 Hat Dir das Video gefallen oder weitergeholfen? ▻ Dann freuen wir uns über Deinen Kommentar zu diesem Video ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ffia2W_9Zy0",
+   "url": "https://www.youtube.com/watch?v=ffia2W_9Zy0",
+   "title": "IDEA Connection: Träger an Stützensteg (aus Webinar am 19.05.20)",
+   "by": "IDEA StatiCa DE",
+   "len": "1:57",
+   "desc": "Die Modellierung des ersten Beispielmodells aus dem IDEA Webinar vom 19.05.20 Für weitere Informationen besuchen Sie uns ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Civ3K2Vr6LQ",
+   "url": "https://www.youtube.com/watch?v=Civ3K2Vr6LQ",
+   "title": "Tekla Structures Tutorial 22 How to Create Concrete Column with Reinforcement",
+   "by": "Gani sk",
+   "len": "12:31",
+   "desc": "Tekla #TeklaStructures #GaniSK.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "D09CTJSXU8w",
+   "url": "https://www.youtube.com/watch?v=D09CTJSXU8w",
+   "title": "Tekla 2021 Tutorial 10 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "9:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XDYtiitrNZU",
+   "url": "https://www.youtube.com/watch?v=XDYtiitrNZU",
+   "title": "Tekla 2021 Tutorial 6 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "15:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3agf6gp58hs",
+   "url": "https://www.youtube.com/watch?v=3agf6gp58hs",
+   "title": "Hohlkörperdecke in Tekla Structures || Modellierung vorgefertigter Hohlkörperdecken in Tekla",
+   "by": "IBU Learning",
+   "len": "15:23",
+   "desc": "Tekla-Tutorial: Anleitung zur Erstellung von Hohlkörperdecken in Tekla Structures || Modellierung vorgefertigter ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jch-bVzRPDI",
+   "url": "https://www.youtube.com/watch?v=jch-bVzRPDI",
+   "title": "Tekla – Geschraubtes Knotenblech [11] Komponente/Verbindung Teil 1",
+   "by": "TCBIN",
+   "len": "16:48",
+   "desc": "Verbindet Streben mit einem Säulenflansch mittels einer Knotenblechplatte, die an den Träger oder die Säule geschraubt oder ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "L9tImekIIvw",
+   "url": "https://www.youtube.com/watch?v=L9tImekIIvw",
+   "title": "IDEA StatiCa Connection: Trägeranschluss an Hohlprofil",
+   "by": "IDEA StatiCa DE",
+   "len": "4:27",
+   "desc": "Dieses Beispiel eines doppelten Trägeranschlusses an einer Kreisrohrstütze zeigt Ihnen, wie Sie in IDEA StatiCa Connection ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "w5pnKHhiM4k",
+   "url": "https://www.youtube.com/watch?v=w5pnKHhiM4k",
+   "title": "The Future of Concrete: Revolutionizing RCC Building Design",
+   "by": "Soft-Reason Academy",
+   "len": "1:14:40",
+   "desc": "A simple RCC building is designed with Tekla Structural Designer from concept to detail drawings and report. Each step of the ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "78TW_77Wlm8",
+   "url": "https://www.youtube.com/watch?v=78TW_77Wlm8",
+   "title": "How to Create Beams and Columns of Unique Floors in Tekla?",
+   "by": "Civil Center",
+   "len": "24:46",
+   "desc": "Hello Everyone!! Registration link: https://forms.gle/DENoM75RUgYnN8M5A Join our online classes to work on the live project of ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IjEAKlo82AQ",
+   "url": "https://www.youtube.com/watch?v=IjEAKlo82AQ",
+   "title": "Bodenplatte - Grasshopper und Tekla Structures Live Link (#2/10)",
+   "by": "BuildingPoint Schweiz AG",
+   "len": "5:05",
+   "desc": "Erstellen Sie Bodenplatten auf Basis des Achsrasters in Grasshopper. Durch den Tekla Live Link werden Änderungen in ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "9Y_qUrhuWEM",
+   "url": "https://www.youtube.com/watch?v=9Y_qUrhuWEM",
+   "title": "Tragwerksplanung & Zeichnungen in TSD (Bemessung von Trägern, Decken & Stützen in Tekla Structura...",
+   "by": "Xenon Worldz",
+   "len": "1:06:56",
+   "desc": "Wir modellieren, belasten, analysieren und entwerfen die Struktur in nur einer Stunde.\n\nLernen Sie, wie Sie eine DXF-Datei ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VCfP_t8Tmbo",
+   "url": "https://www.youtube.com/watch?v=VCfP_t8Tmbo",
+   "title": "6.  Modeling Mezzanine Floor in Teka Structural Designer 2024: AISC 360-16",
+   "by": "structure expert KH",
+   "len": "7:40",
+   "desc": "Telegram: https://t.me/+OzCanJg5D4lkYWE1 Youtube channel: https://shorturl.at/msEP2 Welcome to structure expert KH 1.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-MZg9YWLVAM",
+   "url": "https://www.youtube.com/watch?v=-MZg9YWLVAM",
+   "title": "1300 SQFT Building design in Tekla Structural Designer || Part 1| Importing Centerline From CAD",
+   "by": "The Civil Bro - Civil Structural Design",
+   "len": "27:12",
+   "desc": "In this video we have covered: 1. Basics of Tekla Structural Designer (TSD) Interface 2. Process of Making Centerline Diagram in ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "JTrKmYMVrNY",
+   "url": "https://www.youtube.com/watch?v=JTrKmYMVrNY",
+   "title": "Tekla Structural Designer Tutorial || Complete RCC Building Design || TSD || Tekla Software || G+5",
+   "by": "Civil Center",
+   "len": "32:24",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA In this session we have covered the following points: 1. How to modify the ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv411w7Yw",
+   "url": "https://www.bilibili.com/video/BV1kv411w7Yw",
+   "title": "20、Tekla添加腹板加劲肋",
+   "by": "Tekla软件",
+   "len": "2:45",
+   "desc": "在本课程中，您将学习如何在梁上添加腹板加劲肋。\n腹板加劲肋是用来增加梁腹板的抗剪承载力。\n您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1g84WzNEN1",
+   "url": "https://www.bilibili.com/video/BV1g84WzNEN1",
+   "title": "Tekla节点插件视频教程-ST014单轨吊支座",
+   "by": "Tekla石头哥",
+   "len": "2:8",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H3411z7v9",
+   "url": "https://www.bilibili.com/video/BV1H3411z7v9",
+   "title": "Tekla二次开发-ST817雨棚拉杆",
+   "by": "Tekla石头哥",
+   "len": "3:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vT411K7SY",
+   "url": "https://www.bilibili.com/video/BV1vT411K7SY",
+   "title": "Natalia Trull - Tchaikovsky - The Seasons, Op. 37b (live) 柴可夫斯基 四季",
+   "by": "巴赫的赋格",
+   "len": "41:26",
+   "desc": "https://www.youtube.com/watch?v=HxO4Rschtpg&t=137s",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12Q4y187bV",
+   "url": "https://www.bilibili.com/video/BV12Q4y187bV",
+   "title": "Tekla节点插件视频教程-ST009A十字柱与箱形柱拼接节点",
+   "by": "Tekla石头哥",
+   "len": "4:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1b7XLYwEQ6",
+   "url": "https://www.bilibili.com/video/BV1b7XLYwEQ6",
+   "title": "Tekla节点插件视频教程-ST908屋面梁端板对接",
+   "by": "Tekla石头哥",
+   "len": "1:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11L411i7Vf",
+   "url": "https://www.bilibili.com/video/BV11L411i7Vf",
+   "title": "Tekla建模--彩板排版及包边",
+   "by": "SST钢构人",
+   "len": "1:4",
+   "desc": "钢结构详图设计，TEKLA建模好助手",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tZ4y1G7Qz",
+   "url": "https://www.bilibili.com/video/BV1tZ4y1G7Qz",
+   "title": "【Krzysztof Penderecki】六重奏 Sextet, for Clarinet, Horn, String Trio and Piano",
+   "by": "不大家的音药寄",
+   "len": "35:43",
+   "desc": "www.youtube.com\n克日什托夫•潘德列茨基\nKrzysztof Penderecki:\n\n六重奏，为单簧管、圆号、弦乐三重奏和钢琴 \nSextet, for Clarinet, Horn, String Trio and Piano\n\nEvgeny Petrov - clarinet\nValeriy Zhavoronkov - horn\nRoman Vikulov - violin\nPavel Romanenko - viola\nAlexander Rudin - cello\nEkaterin",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hq4y1A78a",
+   "url": "https://www.bilibili.com/video/BV1Hq4y1A78a",
+   "title": "B i M-t e k l a钢结构十字柱,学员5点答疑",
+   "by": "知牧科技学院学习中心",
+   "len": "14:14",
+   "desc": "学习q q群：51734100\n 老师微信：Z M K J-L x p",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hF411D7TE",
+   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
+   "title": "Tekla节点插件视频教程-ST306A梁支撑",
+   "by": "Tekla石头哥",
+   "len": "3:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1uDsJ6TEfY",
+   "url": "https://www.bilibili.com/video/BV1uDsJ6TEfY",
+   "title": "Šeškės - Tau Jaučiu",
+   "by": "雁渡寒潭qinge009",
+   "len": "3:51",
+   "desc": "油管\nŠeškės -  我感觉到你\n《Tau Jaučiu》 是立陶宛女子流行组合 Šeškės 于2026年8月20日发行的一首立陶宛语流行歌曲。\nŠeškės 是来自立陶宛的三人女子音乐组合，成员分别是：\n- Karina Krysko\n- Ingrida Martinkėnaitė\n- Goda Alijeva",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1i94y137bJ",
+   "url": "https://www.bilibili.com/video/BV1i94y137bJ",
+   "title": "Tekla节点插件视频教程-ST003特殊形式底板",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kb42177KJ",
+   "url": "https://www.bilibili.com/video/BV1Kb42177KJ",
+   "title": "Tekla二次开发视频-输出DXF设置",
+   "by": "Tekla石头哥",
+   "len": "2:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rw411T7rg",
+   "url": "https://www.bilibili.com/video/BV1rw411T7rg",
+   "title": "Tekla节点插件视频教程-ST007电渣焊加劲",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lh411b7Q1",
+   "url": "https://www.bilibili.com/video/BV1Lh411b7Q1",
+   "title": "Firtz Kreisler Marche miniature viennoise/Syncopes/La Gitana",
+   "by": "左老师与小提琴",
+   "len": "100:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Et411F7xB",
+   "url": "https://www.bilibili.com/video/BV1Et411F7xB",
+   "title": "Top 3 Lyrical Singers In Metal - Part III - Vibeke Stene",
+   "by": "风引翼在天这都有人抢",
+   "len": "15:0",
+   "desc": "https://www.youtube.com/watch?v=-mAt9_Eewlk",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12p4y1d793",
+   "url": "https://www.bilibili.com/video/BV12p4y1d793",
+   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
+   "by": "Tekla石头哥",
+   "len": "1:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\""
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Stütze - 2 Träger\"",
+    "tekla \"Колонна - 2 балки\"",
+    "tekla \"Columna - 2 vigas\"",
+    "tekla 柱-2梁 (14)",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4M8R0fyfyAY",
+   "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+   "title": "Tekla Structures Tutorial 51 | How to Create Apex Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 51 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\"",
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yBHC6QEkr",
+   "url": "https://www.bilibili.com/video/BV1yBHC6QEkr",
+   "title": "«Как дела»",
+   "by": "1929noob",
+   "len": "1:32",
+   "desc": "搬运,建议支持外网",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KT411J7uQ",
+   "url": "https://www.bilibili.com/video/BV1KT411J7uQ",
+   "title": "Bodiev - Крузак 200",
+   "by": "bili_61979262248",
+   "len": "2:5",
+   "desc": "Bodiev - Крузак 200",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iizxBwEz8",
+   "url": "https://www.bilibili.com/video/BV1iizxBwEz8",
+   "title": "音乐推荐《виртуальная любовь》（虚拟爱情）",
+   "by": "矢字如许",
+   "len": "2:11",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1StuY6vESE",
+   "url": "https://www.bilibili.com/video/BV1StuY6vESE",
+   "title": "《Виртуальная любовь》原版",
+   "by": "牛源头",
+   "len": "2:15",
+   "desc": "歌曲名称：Виртуальная любовь\n歌曲所属者：Tanin Jazz\n发行时间：2011年1月9日",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1V2pFzhEYb",
+   "url": "https://www.bilibili.com/video/BV1V2pFzhEYb",
+   "title": "Гио Пика - Буйно голова",
+   "by": "亻囱八攵辶畐",
+   "len": "2:9",
+   "desc": "https://youtu.be/r9xWOA_S3_g?si=MF6G96Gu6afSm0Zp",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hE411F7Wd",
+   "url": "https://www.bilibili.com/video/BV1hE411F7Wd",
+   "title": "【Би-2/Bi-2】 Пекло（地狱）【俄语摇滚】",
+   "by": "疗",
+   "len": "5:11",
+   "desc": "https://www.youtube.com/watch?v=ma4g3R0S2Zc&pbjreload=10\nBi-2是俄罗斯的另类摇滚乐队，成立于80年代，位于白俄罗斯的Bobruisk。在俄罗斯，这是最成功的作品之一，销量和唱片销量都很高。Bi-2在2007年荣获MTV俄罗斯音乐奖的最佳摇滚奖。（机翻）\n\n分享美丽MV。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1PG411a7DA",
+   "url": "https://www.bilibili.com/video/BV1PG411a7DA",
+   "title": "【俄罗斯民歌】雪球花/卡林卡Калинка（中俄字幕）",
+   "by": "Songl-白眠",
+   "len": "4:28",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11g4y1X73V",
+   "url": "https://www.bilibili.com/video/BV11g4y1X73V",
+   "title": "Так. Пока.......",
+   "by": "SNUFF-R73",
+   "len": "0:18",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YT4y1j76b",
+   "url": "https://www.bilibili.com/video/BV1YT4y1j76b",
+   "title": "蓝色车厢 Голубой Вагон（动画插曲）",
+   "by": "熊斯基_熊sir",
+   "len": "7:26",
+   "desc": "https://www.youtube.com/watch?v=XVDkdvEplrQ\r\n包含俄语版，日语版，希伯来语版\r\n需要音频请自提\r\n\r\n所有素材均采自互联网，侵删",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zT5szREZJ",
+   "url": "https://www.bilibili.com/video/BV1zT5szREZJ",
+   "title": "Davay - Три полоски（转载）",
+   "by": "BditRepub",
+   "len": "2:6",
+   "desc": "youtobe.com",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17W411p73X",
+   "url": "https://www.bilibili.com/video/BV17W411p73X",
+   "title": "俄罗斯歌曲【Елена Темникова】 - Вдох （入口）2017",
+   "by": "堵路口斯基",
+   "len": "3:40",
+   "desc": "作品类型: 官方MV\n作品语种: 俄语\n歌手: Елена Темникова \n曲名: Вдох \n简介补充: 转自俄网【 Елена Темникова 】Вдох \n俄罗斯女歌手叶列那，捷穆尼郭娃演唱",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fW2VYoE6P",
+   "url": "https://www.bilibili.com/video/BV1fW2VYoE6P",
+   "title": "俄罗斯幼儿动画片《小月亮儿》口语训练Лунтик | 1 серия | Лунный гость | Мультики для детей",
+   "by": "打工归来再读书",
+   "len": "47:9",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kr4y1u73k",
+   "url": "https://www.bilibili.com/video/BV1kr4y1u73k",
+   "title": "Көңіл толқыны - Секен Тұрысбеков",
+   "by": "电量还剩百分之57",
+   "len": "3:22",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KkmABMEZF",
+   "url": "https://www.bilibili.com/video/BV1KkmABMEZF",
+   "title": "Tekla 曲板展开  SSTekla",
+   "by": "SST钢构人",
+   "len": "6:12",
+   "desc": "Tekla曲板展开节点应用   SSTekla",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gJsA6WETT",
+   "url": "https://www.bilibili.com/video/BV1gJsA6WETT",
+   "title": "俄式比例卡点版完整版Song for Denise",
+   "by": "突破-Life",
+   "len": "1:4",
+   "desc": "本视频来源于网络\n\n\n如有侵权将会立即删除\n巴巴打捏!",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1du411r7su",
+   "url": "https://www.bilibili.com/video/BV1du411r7su",
+   "title": "Перемотка – Как тебя покорить (Official Video)   Peremotka Kak Tebia Pokorit",
+   "by": "和宮",
+   "len": "3:13",
+   "desc": "https://www.youtube.com/watch?v=oyB_VvDOvWg",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kB4y1376a",
+   "url": "https://www.bilibili.com/video/BV1kB4y1376a",
+   "title": "Eldark - Художник",
+   "by": "私・念",
+   "len": "3:37",
+   "desc": "www.youtube.com\nEldark - Художник",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ur4y137XQ",
+   "url": "https://www.bilibili.com/video/BV1ur4y137XQ",
+   "title": "Tanir & Tyomcha - Потеряли пацана (Караоке)",
+   "by": "Norma_LiOne",
+   "len": "2:38",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Колонна - 2 балки\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1uy4y1t7Gf",
+   "url": "https://www.bilibili.com/video/BV1uy4y1t7Gf",
+   "title": "Tekla Grasshopper PlaneCut",
+   "by": "Softy9035693",
+   "len": "1:15",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13V4y1y77B",
+   "url": "https://www.bilibili.com/video/BV13V4y1y77B",
+   "title": "tekla官方研讨会尝试",
+   "by": "TeklaGHer",
+   "len": "15:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\"",
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wi1xzCEUq",
+   "url": "https://www.bilibili.com/video/BV1Wi1xzCEUq",
+   "title": "TIGA KALI PERCOBAAN AVANZA INI TIDAK BISA NAIK",
+   "by": "Sikarimofficial",
+   "len": "15:56",
+   "desc": "Kali ini ada mobil avanza tumben sekali gak bisa naik, padahal penggerak belakang",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kK4y1V7LP",
+   "url": "https://www.bilibili.com/video/BV1kK4y1V7LP",
+   "title": "PEMA Automated Fabrication and Welding -TEKLA Integration",
+   "by": "miaoqq123",
+   "len": "2:4",
+   "desc": "油管搬运，方便参看",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17weQzkEhJ",
+   "url": "https://www.bilibili.com/video/BV17weQzkEhJ",
+   "title": "How to create ifc file from tekla and use it  TeklaBD  Engr Maidul",
+   "by": "设计师谭某某某",
+   "len": "7:36",
+   "desc": "https://youtu.be/4kkuC_xSmg8?si=AnhIpXvQMc_zzbYy\n油管转载  Tekla分享",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Su4y1G7qg",
+   "url": "https://www.bilibili.com/video/BV1Su4y1G7qg",
+   "title": "【保加利亚】TORINO & PASHATA X PRESLAVA - AKO TI VARNA / АКО ТИ ВЪРНА",
+   "by": "brit99",
+   "len": "4:15",
+   "desc": "https://www.youtube.com/watch?v=Xf2o6g9JHmk",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HG411U7hC",
+   "url": "https://www.bilibili.com/video/BV1HG411U7hC",
+   "title": "tekla与CAD结合",
+   "by": "山城小泥鳅111",
+   "len": "0:25",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VL3qemErA",
+   "url": "https://www.bilibili.com/video/BV1VL3qemErA",
+   "title": "tekla模型组合",
+   "by": "钢结构tekla教学黄老师",
+   "len": "0:55",
+   "desc": "tekla软件如何把两个模型组合到一起",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nu4y1N71x",
+   "url": "https://www.bilibili.com/video/BV1nu4y1N71x",
+   "title": "Tekla建模-SSTekla小知识",
+   "by": "SST钢构人",
+   "len": "1:32",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iUisBWEDP",
+   "url": "https://www.bilibili.com/video/BV1iUisBWEDP",
+   "title": "Tekla-入门到精通",
+   "by": "工程从业人员",
+   "len": "225:52",
+   "desc": "Tekla-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1so4y147ps",
+   "url": "https://www.bilibili.com/video/BV1so4y147ps",
+   "title": "Tekla联动GH画胎架",
+   "by": "明天你好11111111",
+   "len": "1:5",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cn19BqELD",
+   "url": "https://www.bilibili.com/video/BV1Cn19BqELD",
+   "title": "Trimble天宝Tekla Structures 2025 SP2专业钢构软件安装及展示！(SP5等最新暂时不再测试）",
+   "by": "xywhh80425",
+   "len": "5:14",
+   "desc": "Trimble天宝Tekla Structures 2025 SP2专业钢构软件安装及展示！(SP5等最新暂时不再测试）",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oZ4y1W7jw",
+   "url": "https://www.bilibili.com/video/BV1oZ4y1W7jw",
+   "title": "点云模型之后的工作流  Trimble Connect ，tekla ，SketchUp ，twinmotion",
+   "by": "未年修",
+   "len": "50:42",
+   "desc": "https://www.youtube.com/watch?v=qJ4aTjpkixI\n西班牙Iscar Software de Arquitectura S.L",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1o54y187sy",
+   "url": "https://www.bilibili.com/video/BV1o54y187sy",
+   "title": "Tekla Grasshopper Cone Model",
+   "by": "Softy9035693",
+   "len": "4:35",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yzmeYcE6e",
+   "url": "https://www.bilibili.com/video/BV1yzmeYcE6e",
+   "title": "MST 导入 GRida 和Tekla",
+   "by": "攻城狮是枪迷",
+   "len": "10:27",
+   "desc": "本视频介绍MST模型文件，导入GRida和Tekla的一些方法和注意事项，以供各位工程师参考，欢迎大家交流。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jR4y1Q7md",
+   "url": "https://www.bilibili.com/video/BV1jR4y1Q7md",
+   "title": "2022.09.29  TEKLA如何生成DXF文件",
+   "by": "钢刀VIP虫",
+   "len": "1:26",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Columna - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iDAUjtyk2dg",
+   "url": "https://www.youtube.com/watch?v=iDAUjtyk2dg",
+   "title": "Tekla Structures 2026 | Tutorial 14 | Clash Check and Removal #teklastructures #steel #BIM #civil",
+   "by": "Jitendra Choubisa | CIVIL 4 SURE ACADEMY |",
+   "len": "8:25",
+   "desc": "Hi viewers, in this tutorial video we'll see how we can check the clashes between connections and members in Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jA3FmMyh1Gc",
+   "url": "https://www.youtube.com/watch?v=jA3FmMyh1Gc",
+   "title": "Tekla Structures | 14 Steel Columns creation in Tekla",
+   "by": "GEDCOM",
+   "len": "5:17",
+   "desc": "Tekla #FreeCourse #TeklaStructures Continuing with the course shows how to generate steel columns within Tekla to start using ...",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bMAGBUcsMXE",
+   "url": "https://www.youtube.com/watch?v=bMAGBUcsMXE",
+   "title": "D2 009 台灣接頭程式 – 柱（腹）+梁（托梁）73號、自動參數表",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "14:52",
+   "desc": "歐亞電腦#teklastructures #tekla #線上教學☆關注Tekla 最新消息：Facebook 粉絲團☆ https://www.facebook.com/Tekla.ecs.ap/",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dvFJiXesVYI",
+   "url": "https://www.youtube.com/watch?v=dvFJiXesVYI",
+   "title": "Copy a Steel Frame Along the Grid in Tekla Structures - Window Selection, Linear Copy, Inquiry",
+   "by": "Tekla Instructor",
+   "len": "6:26",
+   "desc": "One frame is not a building. In this lesson we take the portal frame we finished last time - two columns on grid line C and a beam ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hd0rKez0Erc",
+   "url": "https://www.youtube.com/watch?v=hd0rKez0Erc",
+   "title": "Tekla Structures RC課程-13 牆配筋教學-2",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "9:50",
+   "desc": "關注Tekla 最新消息：Facebook 粉絲團https://www.facebook.com/Tekla.ecs.ap/",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mej82Lj06II",
+   "url": "https://www.youtube.com/watch?v=mej82Lj06II",
+   "title": "Tekla Structures RC課程-19 自動配筋資料介紹-2",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "7:36",
+   "desc": "關注Tekla 最新消息：Facebook 粉絲團https://www.facebook.com/Tekla.ecs.ap/",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KCMpqKdv2vY",
+   "url": "https://www.youtube.com/watch?v=KCMpqKdv2vY",
+   "title": "14 Columns Layout tekla",
+   "by": "Tri O CADD 9443719880",
+   "len": "8:56",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qpRnI2CiZw8",
+   "url": "https://www.youtube.com/watch?v=qpRnI2CiZw8",
+   "title": "Tekla Structures | 14 Creation of Steel Columns in Tekla",
+   "by": "GEDCOM",
+   "len": "5:17",
+   "desc": "#Tekla #FreeCourse #TeklaStructures\n\nContinuing with the course, it is shown how to generate metal columns within Tekla in ...",
+   "names_component": true,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qcPLBNwr50Q",
+   "url": "https://www.youtube.com/watch?v=qcPLBNwr50Q",
+   "title": "Tekla Open API - 02 建立鋼柱",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "8:28",
+   "desc": "關注Tekla 最新消息：Facebook 粉絲團https://www.facebook.com/Tekla.ecs.ap/ #Tekla開發人員中心https://developer.tekla.com/ ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "pbyDfWg2FKo",
+   "url": "https://www.youtube.com/watch?v=pbyDfWg2FKo",
+   "title": "Estruturas Metálicas #14 - Tesoura Treliçada Parte 2",
+   "by": "Tekla Software",
+   "len": "6:29",
+   "desc": "Treinamento básico do Tekla Structures para estruturas metálicas. #14 - Neste vídeo, mostrmos com inserir as diagonais da ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lXzXlDrXtUM",
+   "url": "https://www.youtube.com/watch?v=lXzXlDrXtUM",
+   "title": "Tekla Structures RC課程-10 梁配筋教學-2",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "9:30",
+   "desc": "關注Tekla 最新消息：Facebook 粉絲團https://www.facebook.com/Tekla.ecs.ap/",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0hBS_y2we5k",
+   "url": "https://www.youtube.com/watch?v=0hBS_y2we5k",
+   "title": "Tekla Structures RC課程-8 柱配筋教學-3",
+   "by": "TEKLA in ECS Taiwan",
+   "len": "8:27",
+   "desc": "關注Tekla 最新消息：Facebook 粉絲團https://www.facebook.com/Tekla.ecs.ap/",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "t38vRcE5_Sg",
+   "url": "https://www.youtube.com/watch?v=t38vRcE5_Sg",
+   "title": "How to copy beams and columns from story to another in Tekla structures 2",
+   "by": "CADCAMSOM",
+   "len": "16:15",
+   "desc": "How to copy beams and columns from story to another in Tekla structures.",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "P8ip84NZaVQ",
+   "url": "https://www.youtube.com/watch?v=P8ip84NZaVQ",
+   "title": "Complete Column Design in Tekla Structure Designer with Excel sheet",
+   "by": "PTS CAD EXPERT",
+   "len": "20:54",
+   "desc": "In this video, we are going to design a column on the basis of different different concept and then after we will take the data in ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GG2n4lnvOro",
+   "url": "https://www.youtube.com/watch?v=GG2n4lnvOro",
+   "title": "Tekla Structures || Use Copy and Move Command Smartly to Complete the Building Model",
+   "by": "Civil Center",
+   "len": "3:31",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA Tekla Structures is a building information modelling software able to ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "uJ-iRZA8Ugg",
+   "url": "https://www.youtube.com/watch?v=uJ-iRZA8Ugg",
+   "title": "Lightweight Portal Frames | Tekla Structures",
+   "by": "Maurice Dimba",
+   "len": "9:47",
+   "desc": "Lightweight Portal Frames | Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WLFUsLzSDzA",
+   "url": "https://www.youtube.com/watch?v=WLFUsLzSDzA",
+   "title": "Tekla Structural Designer - 14 Applying Wall Loads",
+   "by": "Jitendra Choubisa | CIVIL 4 SURE ACADEMY |",
+   "len": "8:23",
+   "desc": "Hello viewers, In this lecture let's see how we can calculate and apply the brick masonry wall loads onto the beam in Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "P7-6TuJJco8",
+   "url": "https://www.youtube.com/watch?v=P7-6TuJJco8",
+   "title": "Detailing of Room Beam in Tekla Structures || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "12:18",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA Tekla Structures is a building information modeling software able to ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hkKs54YVSNg",
+   "url": "https://www.youtube.com/watch?v=hkKs54YVSNg",
+   "title": "G+3 Building Design in Tekla Structural Designer|Part-2|  Modelling",
+   "by": "The Civil Bro - Civil Structural Design",
+   "len": "19:41",
+   "desc": "In this video we have covered: 1. Modelling all the Building Components starting from column, beams, head room and staircase. 2 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rsV1MSj-C1w",
+   "url": "https://www.youtube.com/watch?v=rsV1MSj-C1w",
+   "title": "Steel building detailing by tekla  A-Z, Part-2, column and rafter",
+   "by": "Engr Maidul",
+   "len": "39:38",
+   "desc": "For more video go to our channnel https://www.youtube.com/c/EngrMaidul Visit our website www.teklabd.com tekla course by: ...",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1up4y1k76J",
+   "url": "https://www.bilibili.com/video/BV1up4y1k76J",
+   "title": "1+X中级结构BIM2019第二期第一题_钢筋混凝土柱",
+   "by": "怪咖不怪i",
+   "len": "47:19",
+   "desc": "BIM的时代才刚刚开始。\n有不懂的地方可以下方评论，UP主每天都上B站。",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1134y1c77M",
+   "url": "https://www.bilibili.com/video/BV1134y1c77M",
+   "title": "PKPM新三维门刚托梁功能介绍，可实现柱托梁和梁托梁",
+   "by": "王工说结构",
+   "len": "7:2",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1G2N2edEc9",
+   "url": "https://www.bilibili.com/video/BV1G2N2edEc9",
+   "title": "第03讲 变截面柱子和梁创建方法详细讲解",
+   "by": "0上下求索9",
+   "len": "26:0",
+   "desc": "01 tekla-40集轻钢视频教程 - 第03讲 变截面柱子和梁创建方法详细讲解",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11F411G7bt",
+   "url": "https://www.bilibili.com/video/BV11F411G7bt",
+   "title": "Tekla二次开发插件---批量创建柱底板",
+   "by": "Tekla石头哥",
+   "len": "2:40",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cY4y1u7Lf",
+   "url": "https://www.bilibili.com/video/BV1cY4y1u7Lf",
+   "title": "Tekla参数化节点展示-十字柱",
+   "by": "夜流年ゆ",
+   "len": "2:6",
+   "desc": "这个组件创建方法与之前分享的钢束墙组件一致。\n钢束墙组件BV1XW4y1a7o7",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tm42177gH",
+   "url": "https://www.bilibili.com/video/BV1tm42177gH",
+   "title": "P37 4-11.梁上柱、墙上柱内插筋构造",
+   "by": "陆老师造价课堂",
+   "len": "14:16",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1T94y1i78x",
+   "url": "https://www.bilibili.com/video/BV1T94y1i78x",
+   "title": "tekla基础操作：选择过滤1",
+   "by": "tekla文远",
+   "len": "7:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1njUoBUEPk",
+   "url": "https://www.bilibili.com/video/BV1njUoBUEPk",
+   "title": "Tekla钢节点绘制-（2）柱和梁的建模",
+   "by": "设计维修保养资料",
+   "len": "15:36",
+   "desc": "视频中CAD图纸：tekla-钢结构节点07.dwg\n下载链接：https://www.123865.com/s/8YBgvd-A5CN?pwd=VMbn#\n提取码：VMbn\n通过网盘分享的文件：Tekla Structures 2025\n下载链接: https://pan.baidu.com/s/1LdZw3Z8qS-EpABPPhODiDQ?pwd=2k4g 提取码: 2k4g \n通过网盘分享的文件：tekla2025安装说明.docx\n下载链接: https://pan.baidu.com/s/1Q",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FH4y1z7kR",
+   "url": "https://www.bilibili.com/video/BV1FH4y1z7kR",
+   "title": "Tekla节点插件视频教程-ST105柱梁角钢夹板",
+   "by": "Tekla石头哥",
+   "len": "7:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Y34y1p7Tw",
+   "url": "https://www.bilibili.com/video/BV1Y34y1p7Tw",
+   "title": "10分钟快速入门revit——第三节：柱、梁、板",
+   "by": "BIM创客中心",
+   "len": "10:30",
+   "desc": "本视频主讲老师：汪丽\n单位：西安航空学院\n本人收录上传\n已征求本人同意",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fpBiBoEcY",
+   "url": "https://www.bilibili.com/video/BV1fpBiBoEcY",
+   "title": "钢结构入门78——认识托梁的构造和设计流程",
+   "by": "老高说钢构",
+   "len": "18:26",
+   "desc": "一个视频学会托梁的构造和设计流程。",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GR4reaEcc",
+   "url": "https://www.bilibili.com/video/BV1GR4reaEcc",
+   "title": "QM631门刚柱梁节点.端板连接",
+   "by": "SST钢构人",
+   "len": "10:42",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UH4y1B71J",
+   "url": "https://www.bilibili.com/video/BV1UH4y1B71J",
+   "title": "Tekla节点插件视频教程-ST009十字柱",
+   "by": "Tekla石头哥",
+   "len": "14:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JL4y1u73d",
+   "url": "https://www.bilibili.com/video/BV1JL4y1u73d",
+   "title": "第二十二集：tekla柱脚节点3",
+   "by": "tekla文远",
+   "len": "14:11",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17D4y1r7cf",
+   "url": "https://www.bilibili.com/video/BV17D4y1r7cf",
+   "title": "2020年第4期“1+X”BIM中级结构第2题  钢结构梁柱节点模型",
+   "by": "BIM自习室",
+   "len": "11:42",
+   "desc": "2020年第四期“1+X”建筑信息模型（BIM）职业技能等级考试中级（结构工程方向）实操试题 第2题 钢结构梁柱节点模型。",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DY4y1V7yV",
+   "url": "https://www.bilibili.com/video/BV1DY4y1V7yV",
+   "title": "Tekla二次开发插件---版本转换",
+   "by": "Tekla石头哥",
+   "len": "2:32",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HhWaeLEyZ",
+   "url": "https://www.bilibili.com/video/BV1HhWaeLEyZ",
+   "title": "Tekla模型格式转换",
+   "by": "葛兰岱尔",
+   "len": "3:40",
+   "desc": "葛兰岱尔数字孪生3D/BIM/GIS模型格式转换器，将工程领域应用最广泛的钢结构设计软件Tekla导出的模型格式，转换为gltf/glb、3Dtiles、fbx、obj格式，实现网页端、移动端的加载使用。",
+   "names_component": false,
+   "queries": [
+    "tekla 柱-2梁 (14)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "fRrIGJi_oPs",
+   "url": "https://www.youtube.com/watch?v=fRrIGJi_oPs",
+   "title": "Bridge Pier Structure Modelling in TEKLA STRUCTURES 2016",
+   "by": "Maurice Dimba",
+   "len": "18:43",
+   "desc": "In this video you will learn how to create rcc circular columns,grids,slab using points and creating points in TEKLA STRUCTURES ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ENxmU3QZXNY",
+   "url": "https://www.youtube.com/watch?v=ENxmU3QZXNY",
+   "title": "Tekla Structural Designer - How Engineers cater for add'l PT force in design of RC columns and walls",
+   "by": "Pei Ling Saw",
+   "len": "5:13",
+   "desc": "So you, the consulting engineer have completed your structural design of an RC building. After tender award, the contractor ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lszbi6_8kVM",
+   "url": "https://www.youtube.com/watch?v=lszbi6_8kVM",
+   "title": "Concreto Armado Pré-fabricado (Conexões) #02 - Ligação Pilar X Viga Periferia",
+   "by": "Tekla Software",
+   "len": "5:14",
+   "desc": "Treinamento do Tekla Structures sobre conexões para estruturas pré-fabricadas de concreto armado. #02 - Neste vídeo ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tU2lYMGzQak",
+   "url": "https://www.youtube.com/watch?v=tU2lYMGzQak",
+   "title": "column base plate with ribs modelled in Tekla Structures part 2.",
+   "by": "Novus Frontier Engineering",
+   "len": "13:40",
+   "desc": "in today section we show you u how to model, steel column base connection with ribs/stiffening plates in Tekla Structures and in ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GvUjurh6jMM",
+   "url": "https://www.youtube.com/watch?v=GvUjurh6jMM",
+   "title": "Concreto Armado Pré-fabricado #15 - Edição de Peças (Altura de Pilares)",
+   "by": "Tekla Software",
+   "len": "7:32",
+   "desc": "Treinamento básico do Tekla Structures para estruturas pré-fabricadas de concreto armado. #15 - Neste vídeo, mostramos como ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "RrUpYMwrgTE",
+   "url": "https://www.youtube.com/watch?v=RrUpYMwrgTE",
+   "title": "Use CET.SteelConnDesign and Tekla to design beam to column, single plate connections",
+   "by": "CivilEngrTools",
+   "len": "8:44",
+   "desc": "Download link: https://github.com/CivilEngrTools/SteelConnDesign/releases CET.SteelConnDesign is a free, cutting-edge steel ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "9TBLYF1EMXc",
+   "url": "https://www.youtube.com/watch?v=9TBLYF1EMXc",
+   "title": "TEKLA STRUCTURES Acero de Refuerzo en Vigas y Columnas. Requisitos de Diseño",
+   "by": "Ingenieria Responsable Global. Asesorias,Proyectos",
+   "len": "48:29",
+   "desc": "NUEVO NUMERO!!!  Gracias a todos, tu aporte es importante. Si desea hacer una donación lo pueden hacer a través del ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vJwS4AWxo-E",
+   "url": "https://www.youtube.com/watch?v=vJwS4AWxo-E",
+   "title": "Tekla Structures N°5_COMPONENTES UNIONES SOLDADAS PILAR VIGA",
+   "by": "Gonzalo Vásquez",
+   "len": "19:13",
+   "desc": "Quinta entrega del curso TEKLA Structures 2016i. Insertaremos componentes de uniones soldadas y copiaremos el marco tipo a ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iFyvdtpBQ_g",
+   "url": "https://www.youtube.com/watch?v=iFyvdtpBQ_g",
+   "title": "Two Story Small Building Design Using Tekla | Full Process Step by Step",
+   "by": "The Civil Bro - Civil Structural Design",
+   "len": "37:17",
+   "desc": "In this video we have covered: 1. Importing Centerlines from AutoCAD 2. Modelling in Tekla Structural Designer (TSD) 3.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vlTdhr_kV2o",
+   "url": "https://www.youtube.com/watch?v=vlTdhr_kV2o",
+   "title": "Tekla Structures 2018 - Pour Unit",
+   "by": "HSD Viet Nam",
+   "len": "0:28",
+   "desc": "Tekla Structures 2018 mang lại thông tin kết cấu dễ dàng trong tầm tay. Cải tiến trong công nghệ đổ bê tông chuyên biệt cho phép ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eQEJW_i-7cQ",
+   "url": "https://www.youtube.com/watch?v=eQEJW_i-7cQ",
+   "title": "tekla structures presentation t",
+   "by": "ENG MECH",
+   "len": "6:30",
+   "desc": "Some projects in tekla structures estatica_cris@hotmail.com.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rcbKtoneMWE",
+   "url": "https://www.youtube.com/watch?v=rcbKtoneMWE",
+   "title": "Bridge Pier Reinforcement in TEKLA STRUCTURES 2016",
+   "by": "Maurice Dimba",
+   "len": "19:58",
+   "desc": "Bridge Pier Reinforcement in TEKLA STRUCTURES 2016 https://civilmax.com/",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XOiezAc_dJg",
+   "url": "https://www.youtube.com/watch?v=XOiezAc_dJg",
+   "title": "🔴How to Generate Views from Axes and Plans in Tekla Structures | Complete Tutorial",
+   "by": "Formando Ingenieros",
+   "len": "3:22",
+   "desc": "Do you want to take your civil engineering skills to the next level? 🚀 With our complete Tekla Structures course, you'll learn ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6jjog261vQY",
+   "url": "https://www.youtube.com/watch?v=6jjog261vQY",
+   "title": "RC column design (EN1992)",
+   "by": "Tekla Software",
+   "len": "3:43",
+   "desc": "This video demonstrates the Tekla Tedds reinforced concrete column design calculation to the Eurocode. The calculation checks ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5llI60UKWtM",
+   "url": "https://www.youtube.com/watch?v=5llI60UKWtM",
+   "title": "Tekla Structures - Semar Convention Hall Juara 2 Nasional CIVIL POLBAN EXPO",
+   "by": "Daffa Kurnianda",
+   "len": "3:57",
+   "desc": "by Pilar UII 2 - Universitas Islam Indonesia.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p6tkxj5kKxU",
+   "url": "https://www.youtube.com/watch?v=p6tkxj5kKxU",
+   "title": "STEEL SHED MODELING IN TEKLA STRUCTURES-COLUMN END PLATE",
+   "by": "DECODE BD",
+   "len": "6:08",
+   "desc": "STEEL SHED MODELING WITH TAPERED SECTION-PART3. WATCH MODELING CONNECTION PLATE AT TOP OF THE ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HItXXjr7YRQ",
+   "url": "https://www.youtube.com/watch?v=HItXXjr7YRQ",
+   "title": "Tutorial tekla, Color and transparency in all views",
+   "by": "THE GHOST DRAFTER",
+   "len": "10:54",
+   "desc": "thanks for watching like comment and subscribe For more video.",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qx82hzZlfAM",
+   "url": "https://www.youtube.com/watch?v=qx82hzZlfAM",
+   "title": "Concreto Armado Pré-fabricado #07 - Inserir Pilares Parte 2",
+   "by": "Tekla Software",
+   "len": "5:08",
+   "desc": "Treinamento básico do Tekla Structures para estruturas pré-fabricadas de concreto armado. #07 - Neste vídeo, apresentamos em ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Tnqk7UGLaq0",
+   "url": "https://www.youtube.com/watch?v=Tnqk7UGLaq0",
+   "title": "Viikkoharjoitus 1 (osa 2/2)  Tekla Structures",
+   "by": "Nurjahdus",
+   "len": "24:04",
+   "desc": "Pilareiden mallintaminen 00:21 Palkkien mallintaminen 03:17 Vinojäykisteiden mallintaminen 13:01 Ontelolaattojen ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2yU_3fyoupc",
+   "url": "https://www.youtube.com/watch?v=2yU_3fyoupc",
+   "title": "[Tekla Structures] Multiple Columns in Templates",
+   "by": "Tekla Việt Nam",
+   "len": "3:30",
+   "desc": "Nhận đào tạo các khóa học Tekla Structures trực tuyến và tại lớp từ cơ bản đến nâng cao cho các bạn quan tâm. Link đăng ký ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vb4y1f7xo",
+   "url": "https://www.bilibili.com/video/BV1vb4y1f7xo",
+   "title": "【BIM小技巧】如何将Tekla钢结构模型导入Revit",
+   "by": "松子儿BIM工坊",
+   "len": "3:38",
+   "desc": "Tekla模型如何导入到Revit\n微信公众号:松子儿BIM工坊",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BZnpzeEQd",
+   "url": "https://www.bilibili.com/video/BV1BZnpzeEQd",
+   "title": "tekla模型载入revit",
+   "by": "镖客BIM团队",
+   "len": "7:23",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1j7411i7c2",
+   "url": "https://www.bilibili.com/video/BV1j7411i7c2",
+   "title": "E-learning课程35 | 使用Tekla软件的预埋件功能",
+   "by": "Tekla软件",
+   "len": "11:29",
+   "desc": "您将学习有关Tekla Structures中的预埋件、如何将它们放置到模型中以及如何创建自己的预埋件。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11k4y1j79X",
+   "url": "https://www.bilibili.com/video/BV11k4y1j79X",
+   "title": "tekla导出step obj ifc等格式",
+   "by": "Mryuan奶盖",
+   "len": "0:13",
+   "desc": "Multi converter\nTekla输出导出IFC Step IGES OBJ STL DGN DWG DXF\n SKP格式完美运行 永久使用 要的看发留言到下面邮箱！",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eL4y1e7wa",
+   "url": "https://www.bilibili.com/video/BV1eL4y1e7wa",
+   "title": "Tekla节点插件视频教程-ST502&503楼梯节点",
+   "by": "Tekla石头哥",
+   "len": "18:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DvxQ6hE9j",
+   "url": "https://www.bilibili.com/video/BV1DvxQ6hE9j",
+   "title": "【钢蛋儿】tekla2026版本详图深化基础入门教程【第二章】",
+   "by": "tekla钢蛋儿",
+   "len": "966:4",
+   "desc": "通过网盘分享的文件：tekla2026版本第二章课件.zip\n链接: https://pan.baidu.com/s/15H09tTOeS51Wfe09kTWnpQ?pwd=xbsz 提取码: xbsz\n\n课程插件安装视频及下载地址 www.ganggouezhan.com",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FV411s7Ye",
+   "url": "https://www.bilibili.com/video/BV1FV411s7Ye",
+   "title": "tekla钢结构屋面建模",
+   "by": "捡垃圾的小宋同学",
+   "len": "1:43",
+   "desc": "新手学tekla，欢迎各位大佬一起学习",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cyVU6yEmA",
+   "url": "https://www.bilibili.com/video/BV1cyVU6yEmA",
+   "title": "GH联动TEKLA全参化绘制旋转楼梯新规则(第一集)",
+   "by": "-707-707",
+   "len": "20:7",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oDb5eKEZR",
+   "url": "https://www.bilibili.com/video/BV1oDb5eKEZR",
+   "title": "如何将ifc文件导入tekla",
+   "by": "㵦缘",
+   "len": "0:57",
+   "desc": "如何将ifc文件导入tekla",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQ4y127aF",
+   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
+   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
+   "by": "Tekla石头哥",
+   "len": "4:14",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11B4y1D7A2",
+   "url": "https://www.bilibili.com/video/BV11B4y1D7A2",
+   "title": "Tekla二次开发插件---对齐延伸",
+   "by": "Tekla石头哥",
+   "len": "2:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11u411g73Z",
+   "url": "https://www.bilibili.com/video/BV11u411g73Z",
+   "title": "Tekla输出NC文件",
+   "by": "Tekla软件",
+   "len": "51:41",
+   "desc": "NC文件（数控文件）是数控加工中的一种重要文件，文件中包含零件的截面、长度、轮廓坐标、孔大小和位置等信息，用于指导数控机床对零件原材料进行钻孔、切割、冲压成型等操作，NC文件还可以用于套料软件中。通过数控加工能够提高自动化程度和生产效率。\n\tTekla Structures以DSTV格式生成NC文件。本次研讨会将详细讲解Tekla输出NC文件涉及到的众多问题。",
+   "names_component": false,
+   "queries": [
+    "tekla \"Pilar - 2 vigas\""
+   ]
+  }
+ ]
+}

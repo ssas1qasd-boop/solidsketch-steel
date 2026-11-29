@@ -1,0 +1,68 @@
+{
+ "url": "https://www.youtube.com/watch?v=osCPGIaVb_Y",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "components": [
+   {
+    "title_as_shown": "Tekla Structures Seating (39)",
+    "t": "08:20",
+    "parts_picked": "Column, Beam",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts",
+     "Design"
+    ]
+   },
+   {
+    "title_as_shown": "Tekla Structures Seating cap plate (2)",
+    "t": "08:47",
+    "parts_picked": "Column, Beam",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts",
+     "Design"
+    ]
+   },
+   {
+    "title_as_shown": "Tekla Structures Bolted Cap Plate (27)",
+    "t": "10:30",
+    "parts_picked": "Beam, Beam",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts"
+    ]
+   },
+   {
+    "title_as_shown": "Tekla Structures Column with stiffeners (186)",
+    "t": "11:01",
+    "parts_picked": "Column, Beam",
+    "dialog_tabs": [
+     "Picture",
+     "Stiffener 1",
+     "Stiffener 2",
+     "General",
+     "Bolts 1",
+     "Bolts 2"
+    ]
+   },
+   {
+    "title_as_shown": "Base plate (1004)",
+    "t": "11:55",
+    "parts_picked": "Column, Point",
+    "dialog_tabs": [
+     "Not shown"
+    ]
+   }
+  ],
+  "notes": "The Base plate (1004) connection is applied at 12:27, but its properties dialog is never opened during the video; the title and number are taken from the Applications and Components catalog visible at 11:55."
+ }
+}

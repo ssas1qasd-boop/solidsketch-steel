@@ -57,11 +57,11 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
-  - T144, T146 and T14 already match R13, but still go through the two-video test.
+  - T144, T146 and T14 already match R13, but still go through the two-video test. (T14, 2026-11-29: neither R12 nor R13 holds a T14 component, so a T14 change can alter no R13 match.)
   - **Already fixed in R13 (owner, 2026-11-29): T146 (Shear plate simple) = C12 / C14 / C17, T186 (Column with stiffeners) = C20.** When
     the list reaches them, do NOT rebuild: start from the existing fix, keep every R13 golden and R13 match unchanged, and only add the
     two-video check (videos, VIDEO_*.txt, the video cases as goldens, recordings, parity PNGs). If a video needs a change that would alter
@@ -300,6 +300,33 @@ goldens, the report). Never sit idle waiting for CI.
   presenter's first value, Modify).
 - **Status: ✓** (2026-11-29): CI 46251981774 on 58e8a1d green, both recordings to the end, parity PNGs t50_v1 / t50_v2; delivered
   through PR #6 (merge commit).
+
+## T14 · Column - 2 beams (14): one video + Tekla's help page (main session, 2026-11-29)
+- **Name clash:** Tekla has two components numbered 14. The catalog's T14 = "Column - 2 beams (14)" (Tekla 2025 `conn_14_help_steel`;
+  "Column - 2 beam (14)" in Tekla 2021's catalog). Tekla 2021's other "Joining plates (14)" joins two beams (or two columns) end to end with
+  plates: a different component (the CP candidates QHVImAx8X1k, e6IewHNZopI, u4dHC-IQ6MY all show it; frame sd_QHVImAx8X1k_2-20.png; Tekla
+  4M8R0fyfyAY 01:20 shows both in one search). `conn_14_help` (no `_steel`) is now the concrete Corbel connection (14).
+- **Videos:** 1 `4M8R0fyfyAY` (Gani sk, "Tutorial 51 | How to Create Apex Connection", inch; the dialog with values), VIDEO_1.txt;
+  2 `osCPGIaVb_Y` (DECODE BD, Tekla v21.1: the 14 from the Recent list at an apex with its standard settings, 10:20-10:40; found while
+  checking T2's candidates; Apify HD frames 08:40-10:50), VIDEO_2.txt. The name searches (EN / DE / ES / RU / PT / ZH; 30 Scrape.do credits)
+  had not found it: its title names only the seating cap.
+- **v69 was wrong:** v69's CP family put one cap plate on the column top and bolted the beams' bottom flanges to it. Tekla's 14: plates 1 / 2
+  = the beams' end plates back to back over the column centre (Bolts 1-2, horizontal through both); plates 3 / 4 = cap plates between the
+  column and each beam (Bolts 3 / Bolts 4, through the cap plate and that beam's bottom flange); "Plate 3 + 4": 2 plates (each on its
+  beam's slope, the column chamfered twice) or 1 plate (horizontal, the column fitted square). New generator: web `web/v70/t14.js`, app
+  `FamT14.kt`; the plates are outlines in the beams' vertical plane extruded across (the app has no intersect: the same construction both
+  sides). Only for components saved after v70 (`t14: 1`, three parts); the one-beam case keeps v69.
+- **Picture distances** (the dialog's boxes, help numbers): top / bottom of each end plate beyond the beam's top / bottom edge (1), the gap
+  between the end plates (2), each cap plate's outer edge beyond the column edge (3, negative = inside), its inner edge from the column
+  centre (4). Folded plate / Plate perp to column / Gap size (Max) are not built.
+- **Defaults:** end plates 10, cap plates 15, 2 plates, distances 0; Bolts 1-2 2 rows at 70 from 50 below the beam top, 2 across; Bolts 3 /
+  4 2 x 2 at 70 from 40 inside the outer end; spacing across blank = the narrower width less 2 x max(35, 1.5 d) (rule-check green).
+- **Goldens:** `tools/golden/cases/t14.js` std / odd (two depths) / ridge (10 deg) / one plate / unequal slopes (5 and 12 deg): rule B 0,
+  app = web (`S7T144Test`). The S8 t14_standard / t14_odd_profile / t14_skewed comp goldens change from v69's cap plate to Tekla's 14
+  (green); every other S8 case only shifts its body ids.
+
+- **Status: ✓** (2026-11-29): CI 46257366473 on aa5ee61 green, both recordings to the end, parity PNGs t14_v1 / t14_v2; delivered
+  through PR #7 (merge commit).
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 

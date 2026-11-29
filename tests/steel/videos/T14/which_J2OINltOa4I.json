@@ -1,0 +1,67 @@
+{
+ "url": "https://www.youtube.com/watch?v=J2OINltOa4I",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "components": [
+    {
+     "name": "Two sided end plate",
+     "number": "142",
+     "t": "00:59",
+     "parts_picked": "column, beam, beam",
+     "what_it_builds": "A two-sided connection with end plates on both beams connecting to a central column.",
+     "dialog_tabs": [
+      "Picture",
+      "Plates",
+      "Plates 2",
+      "General",
+      "Haunch",
+      "Notch",
+      "Bolts",
+      "Design type",
+      "Holes"
+     ]
+    },
+    {
+     "name": "End plate",
+     "number": "144",
+     "t": "05:03",
+     "parts_picked": "column, beam",
+     "what_it_builds": "A single-sided end plate connection between a beam and a column.",
+     "dialog_tabs": [
+      "Picture",
+      "Plates",
+      "Stiffeners",
+      "General",
+      "Haunch",
+      "Notch",
+      "Bolts",
+      "Design type",
+      "Holes",
+      "Angle box"
+     ]
+    },
+    {
+     "name": "End plate",
+     "number": "144",
+     "t": "07:24",
+     "parts_picked": "column, beam",
+     "what_it_builds": "A single-sided end plate connection between a beam and a column.",
+     "dialog_tabs": [
+      "Picture",
+      "Plates",
+      "Stiffeners",
+      "General",
+      "Haunch",
+      "Notch",
+      "Bolts",
+      "Design type",
+      "Holes",
+      "Angle box"
+     ]
+    }
+   ],
+   "notes": "The tutorial demonstrates how to create and modify two-sided and single-sided end plate connections in Tekla Structures using components 142 and 144."
+  }
+ ]
+}

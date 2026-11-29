@@ -1,0 +1,12 @@
+T14 · Column - 2 beams (14) · VIDEO 2
+URL: https://www.youtube.com/watch?v=osCPGIaVb_Y  (DECODE BD, "3. Modeling End Bay with Seating Cap Connection in Tekla Structure v21.1")
+Reads: gemini-3-flash-preview component list (tests/steel/videos/T2/which_osCPGIaVb_Y.json); Apify HD frames 08:40-10:50 every 10 s
+(tests/steel/videos/T2/frames/osCPGIaVb_Y_*.jpg, 640 x 360; shared with T2 / T27).
+Use: 10:10 / 10:20 the catalog's Recent list (Bolted Cap Plate (27), Column - 2 beam (14) selected, Eaves haunch (102), Seating cap (37),
+Seating cap plate (2)); 10:20-10:40 Column - 2 beam (14) applied at the apex over the interior column on grid 3, with its standard
+settings (no dialog opened).
+Geometry (frame 10:40, elevation on grid A): two end plates back to back between the rafters, 3 bolts through them in the rafters' upper
+half; thin cap plates on the column top under each rafter, 2 bolts along each rafter on each side; rafters falling a few degrees from the apex.
+Profiles never named (HEA300 / IPE400 at 5 deg stand in). Status bar / symbol not readable at 640 x 360.
+Result (t14_v2): the defaults: end plates 10, cap plates 15 on the slopes, Bolts 1-2 2 x 2 (the video's frame shows 3 rows: the parity
+option of the recording sets 3), Bolts 3 / 4 2 x 2; rule B 0; rule check green.

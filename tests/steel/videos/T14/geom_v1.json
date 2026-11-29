@@ -1,0 +1,20 @@
+{
+ "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "beam_left": {
+   "slope": "falling away from the column",
+   "angle_deg_estimate": 17,
+   "how_seen": "elevation view at 00:45 shows the beam falling from elevation +16 at the column to +10 at the next grid line"
+  },
+  "beam_right": {
+   "slope": "falling away from the column",
+   "angle_deg_estimate": 17,
+   "how_seen": "elevation view at 00:45 shows the beam falling from elevation +16 at the column to +10 at the next grid line"
+  },
+  "column_web_direction": "across the beams",
+  "cap_plates_seen": "two sloped plates",
+  "end_plates_seen": "two plates bolted together at the apex",
+  "t_final_view": "11:52"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14",
+   [
+    0,
+    1,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "Video 2 (osCPGIaVb_Y, DECODE BD, \"Modeling End Bay with Seating Cap Connection\", Tekla v21.1): Column - 2 beam (14) picked from the catalog's Recent list (10:20) at the apex over an interior column, with its standard settings (no dialog shown); frame 10:40 (Apify HD 640 x 360, elevation): two end plates back to back between the rafters, bolts through them in the rafters' upper half, thin cap plates on the column top, 2 bolts along each rafter on each side. Profiles never named (HEA300 column / IPE400 rafters falling 5 deg stand in, NOT from the video; slope estimated from the frame).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7416.585232580489
+    ],
+    "p2": [
+     5977.168188550473,
+     0,
+     6893.65077609454
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7416.585232580489
+    ],
+    "p2": [
+     -5977.168188550473,
+     0,
+     6893.65077609454
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t14_v2",
+ "pageErrors": []
+}

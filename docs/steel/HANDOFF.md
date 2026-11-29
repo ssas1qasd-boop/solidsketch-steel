@@ -23,7 +23,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T119 ✓** (PR #5, merge bf0e844) and **T50 ✓** (PR #6; CI 46251981774 on 58e8a1d, 0.34.0-parity-t50): new generators (`web/v70/t119.js`,
   `web/v70/t50.js`, `FamT119.kt`, `FamT50.kt`). T50 keeps the catalog's standard pick prompts (`CONN.T142.parts`), as S7CatalogTest requires.
 - **EP done** except BLOCKED (no video): T24, T115, T27s, T65, T97, T111, T112, T48.
-- **Next:** CP: T14 (already matches R13: two-video check only), T2, T27 (candidates in tests/steel/videos/<code>/vsearch.json), then SD
+- **T14 ✓** (PR #7): Column - 2 beams (14) new generator (`web/v70/t14.js`, `FamT14.kt`); Tekla's other 14 = Joining plates (beam-beam).
+- **Next:** CP: T2 (video 1 candidate: osCPGIaVb_Y 09:10, standard settings; frames in tests/steel/videos/T2/frames), T27; T1002 candidate PCsGOmzmrhU (candidates in tests/steel/videos/<code>/vsearch.json), then SD
   (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.
 - **Frames:** Scrape.do ~440 credits left; Apify account 2 USD 1.26 of 4.00 (account 1 stopped at 3.85).
 
