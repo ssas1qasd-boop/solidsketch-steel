@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T35",
+   [
+    0,
+    1
+   ],
+   {
+    "rows": 2,
+    "t": 12
+   }
+  ]
+ ],
+ "description": "IPE500 main beam, HEA260 secondary (wide flanges) into its web, 2 rows, plate 12.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     4000
+    ],
+    "p2": [
+     0,
+     3000,
+     4000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "HEA260"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t35_odd_ipe500_hea260",
+ "pageErrors": []
+}

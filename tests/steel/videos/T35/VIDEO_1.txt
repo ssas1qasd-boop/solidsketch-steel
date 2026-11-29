@@ -1,0 +1,12 @@
+T35 · Shear Pl Simple (35) · VIDEO 1
+URL: https://www.youtube.com/watch?v=4fnkuZZYnjs  (Tritio Darma, "Tekla Structures 2021 - Component Shear Pl Simple (35)", 6:56, mm)
+Found by: tools/video/vsearch.py (tests/steel/videos/T35/vsearch.json) and the YouTube Data API (title names 35).
+Reads: Scrape.do frames 02:00, 03:30, 05:30 (frames/sd_4fnkuZZYnjs_*.png); read from the frames (Gemini quota used up).
+02:00: dialog "Shear Pl Simple (35)", tabs Picture, Parts, Parameters, General, Weld prep, Copes, Bolts, Design, Analysis.
+  Parts: Shear Plate t 10.00 (b / h blank); Top Web Ext blank; Btm Web Ext t 10.00, h 100.00 (web extension plates: NOT built).
+  3D: a beam on a column face, the shear plate on the column, the bolts through the beam web.
+03:30: Bolts: bolt size 12, bolt standard Default, tolerance blank, thread in mat Default; hole type Slotted (not built as slots);
+  the bolt picture's vertical count field 1; the 3D: one bolt in the tab. Status bar: "... is too small" (a GUID, not readable in full).
+05:30: Document manager (drawings B.1 / C.1): not used.
+Profiles never named (HEA300 column turned to the beam with its flange / IPE300 stand in, NOT from the video).
+Result (t35_v1): tab 10 on the column flange, 1 x M12; rule B 0; rule check green; app = web.

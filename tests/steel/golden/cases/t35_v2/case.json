@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T35",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "bx": 101.6,
+    "cols": 1,
+    "pitch": 76.2,
+    "refV": "Top",
+    "rows": 4,
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 2 (0sJWxzgqeiA, Keyack Technology Solutions, \"Skewed Shear Tab\", Tekla 2023, inch): a secondary skewed 45 deg in plan into a girder web (plan view 02:50 / 05:30), tops flush, the secondary coped at the top (04:00); profiles never named (IPE600 girder / IPE450 secondary stand in (deep enough for the 4 rows), NOT from the video); Shear Pl Simple (35) \"Skewed\" preset: Bolts (04:00) bolt size and standard Default (M20 for 3/4\"), tolerance 1/16\" (1.5875), Top, 4 rows (3D 04:00 / 05:30) at 3\" (76.2), one column, the bolt group 4\" (101.6) from the main part along the secondary (05:30: 4\" = 2 13/16\" x 2 13/16\"); slotted holes (not built as slots).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     4000
+    ],
+    "prof": "IPE600"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     4242.640687119286,
+     4242.640687119285,
+     4000
+    ],
+    "prof": "IPE450"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t35_v2",
+ "pageErrors": []
+}
