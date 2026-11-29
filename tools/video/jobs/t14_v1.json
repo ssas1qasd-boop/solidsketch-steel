@@ -1,9 +1,9 @@
 {
- "url": "https://www.youtube.com/watch?v=QHVImAx8X1k",
- "component": "Joining plates (14)",
- "model": "gemini-3.6-flash",
+ "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+ "component": "Column - 2 beam (14)",
+ "model": "gemini-3-flash-preview",
  "mode": "static",
  "pass1": true,
- "context": "Tritio Darma, Tekla 2021, 'Component Joining Plates (14)'. Tekla steel component 14 'Joining plates' (older catalogs: 'Column - 2 beams'): two beams meeting on / near a column, joined by plates.",
+ "context": "Gani sk, 'Tekla Structures Tutorial 51 | How to Create Apex Connection', inch units. Column - 2 beam (14) dialog from about 01:20 (tabs Picture, General, Bolts 1-2, Bolts 3, Bolts 4). Picture tab has Plate 1-4 t/b/h, 'Plate 3 + 4' type (2 plates), and plate distances. A sloped rafter and a flat beam rest on a column top.",
  "pieces": []
 }

@@ -1,0 +1,25 @@
+{
+ "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "components": [
+   {
+    "name": "Joining plates",
+    "number": "14",
+    "t": "01:53",
+    "parts_picked": "column, column",
+    "what_it_builds": "A splice connection between two column sections using horizontal plates and bolts.",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts",
+     "Holes",
+     "Design"
+    ]
+   }
+  ],
+  "notes": "The user also manually creates triangular stiffeners using the Plate tool and welds them to the column sections to reinforce the joint."
+ }
+}
