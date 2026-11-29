@@ -406,6 +406,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Cases** (`tools/golden/cases/t35.js`): standard, odd, skew 30, skew 45 + bx (rule B gated, 0), t35_v1 / t35_v2 (video-faithful).
   S9 golden `t35_skewed` changed (the fix); every other golden unchanged.
 - **Not built:** web extension plates (Parts), slotted holes as slots, Design / Analysis.
+- **Status: ✓ (2026-11-29 16:25)** PR #13: CI 46281578812 (T35V1 / T35V2 to the end, models saved), docs/steel/parity/t35_v1.png / t35_v2.png; app = web on both video cases (0.1 mm).
 
 ## Tcap · Cap plate detail (main session, 2026-11-29)
 - **Videos:** 1 `PCsGOmzmrhU` (Structural Arena, Tekla 2025: the presenter's PDF 8 THK cap plate 430 x 170, 15 typ.; Scrape.do frames);
