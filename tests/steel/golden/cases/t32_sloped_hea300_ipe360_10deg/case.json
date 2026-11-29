@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T32",
+   [
+    0,
+    1
+   ],
+   {
+    "pitch": 80,
+    "posV": "",
+    "refV": "Middle",
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE360 rafter at 10 deg on its flange, 3 rows at 80, Middle.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     8058
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t32_sloped_hea300_ipe360_10deg",
+ "pageErrors": []
+}

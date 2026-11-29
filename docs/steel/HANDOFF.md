@@ -1,4 +1,4 @@
-# Handoff (session of 2026-11-28, third → next session)
+# Handoff (session of 2026-11-28 / 29, third → next session)
 
 **CHECK FIRST:** `reference/solidsketch_v69.html` (20,495,043 bytes, the owner's DEV copy, git-ignored, never committed: the owner sends it as
 a file when it is missing), the Android SDK / NDK (`/opt/android-sdk`: platform 35, build-tools 35.0.0, NDK 30.0.16248370, CMake 4.1.2),
@@ -11,10 +11,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 "Rule B: the component's own configured gap", the T101 / T29 sections), this file.
 
 ## Where things are
-- **Branch:** `claude/steel-handoff-continuation-vn4lw5`, last commit before this handoff `9b63393` (T32 owner frames read). Pushed, clean.
-- **main:** fast-forwarded to `bf9caf8` (T29 ✓); this handoff is merged on top (see the merge commit).
-- **PRs:** #1 (T144 / T142 / T101) and #2 (T29) show as merged (main fast-forwarded to their heads). Open a new draft PR for T32's first
-  code push.
+- **Branch:** `claude/steel-handoff-continuation-vn4lw5`: T32 code `28f2c7a`, CI commit `ea1340d`, T32 ✓ + this handoff on top (see the
+  merge commit on main). Pushed, clean.
+- **main:** merged normally from the branch after T32 ✓ (merge commit named in the session's last message).
+- **PRs:** #1 (T144 / T142 / T101) and #2 (T29) merged; #3 (T32) draft, its head merged into main with this handoff. Open a new draft PR for
+  the next component's first code push.
+- **CI note:** a push that only touches `docs/**` or `*.md` does not start the emulator workflow (paths-ignore); start it with
+  workflow_dispatch (T32's CI run 46208334018 was started that way).
 
 ## Done today (owner-status list in docs/steel/R13-REPORT.md)
 | Component | Status | Evidence |
@@ -23,28 +26,22 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 | T142 | ✓ | same; v1 beams on the column web; rule B 0 with the configured-gap rule |
 | T101 | ✓ | same; one video + Tekla's help page; tolerance blank (owner frames); stand-in profiles marked "not from the video" |
 | T29 | ✓ | full suite + CI 46159768559 on 185abe6; delivered (0.30.0-parity-t29); new: Picture blank = plate from the bolts, Default = centred, column stiffeners, beam horizontal stiffeners |
-| T32 | in progress | see below |
+| T32 | ✓ | full suite on 28f2c7a (only the parked C06 items) + CI 46208334018 on ea1340d; delivered (0.31.0-parity-t32); new generator: Welded tee |
 
 Also today: rule checks (edge distance only in plates with the bolt's own hole, by booleans; bolt shank through a plate with no hole = red;
 36 golden status changes listed in PARITY.md); `tools/video/frameskim.py` (Apify, HD, USD 4 stop, ledger); `tools/video/vlib.py` quota_kind
 (per-minute vs per-day 429, 503 busy); c09_cases.js `--video`.
 
-## T32 Welded tee (32): status
-- **v69 is wrong here:** it has T32 as "Simple end plate (32)" (EP family). Tekla's 32 is a **Welded tee**: a tee cut from an I-profile
-  (default the secondary's profile), its flange welded to the main part, its stem bolted to the secondary web. Tabs: Picture (1 / 2 tee edge
-  distances from the secondary's top / bottom, 3 gap default 10), Parts (tee profile, Pos_No, material, name, finish), Parameters (tee left /
-  right side), General, Primary bolts, Secondary bolts, Design, Analysis (`tests/steel/videos/T32/help_32_2025.txt`).
-- **Videos:** v1 `YQsLNA3kXNM` (Tritio Darma, mm; UB406*140*39 main, UB178*102*19 secondary), v2 `Jel5ROnXVHs` (Gani sk, inch; W16X40 /
-  W12X40, tee WT4X9). Reads partial (every Gemini quota used up); HD frames and **the owner's 8 frames are read**
-  (`tests/steel/videos/T32/VIDEO_1.txt`, `VIDEO_2.txt`, owner_frames/):
-  - v1 Secondary bolts: M16, tolerance 5, vertical Middle, 2 rows at 50, 2 columns at 50; final status bar keeps "...is too small" (yellow).
-  - v2 Secondary bolts: 3/4", tolerance 1/16, vertical Top 4", 3 rows at 2 1/2", edges 1 1/2", horizontal edge 2", 2 columns at 2 1/2"; the
-    tee flange welded (no primary bolts in the final 3D).
-  - Not settled: Picture and Primary bolts final values, v1 tee profile (UB178*102*19 or H-200X100X5.5X8), v2's PL1/4 plate.
-- **Fix pending (not started):** move T32 to a welded-tee generator (base: the ST family's `tee` option, `web/v70_tekla_parity.js` ~line 295,
-  app `Fam.kt` shear tab; the tee's flange width / thickness and stem thickness from the tee profile), Tekla's dialog, rename to "Welded tee
-  (32)", only for components saved after v70; cases std / odd / sloped / beam web / skew + v1 / v2; rule B; full suite; CI; deliver; ✓.
-- Then T24, T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50; CP: T14, T2, T27; SD: T1002, T1020, T1026, Tcap (PARITY.md order).
+## T32 Welded tee (32): done (2026-11-29)
+- v69 had T32 as "Simple end plate (32)"; now Tekla's **Welded tee**: web `web/v70/t32.js`, app `FamT32.kt` (dispatch at the start of
+  `Fam.ep`), only for components saved after v70 (`t32: 1`). Tekla's tabs, rename "Welded tee (32)". Details: PARITY.md "T32 · Welded tee".
+- Cases std / odd / sloped / beam web / skew (rule B 0) + `t32_v1` / `t32_v2` (rule B 0, green). Skewed beam: flange on the face, stem along
+  the beam web. S9 `t32_hea` is red (3 rows at 100 do not fit an HEA260's clear depth: honest result for that end-plate input).
+- `S7CatalogTest`: v70 renames T32 (catalog search "end plate" no longer lists it). `reopen144(tab, part)` in the recording base takes the
+  part name ("TEE"). Recordings T32V1 (tee right side, Modify) / T32V2 (vertical Middle, Modify).
+- Not settled from the videos: Picture / Primary bolts final values, v1's tee profile (the secondary's own used), v2's PL1/4 plate.
+- **Next:** T24, then T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50; CP: T14, T2, T27; SD: T1002, T1020, T1026, Tcap (PARITY.md
+  order). Set `tools/ci/emulator_run.sh` REC_CLASSES to the next component's recording tests.
 
 ## Owner decisions today (2026-11-28)
 1. **Pace and ✓ (CLAUDE.md, PARITY.md Group 1 steps 6–7):** never stop or wait between components; deliver each component as files (APK, v70
@@ -61,6 +58,7 @@ Also today: rule checks (edge distance only in plates with the bolt's own hole, 
    ledger in `docs/steel/parity/TIMES.md`); at USD 4.00 of 5.00 a month stop and ask the owner for phone screenshots.
 
 ## Quotas and resets
+- **Owner (2026-11-29):** new API keys come with the next session; check the env keys there (never print them) before any video read.
 - **Gemini (free tier, one key):** all three used up on 2026-11-28 (3.6 / 3.7, 3.8, 3-flash-preview: true per-day quota IDs). Reset 08:00 UTC
   (10:00 Cairo). Order: 3.6 group → 3.8 group → 3-flash-preview; static reads for values; agentic only for timestamps / screening.
 - **Apify (cycle 2026-11-28 → 2026-12-27):** USD 3.85 of 5.00 used (six HD runs at 0.632 for T29 and T32, one standard at 0.00): at the USD 4
@@ -76,4 +74,4 @@ Also today: rule checks (edge distance only in plates with the bolt's own hole, 
   A325N / T.S.B / H.T.B not in the catalogs (8.8 used); UC / UB sections not in the catalog (built-up BI equivalents used for T29 v2).
 - `tools/ci/ruleB_known.txt` stays empty; `tools/ci/ruleB_r13_baseline.txt` 68 lines (owner's OK needed for new lines).
 - CLAUDE.md owner decisions still open: applicationId / license variants; Tekla `.db1` import.
-- CI: `tools/ci/emulator_run.sh` REC_CLASSES on the branch = T29V1 / T29V2; set it to the component being delivered.
+- CI: `tools/ci/emulator_run.sh` REC_CLASSES on the branch = T32V1 / T32V2; set it to the component being delivered.
