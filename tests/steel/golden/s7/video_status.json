@@ -253,6 +253,113 @@
     "noWarning": "Tekla shows only the information line (and a passing \"Beam too short\" while the presenter deletes bolts); no warning at the end"
    }
   },
+  "t14_v1": {
+   "k": "T14",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI413-9.7-179.6-16",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ],
+      "rAng": 90
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "BI406.4-7.7-177.8-12.8",
+      "p1": [
+       0,
+       0,
+       7439.909450807187
+      ],
+      "p2": [
+       5737.828535778212,
+       0,
+       5685.679222470766
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "BI406.4-7.7-177.8-12.8",
+      "p1": [
+       0,
+       0,
+       7439.909450807187
+      ],
+      "p2": [
+       -5737.828535778212,
+       0,
+       5685.679222470766
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t1": 7.9375,
+    "t2": 7.9375,
+    "t3": 14.2875,
+    "t4": 14.2875,
+    "cpt": "2 plates",
+    "et1": 0,
+    "et2": 0,
+    "eb1": 1.5875,
+    "eb2": 1.5875,
+    "co3": -3.175,
+    "co4": -3.175,
+    "ci3": 1.5875,
+    "ci4": 1.5875,
+    "bolt": 20,
+    "tol": 1.5875,
+    "rows": 4,
+    "pitch": 76.2,
+    "pitches": "",
+    "e": 50.8,
+    "cols": 2,
+    "gauge": 88.9,
+    "b3n": 2,
+    "b3p": 88.9,
+    "b3e": 50.8,
+    "b3c": 2,
+    "b3g": 101.6,
+    "b4n": 2,
+    "b4p": 88.9,
+    "b4e": 50.8,
+    "b4c": 2,
+    "b4g": 101.6
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    -29.7,
+    0,
+    7122.79
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "01:28",
+      "where": "status bar (gemini-3-flash-preview static read, read_v1.json)",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button."
+     }
+    ],
+    "expect": [],
+    "symbol": "green (01:32 and 11:47; gemini-3-flash-preview)",
+    "noWarning": "Tekla shows only the pick prompts and selection counts on the status bar, no warning"
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [

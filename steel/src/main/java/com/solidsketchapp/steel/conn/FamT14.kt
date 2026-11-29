@@ -110,9 +110,11 @@ object FamT14 {
         if (s4 != null) { x.plate("CAP PLATE", s3.plate, t3, minus = b3.holes); x.plate("CAP PLATE", s4.plate, t4, minus = b4.holes) }
         else x.plate("CAP PLATE", s3.plate, t3, minus = b3.holes + b4.holes)
         x.bolts(b12, bl12.size, if (tkL) Fam.tkBoltLen(x.n("bolt"), grip12) else grip12 + 2 * x.n("bolt"))
-        x.weld("Cap plate to column", x.n("a"), 2 * (cX + cY), listOf(f.p(-cX / 2, -cY / 2, 0.0), f.p(cX / 2, -cY / 2, 0.0), f.p(cX / 2, cY / 2, 0.0), f.p(-cX / 2, cY / 2, 0.0)))
+        val tmn = (listOf(t1, t2, t3) + (if (s4 != null) listOf(t4) else emptyList())).minOf { Math.round(it * 10) / 10.0 }
+        val aw = min(x.n("a").takeIf { it != 0.0 && !it.isNaN() } ?: 6.0, Math.floor(0.7 * tmn * 10) / 10)   // web: no bigger than the rule check allows on the thinnest plate
+        x.weld("Cap plate to column", aw, 2 * (cX + cY), listOf(f.p(-cX / 2, -cY / 2, 0.0), f.p(cX / 2, -cY / 2, 0.0), f.p(cX / 2, cY / 2, 0.0), f.p(-cX / 2, cY / 2, 0.0)))
         for ((xo, r, zz) in listOf(Triple(x1o, r1, z1b to z1t), Triple(x2o, r2, z2b to z2t)))
-            x.weld("Beam to end plate", x.n("a"), 2 * r.h + 4 * r.b, listOf(f.p(xo, -r.b / 2, zz.first), f.p(xo, r.b / 2, zz.first), f.p(xo, r.b / 2, zz.second), f.p(xo, -r.b / 2, zz.second)))
+            x.weld("Beam to end plate", aw, 2 * r.h + 4 * r.b, listOf(f.p(xo, -r.b / 2, zz.first), f.p(xo, r.b / 2, zz.first), f.p(xo, r.b / 2, zz.second), f.p(xo, -r.b / 2, zz.second)))
         return true
     }
 }

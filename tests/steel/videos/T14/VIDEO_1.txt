@@ -1,0 +1,19 @@
+T14 · Column - 2 beams (14) · VIDEO 1 (the only one; acceptance with Tekla's help page conn_14_help_steel)
+URL: https://www.youtube.com/watch?v=4M8R0fyfyAY  (Gani sk, "Tekla Structures Tutorial 51 | How to Create Apex Connection", inch)
+Reads: gemini-3-flash-preview static pass 1 (read_v1.json), geometry question (geom_v1.json); Scrape.do frames 1:20 / 3:00 / 6:00
+(frames/sd_4M8R0fyfyAY_*; three later calls failed: ROTATION_FAILED / no frames).
+Catalog (1:20): searching "14" shows "Column - 2 beam (14)" and "Joining plates (14)": two different components. Dialog
+"Tekla Structures  Column - 2 beam (14)" (3:00, 6:00); tabs Picture, General, Bolts 1-2, Bolts 3, Bolts 4 (+ Welds button).
+Members (gemini, 01:23-01:27): main part W16x50 column, secondary W16x40 + W16x40 (built-up equivalents in the case); "Maximum number of
+secondary items picked" at 01:28. Both beams fall about 17 deg away from the column (apex; gemini: the 00:45 elevation, +16 ft at the
+column, +10 ft at the next grid; read without frames). Column web orientation not readable (chosen along the beams so Bolts 3 / 4 fit).
+Values (final):
+- Picture (frame 6:00): Plate 1 / 2 t 5/16, Plate 3 / 4 t 9/16, b / h blank; Plate 3 + 4 = 2 plates; end plate tops 0 / 0, end plate bottoms
+  1/16 / 1/16 below the beams, cap plates -1/8 / -1/8 beyond the column edges (inside), 1/16 / 1/16 from the column centre, gap blank. (Frame
+  3:00, earlier: plates 1 / 2 t 3/8, bottoms 0, cap plates -1/4.)
+- Bolts 1-2 (07:17-09:21): 3/4", tolerance 1/16, 4 bolts at 3", edge 2" from the top, 2 columns at 3 1/2".
+- Bolts 3 (09:21-11:08) / Bolts 4 (11:08-11:44): 3/4", tolerance 1/16, 2 columns (across) at 4", edge 2", 2 bolts (along) at 3 1/2".
+- Status: pick prompts and selection counts only; symbol green 01:32 and 11:47.
+Result (t14_v1): end plates 7.94, cap plates 14.29 on the 17 deg slopes, column chamfered twice; Bolts 1-2 4 x 2 M20, Bolts 3 / 4 2 x 2 M20;
+rule B: only the video's own 1/16" end plate bottoms into the cap plates (video-faithful); rule check green (welds 5.5 on the 5/16" plates).
+Not built: Folded plate / Plate perp to column, Gap size (Max), Welds tab sizes.

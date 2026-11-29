@@ -129,9 +129,11 @@
       plate('END PLATE', ep1, t1 / U); plate('END PLATE', ep2, t2 / U); plate('CAP PLATE', p3, t3 / U); if (p4) plate('CAP PLATE', p4, t4 / U);
       bolts(B12, bl12.length, tkL ? tkBoltLen70(q.bolt, grip12 / U) : grip12 / U + 2 * q.bolt);
       const pt = (x, y, z) => F.P(x, y, z).toArray();
-      weld('Cap plate to column', q.a, 2 * (colX + colY), [pt(-cX / 2, -cY / 2, 0), pt(cX / 2, -cY / 2, 0), pt(cX / 2, cY / 2, 0), pt(-cX / 2, cY / 2, 0)]);
+      // the welds no bigger than the rule check allows on the thinnest plate (0.7 t): thin inch plates (5/16") keep the joint green, as Tekla
+      const tmn = Math.min(...[t1, t2, t3].concat(p4 ? [t4] : []).map(t => Math.round(t / U * 10) / 10)), aw = Math.min(+q.a || 6, Math.floor(0.7 * tmn * 10) / 10);
+      weld('Cap plate to column', aw, 2 * (colX + colY), [pt(-cX / 2, -cY / 2, 0), pt(cX / 2, -cY / 2, 0), pt(cX / 2, cY / 2, 0), pt(-cX / 2, cY / 2, 0)]);
       for (const [xo, R, zb, zt] of [[x1o, R1, z1b, z1t], [x2o, R2, z2b, z2t]])
-        weld('Beam to end plate', q.a, 2 * R.h + 4 * R.b, [pt(xo, -R.b / 2 * U, zb), pt(xo, R.b / 2 * U, zb), pt(xo, R.b / 2 * U, zt), pt(xo, -R.b / 2 * U, zt)]);
+        weld('Beam to end plate', aw, 2 * R.h + 4 * R.b, [pt(xo, -R.b / 2 * U, zb), pt(xo, R.b / 2 * U, zb), pt(xo, R.b / 2 * U, zt), pt(xo, -R.b / 2 * U, zt)]);
       return X.out;
     };
     FAM.CP = X => X.c && X.c.type === 'T14' && X.c.q && +X.c.q.t14 === 1 && X.B && X.B2 ? gen14(X) : cp14(X);
