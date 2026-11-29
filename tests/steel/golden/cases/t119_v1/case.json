@@ -1,0 +1,74 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T119",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "cols": 2,
+    "d1": 254,
+    "e": 101.6,
+    "eb": 101.6,
+    "gauge": 101.6,
+    "pitch": 127,
+    "pitches": "",
+    "posV": "",
+    "refV": "Middle",
+    "rows": 3,
+    "side": 50.8,
+    "tbp": 6.35,
+    "tmp": 6.35,
+    "tol": 1.5875,
+    "tp": 12.7,
+    "tp2": 12.7,
+    "ttp": 6.35
+   }
+  ]
+ ],
+ "description": "Video 1 (mSadxBSb5kM, Gani sk, inch): W16X50 column, W16X50 beam into its WEB (built-up equivalents BI413-9.7-179.6-16 with the W16X50 dimensions, NOT the catalog section); Picture 1 stub 10\" (254); the top / bottom plates fill the clear width between the column flanges at the web and taper to the beam's flange width, straight 3 1/2\" (88.9, measured by the presenter at 10:12, frame 9:59) before end plate 1; Parts top / bottom / middle plate 1/4\" (6.35), end plates 1/2\" (12.7); Bolts 5/8\" (M16), tolerance 1/16\", Middle, 3 at 5\" (127), edges 4\" (101.6) top and bottom, 2 across at 4\" (101.6), edge 2\" (50.8): the end plates 18\" x 8\" from the bolts and edges.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "BI413-9.7-179.6-16"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "BI413-9.7-179.6-16"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t119_v1",
+ "pageErrors": []
+}

@@ -83,6 +83,85 @@
     "noWarning": "Tekla shows no warning after the Modify at 02:44 / OK at 02:58."
    }
   },
+  "t119_v1": {
+   "k": "T119",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI413-9.7-179.6-16",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI413-9.7-179.6-16",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "d1": 254,
+    "ttp": 6.35,
+    "tbp": 6.35,
+    "tmp": 6.35,
+    "tp": 12.7,
+    "tp2": 12.7,
+    "bolt": 16,
+    "tol": 1.5875,
+    "refV": "Middle",
+    "posV": "",
+    "rows": 3,
+    "pitch": 127,
+    "pitches": "",
+    "e": 101.6,
+    "eb": 101.6,
+    "cols": 2,
+    "gauge": 101.6,
+    "side": 50.8
+   },
+   "ok": true,
+   "status": 2,
+   "msgs": [
+    "Stub connection (119) #1: Weld “Stub to main part” a=6 mm is too big for a 6.4 mm plate (max 4.5)"
+   ],
+   "symPos": [
+    0,
+    0,
+    6793.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "09:00",
+      "where": "status bar (gemini-3.6-flash static read, read_v1.json)",
+      "text": "Information: polygon depth value put as zero"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (09:03, selected; gemini-3.6-flash)",
+    "noWarning": "Tekla shows only the information line on the status bar, no warning"
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [

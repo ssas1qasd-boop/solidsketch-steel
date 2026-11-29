@@ -129,6 +129,7 @@ object Fam {
         val t29c = x.conn?.type == "T29" && optNum(x, "t29") == 1.0
         val refV = x.s("refV").let { if (t29c && (it == "Default" || it.isEmpty())) "Middle" else it }   // v70 T29: vertical Default = centred
         if (FamT32.applies(x) && FamT32.gen(x)) return   // v70 T32: Tekla's welded tee (web web/v70/t32.js)
+        if (FamT119.applies(x) && FamT119.gen(x)) return   // v70 T119: Tekla's stub (web web/v70/t119.js)
         if (FamT142.applies(x) && FamT142.gen(x)) return   // v70 T142: Tekla's one bolt group through the three parts (web web/v70/t142.js)
         if (FamT34.applies(x) && FamT34.gen(x)) return   // v70 T34: Two side end plate (34) = one bolt group, by T142's generator (web web/v70/t34.js)
         fun one(bm: JsonObject, bmId: String, sharedGrip: Double) {
@@ -239,7 +240,7 @@ object Fam {
     }
     private data class Quad(val a: Int, val b: Double, val c: String, val d: String)
 
-    private fun stiffeners(x: FamCtx, bm: JsonObject, scr: String) {
+    internal fun stiffeners(x: FamCtx, bm: JsonObject, scr: String) {   // internal: also v70 T119's Full stiffeners (FamT119)
         val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val m = j.m; if (!j.flange) return
         if (scr == "auto" && abs(m.a.z) <= 0.9) return
         val tk29 = x.s("scr") == "tk29"   // v70 T29: one t / b / h row for all four stiffeners; t 20 when only b / h is given (Tekla)

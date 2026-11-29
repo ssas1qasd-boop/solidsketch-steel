@@ -1,0 +1,1098 @@
+{
+ "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+ "component": "Stub connection (119)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    90
+   ],
+   "span": [
+    "00:00",
+    "01:30"
+   ],
+   "ask": "the members: column and beam profiles (property pane, labels, typed text, narration), grid, levels, slope / skew.",
+   "model_asked": "gemini-3.7-flash",
+   "model_served": "gemini-3.8-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26424,
+    "candidatesTokenCount": 1028,
+    "totalTokenCount": 29050,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 413
+     }
+    ],
+    "thoughtsTokenCount": 1598,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "W-shape (default)",
+      "t": "00:35",
+      "how": "Steel > Column placed at Grid 2 / A, height from EL. +0 to EL. +20",
+      "sure": true
+     },
+     {
+      "role": "column",
+      "profile": "W-shape (default)",
+      "t": "00:38",
+      "how": "Steel > Column placed at Grid 3 / A, height from EL. +0 to EL. +20",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W-shape (default)",
+      "t": "01:11",
+      "how": "Steel > Beam placed between Grid 2 and 3 at EL. +10 (span 20'-0\")",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Creation of Views Along Grid Lines",
+      "label": "View plane XY / View name prefix",
+      "value": "PLAN AT EL.",
+      "t": "00:18",
+      "sure": true
+     },
+     {
+      "tab": "Creation of Views Along Grid Lines",
+      "label": "View plane ZY / View name prefix",
+      "value": "ELEVATION ON GRID",
+      "t": "00:18",
+      "sure": true
+     },
+     {
+      "tab": "Creation of Views Along Grid Lines",
+      "label": "View plane XZ / View name prefix",
+      "value": "ELEVATION ON GRID",
+      "t": "00:18",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:16",
+      "button": "Right click > Create View > Along Grid Lines..."
+     },
+     {
+      "t": "00:19",
+      "button": "Create"
+     },
+     {
+      "t": "00:21",
+      "button": "OK"
+     },
+     {
+      "t": "00:25",
+      "button": "OK"
+     },
+     {
+      "t": "00:28",
+      "button": "Steel > Column"
+     },
+     {
+      "t": "00:39",
+      "button": "Right click > Interrupt"
+     },
+     {
+      "t": "00:50",
+      "button": "Window > View list"
+     },
+     {
+      "t": "00:55",
+      "button": "Select ELEVATION ON GRID A > -> (Move to visible views)"
+     },
+     {
+      "t": "01:05",
+      "button": "Steel > Beam"
+     },
+     {
+      "t": "01:13",
+      "button": "Right click > Interrupt"
+     },
+     {
+      "t": "01:14",
+      "button": "Window > View 1 - 3d"
+     },
+     {
+      "t": "01:29",
+      "button": "Applications & components (side pane)"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:30",
+      "text": "Pick position",
+      "sure": true
+     },
+     {
+      "t": "00:39",
+      "text": "Ready",
+      "sure": false
+     },
+     {
+      "t": "01:06",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "01:08",
+      "text": "Pick second position",
+      "sure": true
+     }
+    ],
+    "symbol": [],
+    "geometry": "Two vertical steel I-section columns along Grid A at lines 2 and 3, connected by a horizontal steel beam framing between column flanges at EL. +10'-0\".",
+    "notes": "Intro video shows Stub Connection (119) connecting column flange to beam with a welded stub and bolted end plate splice."
+   }
+  },
+  {
+   "seconds": [
+    90,
+    180
+   ],
+   "span": [
+    "01:30",
+    "03:00"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 526,
+    "totalTokenCount": 27923,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     }
+    ],
+    "thoughtsTokenCount": 895,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part / column",
+      "profile": "W16X50",
+      "t": "01:45",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary part / beam",
+      "profile": "W16X50",
+      "t": "01:47",
+      "how": "picked in model view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "stub length / top extension distance",
+      "value": "10\"",
+      "t": "02:40",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:42",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:54",
+      "text": "Information: polygon depth value put as zero -- Pick main part",
+      "sure": true
+     },
+     {
+      "t": "02:43",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:55",
+      "colour": "green",
+      "selected": true,
+      "how": "created by component pick",
+      "sure": true
+     },
+     {
+      "t": "02:27",
+      "colour": "green",
+      "selected": true,
+      "how": "double clicked component symbol",
+      "sure": true
+     }
+    ],
+    "geometry": "Stub connection (119) creates a short section of beam (stub) attached to column flange with top and bottom stiffeners/haunches and an end-plate bolted connection to the main beam.",
+    "notes": "User opens Applications & components panel, searches component 119 (Stub connection), picks column then beam, opens component dialog, sets stub length to 10 inches on Picture tab, and clicks Modify."
+   }
+  },
+  {
+   "seconds": [
+    180,
+    270
+   ],
+   "span": [
+    "03:00",
+    "04:30"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 668,
+    "totalTokenCount": 28233,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     }
+    ],
+    "thoughtsTokenCount": 1063,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main (column)",
+      "profile": "W16X50",
+      "t": "03:09",
+      "how": "labelled on plan view",
+      "sure": true
+     },
+     {
+      "role": "secondary (beam)",
+      "profile": "W16X40",
+      "t": "03:09",
+      "how": "labelled on plan view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Stub length (top horizontal distance box)",
+      "value": "10\"",
+      "t": "03:06",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stub length (top horizontal distance box)",
+      "value": "2'",
+      "t": "03:45",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stub length (top horizontal distance box)",
+      "value": "10\"",
+      "t": "04:02",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Top plate thickness (t)",
+      "value": "1/4",
+      "t": "04:23",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:50",
+      "button": "Modify"
+     },
+     {
+      "t": "03:56",
+      "button": "Modify"
+     },
+     {
+      "t": "04:05",
+      "button": "Modify"
+     },
+     {
+      "t": "04:28",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "03:56",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "03:10",
+      "colour": "green",
+      "selected": true,
+      "how": "green circular icon with radial spokes selected on screen",
+      "sure": true
+     }
+    ],
+    "geometry": "Stub connection (119) connecting a main W16X50 column to a W16X40 beam via a tapered stub with top/bottom cover plates and bolted end plate.",
+    "notes": "The video demonstrates measuring the stub length using horizontal dimension tool in plan view, adjusting stub length in component properties, and modifying top plate thickness in the Parts tab."
+   }
+  },
+  {
+   "seconds": [
+    270,
+    360
+   ],
+   "span": [
+    "04:30",
+    "06:00"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 729,
+    "totalTokenCount": 28073,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 842,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Stub beam",
+       "profile": "W16X50",
+       "t": "04:30",
+       "how": "Read from graphic view text label W16X50",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Top plate t",
+       "value": "1/4",
+       "t": "04:30",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Bottom plate t",
+       "value": "1/4",
+       "t": "04:43",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Middle plate t",
+       "value": "1/4",
+       "t": "05:26",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate 1 t",
+       "value": "1/2",
+       "t": "05:45",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate 1 t",
+       "value": "1/4",
+       "t": "05:58",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "04:33",
+       "button": "Modify"
+      },
+      {
+       "t": "04:45",
+       "button": "Modify"
+      },
+      {
+       "t": "05:29",
+       "button": "Modify"
+      },
+      {
+       "t": "05:54",
+       "button": "Modify"
+      },
+      {
+       "t": "06:00",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "04:30",
+       "text": "Information: polygon depth value put as zero",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "04:30",
+       "colour": "green",
+       "selected": false,
+       "how": "Green component symbol in model view",
+       "sure": true
+      },
+      {
+       "t": "05:21",
+       "colour": "green",
+       "selected": true,
+       "how": "Highlighted yellow handles when selected",
+       "sure": true
+      }
+     ],
+     "geometry": "Stub connection (119) attached to a column with top plate, bottom plate, middle web plate, and end plate bolted to secondary beam.",
+     "notes": "Demonstrates modifying plate thickness parameters (t) under the Parts tab for Top plate, Bottom plate, Middle plate, and End plate 1."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    360,
+    450
+   ],
+   "span": [
+    "06:00",
+    "07:30"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 975,
+    "totalTokenCount": 28568,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 1091,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column / Main part",
+      "profile": "W16X50",
+      "t": "06:32",
+      "how": "Read from graphic view text label W16X50",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Top plate t",
+      "value": "1/4",
+      "t": "06:00",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Bottom plate t",
+      "value": "1/4",
+      "t": "06:00",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Middle plate t",
+      "value": "1/4",
+      "t": "06:00",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End plate 1 t",
+      "value": "1/2",
+      "t": "06:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "End plate 2 t",
+      "value": "1/2",
+      "t": "06:17",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Top and bottom plates chamfer",
+      "value": "No chamfer",
+      "t": "06:47",
+      "sure": true
+     },
+     {
+      "tab": "Parameters",
+      "label": "Middle plates chamfer",
+      "value": "No chamfer",
+      "t": "06:52",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "5/8",
+      "t": "07:27",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "1/16",
+      "t": "07:14",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "07:14",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "06:09",
+      "button": "Modify"
+     },
+     {
+      "t": "06:19",
+      "button": "Modify"
+     },
+     {
+      "t": "06:54",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "06:00",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "06:25",
+      "text": "Pick position",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "07:05",
+      "colour": "green",
+      "selected": false,
+      "how": "Visible in 3D scene model attached to connection stub",
+      "sure": true
+     }
+    ],
+    "geometry": "Stub connection attached to column web/flange with top/bottom stiffener plates and double end-plate bolting assembly.",
+    "notes": "Demonstrates modifying end plate thickness to 1/2 inch, disabling corner chamfers on plates via Parameters tab, and selecting 5/8 inch bolt diameter in Bolts tab."
+   }
+  },
+  {
+   "seconds": [
+    450,
+    540
+   ],
+   "span": [
+    "07:30",
+    "09:00"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 1063,
+    "totalTokenCount": 28106,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 541,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Main part (Column)",
+      "profile": "W16X50",
+      "t": "07:32",
+      "how": "visible in model view",
+      "sure": true
+     },
+     {
+      "role": "Secondary part (Beam)",
+      "profile": "W16X50",
+      "t": "07:32",
+      "how": "visible in model view with text label W16X50",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "5/8",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "1/16",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top edge distance (vertical)",
+      "value": "4\"",
+      "t": "07:49",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Number of row spacings",
+      "value": "3",
+      "t": "07:52",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Row spacing",
+      "value": "5\"",
+      "t": "07:55",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bottom edge distance (vertical)",
+      "value": "4\"",
+      "t": "07:58",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Left edge distance (horizontal)",
+      "value": "2\"",
+      "t": "08:31",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Right edge distance (horizontal)",
+      "value": "2\"",
+      "t": "08:34",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Number of column spacings",
+      "value": "2",
+      "t": "08:37",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Column spacing",
+      "value": "4\"",
+      "t": "08:39",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:34",
+      "button": "Modify"
+     },
+     {
+      "t": "08:00",
+      "button": "Modify"
+     },
+     {
+      "t": "08:42",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "07:30",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "07:32",
+      "colour": "green",
+      "selected": true,
+      "how": "selected connection highlighted yellow with green cone symbol",
+      "sure": true
+     }
+    ],
+    "geometry": "End plate connection connecting a beam stub to a column flange using a pattern of 5/8\" bolts with adjustable edge distances and spacing along vertical rows and horizontal columns.",
+    "notes": "Demonstrates setting vertical edge distances (4\"), number of rows (3), row spacing (5\"), horizontal edge distances (2\"), and column spacing (4\") in the Bolts tab of Stub Connection (119)."
+   }
+  },
+  {
+   "seconds": [
+    540,
+    630
+   ],
+   "span": [
+    "09:00",
+    "10:30"
+   ],
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit (imperial: inch fractions).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26502,
+    "candidatesTokenCount": 879,
+    "totalTokenCount": 28290,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 491
+     }
+    ],
+    "thoughtsTokenCount": 909,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main",
+      "profile": "W16X50",
+      "t": "09:02",
+      "how": "text label in view W16X50",
+      "sure": true
+     },
+     {
+      "role": "secondary",
+      "profile": "unknown",
+      "t": "09:02",
+      "how": "attached beam profile",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "5/8",
+      "t": "09:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "09:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "1/16",
+      "t": "09:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "09:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Site",
+      "value": "Yes",
+      "t": "09:00",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Stub length",
+      "value": "10\"",
+      "t": "09:29",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top flange extension offset",
+      "value": "3.5",
+      "t": "10:12",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom flange extension offset",
+      "value": "3.5",
+      "t": "10:16",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "09:28",
+      "button": "Picture tab"
+     },
+     {
+      "t": "10:18",
+      "button": "Modify"
+     },
+     {
+      "t": "10:25",
+      "button": "Apply"
+     },
+     {
+      "t": "10:26",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "09:00",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "09:41",
+      "text": "Pick first point to measure",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "09:03",
+      "colour": "green",
+      "selected": true,
+      "how": "highlighted component cone with yellow selection box",
+      "sure": true
+     }
+    ],
+    "geometry": "Stub connection (119) attached between column W16X50 and beam; top and bottom flange extensions adjusted to 3.5 inches straight edge.",
+    "notes": "User measures vertical clearance (3 1/2\") using Edit > Measure > Vertical distance before setting extension values in Picture tab."
+   }
+  },
+  {
+   "seconds": [
+    620,
+    695
+   ],
+   "span": [
+    "10:20",
+    "11:35"
+   ],
+   "ask": "the final 3D result of the Stub connection (119): stub length and profile, end plate size, bolts (count, size, layout), stiffeners, welds; status bar text; symbol colour; any later dialog edits.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 22106,
+    "candidatesTokenCount": 686,
+    "totalTokenCount": 24141,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 436
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 21670
+     }
+    ],
+    "thoughtsTokenCount": 1349,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Column / Main member",
+      "profile": "W16x50",
+      "t": "10:26",
+      "how": "visible on 2D view label and 3D model",
+      "sure": true
+     },
+     {
+      "role": "Beam / Secondary member",
+      "profile": "W16x50",
+      "t": "10:26",
+      "how": "connected to stub end plate",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Stub length dimension",
+      "value": "10\"",
+      "t": "10:20",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top flange extension",
+      "value": "3\"1/2",
+      "t": "10:20",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom flange extension",
+      "value": "3\"1/2",
+      "t": "10:20",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "10:25",
+      "button": "Modify"
+     },
+     {
+      "t": "10:26",
+      "button": "Apply"
+     },
+     {
+      "t": "10:26",
+      "button": "OK"
+     },
+     {
+      "t": "10:28",
+      "button": "Redraw View"
+     },
+     {
+      "t": "10:31",
+      "button": "View 1 - 3D"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "10:20",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "10:32",
+      "colour": "green",
+      "selected": false,
+      "how": "green cone component symbol visible in 3D view indicating successful macro creation",
+      "sure": true
+     }
+    ],
+    "geometry": "Finished Stub connection (119) with a straight stub profile extending 10 inches from column flange, end plate welded to stub with 3 1/2 inch top and bottom projections, bolted to secondary beam flange with 3 bolts vertically.",
+    "notes": "At 10:52 the video transitions to YouTube channel page youtube.com/ganisk encouraging viewers to subscribe, and at 11:15 displays the outro screen with 'Thank you for watching!' and channel subscribe prompt."
+   }
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ]
+ ]
+}

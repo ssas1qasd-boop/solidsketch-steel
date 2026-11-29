@@ -1,0 +1,51 @@
+{
+ "url": "https://www.youtube.com/watch?v=zm2QFxS07Xs",
+ "component": "Stub connection (119)",
+ "model": "gemini-3.8-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures 2021, mm, Bangla narration (Engr Maidul, training class 6 'column to beam connection 119'). End plate (144) briefly 03:04-03:47, then Stub connection (119) dialog 03:48-11:54 (tabs Picture, Parts, Parameters, General, Bolts, Analysis).",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "03:50",
+   "ask": "the members: column and beam profiles (property pane, labels, typed text), grid, levels, slope / skew; which parts are picked for the 119."
+  },
+  {
+   "start": "03:45",
+   "end": "05:15",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "05:10",
+   "end": "06:40",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "06:35",
+   "end": "08:05",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "08:00",
+   "end": "09:30",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "09:25",
+   "end": "10:55",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "10:50",
+   "end": "12:20",
+   "ask": "every Stub connection (119) dialog tab shown in this piece (Picture, Parts, Parameters, General, Bolts, Analysis): each field's label and exact value as typed (stub profile and length, plates t / b / h, haunches, stiffeners, gaps, bolt size, standard, rows / columns, spacings, edge distances, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "11:40",
+   "end": "13:30",
+   "ask": "the final 3D result of the Stub connection (119): stub length and profile, end plate size, bolts (count, size, layout), stiffeners, welds; status bar text; symbol colour; any later dialog edits."
+  }
+ ],
+ "pause": 40
+}

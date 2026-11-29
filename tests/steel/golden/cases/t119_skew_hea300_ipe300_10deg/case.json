@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T119",
+   [
+    0,
+    1
+   ],
+   {
+    "pitch": 70,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE300 beam skewed 10 deg in plan into its flange: the stub square to the column face, the end plates parallel to the face, the beam end cut to them.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     5908.8,
+     1041.9,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t119_skew_hea300_ipe300_10deg",
+ "pageErrors": []
+}
