@@ -28,7 +28,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T27 ✓** (PR #9): Bolted cap plate (27) new generator (`web/v70/t27.js`, `FamT27.kt`); one video + help page. **CP family done** (T14, T2, T27).
 - **T1002 ✓** (PR #10): End plate detail (1002) (`web/v70/t1002.js`, `FamT1002.kt`); one video + help page. **T1020 BLOCKED** (no video).
 - **Tcap ✓** (PR #11): Cap plate detail (`web/v70/tcap.js`, `FamTcap.kt`); one video + help page. **T1026 BLOCKED** (no video). End plates group (EP, CP, SD) done except the BLOCKED ones.
-- **Next:** Shear tabs: T146 first (already fixed in R13 as C12 / C14 / C17: only the two-video check, keep every R13 golden and match; stop and ask the owner if a video needs a change that alters an R13 match), then T35, T34s, T103, T118 ...
+- **T146 ✓** (PR #12): Shear plate simple (146) two-video check of the R13 fix; generator unchanged, 0 golden files changed. Recordings search the catalog by number ("Shear plate simple" also finds 35).
+- **Next:** Shear tabs: T35 (in progress: skewed tab on the web face, parallel cut / copes, bolt distance bx), then T34s, T103, T118 ...
 - **Budgets (end of 2026-11-29):** Apify account 2 USD 3.83 of 4.00 (stopped for the month); Scrape.do ~290 credits; Gemini: every Flash model's daily quota used up (resets 08:00 UTC). (candidates in tests/steel/videos/<code>/vsearch.json), then SD
   (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.
 - **Frames:** Scrape.do ~440 credits left; Apify account 2 USD 1.26 of 4.00 (account 1 stopped at 3.85).

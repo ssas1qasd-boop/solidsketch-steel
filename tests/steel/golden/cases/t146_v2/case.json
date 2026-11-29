@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T146",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "cols": 3,
+    "e": 38.1,
+    "eh": 38.1,
+    "gap": 1.5875,
+    "pitch": 76.2,
+    "pitchH": 76.2,
+    "posV": 88.9,
+    "refV": "Top",
+    "rows": 4,
+    "t": 12.7,
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 2 (MrhM4X9opLo, FACE EDUCATION, inch): a beam into a column flange (profiles not readable: HEA300 column / IPE450 beam stand in, NOT from the video); Plates (05:00): tab plate 1/2\" (12.7) A572-GR.50, gap 1/16\" (1.5875); Bolts (19:00): 3/4\" (M20) A325N, tolerance 1/16\", Top 3 1/2\" (88.9), 4 rows at 3\" (76.2), edge 1 1/2\" (38.1), 3 columns at 3\" (76.2), horizontal edge 1 1/2\" (38.1).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE450"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t146_v2",
+ "pageErrors": []
+}

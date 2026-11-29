@@ -1,0 +1,8 @@
+T146 · Shear plate simple (146) · VIDEO 2 (two-video check of the R13 fix: generator unchanged)
+URL: https://www.youtube.com/watch?v=MrhM4X9opLo  (FACE EDUCATION, "Shear plate (146) connection part 1 | column flange to beam connection", inch)
+Reads: Scrape.do frames 05:00, 12:00, 19:00 (frames/sd_MrhM4X9opLo_*.png).
+05:00: Plates: Tab plate t 1/2, Pos_No p 1, A572-GR.50, name PLATE; gap 1/16 (the picture). 12:00: Notch tab (1/2 values, manual notch).
+19:00: Bolts: 3/4, A325N, tolerance 1/16, thread in mat Yes, Site; slotted holes 3/16 in plates; vertical Top 3 1/2, edge 1 1/2, 4 at 3";
+horizontal 3 at 3", edges 1 1/2; the 3D: 4 x 3 bolts on the column flange; "Outdated component was updated ...".
+Profiles not readable (HEA300 / IPE450 stand in).
+Result (t146_v2): tab 12.7, 4 x 3 M20 at 76.2; rule B 0; rule check green.

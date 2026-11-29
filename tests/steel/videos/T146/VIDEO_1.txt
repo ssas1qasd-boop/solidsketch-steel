@@ -1,0 +1,10 @@
+T146 · Shear plate simple (146) · VIDEO 1 (two-video check of the R13 fix C12 / C14 / C17: generator unchanged)
+URL: https://www.youtube.com/watch?v=LYAoWG4MWF4  (Mohamed Magdi, "08I Shear Plate Simple 146 in Tekla Structures", Tekla 2026, mm, Arabic)
+Reads: Scrape.do frames 03:00, 05:00, 06:40, 09:00, 12:30, 16:30 (frames/sd_LYAoWG4MWF4_*.png); the day's Gemini quota was used up.
+03:00: the joint on a secondary beam into a main beam (component perspective view), "Information: polygon depth value put as zero".
+05:00: Plates: Tab plate 12 x 150 x 150; Plate washer 10 x 30 x 40; the 3D: 2 x 2 bolts with plate washers on the tab.
+09:00: Notch: 20 / 20, 50 / 50. 12:30: Angle box tab (blank). 16:30: Stiffeners tab (stiffeners 10, top / bottom angle).
+Read without frames: the Bolts tab (not framed): 2 x 2 at 70 vertical (the 150 tab = 40 + 70 + 40), 55 across (40 to both tab ends; the
+symbol is green). Profiles never named (IPE450 / IPE300 stand in).
+Not built: plate washers (an additive option for later; R13 has none).
+Result (t146_v1): tab 12 x 150 x 150, 2 x 2 M20; rule B 0; rule check green.
