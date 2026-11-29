@@ -30,7 +30,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Tcap ✓** (PR #11): Cap plate detail (`web/v70/tcap.js`, `FamTcap.kt`); one video + help page. **T1026 BLOCKED** (no video). End plates group (EP, CP, SD) done except the BLOCKED ones.
 - **T146 ✓** (PR #12): Shear plate simple (146) two-video check of the R13 fix; generator unchanged, 0 golden files changed. Recordings search the catalog by number ("Shear plate simple" also finds 35).
 - **T35 ✓** (PR #13): Shear Pl Simple (35): Tekla's skewed tab in the v70 FAM.ST chain (`t35 = 1`; web/v70/t35.js, app Fam.st), new Bolts field bx.
-- **Next:** Shear tabs: T34s, T103, T118; T36, T147, T149, T38t ...
+- **Shear tabs screening (2026-11-29 16:50):** BLOCKED (no video): T34s, T118, T36, T149, T38t, T81, T185, T185s, T39f, T17, T38, T40s, T43w, T64, T80, T182, T41s, T131, T47, T189, T43, T46. Frames pending: T103 (1 video, no help page), T147, T184, T187 (1 each), T129 (2). T186 = C20 (R13: two-video check only).
+- **T32t ✓** (PR #14): the same Tekla component as T32: built by T32's generator (web/v70/t32t.js), T32's videos. Owner question open: the tee's assembly (Tekla: main part; v70: secondary).
+- **Next:** T129 (2 videos, frames needed), then T147 / T184 / T187 / T103 with frames; Gemini reads from 08:00 UTC.
 - **Budgets:** Scrape.do 83 credits left this month (2 frame calls max); Apify stopped (account 2 at 3.83); Gemini Flash quotas reset 08:00 UTC.
 - **Budgets (end of 2026-11-29):** Apify account 2 USD 3.83 of 4.00 (stopped for the month); Scrape.do ~290 credits; Gemini: every Flash model's daily quota used up (resets 08:00 UTC). (candidates in tests/steel/videos/<code>/vsearch.json), then SD
   (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.

@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T32t",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "As t32_beam_web_ipe500_ipe300 (Welded tee (32)), placed from the Shear tabs catalog (T32t): IPE500 main beam, IPE300 floor beam into its web (coped), Welded tee (32) with the defaults: the tee clear of the main beam's flanges.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t32t_beam_web_ipe500_ipe300",
+ "pageErrors": []
+}

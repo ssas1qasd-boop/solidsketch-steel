@@ -20,7 +20,8 @@ import kotlin.math.min
 object FamT32 {
     private const val BIG = 60000.0   // v69 v49Big
 
-    fun applies(x: FamCtx): Boolean = x.conn?.type == "T32" && optOne(x) && x.b != null && x.b2 == null
+    /** T32, and T32t (the same Tekla component 32 in the Shear tabs catalog, web/v70/t32t.js) when saved after v70. */
+    fun applies(x: FamCtx): Boolean = (x.conn?.type == "T32" || x.conn?.type == "T32t") && optOne(x) && x.b != null && x.b2 == null
 
     private fun optOne(x: FamCtx): Boolean { val e = x.q["t32"] as? JsonPrimitive ?: return false
         return (if (e.isString) com.solidsketchapp.steel.model.StGrid.jsNumber(e.content) else e.content.toDoubleOrNull()) == 1.0 }

@@ -1,0 +1,808 @@
+{
+ "component": "T80",
+ "names": [
+  "Shear tab plate connection (80)",
+  "Shear tab plate connection"
+ ],
+ "queries": [
+  "tekla Shear tab plate connection (80)",
+  "tekla component 80 Shear tab plate connection"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Shear tab plate connection (80)",
+   "status": 200,
+   "hits": 15
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Shear tab plate connection (80)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Shear tab plate connection (80)",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Shear tab plate connection (80)",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla component 80 Shear tab plate connection",
+   "status": 200,
+   "hits": 14
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla component 80 Shear tab plate connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla component 80 Shear tab plate connection",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla component 80 Shear tab plate connection",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qK6UX2Gs5bo",
+   "url": "https://www.youtube.com/watch?v=qK6UX2Gs5bo",
+   "title": "Shear Tab Connection : Problems",
+   "by": "Civil Engineer Tonmoy Maity",
+   "len": "10:30",
+   "desc": "Steel Design Masterclass (Complete 38-Video Course) Master in-depth structural engineering concepts through 38 ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MrhM4X9opLo",
+   "url": "https://www.youtube.com/watch?v=MrhM4X9opLo",
+   "title": "Shear plate (146) connection part 1| column flange to beam connection | fin plate connection |",
+   "by": "#FACE EDUCATION",
+   "len": "20:09",
+   "desc": "My video is about tekla 3d modeling and drawing.Tekla Structures is a building information modeling software able to model ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5NdsHFx5ndo",
+   "url": "https://www.youtube.com/watch?v=5NdsHFx5ndo",
+   "title": "Beam to Beam Steel Connection | Bolted connections | shear connections | steel fabrication | 3d",
+   "by": "Comten Consulting Engineers",
+   "len": "7:29",
+   "desc": "A bolted connection for beam to beam shear connection involves using high-strength bolts to connect the two beams together.",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g4-OcdRI6rI",
+   "url": "https://www.youtube.com/watch?v=g4-OcdRI6rI",
+   "title": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "2:13",
+   "desc": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing | #TwinProfile #Verticalbracing #Bracing Double ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Yc3b0T5UqwM",
+   "url": "https://www.youtube.com/watch?v=Yc3b0T5UqwM",
+   "title": "Tekla Structures Tutorial 102 | Beam to Beam Connection in Tekla",
+   "by": "Gani sk",
+   "len": "11:10",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "doRSHVqZvLo",
+   "url": "https://www.youtube.com/watch?v=doRSHVqZvLo",
+   "title": "Shear Connection vs Moment Connection: Definition and Difference of Shear and  Moment Connection",
+   "by": "Civil Engineer Tonmoy Maity",
+   "len": "9:17",
+   "desc": "Steel Design Masterclass (Complete 38-Video Course) Master in-depth structural engineering concepts through 38 ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "s6NlqFSlQRw",
+   "url": "https://www.youtube.com/watch?v=s6NlqFSlQRw",
+   "title": "HOW TO IDENTIFY CONNECTION IN STEEL STRUCTURES, SHEAR OR MOMENT CONNECTION, simply supported - fixed",
+   "by": "EZ ENGINEERS PVT LTD",
+   "len": "10:50",
+   "desc": "This video explains how we actually achieve shear and moment connections at Site? Difference between shear connection and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Rx18gpzeqlM",
+   "url": "https://www.youtube.com/watch?v=Rx18gpzeqlM",
+   "title": "Steel connection | beam to Column shear & moment connection | Bolted connections | Greyspace",
+   "by": "Comten Consulting Engineers",
+   "len": "3:43",
+   "desc": "Beam to Column Connections using Angles (cleat angle & seat angle) are presented in this 3D animation. In beam column ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lldqJGig9i0",
+   "url": "https://www.youtube.com/watch?v=lldqJGig9i0",
+   "title": "Tekla Structures Tutorial 3- Create HSS Brace Connection Type1",
+   "by": "Gani sk",
+   "len": "12:24",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0_1z9ZJiHqE",
+   "url": "https://www.youtube.com/watch?v=0_1z9ZJiHqE",
+   "title": "iDesign 7.12: End Plate",
+   "by": "Intelligent Design Technology",
+   "len": "1:04",
+   "desc": "End Plate is one of the modules of iDesign 7.12. You can download the educational and basic version for free from Intelligent ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nbapCU4rB0M",
+   "url": "https://www.youtube.com/watch?v=nbapCU4rB0M",
+   "title": "Shear Connections, Moment Connections, Simply Supported,Fixed -STEEL & RCC (How to Achieve at Site)",
+   "by": "EZ ENGINEERS PVT LTD",
+   "len": "31:19",
+   "desc": "Difference between shear connection and Moment connection How to identify the connection type whether shear or moment ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "JgMcrD_3Uhc",
+   "url": "https://www.youtube.com/watch?v=JgMcrD_3Uhc",
+   "title": "Softwares Vs Conceptual Knowledge for Structural Engineers | Latest softwares in Civil Engg-in Hindi",
+   "by": "EZ ENGINEERS PVT LTD",
+   "len": "13:51",
+   "desc": "Our Course Brochure : https://drive.google.com/file/d/1HRzMdPT5N3Qcpd_LLXCSJ9gJVbrCQFyQ/view?usp=sharing • About Our ...",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sG4y1w7At",
+   "url": "https://www.bilibili.com/video/BV1sG4y1w7At",
+   "title": "Cyclic tests on corrugated steel plate shear wall波纹板 abaqus",
+   "by": "CAE老司机",
+   "len": "5:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YD4y1G7n9",
+   "url": "https://www.bilibili.com/video/BV1YD4y1G7n9",
+   "title": "ABAQUS Tutorial_Beam-beam end plate shear connection analysis",
+   "by": "爱科研的辛巴",
+   "len": "37:18",
+   "desc": "https://www.youtube.com/watch?v=bVQ0nw3AG-I&ab_channel=puttattjayarajan",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Bh411q79v",
+   "url": "https://www.bilibili.com/video/BV1Bh411q79v",
+   "title": "Tekla节点插件视频教程-ST603变截面边柱",
+   "by": "Tekla石头哥",
+   "len": "13:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12b411J7Ng",
+   "url": "https://www.bilibili.com/video/BV12b411J7Ng",
+   "title": "【5分钟学会Katana】 Katana中文教程",
+   "by": "DerrickRoseCG",
+   "len": "68:11",
+   "desc": "微信公众号：霍爷NUKE公社\nKatana是一个用于视觉效果开发和打灯光的流程软件，由于其优秀的设计，超大型的场景也会瞬间打开，目前支持的渲染插件有3Dlight、Renderman、Arnold、Redshift、V-Ray，目前最新版本的Katana已经内置了3Dlight渲染插件。\n大家知道就像NUKE一样Katana也已经逐渐成为行业的标杆，我们能数得上来的例如工业光魔、MPC、维塔工作室都在用Katana，国内的BASE、追光都在用katana。",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pX4y1G7RX",
+   "url": "https://www.bilibili.com/video/BV1pX4y1G7RX",
+   "title": "Tekla Grasshopper Plate Connection",
+   "by": "Softy9035693",
+   "len": "2:28",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QL411E7mv",
+   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
+   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
+   "by": "Tekla石头哥",
+   "len": "2:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kK4y1V7LP",
+   "url": "https://www.bilibili.com/video/BV1kK4y1V7LP",
+   "title": "PEMA Automated Fabrication and Welding -TEKLA Integration",
+   "by": "miaoqq123",
+   "len": "2:4",
+   "desc": "油管搬运，方便参看",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cx411o7tp",
+   "url": "https://www.bilibili.com/video/BV1cx411o7tp",
+   "title": "【黑桃家乐器】TightMetal Pro [Distortion] 效果器试听",
+   "by": "黑桃家的店",
+   "len": "3:30",
+   "desc": "YOUTUBE\n作品类型: 效果器试听\n乐器: Caparison Horus-M3 吉他\n简介补充: https://lastspades.taobao.com/ \n黑桃家の乐器铺",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WQ4y187p3",
+   "url": "https://www.bilibili.com/video/BV1WQ4y187p3",
+   "title": "Tekla节点插件视频教程-ST006A&B 沉降托板",
+   "by": "Tekla石头哥",
+   "len": "5:47",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oWkuYiE9n",
+   "url": "https://www.bilibili.com/video/BV1oWkuYiE9n",
+   "title": "Tekla Portal Frame & Connection Designer 2021简单测试",
+   "by": "xywhh80425",
+   "len": "6:11",
+   "desc": "Tekla.Portal.Frame Tekla.Portal.Frame.and.Connection.Designer.2021.v21.1.0安装及展示！",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17DqcBZEzB",
+   "url": "https://www.bilibili.com/video/BV17DqcBZEzB",
+   "title": "Boss Katana Artist｜音量拉满会发生什么？😈",
+   "by": "OlaEnglund",
+   "len": "15:21",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1emxX63EQk",
+   "url": "https://www.bilibili.com/video/BV1emxX63EQk",
+   "title": "BOSS KATANA ARTIST的正确使用方式",
+   "by": "Lin_Hooo",
+   "len": "2:51",
+   "desc": "katana失真通道变好听的方法就是不用katana的失真通道！！",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Shear tab plate connection (80)",
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gm421K7DJ",
+   "url": "https://www.bilibili.com/video/BV1gm421K7DJ",
+   "title": "【前端】使用tanstack table构建无头组件",
+   "by": "free-coder",
+   "len": "46:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "",
+   "url": "https://www.bilibili.com/video/",
+   "title": "Tekla软件-入门教学",
+   "by": "草还丹_SH",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UC4y1h73g",
+   "url": "https://www.bilibili.com/video/BV1UC4y1h73g",
+   "title": "Eneroth3——SU插件【Eneroth Component Replacer】组件替换介绍",
+   "by": "苏二条",
+   "len": "0:13",
+   "desc": "https://extensions.sketchup.com\nSketchUp插件【Eneroth Component Replacer】组件替换介绍 BY Eneroth3",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15u4y177Dc",
+   "url": "https://www.bilibili.com/video/BV15u4y177Dc",
+   "title": "NXP MCIMX6U1AVM08AC MAPBGA-624 17+ electronic component Integrated Circuit chip",
+   "by": "智锐宏电子",
+   "len": "1:21",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tL411E7CU",
+   "url": "https://www.bilibili.com/video/BV1tL411E7CU",
+   "title": "Tekla插件视频教程-ST813角钢支撑",
+   "by": "Tekla石头哥",
+   "len": "5:40",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H4411k7GK",
+   "url": "https://www.bilibili.com/video/BV1H4411k7GK",
+   "title": "重兽测评-BOSS Katana 系列音箱V3版本固件介绍以及Katana Head/箱体展示",
+   "by": "重兽测评",
+   "len": "22:32",
+   "desc": "Boss Katana系列音箱更新的V3版本的固件，新增了3个效果模块，以及一些实用的功能。\n视频中选择了Katana Head以及箱体作为演示，也展示下一个非常高性价比的现场组合。\n\n拍摄设备：\n拾音：Shure SM57\n话放：Cloud CL1\n声卡：RME Babyface Pro\nDAW: Cubase 10 Pro\n吉他：LTD AS1 FR\n\n拍摄：佳能M6\n收音：Deity V3 Mic Pro\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12h411q7Yr",
+   "url": "https://www.bilibili.com/video/BV12h411q7Yr",
+   "title": "TEKLA节点插件视频教程-ST810角钢檩托",
+   "by": "Tekla石头哥",
+   "len": "2:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DhW56DEcx",
+   "url": "https://www.bilibili.com/video/BV1DhW56DEcx",
+   "title": "Hephase 1/8硬桥怪兽卡车\"Squall\"开发预览",
+   "by": "Hephase",
+   "len": "2:34",
+   "desc": "项目正在开发中，后续将陆续公开样件制造、装配与实测进展。本片为数字模型展示，结构与配置仍可能随验证结果调整。",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fz4y1V7Y2",
+   "url": "https://www.bilibili.com/video/BV1Fz4y1V7Y2",
+   "title": "STM L7905CV TO-220 10+ electronic component Integrated Curcuit #STM #L7905CV",
+   "by": "智锐宏电子",
+   "len": "1:18",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zw4m1r7Ps",
+   "url": "https://www.bilibili.com/video/BV1Zw4m1r7Ps",
+   "title": "Katana Gen 3 系列吉他音箱固件升级方法",
+   "by": "Roland罗兰中国",
+   "len": "2:10",
+   "desc": "无论您在哪里演奏，无论您的水平如何，BOSS Katana Gen 3 系列吉他音箱皆可随时为您提供高品质的音色、振奋人心的触感以及不断优化的性能，是当今的旗舰舞台级 Katana 系列音箱。\n\nKatana 的成功很大程度上得益于技术创新。但这同样与包括您在内的、不断壮大的全球用户大家庭密不可分。随着 Katana Gen 3 的发布，我们希望向为 Katana 社区添砖加瓦的音色探险家们致敬，突出您发现独特的吉他音色和演奏激情的高光时刻。让我们一起创造声音吧。",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Pu4y1N7Yw",
+   "url": "https://www.bilibili.com/video/BV1Pu4y1N7Yw",
+   "title": "MOTOROLA MC9S12DG128MFU LQFP-80 0320+ electronic component semiconductor",
+   "by": "智锐宏电子",
+   "len": "1:20",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hZ4y1g7Tk",
+   "url": "https://www.bilibili.com/video/BV1hZ4y1g7Tk",
+   "title": "Tekla节点插件视频教程---ST802A拉条节点",
+   "by": "Tekla石头哥",
+   "len": "7:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT4y1279H",
+   "url": "https://www.bilibili.com/video/BV1iT4y1279H",
+   "title": "tekla插件_j10创建拉条",
+   "by": "张志远钢结构技术服务",
+   "len": "7:6",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Dh4y1a71U",
+   "url": "https://www.bilibili.com/video/BV1Dh4y1a71U",
+   "title": "QUALCOMM MSM8960 BGA-766 12+ electronic component Integrated Curcuit chip #智锐宏电",
+   "by": "智锐宏电子",
+   "len": "1:19",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eg411L7fw",
+   "url": "https://www.bilibili.com/video/BV1eg411L7fw",
+   "title": "Tekla节点插件视频教程-ST805&805A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "11:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pt4y1t7QJ",
+   "url": "https://www.bilibili.com/video/BV1pt4y1t7QJ",
+   "title": "Tekla-GH之一键做钢梁吊耳",
+   "by": "钢构小九锅",
+   "len": "7:5",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla component 80 Shear tab plate connection"
+   ]
+  }
+ ]
+}

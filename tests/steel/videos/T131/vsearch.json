@@ -1,0 +1,806 @@
+{
+ "component": "T131",
+ "names": [
+  "Column with shear plate (131)",
+  "Column with shear plate"
+ ],
+ "queries": [
+  "tekla Column with shear plate (131)",
+  "tekla component 131 Column with shear plate"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Column with shear plate (131)",
+   "status": 200,
+   "hits": 14
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Column with shear plate (131)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Column with shear plate (131)",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Column with shear plate (131)",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla component 131 Column with shear plate",
+   "status": 200,
+   "hits": 13
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla component 131 Column with shear plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla component 131 Column with shear plate",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla component 131 Column with shear plate",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MrhM4X9opLo",
+   "url": "https://www.youtube.com/watch?v=MrhM4X9opLo",
+   "title": "Shear plate (146) connection part 1| column flange to beam connection | fin plate connection |",
+   "by": "#FACE EDUCATION",
+   "len": "20:09",
+   "desc": "My video is about tekla 3d modeling and drawing.Tekla Structures is a building information modeling software able to model ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Yc3b0T5UqwM",
+   "url": "https://www.youtube.com/watch?v=Yc3b0T5UqwM",
+   "title": "Tekla Structures Tutorial 102 | Beam to Beam Connection in Tekla",
+   "by": "Gani sk",
+   "len": "11:10",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nnA29hueTfc",
+   "url": "https://www.youtube.com/watch?v=nnA29hueTfc",
+   "title": "BAA2213 RC1 Rise Again: Column Design Bend About Major Axis Exercise 21",
+   "by": "Park Ir-Wan",
+   "len": "13:48",
+   "desc": "Concrete column design to Eurocode 2 Ya Allah, seandainya ada pahala hasil perkongsian ilmu ini, hadiahkanlah buat mak ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u5J-dXIyQFI",
+   "url": "https://www.youtube.com/watch?v=u5J-dXIyQFI",
+   "title": "SIEMENS Invites Fresh Graduates | Tamil | Hari Info Official",
+   "by": "Hari Info Official",
+   "len": "5:19",
+   "desc": "DISCLAIMER: This channel does not promote or encourage any illegal activities. All contents provided by this channel for ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sUYWAdi2El0",
+   "url": "https://www.youtube.com/watch?v=sUYWAdi2El0",
+   "title": "Cantilever Slab and Cantilever Beam | Concept and Reinforcement Details | Engineering Tactics",
+   "by": "ENGINEERING TACTICS",
+   "len": "6:17",
+   "desc": "#Engineeringtactics\r\nIn this tutorial i discussed about Cantilever Slab and Cantilever Beam.\nReinforcement details of ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Yy1LFH2rwto",
+   "url": "https://www.youtube.com/watch?v=Yy1LFH2rwto",
+   "title": "DESIGN OF GIRDER SECTION, BEARING STIFFENERS, TRANSVERSE STIFFENERS, AND FILLET WELD",
+   "by": "ASpectrum TV",
+   "len": "33:52",
+   "desc": "A structural girder is a type of support beam used in construction. It is the main horizontal support of a structure that holds smaller ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1TE411K78q",
+   "url": "https://www.bilibili.com/video/BV1TE411K78q",
+   "title": "10_Column Chromatography 过柱子",
+   "by": "梦唱人痴",
+   "len": "22:25",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FY4y147Td",
+   "url": "https://www.bilibili.com/video/BV1FY4y147Td",
+   "title": "vlookup&Column函数嵌套高级操作，一键实现数据批量查询",
+   "by": "Excel函数与vba实例",
+   "len": "10:10",
+   "desc": "vlookup&Column函数嵌套",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1dNcpz3Eyz",
+   "url": "https://www.bilibili.com/video/BV1dNcpz3Eyz",
+   "title": "【英语六级单词听写】column柱子；专栏",
+   "by": "短视频制作小白",
+   "len": "1:30",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18k4y1z7t1",
+   "url": "https://www.bilibili.com/video/BV18k4y1z7t1",
+   "title": "【PVZ2 ECLISE】生存关Survival:Column Chaos最后3Flags全程录像",
+   "by": "某芳香的轮烯",
+   "len": "30:22",
+   "desc": "关卡介绍:本关是ECLISE1.6新出的生存关。这个夜晚关卡几乎集齐了ECLISE中的所有僵尸(除了魔音的几个僵尸和大部分巨人)，和除Escalation外的生存一样，本关的僵尸血量和攻击力会随关卡进度而提升，难度可想而知。不过我们有冬青这个跳出三界之外不在五行之中的植物，这货的属性会和僵尸的血量一起提升，所以自然成为了打生存关的第一选择。另外这关有类似一代排山倒海的特性，所有植物都是一次性种植一整列，但只消耗一棵植物的阳光，不过加长了冷却而且似乎对模仿者无效，但还是让开局大大简化了。\n这个是Column",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1634y1n7fi",
+   "url": "https://www.bilibili.com/video/BV1634y1n7fi",
+   "title": "Dave Weckl & Tom Kennedy jamming at Colos-Saal",
+   "by": "Sabian-China",
+   "len": "6:43",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sy4y1a7Gy",
+   "url": "https://www.bilibili.com/video/BV1Sy4y1a7Gy",
+   "title": "Column Chromatography (Flash Column Chromatography)",
+   "by": "FunManFUNG",
+   "len": "18:42",
+   "desc": "#Column #Chromatography",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1U1421z75C",
+   "url": "https://www.bilibili.com/video/BV1U1421z75C",
+   "title": "26、COLUMN函数",
+   "by": "EXCEL微学堂",
+   "len": "8:26",
+   "desc": "EXCEL函数练习课件资料V,EXCEL088888",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hK4y1i7ia",
+   "url": "https://www.bilibili.com/video/BV1hK4y1i7ia",
+   "title": "GraphPad Prism教程：柱状图绘制 Column",
+   "by": "ADG安联思",
+   "len": "3:19",
+   "desc": "GraphPad Prism 中国官网：www.graphpad-prism.cn",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KRctzVEtd",
+   "url": "https://www.bilibili.com/video/BV1KRctzVEtd",
+   "title": "The Durutti Column - Sketch for Summer (Guitar tutorial with tab)",
+   "by": "叁陆柒肆_",
+   "len": "2:5",
+   "desc": "https://m.youtube.com/watch?v=lr7wxA3uBd0&pp=0gcJCUABo7VqN5tD",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14U411o7WL",
+   "url": "https://www.bilibili.com/video/BV14U411o7WL",
+   "title": "Automated RNAiMax Transfection Assay 3-CellLine 5-Column_siRNA Water Run",
+   "by": "colobe",
+   "len": "3:6",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1MqGWzbEK9",
+   "url": "https://www.bilibili.com/video/BV1MqGWzbEK9",
+   "title": "【艺术摇滚/后摇滚/梦幻流行/后朋克】The Durutti Column - The Return of The Durutti Column",
+   "by": "ysuu31344",
+   "len": "48:16",
+   "desc": "自壓\n如果曲目表不见了，请把评论改成\"按时间排序\"\n仅供试听，喜欢请支持正版\n视频内音乐版权归原版权所有者所有",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YP411T7Y5",
+   "url": "https://www.bilibili.com/video/BV1YP411T7Y5",
+   "title": "【excel速成】Excel表格运用mid和column函数分解小格子填写电话",
+   "by": "ppt制作教学",
+   "len": "0:24",
+   "desc": "网络",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Xg411L7jj",
+   "url": "https://www.bilibili.com/video/BV1Xg411L7jj",
+   "title": "Tekla节点插件视频教程-ST606双角钢截面",
+   "by": "Tekla石头哥",
+   "len": "4:16",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pZ4y1m7Zp",
+   "url": "https://www.bilibili.com/video/BV1pZ4y1m7Zp",
+   "title": "COLUMN函数，轻松标注单元格列号， Office Excel电子表格 #office办公技巧  #Excel  #excel技巧",
+   "by": "采购参考",
+   "len": "0:58",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WU4y117wV",
+   "url": "https://www.bilibili.com/video/BV1WU4y117wV",
+   "title": "vlookup好伙伴column超级功能",
+   "by": "BI数据可视化",
+   "len": "2:15",
+   "desc": "vlookup好伙伴column超级功能",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KkmABMEZF",
+   "url": "https://www.bilibili.com/video/BV1KkmABMEZF",
+   "title": "Tekla 曲板展开  SSTekla",
+   "by": "SST钢构人",
+   "len": "6:12",
+   "desc": "Tekla曲板展开节点应用   SSTekla",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sf421z7rV",
+   "url": "https://www.bilibili.com/video/BV1sf421z7rV",
+   "title": "mysql 1136 Column count doesn't match value count at row 1 错误处理办法",
+   "by": "有思俱乐部",
+   "len": "4:49",
+   "desc": "100、Column count doesn't match value count at row 1\n知识点\n1、mysql报错的原因是插入语句的列与值的个数不匹配\n2、数一数mysql插入语句的列字段一共有多少个？\n3、数一数mysql插入语句的值一共有多少个？\n4、调整列与值的个数，以使其匹配",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1th4y1b7Yf",
+   "url": "https://www.bilibili.com/video/BV1th4y1b7Yf",
+   "title": "阿里云PolarDB高级技术专家-蔡畅《IMCI(In-Memory Column Index)HTAP解决方案》",
+   "by": "ACMUG",
+   "len": "40:30",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column with shear plate (131)",
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "36OV81dyv5M",
+   "url": "https://www.youtube.com/watch?v=36OV81dyv5M",
+   "title": "Understanding How to install column, Beam Connection Details | Bolted connection | Splice connection",
+   "by": "Comten Consulting Engineers",
+   "len": "10:01",
+   "desc": "A beam-to-beam or column-to-column splice connection is a way of joining two structural components together to create a longer ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YhB_U7-Y6Ts",
+   "url": "https://www.youtube.com/watch?v=YhB_U7-Y6Ts",
+   "title": "The Golden Rules of Steel Column Design for Structural Engineers",
+   "by": "The Brazilian Engineer in Australia",
+   "len": "16:29",
+   "desc": "Looking for a structural engineering role in Australia? Build a real Australian project portfolio with me in BengLab ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SXEWGjYR1tI",
+   "url": "https://www.youtube.com/watch?v=SXEWGjYR1tI",
+   "title": "How to Manually Assign or Change Assembly & Part Numbers in Tekla Structures | Step-by-Step Guide",
+   "by": "Civil Engineering with ARAS",
+   "len": "9:46",
+   "desc": "In this step-by-step guide, we'll walk you through the process of manually assigning and changing Assembly and Part numbers in ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pt4y1t7QJ",
+   "url": "https://www.bilibili.com/video/BV1pt4y1t7QJ",
+   "title": "Tekla-GH之一键做钢梁吊耳",
+   "by": "钢构小九锅",
+   "len": "7:5",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11F411G7bt",
+   "url": "https://www.bilibili.com/video/BV11F411G7bt",
+   "title": "Tekla二次开发插件---批量创建柱底板",
+   "by": "Tekla石头哥",
+   "len": "2:40",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ND421u7go",
+   "url": "https://www.bilibili.com/video/BV1ND421u7go",
+   "title": "吊车梁的创建（一）",
+   "by": "tekla钢蛋儿",
+   "len": "24:23",
+   "desc": "链接：https://pan.baidu.com/s/1TrH7KLGo0NjSeUH46eUWtg?pwd=ivwv \n提取码：ivwv \n课程配套图纸下载地址",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mv4y1T7of",
+   "url": "https://www.bilibili.com/video/BV1mv4y1T7of",
+   "title": "Tekla二次开发插件---批量创建系杆",
+   "by": "Tekla石头哥",
+   "len": "8:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1St4y1p7JG",
+   "url": "https://www.bilibili.com/video/BV1St4y1p7JG",
+   "title": "Tekla二次开发插件---智能轴线",
+   "by": "Tekla石头哥",
+   "len": "5:36",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1984y1t7RP",
+   "url": "https://www.bilibili.com/video/BV1984y1t7RP",
+   "title": "Tekla2022~矩形轴线、倾斜轴线、半径轴线及轴线属性设置",
+   "by": "BimLearning",
+   "len": "23:29",
+   "desc": "本篇主要基于Tekla2022讲解矩形轴线、倾斜轴线、半径轴线的创建以及轴线属性的设置",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kw411w7aj",
+   "url": "https://www.bilibili.com/video/BV1kw411w7aj",
+   "title": "第10课创建折梁（Tekla2022建模汽车棚）",
+   "by": "推窗人",
+   "len": "7:2",
+   "desc": "本节课讲解使用Tekla2022绘制折梁 弧形梁",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UC4y1h73g",
+   "url": "https://www.bilibili.com/video/BV1UC4y1h73g",
+   "title": "Eneroth3——SU插件【Eneroth Component Replacer】组件替换介绍",
+   "by": "苏二条",
+   "len": "0:13",
+   "desc": "https://extensions.sketchup.com\nSketchUp插件【Eneroth Component Replacer】组件替换介绍 BY Eneroth3",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15u4y177Dc",
+   "url": "https://www.bilibili.com/video/BV15u4y177Dc",
+   "title": "NXP MCIMX6U1AVM08AC MAPBGA-624 17+ electronic component Integrated Circuit chip",
+   "by": "智锐宏电子",
+   "len": "1:21",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ag411j7F8",
+   "url": "https://www.bilibili.com/video/BV1ag411j7F8",
+   "title": "Tekla Structures 2021 中的新起重机工具",
+   "by": "凶残的胡子",
+   "len": "1:51",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 131 Column with shear plate"
+   ]
+  }
+ ]
+}

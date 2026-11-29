@@ -1,0 +1,4 @@
+T32t · Welded tee (32) placed from the Shear tabs catalog
+Same Tekla component as T32 (one component 32 in Tekla): the videos are T32's, read for T32 (tests/steel/videos/T32/VIDEO_1.txt,
+VIDEO_2.txt; owner frames tests/steel/videos/T32/owner_frames). No new frames. Searches: tests/steel/videos/T32t/vsearch.json.
+Result: t32t_v1 / t32t_v2 equal t32_v1 / t32_v2 (parts, bolts, weights, NC, drawings).
