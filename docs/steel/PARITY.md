@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T24, T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50, T24 (BLOCKED 2026-11-29: no video, moved to the end); then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -153,6 +153,13 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
 While a CI run is going, poll its status every 3–5 minutes (`gh run view <id>` / `gh run list`, or the GitHub MCP actions tools) and
 continue with it as soon as it finishes; meanwhile work on the next task that does not depend on it (the next component's videos,
 goldens, the report). Never sit idle waiting for CI.
+
+## T24 · Two sided end plate (24): BLOCKED, no video (main session, 2026-11-29)
+- Tekla's help `conn_24_help` read (`tests/steel/videos/T24/help_24_2025.txt`: Picture 1-6 = gap / edge distances per secondary, Parts =
+  end plate, seat, L seat, shim plates).
+- **No video found:** 20 YouTube Data API queries (English, Russian, Chinese, Vietnamese; `youtube_search.json`), `find.py`, 4 candidates
+  screened (`screen.json`): 837yJ6xiNrQ uses **34** (01:12-02:35, kept for T34), _Au1wpEDNzw and YCIyLguxW8c use **142**, J2OINltOa4I's
+  description says 142. Moved to the end of the EP list (Group 1 rule: BLOCKED). Retry later with new searches, or the owner's video.
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).

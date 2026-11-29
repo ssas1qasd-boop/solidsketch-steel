@@ -10,6 +10,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 
 | T29 | End plates (EP) | main session | 2026-11-28 13:20 | 2026-11-28 15:45 | 1.6 | 0.8 | 2 | v1: 3, v2: 1 | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
 | T32 | End plates (EP) | main session | 2026-11-28 15:50 | 2026-11-29 01:20 | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items); CI 46208334018 green; ✓ |
+| T24 | End plates (EP) | main session | 2026-11-29 01:45 | 2026-11-29 02:05 | 0.3 | 0 | 0 | - | BLOCKED: no T24 video (20 queries, 4 screened: 34 / 142); moved to the end of EP |
 
 ## Apify Frameskim ledger
 (owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
