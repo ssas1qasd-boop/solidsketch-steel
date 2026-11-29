@@ -298,6 +298,8 @@ goldens, the report). Never sit idle waiting for CI.
   rafters, as both videos; a blank flange count first ran past the plate: fixed). Video status green for both. App = web (`S7T144Test`).
 - **Recording tests** `T50V1RecordingTest` (parity option: flange bolts 3 rows, Modify), `T50V2RecordingTest` (flange spacing 75, the
   presenter's first value, Modify).
+- **Status: ✓** (2026-11-29): CI 46251981774 on 58e8a1d green, both recordings to the end, parity PNGs t50_v1 / t50_v2; delivered
+  through PR #6 (merge commit).
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 

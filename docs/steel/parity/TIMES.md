@@ -19,6 +19,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T111 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
 | T112 | End plates (EP) | main session | 2026-11-29 04:00 | 2026-11-29 04:02 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch.py, 5 queries; renamed in Tekla 2025: Concrete beam-beam) |
 | T119 | End plates (EP) | main session | 2026-11-29 04:02 | 2026-11-29 09:50 | 2.5 | 3.0 | 2 | v1: 3 (taper, plate size from bolts, Picture 4 on a beam web), v2: 1 (chamfers, bolt deletion); CI: 1 (tab off-screen) | v69 had an end plate (new generator); Gemini reads slow (per-minute limits), quota until 08:00; CI's recording step does not fail the job (a failed recording looked green) |
+| T50 | End plates (EP) | main session | 2026-11-29 09:50 | 2026-11-29 10:45 | 0.8 | 0.5 | 2 | v1: 2 (web bolts vs rafter 1 mm above: cases leave 200; blank flange count ran past the plate), v2: 1; CI: 1 (S7CatalogTest pick prompts) | v69 had T50 as an end plate with a front plate on one secondary (new generator: column top + 2 rafters); stiffeners / ear plates not built; profiles stand-ins (never named in either video) |
 | T48 | End plates (EP) | main session | 2026-11-29 10:55 | 2026-11-29 11:00 | 0.1 | 0 | 0 | - | BLOCKED: no video (the one hit uses Batten plates S85) |
 
 ## Apify Frameskim ledger (account 1, history)

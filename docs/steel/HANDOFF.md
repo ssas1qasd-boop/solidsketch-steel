@@ -19,6 +19,14 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **CI note:** a push that only touches `docs/**` or `*.md` does not start the emulator workflow (paths-ignore); start it with
   workflow_dispatch (T32's CI run 46208334018 was started that way).
 
+## Session 2026-11-29 (fifth): T119 ✓, T50 ✓, T48 BLOCKED (branch ccr-49d9758b-sr8al3, PRs #5 / #6)
+- **T119 ✓** (PR #5, merge bf0e844) and **T50 ✓** (PR #6; CI 46251981774 on 58e8a1d, 0.34.0-parity-t50): new generators (`web/v70/t119.js`,
+  `web/v70/t50.js`, `FamT119.kt`, `FamT50.kt`). T50 keeps the catalog's standard pick prompts (`CONN.T142.parts`), as S7CatalogTest requires.
+- **EP done** except BLOCKED (no video): T24, T115, T27s, T65, T97, T111, T112, T48.
+- **Next:** CP: T14 (already matches R13: two-video check only), T2, T27 (candidates in tests/steel/videos/<code>/vsearch.json), then SD
+  (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.
+- **Frames:** Scrape.do ~440 credits left; Apify account 2 USD 1.26 of 4.00 (account 1 stopped at 3.85).
+
 ## Session 2026-11-29 (fourth): T34 ✓, T24 / T115 BLOCKED (branch ccr-49d9758b-sr8al3, draft PR #4)
 - **T34 ✓** (one video, no help page: 34 renamed in Tekla 2023+): one bolt group through both end plates and the web, by T142's generator
   (`web/v70/t34.js`, `FamT34.kt`); full suite (de14dc5) as main; CI 46219940960 green on c5bc8a6; 0.32.0-parity-t34; delivered.
