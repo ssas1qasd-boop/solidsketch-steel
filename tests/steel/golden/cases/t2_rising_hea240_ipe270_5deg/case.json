@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {
+    "gauge": 180,
+    "tl": 15,
+    "tu": 12
+   }
+  ]
+ ],
+ "description": "HEA240 column, IPE270 rafter rising 5 deg away from it, cap plates 15 / 12, 2 x 2 bolts at 180 across (outside the rafter flange, as Tekla's seating cap).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -165,
+     0,
+     7273.637665963115
+    ],
+    "p2": [
+     6000,
+     0,
+     7813.005276600436
+    ],
+    "prof": "IPE270"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t2_rising_hea240_ipe270_5deg",
+ "pageErrors": []
+}

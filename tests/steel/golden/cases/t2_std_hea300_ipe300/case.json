@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column, IPE300 beam ending on its head, Seating cap plate (2) with the defaults: lower cap plate 20, upper 15, end plate 10 at 10 beyond the column edge, 2 x 2 bolts.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -195,
+     0,
+     7335
+    ],
+    "p2": [
+     6000,
+     0,
+     7335
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t2_std_hea300_ipe300",
+ "pageErrors": []
+}

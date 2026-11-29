@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column, IPE300 rafter falling 10 deg away from it: both cap plates on the rafter's slope (the column cut under them), the end plate vertical.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -195,
+     0,
+     7374.551676219875
+    ],
+    "p2": [
+     6000,
+     0,
+     6282.206030730935
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t2_sloped_hea300_ipe300_10deg",
+ "pageErrors": []
+}

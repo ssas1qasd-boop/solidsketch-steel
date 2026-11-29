@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {
+    "d2": 0,
+    "p3": 10,
+    "pitch": 60,
+    "rows": 3,
+    "te": 12,
+    "tl": 25,
+    "tu": 20
+   }
+  ]
+ ],
+ "description": "HEB240 column, IPE360 beam, cap plates 25 / 20, end plate 12 flush with the column edge, cap plates 10 beyond the column, 3 x 2 bolts at 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -175,
+     0,
+     7405
+    ],
+    "p2": [
+     6000,
+     0,
+     7405
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t2_odd_heb240_ipe360",
+ "pageErrors": []
+}
