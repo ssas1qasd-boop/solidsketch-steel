@@ -26,6 +26,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T27 | Cap plates (CP) | main session | 2026-11-29 12:20 | 2026-11-29 13:05 | 0.6 | 0.2 | 1 (+ Tekla help page) | v1: 1 (stand-in flange too narrow for the 4" gauge + 1" tolerance) | Gemini daily quota used up on every model (values read from Apify HD frames); second use in osCPGIaVb_Y unreadable (storyboard frames); Apify at USD 3.83 of 4.00 |
 | T1002 | SD | main session | 2026-11-29 13:00 | 2026-11-29 13:33 | 0.5 | 0.3 | 1 (+ Tekla help page) | v1: 0 | the candidate PCsGOmzmrhU was Tcap (Cap plate detail); values from Scrape.do frames (Gemini quota used up); thickness: help 'rounded up' vs the video's 12 for 1.5 x 8.6 |
 | T1020 | Cap plates / SD | main session | 2026-11-29 13:15 | 2026-11-29 13:20 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py 6 queries on YouTube / Bilibili: none naming LProf base detail / 1020); moved to the end of SD |
+| T1026 | SD | main session | 2026-11-29 13:20 | 2026-11-29 13:45 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py on YouTube / Bilibili, YouTube Data API 2 queries: nothing naming Connection plate (1026)); moved to the end of SD |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)

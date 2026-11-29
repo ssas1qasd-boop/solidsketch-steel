@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2 (✓ 2026-11-29), T27 (✓ 2026-11-29); then SD: T1002 (✓ 2026-11-29), T1026, Tcap, then BLOCKED: T1020.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2 (✓ 2026-11-29), T27 (✓ 2026-11-29); then SD: T1002 (✓ 2026-11-29), Tcap, then BLOCKED: T1020, T1026.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -379,6 +379,8 @@ goldens, the report). Never sit idle waiting for CI.
 
 - **Status: ✓** (2026-11-29): CI 46266310270 on 87aa50e green, the recording to the end, parity PNG t1002_v1; delivered through PR #10
   (merge commit).
+
+## T1026: BLOCKED, no video (2026-11-29): vsearch.py (YouTube, Bilibili) and the YouTube Data API: nothing naming Connection plate (1026). Help saved.
 
 ## T1020: BLOCKED, no video (2026-11-29): vsearch.py 6 queries (YouTube, Bilibili): nothing naming LProf base detail (1020). Help saved (tests/steel/videos/T1020/help_1020_2025.txt).
 
