@@ -76,7 +76,14 @@ abstract class T144RecordingBase {
         storage.openOutputFile("$dir/%02d_%s.txt".format(shotNo, name)).use { it.write("${loc[0]} ${loc[1]} ${px?.first} ${px?.second} ${t.x} ${t.y} ${t.z} ${d0.x} ${d0.y} ${d0.z} $d\n".toByteArray()) }
         act.runOnUiThread { act.testViewport.camera.orthographic = false }
     }
-    protected fun field(k: String, v: String) { val n = compose.onAllNodes(hasSetTextAction() and hasAnyAncestor(hasTestTag("tk_$k")))[0]; runCatching { n.performScrollTo() }; n.performTextReplacement(v); pause(250) }
+    /** Types [v] into the dialog field [k]; when several nodes carry the tag (e.g. a part row's t and a tab's t), the first that accepts text. */
+    protected fun field(k: String, v: String) {
+        val all = compose.onAllNodes(hasSetTextAction() and hasAnyAncestor(hasTestTag("tk_$k"))); val n = all.fetchSemanticsNodes().size
+        var last: Throwable? = null
+        for (i in 0 until maxOf(1, n)) { val node = all[i]; runCatching { node.performScrollTo() }
+            if (runCatching { node.performTextReplacement(v) }.onFailure { last = it }.isSuccess) { pause(250); return } }
+        throw last ?: AssertionError("no field tk_$k")
+    }
     protected fun pick(k: String, option: String) { val n = compose.onAllNodesWithTag("tk_$k")[0]; runCatching { n.performScrollTo() }; n.performClick(); pause(500); compose.onAllNodes(hasText(option) and hasClickAction()).let { a -> a[a.fetchSemanticsNodes().size - 1] }.performClick(); pause(400) }
     protected fun tab(name: String) { val n = compose.onAllNodes(hasText(name) and hasClickAction())[0]; runCatching { n.performScrollTo() }; n.performClick(); pause(700) }   // the tab strip scrolls (T119: Bolts was off-screen, CI 46245675124)
     protected fun bodyNamed(name: String) = act.testDoc.bodyIds().last { (mode().stOf(it)?.get("name") as? JsonPrimitive)?.contentOrNull == name }

@@ -24,7 +24,7 @@ class T146V2RecordingTest : T142RecordingBase() {
             member("BEAM", """{"prof":"IPE450","p1":[0,0,7000],"p2":[6000,0,7000]}"""); pause(1000)
             shot("members")
             openCatalog("Shear plate simple")
-            tab("Plates"); field("t", "12.7"); field("gap", "1.5875"); shot("dialog146_plates")
+            tab("Picture"); field("gap", "1.5875"); tab("Plates"); field("t", "12.7"); shot("dialog146_plates")
             tab("Bolts"); pick("bolt", "M20"); field("tol", "1.5875"); field("posV", "88.9"); field("rows", "4"); field("pitch", "76.2"); field("e", "38.1")
             field("cols", "3"); field("pitchH", "76.2"); field("eh", "38.1"); shot("dialog146_bolts")
             val cam = { look(Vec3(1200.0, 0.0, 6800.0), Vec3(-0.12, -1.0, 0.22), 8000.0) }
