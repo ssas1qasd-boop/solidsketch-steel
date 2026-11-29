@@ -76,6 +76,10 @@ dependencies {
 // S9b: with -PlocalM2=<dir>, Robolectric runs offline from <dir>/robolectric-deps (Maven Central answered 429 in the cloud session).
 providers.gradleProperty("localM2").orNull?.let { dir -> tasks.withType<Test>().configureEach {
     systemProperty("robolectric.offline", "true"); systemProperty("robolectric.dependency.dir", "$dir/robolectric-deps") } }
+// Without -PlocalM2 (CI): Robolectric fetches android-all-instrumented at test time; Maven Central answers 429 to the CI runner (run
+// 46218892920: 19 tests "Failed to fetch maven artifact"), so it fetches from Google's mirror of Maven Central instead.
+if (providers.gradleProperty("localM2").orNull == null) tasks.withType<Test>().configureEach {
+    systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2") }
 
 // R10 is loaded in unit tests. S9b: Roborazzi writes the app screenshots (tests/steel/ui/app) on every run.
 tasks.withType<Test>().configureEach { maxHeapSize = "2g"; systemProperty("roborazzi.test.record", "true") }
