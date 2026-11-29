@@ -364,6 +364,19 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status: ✓** (2026-11-29): CI 46263949134 on 9737fc6 green, the recording to the end, parity PNG t27_v1; delivered through PR #9
   (merge commit). CP family done.
 
+## T1002 · End plate detail (1002): one video + Tekla's help page (main session, 2026-11-29)
+- **Video:** `YHynbqogKD4` (Tritio Darma, Tekla 2021; Scrape.do frames 01:00 / 02:30 / 04:00, values from the frames: the Gemini quota was
+  used up); VIDEO_1.txt; help `detail_1002_help`. No second video (vsearch: none naming 1002). The candidate PCsGOmzmrhU ("Cap plate
+  detail") is a Tcap video (moved to tests/steel/videos/Tcap).
+- **v69 was wrong:** the end plate 10 beyond the member on every side, 15 thick, added outside the member's end. Tekla's 1002 (help): distances
+  from the upper / lower / left / right edges, positive = inside, defaults 10 / 10 / 0 / 0 (3 all round for tubes); thickness blank = 1.5 x
+  the web thickness; the video's drawing shows the member shortened by the plate (5000 -> 4988 with t 12). New: web `web/v70/t1002.js`, app
+  `FamT1002.kt` (from FamSD): the plate inside the outline, a round plate in a round tube, the member cut by the plate thickness; the
+  thickness rule takes the plate list down (12.9 -> 12, as the video; the help says "rounded up"). Only for components saved after v70
+  (`t1002: 1`).
+- **Goldens** (`tools/golden/cases/t1002.js`): std / column base / SHS / CHS / given size + t1002_v1: rule B 0, app = web. The S9 t1002
+  comp goldens (6 cases) change from v69's plate (green); v69's key `t` no longer applies there (the thickness is `ept`).
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)

@@ -91,3 +91,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 11:16 | T14 | 4M8R0fyfyAY | 1:32 8:50 11:30 | canvas | 0 | 25 | 345 |
 | 2026-11-29 11:24 | T2 | osCPGIaVb_Y | 8:50 9:30 10:35 | canvas | 0 | 25 | 316 |
 | 2026-11-29 13:07 | T1002 | PCsGOmzmrhU | 3:00 5:00 8:51 | canvas | 3 | 25 | 291 |
+| 2026-11-29 13:08 | T1002 | YHynbqogKD4 | 1:00 2:30 4:00 | canvas | 3 | 25 | 266 |

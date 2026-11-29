@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "SHS200x200x10 column, the end plate 3 inside on every side: 194 x 194, t 15.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     0,
+     0,
+     0
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1002_shs200",
+ "pageErrors": []
+}

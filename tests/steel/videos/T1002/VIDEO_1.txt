@@ -1,0 +1,10 @@
+T1002 · End plate detail (1002) · VIDEO 1 (the only one; acceptance with Tekla's help page detail_1002_help)
+URL: https://www.youtube.com/watch?v=YHynbqogKD4  (Tritio Darma, "Tekla Structures 2021 - Component END Plate Detail (1002)", mm)
+Reads: Scrape.do frames 01:00 / 02:30 / 04:00 (frames/sd_YHynbqogKD4_*.png); the day's Gemini quota was used up (values from the frames).
+01:00: the dialog "Tekla Structures  End plate detail (1002)", tabs Picture, Parts, General, Analysis; Picture: distances from the upper /
+lower edges and the left / right edges, all blank (defaults). 02:30: Parts: End plate t / b / h blank (defaults); the catalog shows
+"End plate detail (1002)". 04:00: the single part drawing of column C1 (UC254*254*73, S275): 5000 overall, 4988 for the column, the end
+plate 12 at the base; "Drawings created successfully."
+Read without frames: none; the thickness rule: the help says 1.5 x web thickness "rounded up to the next plate thickness", the video's
+UC254*254*73 (web 8.6: 12.9) has 12: the plate list is taken down.
+Result (t1002_v1): end plate 12, 254.6 x 234.1 (10 inside the flange edges, flush at the sides), the column 4988 long; rule B 0.

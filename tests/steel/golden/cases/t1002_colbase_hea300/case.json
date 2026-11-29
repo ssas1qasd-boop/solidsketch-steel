@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column drawn top to bottom, the end plate on its base: 270 x 300, t 12 (1.5 x 8.5).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     0,
+     0,
+     0
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1002_colbase_hea300",
+ "pageErrors": []
+}

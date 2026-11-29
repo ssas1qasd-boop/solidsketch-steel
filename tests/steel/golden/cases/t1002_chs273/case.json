@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "CHS273x10 column, a round end plate 3 inside the tube (diameter 267), t 15.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     0,
+     0,
+     0
+    ],
+    "prof": "CHS273x10"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1002_chs273",
+ "pageErrors": []
+}

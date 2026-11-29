@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "Video 1 (YHynbqogKD4, Tritio Darma, Tekla 2021, mm): a UC254*254*73 column 5000 long (built-up equivalent BI254.1-8.6-254.6-14.2, NOT the catalog section), End plate detail (1002) from the catalog on its base with the standard settings (Picture and Parts blank, frames 01:00 / 02:30); the drawing (04:00) shows the column 4988 long with the 12 end plate.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     0,
+     0,
+     0
+    ],
+    "prof": "BI254.1-8.6-254.6-14.2"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1002_v1",
+ "pageErrors": []
+}
