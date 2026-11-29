@@ -1,0 +1,42 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "Tcap",
+   [
+    0
+   ],
+   {
+    "cpt": 8,
+    "eh": 15,
+    "ev": 15
+   }
+  ]
+ ],
+ "description": "Video 1 (PCsGOmzmrhU, Structural Arena, Tekla 2025, mm): an I column 400 deep x 140 wide (ISMB400 equivalent BI400-8.9-140-16, NOT the catalog section; the presenter's PDF: 430 x 170 cap plate, 15 typ. beyond the section) with Cap plate detail on its top: Parts t 8 (frames 06:30 / 11:00), edge distances 15 / 15 (frame 04:30 shows 15.00 in one box; the PDF 15 typ. on both axes).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "BI400-8.9-140-16"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "tcap_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,40 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "Tcap",
+   [
+    0
+   ],
+   {
+    "ec": 10
+   }
+  ]
+ ],
+ "description": "CHS273x10 column, a round cap plate (the default on pipes), edge distance 10 (diameter 293), t 15.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "CHS273x10"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "tcap_chs273",
+ "pageErrors": []
+}

@@ -48,6 +48,7 @@ object FamSD {
         val tz = (m.c1.add(m.a, al) - m.c1) dot nn
         val atEnd = al >= l / 2; val endP = if (atEnd) m.c2 else m.c1; val out = if (atEnd) m.a else -m.a; val t = x.n("t")
         fun pP() = or(prof?.P, 1.0)
+        if (k == "cap" && FamTcap.applies(x)) { FamTcap.gen(x, m, endP, out, nn, pP()); return }   // v70 Tcap: Tekla's Cap plate detail (web web/v70/tcap.js)
         if (k == "endplate" && FamT1002.applies(x)) { FamT1002.gen(x, m, endP, out, nn, pP()); return }   // v70 T1002: Tekla's End plate detail (web web/v70/t1002.js)
         when (k) {
             "stiff" -> { Fam.stiffPair(x, m, tz, x.n("t"), 15.0, listOf(1, -1)); return }
