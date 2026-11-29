@@ -1,0 +1,89 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T50",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 16,
+    "e": 40,
+    "gauge": 120,
+    "pitch": 120,
+    "pitches": "",
+    "pw": 220,
+    "rows": 2,
+    "side": 50,
+    "tb": 20,
+    "tc": 20,
+    "tol": 2,
+    "wbolt": 16,
+    "wnx": 4,
+    "wny": 2,
+    "wsx": 90,
+    "wsy": 120
+   }
+  ]
+ ],
+ "description": "Video 1 (J3GIZNzDbNE, Mohamed Magdi, Tekla 2020, mm): an end gable column with two rafters on its top (profiles never named: HEA300 / IPE300 at 10 deg stand in, NOT from the video); Parts beam end plates 20, column end plates 20 (stiffeners 12 and ear plates not built); Flange Blt M16, tolerance 2, top edge 40, 2 rows at 120, 120 across, edges 50, plate width 220; Web Bolts M16, 4 at 90 along the rafters, 2 at 120 across (read in steps 06:58-07:21).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7541.101443951554
+    ],
+    "p2": [
+     6000,
+     0,
+     8599.063328202345
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7541.101443951554
+    ],
+    "p2": [
+     -6000,
+     0,
+     8599.063328202345
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t50_v1",
+ "pageErrors": []
+}

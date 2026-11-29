@@ -982,6 +982,176 @@
     "symbol": "green cone lines on the connection (frame 4:30); colour of the symbol itself not readable",
     "noWarning": "Tekla shows no warning after the component is made (frame 4:30)"
    }
+  },
+  "t50_v1": {
+   "k": "T50",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7541.101443951554
+      ],
+      "p2": [
+       6000,
+       0,
+       8599.063328202345
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7541.101443951554
+      ],
+      "p2": [
+       -6000,
+       0,
+       8599.063328202345
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tb": 20,
+    "tc": 20,
+    "pw": 220,
+    "bolt": 16,
+    "tol": 2,
+    "e": 40,
+    "rows": 2,
+    "pitch": 120,
+    "pitches": "",
+    "gauge": 120,
+    "side": 50,
+    "wbolt": 16,
+    "wnx": 4,
+    "wsx": 90,
+    "wny": 2,
+    "wsy": 120
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    13.02,
+    0,
+    7196.69
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "01:15",
+      "where": "status bar (Scrape.do frame sd_J3GIZNzDbNE_1-15.png, before the values are typed)",
+      "text": "Bolt edge distance of the bolt with id ... is too small"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (09:40, frame sd_J3GIZNzDbNE_9-40.png)",
+    "noWarning": "The edge-distance message is on the status bar before the presenter types the values; the finished joint (09:40) shows no warning"
+   }
+  },
+  "t50_v2": {
+   "k": "T50",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7535.2238702744025
+      ],
+      "p2": [
+       6000,
+       0,
+       9142.91902486114
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7535.2238702744025
+      ],
+      "p2": [
+       -6000,
+       0,
+       9142.91902486114
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tb": 20,
+    "tc": 15,
+    "pitch": 150,
+    "pitches": ""
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    19.41,
+    0,
+    7195.17
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "05:40",
+      "where": "status bar (gemini read_v2.json)",
+      "text": "1 objects and 0 handles selected"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (05:40; frame sd_l_J6fReQnSI_8-40.png)",
+    "noWarning": "No warning in the video"
+   }
   }
  }
 }

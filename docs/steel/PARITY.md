@@ -280,6 +280,27 @@ goldens, the report). Never sit idle waiting for CI.
 ## T48 · Spacer plate (48): BLOCKED, no video (2026-11-29): Data API 5 queries + vsearch.py 4 (EN, ZH, RU); the one hit, o8RGX6I_DM8, uses
    Batten plates (S85) (gemini-3-flash-preview screen). T50: videos J3GIZNzDbNE (Mohamed Magdi) and l_J6fReQnSI (Tritio Darma) use 50.
 
+## T50 · Double plate (50): two videos (main session, 2026-11-29)
+- **Videos:** 1 `J3GIZNzDbNE` (Mohamed Magdi, Tekla 2020, mm), 2 `l_J6fReQnSI` (Tritio Darma, educational, mm); VIDEO_1.txt / VIDEO_2.txt
+  (Gemini static reads, Scrape.do frames); help `conn_50_help`.
+- **v69 was wrong:** T50 picked main + ONE secondary (EP family, `double: 1`: an end plate with a front plate). Tekla's 50 joins a COLUMN
+  TOP and TWO rafters: lower / upper column end plates ("Web Bolts" vertical through both, in the column's open quadrants by default), the
+  rafters' end plates back to back over the column centre, reaching down to the upper column end plate ("Flange Blt" horizontal through
+  both). New generator: web `web/v70/t50.js`, app `FamT50.kt`, only for components saved after v70 (`t50: 1`, three parts; the catalog's pick
+  list becomes main + 2 secondaries). The one-secondary path keeps v69 exactly (the new defaults leave v69's gauge 90 and grip rule; the
+  S9 t50 goldens are unchanged).
+- **Dialog** (the videos' tabs): Picture 2 / 4 / 5 / 6, Parts (beam end plates t / width, column end plates t / width / length), Parameters
+  and stiffeners / ear plates listed as not built, Flange Blt (top edge, rows, spacing, across, edge; a blank count fits as many rows as the
+  plate takes at the spacing), Web Bolts (size, counts and spacings along / across; blank = clear of the column's flanges / web).
+- **Not built:** stiffeners (Picture 1 / 3, Parts t, chamfers) and ear plates: no frame shows their shape (video 1 removes its ear plate).
+- **Cases** (`tools/golden/cases/t50.js`): std / odd (two rafter depths) / flat / unequal slopes / column turned, and `t50_v1` / `t50_v2`:
+  rule B 0 each (a first version clashed the web bolts with a rafter 1 mm above the plates: the cases now leave Tekla's 200 below the
+  rafters, as both videos; a blank flange count first ran past the plate: fixed). Video status green for both. App = web (`S7T144Test`).
+- **Recording tests** `T50V1RecordingTest` (parity option: flange bolts 3 rows, Modify), `T50V2RecordingTest` (flange spacing 75, the
+  presenter's first value, Modify).
+- **Status: ✓** (2026-11-29): CI 46251981774 on 58e8a1d green, both recordings to the end, parity PNGs t50_v1 / t50_v2; delivered
+  through PR #6 (merge commit).
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)

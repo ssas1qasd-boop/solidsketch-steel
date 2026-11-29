@@ -1,0 +1,20 @@
+T50 · Double plate (50) · VIDEO 1
+URL: https://www.youtube.com/watch?v=J3GIZNzDbNE  (Mohamed Magdi, "06I Double Plate 50 in Tekla Structures", Tekla 2020, mm, Arabic)
+Reads: gemini-3.6-flash / gemini-3.8-flash static reads (read_v1.json); Scrape.do frames 1:15 / 6:45 / 9:40 (frames/sd_J3GIZNzDbNE_*).
+Dialog "Tekla Structures  Double plate (50)" (01:08-09:42); tabs Picture, Parts, Parameters, General, Flange Blt, Web Bolts, Design, Analysis.
+Members: an end gable column with two rafters meeting on its top (00:50-00:56); profiles never named (stand-ins HEA300 / IPE300 at 10 deg).
+Geometry (frames): lower column end plate on the column top, upper column end plate on it, bolted at the corners (Web Bolts); the rafters'
+end plates back to back over the column centre, bolted through each other (Flange Blt); stiffeners / welds below the rafters (purple
+weld marks, 9:40).
+Values (time; typed in steps, the final value given):
+- Picture: tried top extension 0 / -50 then blank (01:19-01:28), gap 20 then blank (01:37-01:42), stiffener height -200 ... 200 then blank
+  (01:55-02:30): defaults kept.
+- Parts: beam end plates t 20 (02:56), column end plate t 20 (03:13), stiffener plates t 12 (03:31), ear plates t 10, 100 x 100 then t 0 =
+  none (03:52-04:51).
+- Parameters: stiffener chamfer 30 x 30 (05:26-05:34).
+- Flange Blt: M16, 8.8S (also 7990 tried), tolerance 2, thread in mat off, site; top edge 40, 2 rows at 120, 120 across, edges 50, plate
+  width 220 (06:09-08:10).
+- Web Bolts: M16, 7990, tolerance 2; 4 along at 90 (100 first), 2 across at 120 (100 first) (06:58-08:04).
+- Status: "Bolt edge distance of the bolt with id ... is too small" at 01:15 (before the values); green symbol 09:40.
+Result (t50_v1): column end plates 20, beam end plates 20 x 220, flange bolts 2 x 2 M16, web bolts 4 x 2 M16; rule B 0; green.
+Not built: stiffeners (12, chamfer 30), ear plates (removed in the video).
