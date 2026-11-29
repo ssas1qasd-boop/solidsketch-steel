@@ -32,3 +32,12 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 |---|---|---|---|---|---|---|---|
 | 2026-11-29 01:39 | T32 (key test 1 of 2, page screenshot by hand) | YQsLNA3kXNM | 2:30 | shot | 1 | 25 | 975 |
 | 2026-11-29 01:39 | T32 (key test 2 of 2) | YQsLNA3kXNM | 2:30 3:40 | canvas | 2 | 25 | 950 |
+| 2026-11-29 01:56 | T34 | YQsLNA3kXNM | 1:00 | canvas | 1 | 25 | 925 |
+| 2026-11-29 02:03 | T34 | 837yJ6xiNrQ | 1:31 | canvas | 0 | 25 | 900 |
+| 2026-11-29 02:04 | T34 | 837yJ6xiNrQ | 1:31 | shot | 1 | 25 | 875 |
+| 2026-11-29 02:05 | T34 | 837yJ6xiNrQ | 1:13 1:31 1:35 | canvas | 3 | 25 | 850 |
+| 2026-11-29 02:14 | T34 | 837yJ6xiNrQ | 1:40 1:46 1:52 | canvas | 3 | 25 | 825 |
+| 2026-11-29 02:15 | T34 | 837yJ6xiNrQ | 1:58 2:05 2:12 | canvas | 0 | 25 | 800 |
+| 2026-11-29 02:17 | T34 | 837yJ6xiNrQ | 2:20 2:27 2:34 | canvas | 3 | 25 | 775 |
+| 2026-11-29 02:21 | T34 | 837yJ6xiNrQ | 1:57 2:03 2:09 | canvas | 3 | 25 | 750 |
+| 2026-11-29 02:24 | T34 | 837yJ6xiNrQ | 2:42 2:55 3:10 | canvas | 0 | 25 | 725 |

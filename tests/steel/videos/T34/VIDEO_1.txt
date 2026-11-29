@@ -1,0 +1,29 @@
+T34 · Two Side Endplate (34) · VIDEO 1
+URL: https://www.youtube.com/watch?v=837yJ6xiNrQ  (Builder's Code MM, "Day 9 - Two Sided End Plate Connection (Column to Beam Connection)",
+Tekla Structures 2020, mm, Burmese narration; max 720p)
+Dialog title (frame 1:13, 1:31): "Tekla Structures  Two Side Endplate (34)". Catalog search "two side" lists "Two Side Endplate (34)" (frame 2:34).
+Tabs: Picture, Parts, Parameters, General, Bolts, Copes 2, Copes 3, Design, Analysis; Welds... button; "modify connection type".
+NOTE: Tekla's current help (2023 / 2025 conn_34_help) documents 34 as "Shear plate (34)"; no help page for "Two Side Endplate (34)" exists
+(2017-2022 conn_34_help = 404). This dialog comes from the video's (2020, older / regional) environment.
+
+Frames: tests/steel/videos/T34/frames/sd_837yJ6xiNrQ_*.png (Scrape.do canvas capture, 1280x684). All values below were
+READ FROM FRAMES BY CLAUDE (Gemini's daily quota was used up; a Gemini 3-flash-preview static read, read_v1.json, invented values outside
+its clip and is NOT used).
+
+Layout (Picture, frame 1:31): column (1) in the middle, web towards the beams; beam 3 on the left, beam 2 on the right, each with its own
+end plate against the column web. Picture fields per side: outer top field (plate top above / below beam top), inner top field (plate top
+edge distance), bottom field, gap field under each plate, a horizontal field at the bottom (offset from the column centre).
+
+Values (time = frame):
+- Picture 1:31: all fields empty (defaults).
+- Bolts 1:35: bolt standard drop-down open (list 4.6CSK ... 8.8XOX, 10.9CSK, 933, 6914, 7968, 7990, A307, A325M, A325MT, A325N, ...).
+- Bolts 1:40-2:09: Bolt size 15.88 (5/8"); Bolt standard A325N; Tolerance blank; Thread in mat Default; Hole type Slotted;
+  Rotate slots Parallel; Slots in Default; slot sizes 0.00 / 0.00; "If slots, place slots thru" Default; Effect in modify checked.
+  Bolt group 1 (beam 1 side): vertical: count 2, spacing 65.00 (typed "65" at 1:46, count "2" at 2:03, 65.00 at 2:09);
+  horizontal: spacing 50.00 (typed 1:52; its count box blank = default); other edge / position boxes blank.
+  Bolt group 2: all blank (Tekla: blank = same as group 1).
+- Picture 2:20-2:34: beam 3 side: outer top field 50.00, inner top field 40.00; beam 2 side: inner top 40.00, outer top 50 (typed 2:34);
+  bottom fields, gaps and the bottom offset blank.
+- Parts / Parameters / General / Copes / Design: not opened in the frames taken.
+Read without frames: the profiles (column / beams), the plates' final sizes, the 3D result (frames 2:42 / 2:55 / 3:10 failed: no frame
+returned twice); to confirm with frames or Gemini after 08:00 UTC.

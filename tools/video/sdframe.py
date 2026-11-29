@@ -12,6 +12,7 @@ import argparse, base64, datetime, json, os, re, sys, urllib.error, urllib.parse
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TIMES = os.path.join(REPO, 'docs', 'steel', 'parity', 'TIMES.md')
 HDR = '## Scrape.do ledger'
+HOST = os.environ.get('SDFRAME_HOST', 'https://www.youtube.com/watch?v=')   # m.youtube.com when www fails (ROTATION_FAILED)
 COST = 25   # credits per call with render + super (residential)
 
 def secs(s):
@@ -29,14 +30,18 @@ PRE = ("const b=[...document.querySelectorAll('button')].find(x=>/Accept all|Rej
        "await new Promise(r=>setTimeout(r,1200));const p=document.getElementById('movie_player');"
        "try{p.setPlaybackQualityRange('hd1080','hd1080');p.setPlaybackQuality&&p.setPlaybackQuality('hd1080')}catch(e){};"
        "try{p.unloadModule&&p.unloadModule('captions')}catch(e){};"
-       "const v=document.querySelector('video');v.muted=true;try{await v.play()}catch(e){};await new Promise(r=>setTimeout(r,2500));")
+       "const v=document.querySelector('video');v.muted=true;try{await v.play()}catch(e){};await new Promise(r=>setTimeout(r,1500));"
+       # pre-roll ads (monetized videos, 2026-11-29 837yJ6xiNrQ): click Skip, else jump the ad to its end; up to 20 s
+       "for(let i=0;i<40&&p.classList.contains('ad-showing');i++){const s=document.querySelector('.ytp-skip-ad-button,.ytp-ad-skip-button,.ytp-ad-skip-button-modern');"
+       "if(s)s.click();else if(isFinite(v.duration)&&v.duration>0)v.currentTime=v.duration-0.1;await new Promise(r=>setTimeout(r,500));}"
+       "await new Promise(r=>setTimeout(r,800));")
 
 def js_canvas(ts):
     return ("(async()=>{" + PRE + "const out=[];const c=document.createElement('canvas');"
             "for(const t of %s){v.pause();await new Promise(r=>{v.addEventListener('seeked',r,{once:true});v.currentTime=t;setTimeout(r,6000)});"
             "await v.play().catch(()=>{});await new Promise(r=>setTimeout(r,900));v.pause();await new Promise(r=>setTimeout(r,300));"
             "c.width=v.videoWidth;c.height=v.videoHeight;let d='';try{c.getContext('2d').drawImage(v,0,0);d=c.toDataURL('image/png')}catch(e){d='ERR '+e}"
-            "out.push({t:t,at:v.currentTime,w:v.videoWidth,h:v.videoHeight,q:(p.getPlaybackQuality?p.getPlaybackQuality():''),d:d});}"
+            "out.push({ad:p.classList.contains('ad-showing'),t:t,at:v.currentTime,w:v.videoWidth,h:v.videoHeight,q:(p.getPlaybackQuality?p.getPlaybackQuality():''),d:d});}"
             "const pre=document.createElement('pre');pre.id='ssframes';pre.textContent='SSFRAMES'+JSON.stringify(out)+'SSEND';document.body.appendChild(pre);})()"
             ) % json.dumps(ts)
 
@@ -47,8 +52,8 @@ def js_shot(t):
 
 def call(vid, js, wait_ms, shot):
     pwb = [{'Action': 'Execute', 'Execute': js}, {'Action': 'Wait', 'Timeout': wait_ms}]
-    q = {'token': os.environ['SCRAPEDO_API_KEY'], 'url': 'https://www.youtube.com/watch?v=' + vid, 'render': 'true', 'super': 'true',
-         'geoCode': 'us', 'returnJSON': 'true', 'blockResources': 'false', 'width': '1920', 'height': '1080', 'timeout': '120000',
+    q = {'token': os.environ['SCRAPEDO_API_KEY'], 'url': HOST + vid, 'render': 'true', 'super': 'true',
+         'returnJSON': 'true', 'blockResources': 'false', 'width': '1920', 'height': '1080', 'timeout': '120000',
          'playWithBrowser': json.dumps(pwb)}
     if shot: q['screenShot'] = 'true'
     try:
@@ -85,16 +90,23 @@ def main():
                 open(f, 'wb').write(base64.b64decode((s.get('image') or '').split(',')[-1])); saved.append(f)
             left2, _ = info(); ledger(a.comp, a.video, [lab], 'shot', len(d.get('screenShots') or []), left2)
     else:
-        d = call(a.video, js_canvas(ts), 6000 + 3500 * len(ts), False)
-        m = re.search(r'SSFRAMES(.*?)SSEND', d.get('content') or '', re.S)
-        frames = json.loads(m.group(1)) if m else []
-        for fr, lab in zip(frames, a.t):
-            if not fr['d'].startswith('data:'): print('frame', lab, 'failed:', fr['d'][:120]); continue
-            f = os.path.join(out, 'sd_%s_%s.png' % (a.video, lab.replace(':', '-')))
-            open(f, 'wb').write(base64.b64decode(fr['d'].split(',', 1)[1])); saved.append(f)
-            print('frame', lab, 'at %.2f s' % fr['at'], '%dx%d' % (fr['w'], fr['h']), fr.get('q'), '->', os.path.relpath(f, REPO))
-        if not m: print('no frames in the page (status %s); try --shot' % d.get('statusCode'))
-        left2, _ = info(); ledger(a.comp, a.video, a.t, 'canvas', len(saved), left2)
+        # at most 3 timestamps per call: about 20 s of browser time is Scrape.do's limit (longer calls: 502 ROTATION_FAILED, not charged)
+        for k in range(0, len(ts), 3):
+            tk, lk = ts[k:k + 3], a.t[k:k + 3]; n0 = len(saved)
+            for attempt in range(3):
+                try: d = call(a.video, js_canvas(tk), 6000 + 3500 * len(tk), False); break
+                except SystemExit as e:
+                    if 'ROTATION_FAILED' not in str(e) or attempt == 2: raise
+                    print('502 ROTATION_FAILED (not charged), retrying'); import time; time.sleep(15)
+            m = re.search(r'SSFRAMES(.*?)SSEND', d.get('content') or '', re.S)
+            frames = json.loads(m.group(1)) if m else []
+            for fr, lab in zip(frames, lk):
+                if not fr['d'].startswith('data:') or fr.get('ad'): print('frame', lab, 'failed:', 'ad playing' if fr.get('ad') else fr['d'][:120]); continue
+                f = os.path.join(out, 'sd_%s_%s.png' % (a.video, lab.replace(':', '-')))
+                open(f, 'wb').write(base64.b64decode(fr['d'].split(',', 1)[1])); saved.append(f)
+                print('frame', lab, 'at %.2f s' % fr['at'], '%dx%d' % (fr['w'], fr['h']), fr.get('q'), '->', os.path.relpath(f, REPO))
+            if not m: print('no frames in the page (status %s); try --shot' % d.get('statusCode'))
+            left2, _ = info(); ledger(a.comp, a.video, lk, 'canvas', len(saved) - n0, left2)
     print('saved %d frame(s); credits left this month: %s of %s' % (len(saved), info()[0], mx))
 
 if __name__ == '__main__': main()
