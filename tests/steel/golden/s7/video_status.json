@@ -839,7 +839,6 @@
    ],
    "q": {
     "t": 12,
-    "tb": 150,
     "rows": 2,
     "pitch": 70,
     "e": 40,
@@ -1556,6 +1555,135 @@
     "expect": [],
     "symbol": "green cone lines on the connection (frame 4:30); colour of the symbol itself not readable",
     "noWarning": "Tekla shows no warning after the component is made (frame 4:30)"
+   }
+  },
+  "t35_v2": {
+   "k": "T35",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE600",
+      "p1": [
+       -3000,
+       0,
+       4000
+      ],
+      "p2": [
+       3000,
+       0,
+       4000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       4000
+      ],
+      "p2": [
+       4242.640687119286,
+       4242.640687119285,
+       4000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tol": 1.5875,
+    "refV": "Top",
+    "rows": 4,
+    "pitch": 76.2,
+    "cols": 1,
+    "bx": 101.6
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    3737.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "04:00",
+      "where": "status bar (frame sd_0sJWxzgqeiA_4-00.png)",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (04:00 / 05:30, frames)",
+    "noWarning": "No warning in the frames"
+   }
+  },
+  "t35_v1": {
+   "k": "T35",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE300",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t": 10,
+    "bolt": 12,
+    "rows": 1
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6850
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "03:30",
+      "where": "status bar (frame sd_4fnkuZZYnjs_3-30.png)",
+      "text": "...is too small"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (03:30, frame)",
+    "noWarning": "Tekla shows a \"... is too small\" message line (a GUID, not readable in full)"
    }
   },
   "t50_v1": {

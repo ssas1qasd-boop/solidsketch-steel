@@ -25,9 +25,9 @@ class T35V2RecordingTest : T142RecordingBase() {
             shot("members")
             openCatalog("Shear plate simple")   // the first hit is Shear plate simple (35)
             tab("Bolts"); pick("bolt", "M20"); field("tol", "1.5875"); pick("refV", "Top"); pause(500); field("rows", "4"); field("pitch", "76.2"); field("cols", "1"); field("bx", "101.6"); shot("dialog35_bolts")
-            // from the -y side: the girder's web left of the joint, the secondary's web
+            // from the -y side: the girder's web right of the joint (left of it runs off the screen), the secondary's top flange above the girder
             val cam = { look(Vec3(500.0, 500.0, 3750.0), Vec3(0.3, -1.0, 0.45), 7000.0) }
-            val pairs = listOf(-1500.0 to 1600.0, -1800.0 to 2000.0, -1200.0 to 1300.0, -2100.0 to 2400.0).map { (mx, s) -> Vec3(mx, -6.0, 3700.0) to Vec3(s * 0.7071, s * 0.7071, 3775.0) }
+            val pairs = listOf(600.0 to 1600.0, 900.0 to 2000.0, 400.0 to 1300.0, 1200.0 to 2400.0).map { (mx, s) -> Vec3(mx, -6.0, 3700.0) to Vec3(s * 0.7071, s * 0.7071, 4000.0) }
             pickParts("T35", cam, pairs)
             assertTrue("tab ${count("SHEAR TAB")}", count("SHEAR TAB") == 1)
             views(c, "v2", 1200.0)
