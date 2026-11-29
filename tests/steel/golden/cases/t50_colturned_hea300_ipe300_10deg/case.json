@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T50",
+   [
+    0,
+    1,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column turned 90 deg (its web along the rafters), two IPE300 rafters at 10 deg: the web bolts swap their default spacings.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rAng": 90
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7522.864713758639
+    ],
+    "p2": [
+     6000,
+     0,
+     8580.82659800943
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7522.864713758639
+    ],
+    "p2": [
+     -6000,
+     0,
+     8580.82659800943
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t50_colturned_hea300_ipe300_10deg",
+ "pageErrors": []
+}

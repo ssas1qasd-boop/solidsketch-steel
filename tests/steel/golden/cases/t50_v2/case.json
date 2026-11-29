@@ -1,0 +1,77 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T50",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "pitch": 150,
+    "pitches": "",
+    "tb": 20,
+    "tc": 15
+   }
+  ]
+ ],
+ "description": "Video 2 (l_J6fReQnSI, Tritio Darma, Tekla educational, mm): a column with two sloped rafters on its top (profiles never named: HEA300 / IPE300 at 15 deg stand in, NOT from the video); Parts beam end plates 20, column end plate 15; Flange Blt spacing 150 (the count tried 2-4 and left blank), default bolt; Web Bolts tried and left blank (defaults).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7535.2238702744025
+    ],
+    "p2": [
+     6000,
+     0,
+     9142.91902486114
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7535.2238702744025
+    ],
+    "p2": [
+     -6000,
+     0,
+     9142.91902486114
+    ],
+    "prof": "IPE300"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t50_v2",
+ "pageErrors": []
+}

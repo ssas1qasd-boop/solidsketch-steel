@@ -1,0 +1,77 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T50",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "pitch": 80,
+    "rows": 3,
+    "tb": 15,
+    "tc": 15
+   }
+  ]
+ ],
+ "description": "HEB240 column, IPE360 and IPE330 rafters at 5 deg (different depths), end plates 15, column end plates 15, 3 rows at 80.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7590.062811562716
+    ],
+    "p2": [
+     6000,
+     0,
+     8114.99479271826
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7590.062811562716
+    ],
+    "p2": [
+     -6000,
+     0,
+     8114.99479271826
+    ],
+    "prof": "IPE330"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t50_odd_heb240_ipe360_ipe330_5deg",
+ "pageErrors": []
+}

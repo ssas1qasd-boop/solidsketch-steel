@@ -280,20 +280,24 @@ goldens, the report). Never sit idle waiting for CI.
 ## T48 · Spacer plate (48): BLOCKED, no video (2026-11-29): Data API 5 queries + vsearch.py 4 (EN, ZH, RU); the one hit, o8RGX6I_DM8, uses
    Batten plates (S85) (gemini-3-flash-preview screen). T50: videos J3GIZNzDbNE (Mohamed Magdi) and l_J6fReQnSI (Tritio Darma) use 50.
 
-## T50 · Double plate (50): two videos, analysis (main session, 2026-11-29, in progress)
-- **Videos:** 1 `J3GIZNzDbNE` (Mohamed Magdi, Tekla 2020, mm; dialog 01:08-09:42), 2 `l_J6fReQnSI` (Tritio Darma; dialog 02:56-08:32);
-  Gemini static reads `tests/steel/videos/T50/read_v1.json` / `read_v2.json`; Scrape.do frames 1:15 / 6:45 / 9:40 (video 1).
-- **What Tekla's 50 is** (help `conn_50_help` + frames 1:15 / 9:40): a COLUMN TOP where two rafters meet (picks: column, rafter, rafter):
-  a lower column end plate on the column (cap), an upper column end plate on it, bolted at the corners ("Flange Blt" bolts); above them
-  the beam end plates of the two rafters, back to back between the rafters, welded to the upper plate and bolted through each other ("Web
-  Bolts"); stiffeners (Picture 1 width, 3 height -200, chamfers 20 x 20 / video 1 30 x 30); optional ear plates (Parameters; created only
-  with a thickness). Picture 2: beam end plate top from the beam top (-20), 4 / 5 / 6 distances between the column end plate edges.
-- **v69 is wrong:** T50 picks main + ONE secondary (`pk: 'ms'`, EP family `double: 1` = an end plate with a front plate). Needs a new
-  three-part generator (as T119) and pk 'mss' for components saved after v70.
-- **Video 1 values:** beam end plates t 20, column end plates t 20, stiffeners 12, ear plates 10 x 100 x 100 then t 0 (none); stiffener
-  chamfer 30 x 30; Flange Blt M16 (8.8S / 7990), tolerance 2, 2 rows at 120, edges 40 / 50, plate width 220; Web Bolts 2 x 2, spacings
-  120 / 90 (read in steps: to confirm from frames). Status bar at 1:15: "Bolt edge distance ... too small" (yellow); final 9:40 green symbol.
-- **Video 2 values:** beam end plates t 20, column end plate t 15 (03:58-04:15); rest of the read in read_v2.json.
+## T50 · Double plate (50): two videos (main session, 2026-11-29)
+- **Videos:** 1 `J3GIZNzDbNE` (Mohamed Magdi, Tekla 2020, mm), 2 `l_J6fReQnSI` (Tritio Darma, educational, mm); VIDEO_1.txt / VIDEO_2.txt
+  (Gemini static reads, Scrape.do frames); help `conn_50_help`.
+- **v69 was wrong:** T50 picked main + ONE secondary (EP family, `double: 1`: an end plate with a front plate). Tekla's 50 joins a COLUMN
+  TOP and TWO rafters: lower / upper column end plates ("Web Bolts" vertical through both, in the column's open quadrants by default), the
+  rafters' end plates back to back over the column centre, reaching down to the upper column end plate ("Flange Blt" horizontal through
+  both). New generator: web `web/v70/t50.js`, app `FamT50.kt`, only for components saved after v70 (`t50: 1`, three parts; the catalog's pick
+  list becomes main + 2 secondaries). The one-secondary path keeps v69 exactly (the new defaults leave v69's gauge 90 and grip rule; the
+  S9 t50 goldens are unchanged).
+- **Dialog** (the videos' tabs): Picture 2 / 4 / 5 / 6, Parts (beam end plates t / width, column end plates t / width / length), Parameters
+  and stiffeners / ear plates listed as not built, Flange Blt (top edge, rows, spacing, across, edge; a blank count fits as many rows as the
+  plate takes at the spacing), Web Bolts (size, counts and spacings along / across; blank = clear of the column's flanges / web).
+- **Not built:** stiffeners (Picture 1 / 3, Parts t, chamfers) and ear plates: no frame shows their shape (video 1 removes its ear plate).
+- **Cases** (`tools/golden/cases/t50.js`): std / odd (two rafter depths) / flat / unequal slopes / column turned, and `t50_v1` / `t50_v2`:
+  rule B 0 each (a first version clashed the web bolts with a rafter 1 mm above the plates: the cases now leave Tekla's 200 below the
+  rafters, as both videos; a blank flange count first ran past the plate: fixed). Video status green for both. App = web (`S7T144Test`).
+- **Recording tests** `T50V1RecordingTest` (parity option: flange bolts 3 rows, Modify), `T50V2RecordingTest` (flange spacing 75, the
+  presenter's first value, Modify).
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 

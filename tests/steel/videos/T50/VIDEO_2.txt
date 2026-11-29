@@ -1,0 +1,11 @@
+T50 · Double plate (50) · VIDEO 2
+URL: https://www.youtube.com/watch?v=l_J6fReQnSI  (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT DOUBLE PLATE (50)", educational, mm)
+Reads: gemini-3.8-flash / gemini-3.6-flash static reads (read_v2.json); Scrape.do frames 8:40 / 9:20 (frames/sd_l_J6fReQnSI_*).
+Members: a column with two sloped rafters on its top (02:26-02:29); profiles never named (stand-ins HEA300 / IPE300 at 15 deg).
+Frame 8:40: the purple column, the two green rafters meeting over it, the grey beam end plates reaching below the rafters down to the
+column end plates on the column top, 3 flange bolts in a vertical line, web bolts at the column end plates' corners.
+Values: Parts beam end plates t 20, column end plate t 15 (03:58-04:15); Parameters ear-plate distance 100 tried then blank (05:41-05:47);
+Flange Blt: bolt default, tolerance 2, count tried 3 / 2 / 3 / 4 then blank, spacing 75 then 150 (06:14-06:56); Web Bolts counts tried
+and left blank (07:07-08:10). Status: no warning; green symbol (05:40).
+Result (t50_v2): column end plates 15, beam end plates 20, flange bolts 3 x 2 at 150 (the count blank fits 3, as the frame), web bolts
+2 x 2 default; rule B 0; green.
