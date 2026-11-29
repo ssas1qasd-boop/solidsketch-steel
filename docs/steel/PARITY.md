@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T112, T119, T48, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T48, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -245,6 +245,18 @@ goldens, the report). Never sit idle waiting for CI.
   compensating flange plates), T24, T115 (Two sided end plate): all BLOCKED, at the end of the EP list. Hits that name a similar
   component (T27s: an API plugin "Stiffened End Plate"; T24: the 34 / 142 videos already screened) are not that component.
   Scrape.do: 89 credits for the six (611 of 1,000 left). Videos found by keyless search: T119 (3), T50 (3).
+
+## T119 · Stub connection (119): videos (main session, 2026-11-29, in progress)
+- **Video 1: mSadxBSb5kM** (Gani sk, "How to Create Stub Connection in Tekla", 11:35, imperial): dialog "Tekla Structures  Stub connection
+  (119)" (Apify HD frames 1:00-9:59, account 2, USD 0.632): tabs Picture, Parts, Parameters, General, Bolts; Parts plates 1/4", stub
+  W16X50 (frame 9:59 label), Bolts 5/8", Middle, 3 rows at 3" (to read in HD), 10" stub length (Picture).
+- Not usable: UxjL9vIRb58 (titled "stub(119)", but it uses the PEB extension's "PEB Member" / "PEB Splice", frames 1:30-11:30).
+  p_SAHyvisWU (Structural Arena): Apify got no frames (YouTube blocked the download, not charged), Scrape.do returned no frame: not
+  screened. Second reference: Tekla's help page `conn_119_help` (`tests/steel/videos/T119/help_119_2025.txt`) unless p_SAHyvisWU opens.
+- Next: read video 1's dialog values (Gemini static read after 08:00 UTC, or HD frames), settings check against v69 (EP family `stub: 1,
+  stiff: 1`), then the usual method.
+
+## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).

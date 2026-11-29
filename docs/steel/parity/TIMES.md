@@ -17,6 +17,8 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T65 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
 | T97 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
 | T111 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T112 | End plates (EP) | main session | 2026-11-29 04:00 | 2026-11-29 04:02 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch.py, 5 queries; renamed in Tekla 2025: Concrete beam-beam) |
+| T119 | End plates (EP) | main session | 2026-11-29 04:02 | | | | 1 (+ help page) | | in progress: video 1 mSadxBSb5kM (Gani sk); UxjL9vIRb58 is a PEB extension; p_SAHyvisWU unreachable (Apify no frames, Scrape.do empty) |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
@@ -37,11 +39,13 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 0.63 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 1.26 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-29 02:41 | T34 | 837yJ6xiNrQ | 0:45-3:26 / 23 s / 8 | hd | 0.65 | 0.6320 | 0.6320 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 07:07 | T119 | mSadxBSb5kM | 1:00-10:00 / 77 s / 8 | hd | 0.65 | 0.6320 | 1.2641 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 07:10 | T119 | p_SAHyvisWU | 1:00-13:00 / 102 s / 8 | hd | 0.65 | 0.0000 | 1.2641 | 2026-11-28 - 2026-12-27 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
@@ -67,3 +71,6 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 03:55 | T24 | (search) | two sided end plate (24) x 6 (EN, ZH, RU) | search | 0 | 12 | 626 |
 | 2026-11-29 03:55 | T115 | (search) | two sided end plate (115) x 5 (EN, ZH) | search | 0 | 10 | 616 |
 | 2026-11-29 03:55 | T65 (all EP) | (search) | videos.trimble.com library search "end plate", rendered | search | 0 | 5 | 611 |
+| 2026-11-29 04:51 | T119 | UxjL9vIRb58 | 1:30 3:30 5:30 | canvas | 3 | 25 | 573 |
+| 2026-11-29 04:58 | T119 | UxjL9vIRb58 | 7:30 9:30 11:30 | canvas | 3 | 25 | 548 |
+| 2026-11-29 07:13 | T119 | p_SAHyvisWU | 3:00 6:30 10:00 | canvas | 0 | 25 | 523 |
