@@ -1,0 +1,31 @@
+{
+ "url": "https://www.youtube.com/watch?v=PCsGOmzmrhU",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "components": [
+   {
+    "title_as_shown": "Cap plate detail (1002)",
+    "t": "03:00",
+    "parts_picked": "I-beam column and top point",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Welds",
+     "General"
+    ]
+   },
+   {
+    "title_as_shown": "Cap plate detail (1002)",
+    "t": "08:51",
+    "parts_picked": "Pipe column and top point",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Welds",
+     "General"
+    ]
+   }
+  ],
+  "notes": "The component number 1002 is visible in the Applications & components catalog. The properties dialog title bar for this component displays 'Cap plate detail' without the number."
+ }
+}

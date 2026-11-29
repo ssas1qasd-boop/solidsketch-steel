@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE300 beam, End plate detail (1002) with the defaults on its end: 280 x 150, t 10 (1.5 x 7.1 = 10.65 taken down to 10), the beam 10 shorter.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t1002_std_ipe300",
+ "pageErrors": []
+}

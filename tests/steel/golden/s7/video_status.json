@@ -1,6 +1,48 @@
 {
  "source": "web v70: tkStatus on the video-faithful cases (tools/golden/video_status.js)",
  "cases": {
+  "t1002_v1": {
+   "k": "T1002",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI254.1-8.6-254.6-14.2",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "q": {},
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    0
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "04:00",
+      "where": "status bar (frame sd_YHynbqogKD4_4-00.png, the drawing)",
+      "text": "(Drawi)ngs created successfully."
+     }
+    ],
+    "expect": [],
+    "symbol": "green (02:30, frame sd_YHynbqogKD4_2-30.png)",
+    "noWarning": "No warning readable in the frames"
+   }
+  },
   "t101_v1": {
    "k": "T101",
    "members": [

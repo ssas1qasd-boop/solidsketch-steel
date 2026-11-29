@@ -1,0 +1,276 @@
+Cap plate detail | Trimble Help
+Skip to main content
+Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+closewebEnglish
+webchevron_leftEnglish
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+End plate connections and details
+chevron_right
+Cap plate detail
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+Apply
+Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+Seating cap plate (2)
+Column - 2 beams (14)
+Two-sided end plate (24)
+Stiffened end plate (27)
+End plate (29)
+Spacer plate (48)
+Double plate (50)
+Partial stiff end plate (65)
+HQ End plate (97)
+End plate (101)
+End plate with compensating flange plates (111)
+Two-sided end plate with compensating flange plates (112)
+Two sided end plate (115)
+Stub connection (119)
+Two sided end plate (142)
+End plate (144)
+End plate detail (1002)
+Connection plate (1026)
+Cap plate detail
+Bolted cap plate (27)
+Simple end plate (32)
+Two side end plate (34)
+LProf base detail (1020)
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+Print page
+Print page and subpages
+Cap plate detail
+Modified: 5 Jan 2023
+Tekla Structures 2025
+2025
+Tekla Structures
+Cap plate detail
+creates a cap plate to a column or a beam, or to a polybeam.
+Objects created
+Cap plate
+Use for
+Situation
+Description
+Cap plate with one chamfered corner created on an I profile
+column.
+Cap plate created on a pipe profile column.
+One cap plate created on a pipe profile column and another
+cap plate created on an I profile column.
+Selection order
+Select the main part
+(beam, column, or polybeam).
+Pick the position of
+the cap plate. You can
+pick a position on the column center line, side, or anywhere. The cap
+plate is always centered.
+The cap
+plate is created automatically when you pick the position.
+Part identification key
+Part
+1
+Cap plate
+Picture tab
+Use the Picture tab to control the shape and the
+dimensions the cap plate.
+Cap
+plate shape
+Option
+Description
+Default
+Rectangular
+AutoDefaults can change this option.
+Rectangular
+Circular
+Rectangular cap plate dimensions
+Description
+Default
+1
+Horizontal chamfer dimension.
+This option is not available if you have selected
+No chamfer in the chamfer options.
+20 mm
+2
+Vertical chamfer dimension.
+This option is not available if you have selected
+No chamfer in the chamfer
+options.
+20 mm
+3
+Horizontal edge distance of the cap plate.
+This option is used only when the plate width on the
+Parts tab is empty.
+0 mm
+4
+Horizontal offset of the cap plate.
+This option is used only when the plate height on the
+Parts tab has a value.
+0 mm
+5
+Vertical edge distance of the cap plate.
+This option is used only when the plate height on the
+Parts tab is empty.
+10 mm
+6
+Vertical offset of the cap plate.
+This option is used only when the plate height on the
+Parts tab has a value.
+0 mm
+Rectangular cap plate chamfers
+You can
+define the chamfers for each corner of the cap plate.
+Option
+Description
+Default
+No chamfer
+AutoDefaults can change this option.
+No chamfer
+Line chamfer
+Convex arc chamfer
+The default
+values of convex arc chamfers in cap plates with an RHS and
+SHS profile are as follows:
+If you
+define the width and the height of a cap plate, the
+chamfer radius value of the profile is used.
+If the
+profile chamfer radius is equal or smaller than 5
+mm, then a 0 mm value is applied.
+If you
+define the cap plate edge distances, an absolute
+value of the difference between the profile chamfer
+radius and the highest value of all edge distances
+is used.
+Concave arc chamfer
+Circular cap plate dimensions
+Description
+1
+Cap plate edge distance.
+Parts tab
+Use the Parts tab to control the properties of the cap
+plate.
+Part
+Part
+Description
+Default
+Cap plate
+Thickness, width, and height of the cap plate.
+Thickness = 1.5*(profile web or plate thickness)
+Width = profile width or profile diameter or height (option
+'h'), first one that is not 0.
+Height = profile height or profile diameter or 200 mm,
+first one that is not 0.
+Option
+Description
+Default
+Pos_No
+Prefix and start number for the part position number.
+Some components have a second row of fields where you can enter the assembly position number.
+The default part start number is defined in the
+Components settings in
+File menu > Settings > Options.
+Material
+Material grade.
+The default material is defined in the
+Part material box in the
+Components settings in
+File menu > Settings > Options.
+Name
+Name that is shown in drawings and reports.
+Class
+Part class number.
+General tab
+Click the link below to find out
+more:
+General tab
+Welds
+Click the link below to find out more:
+Create welds
+Was this helpful?Yes
+No
+How could we improve the content?
+Submit
+Leave this field blank
+Previous
+Next
+Table of Contents

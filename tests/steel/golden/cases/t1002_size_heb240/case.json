@@ -1,0 +1,42 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1002",
+   [
+    0
+   ],
+   {
+    "epb": 200,
+    "eph": 220,
+    "ept": 25
+   }
+  ]
+ ],
+ "description": "HEB240 column, given end plate 25 x 200 x 220 (thickness, width, height) and distances ignored.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     0,
+     0,
+     0
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1002_size_heb240",
+ "pageErrors": []
+}

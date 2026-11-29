@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2 (✓ 2026-11-29), T27 (✓ 2026-11-29); then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2 (✓ 2026-11-29), T27 (✓ 2026-11-29); then SD: T1002 (✓ 2026-11-29), T1026, Tcap, then BLOCKED: T1020.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -363,6 +363,24 @@ goldens, the report). Never sit idle waiting for CI.
 
 - **Status: ✓** (2026-11-29): CI 46263949134 on 9737fc6 green, the recording to the end, parity PNG t27_v1; delivered through PR #9
   (merge commit). CP family done.
+
+## T1002 · End plate detail (1002): one video + Tekla's help page (main session, 2026-11-29)
+- **Video:** `YHynbqogKD4` (Tritio Darma, Tekla 2021; Scrape.do frames 01:00 / 02:30 / 04:00, values from the frames: the Gemini quota was
+  used up); VIDEO_1.txt; help `detail_1002_help`. No second video (vsearch: none naming 1002). The candidate PCsGOmzmrhU ("Cap plate
+  detail") is a Tcap video (moved to tests/steel/videos/Tcap).
+- **v69 was wrong:** the end plate 10 beyond the member on every side, 15 thick, added outside the member's end. Tekla's 1002 (help): distances
+  from the upper / lower / left / right edges, positive = inside, defaults 10 / 10 / 0 / 0 (3 all round for tubes); thickness blank = 1.5 x
+  the web thickness; the video's drawing shows the member shortened by the plate (5000 -> 4988 with t 12). New: web `web/v70/t1002.js`, app
+  `FamT1002.kt` (from FamSD): the plate inside the outline, a round plate in a round tube, the member cut by the plate thickness; the
+  thickness rule takes the plate list down (12.9 -> 12, as the video; the help says "rounded up"). Only for components saved after v70
+  (`t1002: 1`).
+- **Goldens** (`tools/golden/cases/t1002.js`): std / column base / SHS / CHS / given size + t1002_v1: rule B 0, app = web. The S9 t1002
+  comp goldens (6 cases) change from v69's plate (green); v69's key `t` no longer applies there (the thickness is `ept`).
+
+- **Status: ✓** (2026-11-29): CI 46266310270 on 87aa50e green, the recording to the end, parity PNG t1002_v1; delivered through PR #10
+  (merge commit).
+
+## T1020: BLOCKED, no video (2026-11-29): vsearch.py 6 queries (YouTube, Bilibili): nothing naming LProf base detail (1020). Help saved (tests/steel/videos/T1020/help_1020_2025.txt).
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
