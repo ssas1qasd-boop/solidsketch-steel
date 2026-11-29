@@ -280,6 +280,21 @@ goldens, the report). Never sit idle waiting for CI.
 ## T48 · Spacer plate (48): BLOCKED, no video (2026-11-29): Data API 5 queries + vsearch.py 4 (EN, ZH, RU); the one hit, o8RGX6I_DM8, uses
    Batten plates (S85) (gemini-3-flash-preview screen). T50: videos J3GIZNzDbNE (Mohamed Magdi) and l_J6fReQnSI (Tritio Darma) use 50.
 
+## T50 · Double plate (50): two videos, analysis (main session, 2026-11-29, in progress)
+- **Videos:** 1 `J3GIZNzDbNE` (Mohamed Magdi, Tekla 2020, mm; dialog 01:08-09:42), 2 `l_J6fReQnSI` (Tritio Darma; dialog 02:56-08:32);
+  Gemini static reads `tests/steel/videos/T50/read_v1.json` / `read_v2.json`; Scrape.do frames 1:15 / 6:45 / 9:40 (video 1).
+- **What Tekla's 50 is** (help `conn_50_help` + frames 1:15 / 9:40): a COLUMN TOP where two rafters meet (picks: column, rafter, rafter):
+  a lower column end plate on the column (cap), an upper column end plate on it, bolted at the corners ("Flange Blt" bolts); above them
+  the beam end plates of the two rafters, back to back between the rafters, welded to the upper plate and bolted through each other ("Web
+  Bolts"); stiffeners (Picture 1 width, 3 height -200, chamfers 20 x 20 / video 1 30 x 30); optional ear plates (Parameters; created only
+  with a thickness). Picture 2: beam end plate top from the beam top (-20), 4 / 5 / 6 distances between the column end plate edges.
+- **v69 is wrong:** T50 picks main + ONE secondary (`pk: 'ms'`, EP family `double: 1` = an end plate with a front plate). Needs a new
+  three-part generator (as T119) and pk 'mss' for components saved after v70.
+- **Video 1 values:** beam end plates t 20, column end plates t 20, stiffeners 12, ear plates 10 x 100 x 100 then t 0 (none); stiffener
+  chamfer 30 x 30; Flange Blt M16 (8.8S / 7990), tolerance 2, 2 rows at 120, edges 40 / 50, plate width 220; Web Bolts 2 x 2, spacings
+  120 / 90 (read in steps: to confirm from frames). Status bar at 1:15: "Bolt edge distance ... too small" (yellow); final 9:40 green symbol.
+- **Video 2 values:** beam end plates t 20, column end plate t 15 (03:58-04:15); rest of the read in read_v2.json.
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)
