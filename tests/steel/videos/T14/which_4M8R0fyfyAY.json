@@ -1,0 +1,21 @@
+{
+ "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "name": "Column - 2 beams",
+   "number": "14",
+   "t": "01:15",
+   "parts_picked": "column, beam, beam",
+   "what_it_builds": "two beams resting on a column top, with end plates and cap plates",
+   "dialog_tabs": [
+    "Picture",
+    "General",
+    "Bolts 1-2",
+    "Bolts 3",
+    "Bolts 4",
+    "Welds"
+   ]
+  }
+ ]
+}
