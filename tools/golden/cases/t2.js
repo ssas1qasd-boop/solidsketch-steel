@@ -22,4 +22,17 @@ module.exports = [
     members: [COL('HEA300'), beam('IPE300', 300, 0, 35, 145, 6000)], conns: [['T2', [0, 1], { te: '', d1: 20 }]] },
   { name: 't2_rising_hea240_ipe270_5deg', description: 'HEA240 column, IPE270 rafter rising 5 deg away from it, cap plates 15 / 12, 2 x 2 bolts at 180 across (outside the rafter flange, as Tekla\'s seating cap).',
     members: [COL('HEA240'), beam('IPE270', 270, 5, 27, 115, 6000)], conns: [['T2', [0, 1], { tl: 15, tu: 12, gauge: 180 }]] },
+  {
+    name: 't2_v2',
+    description: 'Video 2 (osCPGIaVb_Y, DECODE BD, "Modeling End Bay with Seating Cap Connection", Tekla v21.1): Seating cap plate (2) picked from the catalog\'s Recent list (09:10, 10:10) on the end bay column, the rafter running on over the column head, with its standard settings (no dialog shown); frame 09:10 (Apify HD 640 x 360, elevation): the rafter on the column head, bolts at the head, green symbol. Profiles never named (HEA300 column / IPE400 rafter rising 5 deg stand in, NOT from the video). The rafter runs on: no end plate, no cut.',
+    videoFaithful: true,
+    videoStatus: {
+      tekla: [{ t: '09:10', where: 'frame osCPGIaVb_Y_0-09-10.jpg (status bar not readable at 640 x 360)', text: '' }],
+      expect: [],
+      symbol: 'green (09:10, frame osCPGIaVb_Y_0-09-10.jpg)',
+      noWarning: 'No warning readable in the frames',
+    },
+    members: [COL('HEA300'), member('RAFTER', { prof: 'IPE400', p1: [-3000, 0, 7436.6 - 3000 * 0.087489 - 145 * 0.087489], p2: [6000, 0, 7436.6 + 6000 * 0.087489 - 145 * 0.087489] })],
+    conns: [['T2', [0, 1], {}]],
+  },
 ];
