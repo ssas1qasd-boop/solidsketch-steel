@@ -1,0 +1,273 @@
+{
+ "component": "HQ End plate (97)",
+ "tab": "Picture",
+ "tekla_pages": [
+  {
+   "url": "https://support.tekla.com/doc/tekla-structures/2025/conn_97_help",
+   "title": "HQ End plate (97) | Trimble Help",
+   "tab_text": [
+    "Picture tab",
+    "Use the Picture tab to define the connection dimensions",
+    "and beam end cuts.",
+    "Dimensions",
+    "Description",
+    "Default",
+    "1",
+    "Gap between the beam and the column.",
+    "30 mm minus seat overlap with the",
+    "beam",
+    "2",
+    "Nail plate overlap.",
+    "25 mm",
+    "3",
+    "Seat bottom",
+    "edge distance from the upper edge of the HQ beam bottom",
+    "flange.",
+    "Thickness of the beam lower flange.",
+    "4",
+    "Seat overlap dimension with the beam.",
+    "10 mm",
+    "Beam end cut",
+    "Horizontal",
+    "Vertical",
+    "Description",
+    "Square",
+    "Cuts the end of the secondary beam square.",
+    "Bevel",
+    "Cuts the end of the secondary beam parallel to the edge of",
+    "the main part.",
+    "Seat tab",
+    "Use the Seat tab to define the seat profile",
+    "properties.",
+    "Parts",
+    "Option",
+    "Description",
+    "Default",
+    "Seat profile",
+    "Select the profile from the profile catalog.",
+    "The default",
+    "seat is a plate for  rectangular columns and an RHS profile",
+    "for round columns.",
+    "Plugs",
+    "Thickness and width of the plug plate.",
+    "Option",
+    "Description",
+    "Default",
+    "Pos_No",
+    "Prefix and start number for the part position number.",
+    "Some components have a second row of fields where you can enter the assembly position number.",
+    "The default part start number is defined in the",
+    "Components settings in",
+    "File menu > Settings > Options.",
+    "Material",
+    "Material grade.",
+    "The default material is defined in the",
+    "Part material box in the",
+    "Components settings in",
+    "File menu > Settings > Options.",
+    "Name",
+    "Name that is shown in drawings and reports.",
+    "Seat creation",
+    "Opton",
+    "Description",
+    "Seat",
+    "Select the shape:",
+    "Folded plate creates the",
+    "seat from a folded plate. By default, this option",
+    "creates plug plates at the top and bottom of the",
+    "folded plate. Plugs can only be used with this type",
+    "of seat.",
+    "Profile creates the seat",
+    "from a profile plate.",
+    "Plate creates a plate",
+    "seat.",
+    "Direction",
+    "Select the seat direction:",
+    "Horizontal creates the seat",
+    "in the horizontal direction. This is the default",
+    "value."
+   ],
+   "media": []
+  },
+  {
+   "url": "https://support.tekla.com/doc/tekla-structures/2024/conn_97_help",
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "youtube_queries": [
+  "Tekla HQ End plate (97) Picture",
+  "Tekla HQ End plate 97 Picture tab",
+  "tekla \"HQ End plate\" 97",
+  "tekla HQ End plate (97)"
+ ],
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=8OdY0nf86M8",
+   "title": "Tekla Structures 2022 \u2013 How to use the Lindapter end plate connection",
+   "channel": "Tekla Software",
+   "length": "1:43",
+   "tekla_own": true,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mgKLT_yX01g",
+   "title": "How to create end plate in Tekla Structure | Tekla Structure Tutorials for beginners #tutorial",
+   "channel": "Civil Cube",
+   "length": "1:38",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uNowD80wdbU",
+   "title": "Post cap plate beam end plate and side in Tekla Structure",
+   "channel": "Technical-Talk",
+   "length": "14:08",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cW9XJYPWFIY",
+   "title": "Tekla : Preset End Plate",
+   "channel": "Sriram Santhanam",
+   "length": "5:53",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "channel": "Make Me Engineer",
+   "length": "9:27",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N3LvpVZUv8o",
+   "title": "Tekla Open API : Truss Combined End Plate",
+   "channel": "Sriram Santhanam",
+   "length": "3:45",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4w0DaSCkHm8",
+   "title": "Tekla Old version Tutorial 14 | How to Create End Plate Connection in Tekla",
+   "channel": "Gani sk",
+   "length": "8:49",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TxFou4Xieh8",
+   "title": "Tekla Open API : Panel End Plate",
+   "channel": "Sriram Santhanam",
+   "length": "3:54",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zujNm-zbVNY",
+   "title": "Important components of Tekla Structures End Plate(29)",
+   "channel": "Tekla Steel Lab",
+   "length": "9:58",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AOGmMvj9se0",
+   "title": "How to Create Basic End Plate Connection?",
+   "channel": "The How's of Tekla Structures",
+   "length": "12:46",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GhD-Ba6Mr2s",
+   "title": "end plate conection (TEKLA PART 4)",
+   "channel": "Dizar Smart",
+   "length": "5:55",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Uwy5zTz9RdY",
+   "title": "Tekla Structures 2020: Design DWG : End Plate Connection with PDF Sheet in Tekla Structures Part 03",
+   "channel": "Focus Tekla & Revit",
+   "length": "9:03",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=p6tkxj5kKxU",
+   "title": "STEEL SHED MODELING IN TEKLA STRUCTURES-COLUMN END PLATE",
+   "channel": "DECODE BD",
+   "length": "6:08",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Halub-x0OWA",
+   "title": "How to steel Column & Beam End Plate Connection in Tekla Structure Step by Step Steel Detailing Demo",
+   "channel": "Structural Knowledge",
+   "length": "6:52",
+   "tekla_own": false,
+   "score": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WUD2dfKTVG0",
+   "title": "How to Nest Steel Plates from Tekla Structures (True-Shape + CNC DXF)",
+   "channel": "PLTNest",
+   "length": "2:08",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YyZTMtWeowU",
+   "title": "KTS - Offset Base Plates in Tekla Structures",
+   "channel": "Keyack Technology Solutions",
+   "length": "23:35",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "channel": "Make Me Engineer",
+   "length": "6:31",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6Mb9dcJrZ94",
+   "title": "Bent Plate improvement in Tekla Structures 2017",
+   "channel": "\u0110\u00e0o t\u1ea1o Tekla",
+   "length": "3:07",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AWJBJtEJzEc",
+   "title": "Tekla Structures Custom Component | Parametric Base Plate Detail",
+   "channel": "Tekla Academy",
+   "length": "5:45",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-sM_aDVYvh0",
+   "title": "How to convert BEAMS and COLUMNS into Single Plates in Tekla Structures",
+   "channel": "Maurice Dimba",
+   "length": "5:46",
+   "tekla_own": false,
+   "score": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T3-rvuc1GYE",
+   "title": "Tekla Tip - \"L\" Shape Baseplate",
+   "channel": "Tekcon Services - Maximize your Tekla investment",
+   "length": "2:25",
+   "tekla_own": false,
+   "score": 1
+  }
+ ]
+}
