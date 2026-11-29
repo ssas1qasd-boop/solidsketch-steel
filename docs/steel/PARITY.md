@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T115, T27s, T65, T97, T111, T112, T119, T48, T50, T24 (BLOCKED 2026-11-29: no video, moved to the end); then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T27s, T65, T97, T111, T112, T119, T48, T50, T24 (BLOCKED 2026-11-29: no video, moved to the end), T115 (BLOCKED 2026-11-29: no video yet, moved to the end); then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -215,6 +215,18 @@ goldens, the report). Never sit idle waiting for CI.
 - **S9 component golden** (`comp/s9_ep_ca_be.json`): t34_standard / odd_profile / sloped / beam_web now have one bolt group (7 -> 6
   bodies); every later case differs only in its body ids (the shared id counter), checked.
 - **Recording** `T34V1RecordingTest` (parity option: the end plates' top edge 40, the video's first value, Modify).
+
+## T115 · Two sided end plate (115): BLOCKED, no video yet (main session, 2026-11-29)
+- Tekla's help `conn_115_help` read (`tests/steel/videos/T115/help_115_2025.txt`): end plates welded to the two secondaries, bolted to the
+  main part; Picture 1 gap (2), 2 end plate edge distance to the secondary flange (50); "Move plates 2 in y-direction"; Notch tab.
+- Searched: 5 YouTube Data API queries (then the API's daily quota ran out, HTTP 429), `find.py` (YouTube's public results page, 2
+  queries). Candidates: KO1SwJk82q8 (Construsoft Polska, "Wstawka spawana (115)" = a welded insert, another component in the Polish
+  environment); YCIyLguxW8c lists 115 in the catalog at 01:44 but uses 142. Moved to the end of the EP list; search again after the Data
+  API reset (08:00 UTC).
+
+## T112 · note: another renamed number (2026-11-29)
+- The catalog's T112 is "Two-sided end plate with compensating flange plates" (EP); Tekla's 2025 help `conn_112_help` is "Concrete beam-beam
+  (112)". Handle as T34 (the catalog decides; older-version videos; the help page belongs to the renamed component).
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).

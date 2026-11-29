@@ -1,0 +1,590 @@
+Stiffened end plate (27) | Trimble Help
+Skip to main content
+Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+closewebEnglish
+webchevron_leftEnglish
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+End plate connections and details
+chevron_right
+Stiffened end plate (27)
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+Apply
+Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+Seating cap plate (2)
+Column - 2 beams (14)
+Two-sided end plate (24)
+Stiffened end plate (27)
+End plate (29)
+Spacer plate (48)
+Double plate (50)
+Partial stiff end plate (65)
+HQ End plate (97)
+End plate (101)
+End plate with compensating flange plates (111)
+Two-sided end plate with compensating flange plates (112)
+Two sided end plate (115)
+Stub connection (119)
+Two sided end plate (142)
+End plate (144)
+End plate detail (1002)
+Connection plate (1026)
+Cap plate detail
+Bolted cap plate (27)
+Simple end plate (32)
+Two side end plate (34)
+LProf base detail (1020)
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+Print page
+Print page and subpages
+Stiffened end plate (27)
+Modified: 28 Oct 2025
+Tekla Structures 2025
+2025
+Tekla Structures
+Stiffened end plate
+(27) connects two beams, or a beam to a column,  using an end plate at the
+secondary beam end and a T-shaped plate construction consisting of a stiffener and a
+shear tab. The plates are connected with bolts.
+Objects created
+End plate
+Shear tabs
+Stiffeners
+Shim plates
+Bolts
+Welds
+Use for
+Situation
+Description
+Two beams
+connected with a bolted end plate. Shear tab is created.
+Selection order
+Select the main part (beam
+or column).
+Select the secondary part (beam).
+The connection is created automatically when the secondary part is
+selected.
+Part identification key
+Description
+1
+End plate
+2
+Shim plate
+3
+Front plate
+4
+Shear tab
+5
+Stiffener
+Picture
+tab
+Use the Picture tab to define the part positions.
+Dimensions
+Description
+1
+Front plate edge
+distance from the main part flange.
+2
+End plate edge
+distance from the secondary part flange.
+3
+Gap between the
+front plate and the shim plate.
+4
+Shear tab edge
+distance from the main part flange.
+This dimension has
+an effect on the shear tab size.
+The lower box is
+for controlling the shear tab on the other side of the main
+part.
+5
+Shear tab edge
+distance from the main part web.
+The lower box is
+for controlling the shear tab on the other side of the main
+part.
+6
+Stiffener edge
+distance from the shear tab edge.
+7
+Shear tab edge
+distance from the main part flange.
+This dimension has
+an effect on the shear tab size.
+8
+Front plate edge distance from the main part flange.
+Gap size
+Define the limit value for the gap
+between the end plate and the secondary beam. Use this when the beam is slightly
+curved or sloped to decide if the end angle is so small that the beam end can be
+straight.
+If the actual gap is smaller than
+this value, the end of the beam is left straight.
+If the actual gap is larger than
+this value, the end of the beam is fitted to the end plate.
+Parts
+tab
+Use the
+Parts tab to define the part properties.
+Parts
+Option
+Description
+Default
+End
+plate
+Thickness of
+the end plate.
+10 mm
+Front plate
+Thickness and
+width of the front plate.
+Thickness:
+10 mm
+Width: Same as
+the width of the end plate
+Move front plate (column-beam
+connection)
+Select whether
+the front plate is moved in column-to-beam connections.
+Shear plate
+Thickness,
+width and height of the shear tab.
+Fill shear plate width
+Select whether
+to use the XS_STANDARD_STIFFENER_WIDTH_TOLERANCE advanced
+option for the width.
+Stiffener
+Thickness and
+width of the stiffener.
+Bottom stiffener as one plate
+Select whether
+the bottom stiffener is created as one plate.
+Fitting plate 1, Fitting
+plate 2, Fitting plate
+3
+Thickness,
+width, and height of the shim plate.
+Number of fitting pl. 1,
+Number of fitting pl. 2,
+Number of fitting pl. 3
+Define the
+number of shim plates.
+Front plate horizontal offset
+Define the horizontal offset from the main part.
+Use polygon weld
+Select whether a polygon weld is used when the space between
+the end plate top or bottom and the beam flange is less than
+2 mm.
+Option
+Description
+Default
+Pos_No
+Prefix and start number for the part position number.
+Some components have a second row of fields where you can enter the assembly position number.
+The default part start number is defined in the
+Components settings in
+File menu > Settings > Options.
+Material
+Material grade.
+The default material is defined in the
+Part material box in the
+Components settings in
+File menu > Settings > Options.
+Name
+Name that is shown in drawings and reports.
+Class
+Part class number.
+Finish
+Describes how the part surface has been treated.
+Shim plate bolt edge distance
+Description
+1
+Horizontal edge distance
+2
+Vertical edge distance
+Shim plate shape
+Option
+Description
+Default
+Holes are based on the bolt group of the connection.
+AutoDefaults can change this option.
+Holes are based on the bolt group of the connection.
+Finger shim plate with horizontal slots.
+The plate can be installed from the right or the left side of the
+connection.
+Finger shim plate with vertical slots.
+The plate can be installed from the top of the connection.
+Two separate finger shim plates with horizontal slots.
+Two separate finger shim plates with vertical slots.
+Tolerance
+Define the tolerance for the slots in finger shim plates. The width of the slot is
+the bolt diameter + the tolerance. For two separate shim plates, also define the
+tolerance between the plates.
+Parameters
+tab
+Use the
+Parameters tab to define the chamfers of the shear tab and
+stiffeners.
+Shear tab shape
+Default
+Full
+Creates a full
+shear tab of the same height as the web of the main part.
+AutoDefaults can change this option.
+Full
+Shear tabs are
+created on both sides of the main part web.
+Partial shear
+tab is created on the other side of the main part web.
+Chamfer type
+Option
+Description
+Default.
+Line chamfer
+AutoDefaults can change this option.
+No chamfer
+Line chamfer
+Convex arc chamfer
+Concave arc chamfer
+Chamfer dimensions
+Description
+Default
+1
+Vertical dimension of the chamfer.
+The radius of the profile
+2
+Horizontal dimension of the chamfer.
+The radius of the profile
+Shear tab and stiffener
+offset
+Description
+1
+Shear tab offset from the secondary part web axis
+Description
+1
+Stiffener
+offset from the shear tab
+Bolts
+tab
+Use the
+Bolts tab to define the bolt group dimensions and bolt
+properties.
+Bolt group dimensions
+Description
+1
+Select how to measure the dimensions for horizontal bolt group position.
+Left: From the left edge of the secondary part to the leftmost bolt.
+Middle: From the center line of the secondary part to the center line of the bolts.
+Right: From the right edge of the secondary part to the rightmost bolt.
+2
+Dimension for horizontal bolt group position.
+3
+Bolt edge distance.
+Edge distance is the distance from the center of a bolt to the edge of the part.
+4
+Number of bolts.
+5
+Bolt spacing.
+Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values.
+6
+Select how to measure the dimensions for vertical bolt group position.
+Top: From the upper edge of the secondary part to the uppermost bolt.
+Middle: From the center line of the bolts to the center line of the secondary part.
+Below: From the lower edge of the secondary part to the lowest bolt.
+7
+Dimension for vertical bolt group position.
+8
+Define which bolts are deleted from the bolt group.
+Enter the bolt numbers of the bolts to be deleted and separate the numbers with a space. Bolt numbers run from left to right and from top to bottom.
+Bolt basic properties
+Option
+Description
+Default
+Bolt size
+Bolt diameter.
+Available sizes are defined in the bolt assembly catalog.
+Bolt standard
+Bolt standard to be used inside the component.
+Available standards are defined in the bolt assembly catalog.
+Tolerance
+Gap between the bolt and the hole.
+Thread in mat
+Defines whether the thread may be within the bolted parts when bolts are used with a shaft.
+This has no effect when full-threaded bolts are used.
+Yes
+Bolt type
+Select the bolt type to define the location where the bolts should be attached.
+Comment
+You can define a comment.
+Slotted holes
+You can define slotted, oversized, or tapped holes.
+Option
+Description
+Default
+1
+Vertical dimension of slotted hole.
+0, which results in a round hole.
+2
+Horizontal dimension of slotted hole, or allowance for oversized holes.
+0, which results in a round hole.
+Hole type
+Slotted creates slotted holes.
+Oversized creates oversized holes.
+No hole does not create holes.
+Tapped creates tapped holes.
+Rotate Slots
+When the hole type is
+Slotted, this option rotates the slotted holes.
+Slots in
+Part(s) in which slotted holes are created. The options depend on the component in question.
+Bolt assembly
+The selected check boxes define which component objects (bolt, washers, and nuts) are used in the bolt assembly.
+If you want to create a hole only, clear all the check boxes.
+To modify the bolt assembly in an existing component, select the
+Effect in modify check box and click
+Modify.
+Bolt length increase
+Define how much the bolt length is increased. Use this option when, for example, painting requires the bolt length to be increased.
+Bolting direction
+Option
+Description
+Default
+Bolting direction 1
+AutoDefaults can change this option.
+Bolting direction 1
+Bolting direction 2
+Staggering of bolts
+Option
+Description
+Default
+Not staggered
+AutoDefaults can change this option.
+Not staggered
+Staggered type 1
+Staggered type 2
+Staggered type 3
+Staggered type 4
+Holes - end
+plate tab
+Use the Holes - end
+plate tab to control the galvanizing holes in the end plate.
+Option
+Description
+Bolt standard
+Select the bolt standard.
+Bolt type
+Select the bolt type to define the location where the bolts
+should be attached.
+Read data from
+You can select to use the sinkholes.dat definition file to specify the default
+values for horizontal and vertical offsets, and the diameters
+for upper and lower holes.
+The file is searched in the following order: Environment common
+system steel folder (..\Environments\common\system\Steel), model folder,
+XS_FIRM, XS_PROJECT and XS_SYSTEM folder.
+You can also select to define the holes in the component dialog
+box.
+Number of holes
+The center of a hole group is the middle point of the beam and the middle point of
+the haunch, if the haunch exists. The hole groups are composed of 0, 1, 2 or 4
+holes.
+Option
+Description
+Default
+No holes
+AutoDefaults can change this option.
+No holes
+1 hole
+2 holes
+4 holes
+Hole positions
+Description
+1
+Horizontal distance between the secondary beam center and the
+upper hole.
+2
+Horizontal distance between the secondary beam center and the
+lower hole.
+3
+Vertical distance between the secondary beam center and the upper
+hole.
+4
+Vertical distance between the secondary beam center and the lower
+hole.
+5
+Diameter of the lower hole.
+6
+Diameter of the upper hole.
+Holes - front
+plate tab
+Use the Holes - front
+plate tab to control the galvanizing holes in the front plate.
+Option
+Description
+Bolt standard
+Select the bolt standard.
+Bolt type
+Select the bolt type to define the location where the bolts
+should be attached.
+Read data from
+You can select to use the sinkholes.dat definition file to specify the default
+values for horizontal and vertical offsets, and the diameters
+for upper and lower holes.
+The file is searched in the following order: Environment common
+system steel folder (..\Environments\common\system\Steel), model folder,
+XS_FIRM, XS_PROJECT and XS_SYSTEM folder.
+You can also select to define the holes in the component dialog
+box.
+Number of holes
+The center of a hole group is the middle point of the beam and the middle point of
+the haunch, if the haunch exists. The hole groups are composed of 0, 1, 2 or 4
+holes.
+Option
+Description
+Default
+No holes
+AutoDefaults can change this option.
+No holes
+1 hole
+2 holes
+4 holes
+Hole positions
+Description
+1
+Horizontal
+distance between the main beam center and the upper
+hole.
+2
+Horizontal
+distance between the main beam center and the lower
+hole.
+3
+Vertical
+distance between the main beam center and the upper
+hole.
+4
+Vertical
+distance between the main beam center and the lower
+hole.
+5
+Diameter of
+the lower hole.
+6
+Diameter of
+the upper hole.
+General
+tab
+Click the link below to find out
+more:
+General tab
+Design
+tab
+Click the link below to find out
+more:
+Design tab
+Analysis
+tab
+Click the link below to find out
+more:
+Analysis tab
+Welds
+Click the link below to find out
+more:
+Create welds
+Dstv connection
+properties
+Click the link below to find out
+more:
+NC files
+Was this helpful?Yes
+No
+How could we improve the content?
+Submit
+Leave this field blank
+Previous
+Next
+Table of Contents
