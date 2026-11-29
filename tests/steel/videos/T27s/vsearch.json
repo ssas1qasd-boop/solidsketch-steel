@@ -1,0 +1,3055 @@
+{
+ "component": "T27s",
+ "names": [
+  "Stiffened end plate",
+  "End plate with stiffeners"
+ ],
+ "queries": [
+  "tekla \"stiffened end plate\"",
+  "tekla stiffened end plate 27",
+  "tekla \"stiffened end plate (27)\"",
+  "tekla end plate 27 stiffener component",
+  "tekla 加劲端板",
+  "tekla 端板 27",
+  "tekla торцевая пластина с ребрами 27",
+  "tekla blacha czołowa usztywniona",
+  "tekla placa de testa rigidizada",
+  "tekla mã bích có sườn 27"
+ ],
+ "scrapedo_credits": 30,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla \"stiffened end plate\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"stiffened end plate\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla \"stiffened end plate\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"stiffened end plate\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"stiffened end plate\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla stiffened end plate 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla stiffened end plate 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla stiffened end plate 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla stiffened end plate 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla stiffened end plate 27",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla \"stiffened end plate (27)\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla \"stiffened end plate (27)\"",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla \"stiffened end plate (27)\"",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla \"stiffened end plate (27)\"",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla \"stiffened end plate (27)\"",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla end plate 27 stiffener component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla end plate 27 stiffener component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla end plate 27 stiffener component",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla end plate 27 stiffener component",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla end plate 27 stiffener component",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 加劲端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 加劲端板",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla 加劲端板",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 加劲端板",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 加劲端板",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 端板 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 端板 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla 端板 27",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 端板 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 端板 27",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla торцевая пластина с ребрами 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla торцевая пластина с ребрами 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla торцевая пластина с ребрами 27",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla торцевая пластина с ребрами 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla торцевая пластина с ребрами 27",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla blacha czołowa usztywniona",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla blacha czołowa usztywniona",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla blacha czołowa usztywniona",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla blacha czołowa usztywniona",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla blacha czołowa usztywniona",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla placa de testa rigidizada",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla placa de testa rigidizada",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla placa de testa rigidizada",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla placa de testa rigidizada",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla placa de testa rigidizada",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla mã bích có sườn 27",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla mã bích có sườn 27",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "google",
+   "query": "tekla mã bích có sườn 27",
+   "status": "cap",
+   "hits": 0
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla mã bích có sườn 27",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla mã bích có sườn 27",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "fEG34i2fQ_w",
+   "url": "https://www.youtube.com/watch?v=fEG34i2fQ_w",
+   "title": "Tekla APi Plugin || Stiffened End Plate",
+   "by": "Hussien AL-Amer",
+   "len": "1:50",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "fEG34i2fQ_w",
+   "url": "https://www.youtube.com/watch?v=fEG34i2fQ_w",
+   "title": "Tekla APi Plugin || Stiffened End Plate",
+   "by": "Hussien AL-Amer",
+   "len": "1:50",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla 端板 27",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla stiffened end plate 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H4411k7GK",
+   "url": "https://www.bilibili.com/video/BV1H4411k7GK",
+   "title": "重兽测评-BOSS Katana 系列音箱V3版本固件介绍以及Katana Head/箱体展示",
+   "by": "重兽测评",
+   "len": "22:32",
+   "desc": "Boss Katana系列音箱更新的V3版本的固件，新增了3个效果模块，以及一些实用的功能。\n视频中选择了Katana Head以及箱体作为演示，也展示下一个非常高性价比的现场组合。\n\n拍摄设备：\n拾音：Shure SM57\n话放：Cloud CL1\n声卡：RME Babyface Pro\nDAW: Cubase 10 Pro\n吉他：LTD AS1 FR\n\n拍摄：佳能M6\n收音：Deity V3 Mic Pro\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SU4y177Cn",
+   "url": "https://www.bilibili.com/video/BV1SU4y177Cn",
+   "title": "Tekla节点插件视频教程-ST505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "7:54",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YM4y1X7ww",
+   "url": "https://www.bilibili.com/video/BV1YM4y1X7ww",
+   "title": "tekla梁柱187铰接节点",
+   "by": "tekla文远",
+   "len": "11:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ak4y1U7pU",
+   "url": "https://www.bilibili.com/video/BV1Ak4y1U7pU",
+   "title": "Piano Tiles 2-Endure 5313 score, LEGENDARY WORLD RECORD!!!!! (5.5k human limit)",
+   "by": "账号已注销",
+   "len": "7:6",
+   "desc": "https://m.youtube.com/watch?v=el_2ElkJgRs\n原作者：Jay YT",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mt411r7W3",
+   "url": "https://www.bilibili.com/video/BV1Mt411r7W3",
+   "title": "Tekla新版本教程&技巧",
+   "by": "蜡笔小Y",
+   "len": "54:46",
+   "desc": "Tekla新版本教程&技巧",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ag411j7F8",
+   "url": "https://www.bilibili.com/video/BV1ag411j7F8",
+   "title": "Tekla Structures 2021 中的新起重机工具",
+   "by": "凶残的胡子",
+   "len": "1:51",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1L5411c7tc",
+   "url": "https://www.bilibili.com/video/BV1L5411c7tc",
+   "title": "tekla状态的使用",
+   "by": "知牧科技学院学习中心",
+   "len": "5:27",
+   "desc": "tekla状态的利用",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fU4y1p7tP",
+   "url": "https://www.bilibili.com/video/BV1fU4y1p7tP",
+   "title": "TeklaGH-钢结构Tekla楼梯建模系列001",
+   "by": "钢构之芯",
+   "len": "2:1",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1174p6VE3i",
+   "url": "https://www.bilibili.com/video/BV1174p6VE3i",
+   "title": "AI开发Tekla节点思路分享——slill整理#AI #钢结构 #Tekla #二次开发",
+   "by": "钢构围护深化笔记",
+   "len": "3:7",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1A44y1u7QP",
+   "url": "https://www.bilibili.com/video/BV1A44y1u7QP",
+   "title": "【Metalstep】Festivillainz × Scafetta × Grisly - THE END",
+   "by": "ADRI_MusicClub",
+   "len": "3:11",
+   "desc": "Festivillainz × Scafetta × Grisly - THE END\n\n风格：Metalstep / Briddim\n\nDrop时段\nDrop1 [0:31 ····· 1:10]\nDrop2 [1:26 ····· 2:49]\n\n音乐人\n▲ Festivillainz\nhttps://soundcloud.com/festivillainz\n▲ Scafetta\nhttps://soundcloud.com/scafettamusic\n▲ Grisly\nhttps://soundclo",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sN411h7E6",
+   "url": "https://www.bilibili.com/video/BV1sN411h7E6",
+   "title": "Tekla Structures 2023安装演示",
+   "by": "纸飞资",
+   "len": "6:22",
+   "desc": "-----------------------------------------------------\n\n\n一、下载链接：\n\n※注意将下载链接复制到『浏览器地址栏』打开，无提取码，安装包无解压密码，不明白哪个是浏览器地址栏自行百度一下\n\n1.百度网盘分享链接\nhttps://pan.baidu.com/s/1WI6Vq4FsepDeDB2b9HdP6Q?pwd=0404\n\n2.其他网盘分享通道\nhttps://wanluoziyuan.mikecrm.com/8wHyMhf\n\n※注意将下载链接复制到『",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Co4y1B7AG",
+   "url": "https://www.bilibili.com/video/BV1Co4y1B7AG",
+   "title": "Tekla2022 最新版本讲解片段",
+   "by": "Tekla插件商店",
+   "len": "32:36",
+   "desc": "联系我们 小鱼老师：18920129397   小V老师：18920159397",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kExd6ZEbY",
+   "url": "https://www.bilibili.com/video/BV1kExd6ZEbY",
+   "title": "TOTAL DRAMA: PAHKITEW ISLAND Episode 10 - \"Scarlett Fever\"",
+   "by": "冷门信仰厨安妮",
+   "len": "21:25",
+   "desc": "YouTuBe",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Q7VG6xE1L",
+   "url": "https://www.bilibili.com/video/BV1Q7VG6xE1L",
+   "title": "L Ender's cataclysm port v138 is here! And stronger than ever",
+   "by": "KeyEdwardLT",
+   "len": "0:28",
+   "desc": "https://www.mediafire.com/file/ziufcq7sqlk6yt6/1.21.1V1.3.8L_Ender's_cataclysm_port[1.21.0].mcaddon/file",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1us411z7R5",
+   "url": "https://www.bilibili.com/video/BV1us411z7R5",
+   "title": "Cara Delevingne - Sticks and Stones",
+   "by": "CaraDelevingne字幕组",
+   "len": "5:20",
+   "desc": "自制 Cara演唱的一首非常好听歌曲，歌词是她自己创作的，写的很深入人心，能感受到她与生俱来的才华！希望将来有机会Cara可以去做音乐发专辑，甚至是开演唱会！！！相信她一定会成功的\r\n因为没有MV，第一次尝试自制剪辑分享给大家，剪的不好，还望多多包涵~",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cT4y1Z7sN",
+   "url": "https://www.bilibili.com/video/BV1cT4y1Z7sN",
+   "title": "新古典力量金属Eternity's end最新单曲 - Hounds of Tindalos (OFFICIAL VIDEO)",
+   "by": "Atom-U-Boot核艇",
+   "len": "4:38",
+   "desc": "https://www.youtube.com/watch?v=djUppB_O1DU\n新古典力量金属Eternity's end最新单曲 - Hounds of Tindalos (OFFICIAL VIDEO)",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jD4y1w7Td",
+   "url": "https://www.bilibili.com/video/BV1jD4y1w7Td",
+   "title": "TEKLA参数化节点教程-144节点",
+   "by": "晴天跑路",
+   "len": "14:22",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1TU4y1W79y",
+   "url": "https://www.bilibili.com/video/BV1TU4y1W79y",
+   "title": "TeklaGH-钢结构Tekla管桁架读取数据自动建模",
+   "by": "钢构之芯",
+   "len": "0:16",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\""
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate\"",
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component",
+    "tekla 加劲端板",
+    "tekla 端板 27",
+    "tekla торцевая пластина с ребрами 27",
+    "tekla blacha czołowa usztywniona",
+    "tekla placa de testa rigidizada",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GTEllBic1K8",
+   "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+   "title": "how to create Stiffened Base Plate in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:35",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mgKLT_yX01g",
+   "url": "https://www.youtube.com/watch?v=mgKLT_yX01g",
+   "title": "How to create end plate in Tekla Structure | Tekla Structure Tutorials for beginners #tutorial",
+   "by": "Civil Cube",
+   "len": "1:38",
+   "desc": "How to create end plate connection in Tekla Structure Tekla tutorials for beginners structural steel modelling and detailing course ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eMMwnS0tuLE",
+   "url": "https://www.youtube.com/watch?v=eMMwnS0tuLE",
+   "title": "How to Create Stiffened Base Plate | In Tekla | With Example | Tamil | Base Plate Exercise-1",
+   "by": "BIMINDC-TEKLA",
+   "len": "23:48",
+   "desc": "In Video we will see how to create a Base plate in Tekla software with example. BIM Institute of Digital Construction is the Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XDYtiitrNZU",
+   "url": "https://www.youtube.com/watch?v=XDYtiitrNZU",
+   "title": "Tekla 2021 Tutorial 6 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "15:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DmVfLlRh-PU",
+   "url": "https://www.youtube.com/watch?v=DmVfLlRh-PU",
+   "title": "Tekla 2021 Tutorial 27 | Tekla Detailing | Fabrication Drawings",
+   "by": "Gani sk",
+   "len": "16:54",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Lj_EX7LZnlc",
+   "url": "https://www.youtube.com/watch?v=Lj_EX7LZnlc",
+   "title": "Base Plate Connection in Tekla Structures | Base Plate in TEKLA STRUCTURES| Base Plate Tutorial",
+   "by": "Make Me Engineer",
+   "len": "5:16",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QZvvN0L7eZY",
+   "url": "https://www.youtube.com/watch?v=QZvvN0L7eZY",
+   "title": "Tekla Structures Tutorial 10- Create Different Types of Plates in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:01",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "y67X0OBWeRo",
+   "url": "https://www.youtube.com/watch?v=y67X0OBWeRo",
+   "title": "Create Partially Threaded Anchor Rods with Base Plates in Tekla Structures[2022]",
+   "by": "Civil Engineering with ARAS",
+   "len": "32:28",
+   "desc": "In this video I will be teaching you how to create partially threaded anchor rods and export the drawings. Please feel free to give ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0qK9nYwgDYI",
+   "url": "https://www.youtube.com/watch?v=0qK9nYwgDYI",
+   "title": "Tekla tutorial in Tamil | Stiffened Base Plate Connection | Connection Modelling |#tekla",
+   "by": "Tekvora academy",
+   "len": "16:02",
+   "desc": "Learn Stiffened Base Plate Connection in Tekla - Full Tamil Tutorial Are you struggling to understand Base Plate with Stiffeners ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0FZ4l4WNhBQ",
+   "url": "https://www.youtube.com/watch?v=0FZ4l4WNhBQ",
+   "title": "Modelling Base Plate in Tekla Structures | Application and Components in Tekla Structures in Hindi",
+   "by": "Civil Raja",
+   "len": "21:38",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "gEQ6f8K6YBU",
+   "url": "https://www.youtube.com/watch?v=gEQ6f8K6YBU",
+   "title": "Customize Basic Fixed and Parametric Profiles in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "13:01",
+   "desc": "Tekla Structures has an easily modified catalog of steel shapes. In this video we will look at the basics of creating customized fixed ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g4-OcdRI6rI",
+   "url": "https://www.youtube.com/watch?v=g4-OcdRI6rI",
+   "title": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "2:13",
+   "desc": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing | #TwinProfile #Verticalbracing #Bracing Double ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MYq5aC7giHw",
+   "url": "https://www.youtube.com/watch?v=MYq5aC7giHw",
+   "title": "How to create Beam to Beam #steel Connection in #tekla Structure Two side clip angle #civil #shorts",
+   "by": "Civil Cube",
+   "len": "1:15",
+   "desc": "How to create two side clip angle connection in Tekla structure | Tekla tutorials for beginners | Tekla steel modelling and detailing ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VoXem5hOjg8",
+   "url": "https://www.youtube.com/watch?v=VoXem5hOjg8",
+   "title": "Unstiffened extended endplate beam-to-column joint E1-TB-E-C1",
+   "by": "Equaljoints Plus",
+   "len": "1:16",
+   "desc": "Experimental tests carried out at University of Naples \"Federico II\" (UNINA), Italy. The goal of the experimental tests was to ...",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "",
+   "url": "https://www.bilibili.com/video/",
+   "title": "Tekla软件-入门教学",
+   "by": "草还丹_SH",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11h411z7HD",
+   "url": "https://www.bilibili.com/video/BV11h411z7HD",
+   "title": "Tekla多边形板拆分",
+   "by": "梦缘97",
+   "len": "0:29",
+   "desc": "Tekla建模中多边形板的拆分。",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11w411p75r",
+   "url": "https://www.bilibili.com/video/BV11w411p75r",
+   "title": "Tekla节点插件视频教程-ST104梁与柱弱轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "11:17",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component",
+    "tekla 端板 27",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mu4y1t7uU",
+   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
+   "title": "Tekla节点插件视频教程-ST008预埋件",
+   "by": "Tekla石头哥",
+   "len": "3:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component",
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla 加劲端板",
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DvxQ6hE9j",
+   "url": "https://www.bilibili.com/video/BV1DvxQ6hE9j",
+   "title": "【钢蛋儿】tekla2026版本详图深化基础入门教程【第二章】",
+   "by": "tekla钢蛋儿",
+   "len": "966:4",
+   "desc": "通过网盘分享的文件：tekla2026版本第二章课件.zip\n链接: https://pan.baidu.com/s/15H09tTOeS51Wfe09kTWnpQ?pwd=xbsz 提取码: xbsz\n\n课程插件安装视频及下载地址 www.ganggouezhan.com",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla 端板 27",
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12Q4y187bV",
+   "url": "https://www.bilibili.com/video/BV12Q4y187bV",
+   "title": "Tekla节点插件视频教程-ST009A十字柱与箱形柱拼接节点",
+   "by": "Tekla石头哥",
+   "len": "4:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y1F7UY",
+   "url": "https://www.bilibili.com/video/BV1WX4y1F7UY",
+   "title": "Tekla节点插件视频教程-ST707螺栓节点",
+   "by": "Tekla石头哥",
+   "len": "3:50",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component",
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hb42177tk",
+   "url": "https://www.bilibili.com/video/BV1Hb42177tk",
+   "title": "Tekla节点插件视频教程-ST408B 直衍架",
+   "by": "Tekla石头哥",
+   "len": "5:0",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ds411V7BM",
+   "url": "https://www.bilibili.com/video/BV1ds411V7BM",
+   "title": "拥有katana的一天",
+   "by": "酷品三分钟",
+   "len": "2:28",
+   "desc": "初夏的六月上海，早晨阳光洒满树顶，整个城市葱郁的绿，一间阳光满溢的卧室，情侣揉着惺忪的双眼起床，男主起身走向客厅，打开创新katana，男主选择歌曲《Sugar for the Pill》。",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ah4y157XF",
+   "url": "https://www.bilibili.com/video/BV1Ah4y157XF",
+   "title": "tekla软件安装tekla软件插件",
+   "by": "账号已注销",
+   "len": "0:49",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla stiffened end plate 27",
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "igOf2tC45so",
+   "url": "https://www.youtube.com/watch?v=igOf2tC45so",
+   "title": "How to create Erection Drawing, Assembly Drawing, Single Part Drawing and Multi Drawing?",
+   "by": "The How's of Tekla Structures",
+   "len": "35:15",
+   "desc": "This video shows how to create Erection Drawing, Assembly Drawing, Single Part Drawing and Multi Drawing. It can be applied ...",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z5411g7Yz",
+   "url": "https://www.bilibili.com/video/BV1z5411g7Yz",
+   "title": "重兽测评-BOSS Katana Artist MK2 吉他音箱",
+   "by": "重兽测评",
+   "len": "21:31",
+   "desc": "BOSS Katana 系列的旗舰产品，一款我超级喜欢的音箱。\n\n感谢朋友们的支持，欢迎三连~\n\n拍摄设备：\n声卡：RME UFX+\n软件：Cubase 10 Pro\n拍摄：佳能 M6 Mark II\n收音：Deity V3 Mic Pro\n          Tascam DR-10L\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rdsEeyEfi",
+   "url": "https://www.bilibili.com/video/BV1rdsEeyEfi",
+   "title": "手机秒看tekla模型教程",
+   "by": "Aaron8118",
+   "len": "4:45",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate (27)\""
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQ4y127aF",
+   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
+   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
+   "by": "Tekla石头哥",
+   "len": "4:14",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla \"stiffened end plate (27)\"",
+    "tekla end plate 27 stiffener component",
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YHynbqogKD4",
+   "url": "https://www.youtube.com/watch?v=YHynbqogKD4",
+   "title": "Tekla Structures 2021 - Component END Plate Detail (1002)",
+   "by": "Tritio Darma",
+   "len": "4:38",
+   "desc": "Jangan lupa like, komen dan subscribe agar channel ini terus berkembang Teman-teman :) .",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MQ2m8i9Pqk8",
+   "url": "https://www.youtube.com/watch?v=MQ2m8i9Pqk8",
+   "title": "JointsForTekla - Check macro 27",
+   "by": "ProgettoArchimede Software srls",
+   "len": "3:52",
+   "desc": "Check macro 27.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0sJWxzgqeiA",
+   "url": "https://www.youtube.com/watch?v=0sJWxzgqeiA",
+   "title": "KTS - Skewed Shear Tab in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "13:33",
+   "desc": "This video shows how to use Shear Pl Simple (35) instead of Shear plate simple (146) to more accurately control how detailing ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q0GrETjrnVs",
+   "url": "https://www.youtube.com/watch?v=Q0GrETjrnVs",
+   "title": "TEKLA STRUCTURE CC BOLT OF PURLIN",
+   "by": "Nguyễn Viết Bến",
+   "len": "1:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "9fnbBj2YH_U",
+   "url": "https://www.youtube.com/watch?v=9fnbBj2YH_U",
+   "title": "Tekla Basic - Learning apply Macro and Component in Tekla",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "3:53",
+   "desc": "This tutorial will help to understand how to apply Macro and Component in Tekla.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DNHQGoDsygk",
+   "url": "https://www.youtube.com/watch?v=DNHQGoDsygk",
+   "title": "How to Crate PEB Anti Sag Rod in Tekla Structure",
+   "by": "Tekla Learning House",
+   "len": "3:12",
+   "desc": "How to Crate PEB Anti Sag Rod in Tekla Structure How to Create Sag Rod in Tekla Structure Quickly. sag rod in tekla structure.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aiZLletSD1M",
+   "url": "https://www.youtube.com/watch?v=aiZLletSD1M",
+   "title": "27 Applications and Components Catalog",
+   "by": "andrew myint myat",
+   "len": "3:15",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "85LtiqEYZag",
+   "url": "https://www.youtube.com/watch?v=85LtiqEYZag",
+   "title": "9. Beam to column connection (single side end plate)",
+   "by": "Structural Engineer",
+   "len": "3:04",
+   "desc": "In this serie, you easily learn how to model a structure as a structural engineer.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HArO8odrd4E",
+   "url": "https://www.youtube.com/watch?v=HArO8odrd4E",
+   "title": "braced.io Connections for Tekla Structures",
+   "by": "braced",
+   "len": "7:04",
+   "desc": "Get ready to use https://braced.io connections in Tekla Structures in 5 min.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "I2RHbWK0JOU",
+   "url": "https://www.youtube.com/watch?v=I2RHbWK0JOU",
+   "title": "Tekla Structures Tutorial 92 | How to create Notch cut in Tekla",
+   "by": "Gani sk",
+   "len": "11:37",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 92 | How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dGhJsMFsMhA",
+   "url": "https://www.youtube.com/watch?v=dGhJsMFsMhA",
+   "title": "Tekla Open API  : IBim Joining Plate",
+   "by": "Sriram Santhanam",
+   "len": "6:55",
+   "desc": "A connection detail that you need.... We just developed a joining plate application that makes connecting UB sections or hollow ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wBNSDMp31Wk",
+   "url": "https://www.youtube.com/watch?v=wBNSDMp31Wk",
+   "title": "STEEL SHED MODELING IN TEKLA STRUCTURES-PURLIN",
+   "by": "DECODE BD",
+   "len": "5:44",
+   "desc": "This is part 13.Watch Modeling of Purlin.",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "k71Pjtvdhl4",
+   "url": "https://www.youtube.com/watch?v=k71Pjtvdhl4",
+   "title": "How to Create Tapered Column Using S94 PEB Section in Tekla Structures #civil #tekla #3d #beginners",
+   "by": "Civil Cube",
+   "len": "1:38",
+   "desc": "Civil Engineering Practical Knowledge | Basics of Civil Engineering | Structural Analysis and design | Civil Cube How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "oGG_dHD3jCM",
+   "url": "https://www.youtube.com/watch?v=oGG_dHD3jCM",
+   "title": "Create anchor bolt plans in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "4:11",
+   "desc": "Learn how to create and edit anchor bolt plans. An anchor bolt plan is a specific type of a general arrangement drawing, which ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dIuOvvUGt-A",
+   "url": "https://www.youtube.com/watch?v=dIuOvvUGt-A",
+   "title": "Work with Multi-Level Assemblies in Tekla Structures | Steel detailing channel",
+   "by": "The Alpha tamil",
+   "len": "3:40",
+   "desc": "Watch our other videos:- How to create surface view with edge in tekla structures:- https://youtu.be/Ny8HCjgbjvM How to use ...",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Aq4y1y7tN",
+   "url": "https://www.bilibili.com/video/BV1Aq4y1y7tN",
+   "title": "tekla参数化节点教程-184号节点",
+   "by": "晴天跑路",
+   "len": "6:37",
+   "desc": "欢迎参加tekla技术交流群：371712980。更多精彩内容，赶快加群",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wv411j7LG",
+   "url": "https://www.bilibili.com/video/BV1Wv411j7LG",
+   "title": "山地车性价比轮组：DT Swiss M1900 Spline",
+   "by": "小雷单车工作室",
+   "len": "6:5",
+   "desc": "YouTube.com\n预算车轮你可以相信从#DTSwiss #M1900 #Spline，不是最轻但质量很好。关于轮组，支撑轮胎，轮毂和重量的细节。",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xC411377t",
+   "url": "https://www.bilibili.com/video/BV1xC411377t",
+   "title": "[新品发布] - BOSS KATANA-500 贝斯箱头及专用112箱体",
+   "by": "Roland罗兰中国",
+   "len": "2:38",
+   "desc": "Katana-500贝斯箱头采用了先进的BOSS技术，为专业级贝斯音箱设定了新的标准。通过精心设计和优化的前级放大电路，结合全新研发的500瓦Class D功率放大器，为演奏者的触感反馈和技巧表达提供了丰富而深邃的音色。此外，创新性的Cab Resonance功能可以快速校准箱头的输出音色，实现与箱体的理想响应。Katana-500还配备了众多进阶音色塑造工具，以及多样化的连接选项，充分满足各种演奏场景的需求。\n\nKatana Cabinet 112 贝斯箱体可为专业贝斯箱头提供强劲、有力、清晰的声音。它",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UH4y1B71J",
+   "url": "https://www.bilibili.com/video/BV1UH4y1B71J",
+   "title": "Tekla节点插件视频教程-ST009十字柱",
+   "by": "Tekla石头哥",
+   "len": "14:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fb411W75T",
+   "url": "https://www.bilibili.com/video/BV1Fb411W75T",
+   "title": "【七分熟中字】TennisNerd 测评 Technifibre Tfight 305 XTC",
+   "by": "ZOO镰鼬",
+   "len": "12:42",
+   "desc": "https://www.youtube.com/watch?v=HARCST8Yxn4&t=557s",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component",
+    "tekla 端板 27",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1va4y187ni",
+   "url": "https://www.bilibili.com/video/BV1va4y187ni",
+   "title": "重兽测评-BOSS Katana Artist Mk-II Head & Waza 212 Cabinet",
+   "by": "重兽测评",
+   "len": "8:31",
+   "desc": "使用设备：\n声卡：\n          Antelope audio Orion Studio（主）\n          Antelope audio Zen Go (副)\n话筒：\n          Antelope audio Edge Solo/Edge Note\n话放：\n          Neve 511\n          IGS Alter 500(压缩)\n\n感谢朋友们的支持，欢迎三连~ 专业乐器代购: 北京土特产批发 【闲鱼】\n金属吉他教学私信",
+   "names_component": false,
+   "queries": [
+    "tekla end plate 27 stiffener component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv411w7Yw",
+   "url": "https://www.bilibili.com/video/BV1kv411w7Yw",
+   "title": "20、Tekla添加腹板加劲肋",
+   "by": "Tekla软件",
+   "len": "2:45",
+   "desc": "在本课程中，您将学习如何在梁上添加腹板加劲肋。\n腹板加劲肋是用来增加梁腹板的抗剪承载力。\n您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H3411z7v9",
+   "url": "https://www.bilibili.com/video/BV1H3411z7v9",
+   "title": "Tekla二次开发-ST817雨棚拉杆",
+   "by": "Tekla石头哥",
+   "len": "3:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nN411e7cb",
+   "url": "https://www.bilibili.com/video/BV1nN411e7cb",
+   "title": "2-2、AB16 檩托板节点Z&C",
+   "by": "Tekla插件商店",
+   "len": "47:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1v34y1L7uX",
+   "url": "https://www.bilibili.com/video/BV1v34y1L7uX",
+   "title": "Tekla二次开发插件---删除多余加劲",
+   "by": "Tekla石头哥",
+   "len": "5:8",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18L411E7u6",
+   "url": "https://www.bilibili.com/video/BV18L411E7u6",
+   "title": "Tekla节点插件视频教程-ST612门撑节点",
+   "by": "Tekla石头哥",
+   "len": "4:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hF411D7TE",
+   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
+   "title": "Tekla节点插件视频教程-ST306A梁支撑",
+   "by": "Tekla石头哥",
+   "len": "3:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板",
+    "tekla 端板 27",
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1LafsByEQA",
+   "url": "https://www.bilibili.com/video/BV1LafsByEQA",
+   "title": "加劲肋去重",
+   "by": "果芯数创",
+   "len": "0:8",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QL411E7mv",
+   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
+   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
+   "by": "Tekla石头哥",
+   "len": "2:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13fgzzkE5B",
+   "url": "https://www.bilibili.com/video/BV13fgzzkE5B",
+   "title": "202 次梁腹板与主梁凸字加劲肋连接",
+   "by": "果芯数创",
+   "len": "5:13",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1EV41137iS",
+   "url": "https://www.bilibili.com/video/BV1EV41137iS",
+   "title": "3-9、AB603任意两点创建加劲板",
+   "by": "Tekla插件商店",
+   "len": "4:5",
+   "desc": "优化详图工作  创建美好生活",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mC4y1D7ei",
+   "url": "https://www.bilibili.com/video/BV1mC4y1D7ei",
+   "title": "柱脚底板",
+   "by": "tekla文远",
+   "len": "0:33",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11L411i7Vf",
+   "url": "https://www.bilibili.com/video/BV11L411i7Vf",
+   "title": "Tekla建模--彩板排版及包边",
+   "by": "SST钢构人",
+   "len": "1:4",
+   "desc": "钢结构详图设计，TEKLA建模好助手",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ie4y1d78U",
+   "url": "https://www.bilibili.com/video/BV1ie4y1d78U",
+   "title": "钢管塔建模02-塔身横、斜材、端板、法兰、加劲板、焊接板等创建",
+   "by": "layoke",
+   "len": "40:24",
+   "desc": "道亨软件钢管塔放样",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板",
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rw411T7rg",
+   "url": "https://www.bilibili.com/video/BV1rw411T7rg",
+   "title": "Tekla节点插件视频教程-ST007电渣焊加劲",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 加劲端板"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZsWnksUl-eg",
+   "url": "https://www.youtube.com/watch?v=ZsWnksUl-eg",
+   "title": "Tekla Tips & Tricks - Numbering!",
+   "by": "Construsoft Nordics",
+   "len": "27:31",
+   "desc": "CHECK OUT OUR BLOG HERE: https://buildingpoint-scandinavia.com/blog/tekla-tips-and-tricks-numbering A common question ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sxMKl-K5bD0",
+   "url": "https://www.youtube.com/watch?v=sxMKl-K5bD0",
+   "title": "Tekla Structures 2023 Free Download and Installation",
+   "by": "Gani sk",
+   "len": "15:59",
+   "desc": "Hi friends, welcome to Gani Sk YouTube channel, In this video I am going to explain you how to free download and install Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Z0C_1z_eDRI",
+   "url": "https://www.youtube.com/watch?v=Z0C_1z_eDRI",
+   "title": "胖贅婿連吃十八碗被丈母娘罵豬趕走！誰料覺醒系統獵殺四百斤野豬王，丈母娘上門討錢卻一分沒拿到，悔瘋！ #短劇 #推薦 #爽劇 #系統",
+   "by": "有夠扯爽劇",
+   "len": "1:27:16",
+   "desc": "哈囉！各位愛追劇的朋友！ 歡迎來到【有夠扯爽劇】，每天免費更新精彩短劇，讓你一次看個過癮！",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VFOcQ_YefSM",
+   "url": "https://www.youtube.com/watch?v=VFOcQ_YefSM",
+   "title": "My Wife Took Our Daughter Because I Was Poor… 6 Years Later I Found My Girl Living in Their Garage",
+   "by": "Regret Recaps",
+   "len": "1:11:48",
+   "desc": "☕ Enjoyed the story? You can say thanks with a coffee: https://ko-fi.com/regretrecaps\n🎧 Every story is also a free podcast on ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WpwbNrJy75I",
+   "url": "https://www.youtube.com/watch?v=WpwbNrJy75I",
+   "title": "Uniqlo U 2026春夏🔥怒买10件零退货❗️这样搭高级到离谱｜被低估的冷门宝藏✨｜MISSANTI",
+   "by": "MissAnti",
+   "len": "33:57",
+   "desc": "史上最无敌的一季Uniqlo U系列！！尺码清单&  可以点展开查看哈～ 关注我的频道+ 点赞+留言～ 抽2个各送一件同款搭配 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Bd-YME6VdtU",
+   "url": "https://www.youtube.com/watch?v=Bd-YME6VdtU",
+   "title": "UNIQLO優衣庫4大聯名款解析！ C系列、U系列、JW Anderson、CDC 怎麼選？｜新手避坑+推薦全攻略，買前一定要看這期｜風格、設計&性價比深度解析｜ 小鄭杰西卡Jessica Zheng",
+   "by": "小鄭杰西卡 Jessica Zheng",
+   "len": "12:48",
+   "desc": "點擊「展開/ MORE」就能看到單品信息   🛍️ 我開通了Facebook私密購物 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_CVgI6G1P5s",
+   "url": "https://www.youtube.com/watch?v=_CVgI6G1P5s",
+   "title": "如何剪斷、延長一條線",
+   "by": "電腦鋼筋撿料",
+   "len": "3:11",
+   "desc": "修剪和延伸功能.",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rCkUXV_XE_g",
+   "url": "https://www.youtube.com/watch?v=rCkUXV_XE_g",
+   "title": "the CONSTRUCTIONS of Machu Picchu that defy science and that no one can EXPLAIN",
+   "by": "Zona Curiosa",
+   "len": "58:50",
+   "desc": "Machu Picchu has stood for more than five hundred years on top of a mountain, in one of the most earthquake-prone regions on ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mWNCBiHFfV8",
+   "url": "https://www.youtube.com/watch?v=mWNCBiHFfV8",
+   "title": "【芭蕾舞鞋特輯】今年新鞋就換它！超夯芭蕾舞鞋必入手！從平底到高跟人人搶買！超美芭蕾舞鞋大勢來襲！#女人我最大",
+   "by": "TVBS女人我最大",
+   "len": "38:30",
+   "desc": "00:00 2025時尚焦點！超夯芭蕾舞鞋必入手！從平底到高跟人人搶買！平價鞋款也能穿出奢華氣勢！ 09:13 速玲芭蕾舞鞋+襪子修飾 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6n14rKV6oJc",
+   "url": "https://www.youtube.com/watch?v=6n14rKV6oJc",
+   "title": "ChatGPT-6.1 完整教學，全新15大功能＋所有場景實測！GPT Work、Codex、Skills 一次搞懂，從入門到進階，新手也能用 AI 賺錢、效率翻10倍！",
+   "by": "孔老師AI研習社",
+   "len": "23:22",
+   "desc": "免費下載／ 《AI × 個人品牌變現藍圖》下載地址：https://aiteacherkong.kit.com/06a13a865c ＼ 限時免費1對1咨詢／ 如果你對AI ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ER634NOJ8xs",
+   "url": "https://www.youtube.com/watch?v=ER634NOJ8xs",
+   "title": "是方 LY2智慧機房新建工程",
+   "by": "是方電訊Chief Telecom",
+   "len": "2:52",
+   "desc": "是方LY2智慧機房位於舊宗路一段為地上七層地下二層之隔震的綠建築是方LY2智慧機房將成為地區指標建築引領未來數位匯流的 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4gciWspBVHw",
+   "url": "https://www.youtube.com/watch?v=4gciWspBVHw",
+   "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
+   "by": "技术爬爬虾  TechShrimp",
+   "len": "38:13",
+   "desc": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 最近Codex APP的能力越来越全面，变成了Codex四大形态里最强一个。",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ee9Yb-O85p4",
+   "url": "https://www.youtube.com/watch?v=ee9Yb-O85p4",
+   "title": "3D學習作品-料架內的人1",
+   "by": "蔡宗欽",
+   "len": "0:39",
+   "desc": "2011/05/28-3D學習作品-料架內的人1.",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "W5ymBPi53Tw",
+   "url": "https://www.youtube.com/watch?v=W5ymBPi53Tw",
+   "title": "An AI assistant that takes over the entire Office suite! The powerful Codex handles everything fr...",
+   "by": "PAPAYA 電腦教室",
+   "len": "19:50",
+   "desc": "🔹 Outline\n\n00:00 Codex Download and Installation\n\n01:15 Setting up Project Folders and AGENTS.md\n\n04:08 File Management and ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aj9Lm1MQkIc",
+   "url": "https://www.youtube.com/watch?v=aj9Lm1MQkIc",
+   "title": "C#高级教程 P36  401 反射和特性 Type类",
+   "by": "程序员",
+   "len": "17:22",
+   "desc": "本系列视频介绍了c#开发视频中文教程，欢迎订阅。 可以说这是一个非常不错的提高教程。 资源源于网络,如有侵权,请联系UP主.",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "RVIu4vJ3pR0",
+   "url": "https://www.youtube.com/watch?v=RVIu4vJ3pR0",
+   "title": "20151012營建自動化上課操作",
+   "by": "胡筱熊 Cubshu",
+   "len": "7:19",
+   "desc": "http://www.twitch.tv/skylinehu27.",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "N7n_CGCT3lk",
+   "url": "https://www.youtube.com/watch?v=N7n_CGCT3lk",
+   "title": "2025 UNIQLO秋季新品必買推薦🍂陪逛結果被燒爆🔥太好看牛仔外套、版型100錐型褲、C系列、克什米爾針織、發熱系列內搭、挖到滿分配件超讚💗",
+   "by": "ImSpring",
+   "len": "20:11",
+   "desc": "INSTAGRAM ·https://www.instagram.com/imspring.___ ✦我的服飾品牌spriing ·https://www.spriing.com.tw 原本沒有這集影片， ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LqBHn72G3jk",
+   "url": "https://www.youtube.com/watch?v=LqBHn72G3jk",
+   "title": "Lash Legend qualifies for WWE Women’s Title Ladder Match: SmackDown highlights, July 31, 2026",
+   "by": "WWE",
+   "len": "2:38",
+   "desc": "Giulia takes on Lash Legend for the last place in the Interim WWE Women's Title Ladder Match at SummerSlam. Catch WWE ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Nrpw5utAroQ",
+   "url": "https://www.youtube.com/watch?v=Nrpw5utAroQ",
+   "title": "Google 關掉 Gemini CLI：把開發者全趕進 Antigravity，AI Agent 平台戰正式開打",
+   "by": "AI商業藍圖",
+   "len": "14:27",
+   "desc": "Google 關掉Gemini CLI，把開發者全趕進Antigravity。這不是工具改版，而是AI Agent 平台戰正式開打。 這集拆解Google 為什麼敢 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "pd4tUcu1mBA",
+   "url": "https://www.youtube.com/watch?v=pd4tUcu1mBA",
+   "title": "R2 Learn 自动机器学习建模平台",
+   "by": "R2 ai",
+   "len": "2:46",
+   "desc": "由R2.ai,Inc 提供(www.r2.ai), R2 Learn 是最新一代的智能自动机器学习建模平台。它可以快速、高质、简便、经济地将大数据转化为 ...",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1at4y1J7Xs",
+   "url": "https://www.bilibili.com/video/BV1at4y1J7Xs",
+   "title": "Tekla节点插件视频教程-ST316端板支撑",
+   "by": "Tekla石头哥",
+   "len": "4:37",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ddk7Y2E6m",
+   "url": "https://www.bilibili.com/video/BV1Ddk7Y2E6m",
+   "title": "Tekla节点插件视频教程-ST819&820 天沟托架节点套件",
+   "by": "Tekla石头哥",
+   "len": "5:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J8411o7kG",
+   "url": "https://www.bilibili.com/video/BV1J8411o7kG",
+   "title": "tekla基础操作：添加状态一",
+   "by": "tekla文远",
+   "len": "3:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jB4y1L7x1",
+   "url": "https://www.bilibili.com/video/BV1jB4y1L7x1",
+   "title": "Tekla节点插件视频教程-ST011吊耳节点",
+   "by": "Tekla石头哥",
+   "len": "3:48",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rCaRzWE3d",
+   "url": "https://www.bilibili.com/video/BV1rCaRzWE3d",
+   "title": "501 边柱-端板竖放",
+   "by": "果芯数创",
+   "len": "9:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 端板 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fc41167ME",
+   "url": "https://www.bilibili.com/video/BV1fc41167ME",
+   "title": "洗脑神曲Королева танцпола（舞池女王）   Джаро & Ханза",
+   "by": "小野寺幻雪",
+   "len": "2:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wb4y1d7cY",
+   "url": "https://www.bilibili.com/video/BV1wb4y1d7cY",
+   "title": "Джаро & Ханза — Королева танцпола 威士忌~可乐~舞池女王",
+   "by": "萬巛集海",
+   "len": "2:16",
+   "desc": "https://www.youtube.com/watch?v=NrSnk2R6Ki0&ab_channel=%D0%9D%D0%95%D0%A4%D0%9E%D0%A0%D0%9C%D0%90%D0%A2",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mP4y1V7uy",
+   "url": "https://www.bilibili.com/video/BV1mP4y1V7uy",
+   "title": "教唱+原文简单讲解《歌曲同志》(Товарищ Песня)",
+   "by": "沃洛佳_晶",
+   "len": "24:59",
+   "desc": "这首歌是苏联电影《钢铁是怎样炼成的》里面的插曲，是保尔和朱赫莱一起唱的一首歌，曲调优美。\n歌名Товарищ Песня直译过来是“歌曲同志”，后面的“歌曲”是其名字称呼。不知道网上为什么给翻译成“同志之歌”（逻辑完全不对嘛）",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iizxBwEz8",
+   "url": "https://www.bilibili.com/video/BV1iizxBwEz8",
+   "title": "音乐推荐《виртуальная любовь》（虚拟爱情）",
+   "by": "矢字如许",
+   "len": "2:11",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zJ6UBNE2u",
+   "url": "https://www.bilibili.com/video/BV1zJ6UBNE2u",
+   "title": "《не попался》",
+   "by": "小寂音乐",
+   "len": "1:38",
+   "desc": "巴西funk",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1R5xLzEEQC",
+   "url": "https://www.bilibili.com/video/BV1R5xLzEEQC",
+   "title": "《Сын за отца》节选 (歌曲《我非公有主义》开场词)",
+   "by": "Darkdoge_",
+   "len": "0:15",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BP4y1L7tb",
+   "url": "https://www.bilibili.com/video/BV1BP4y1L7tb",
+   "title": "俄语-Марина Девятова - _Земля Родная_zemlja rodinaja Marina Dedjatova",
+   "by": "贏了阿基里斯的巴西龜",
+   "len": "4:3",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1o5411C7qa",
+   "url": "https://www.bilibili.com/video/BV1o5411C7qa",
+   "title": "苏联航天歌曲 - 光荣的引路人/Glory to the Ones Who Look Forward/Слава вперёдсмотрящему",
+   "by": "Keiu_Charmilie",
+   "len": "3:57",
+   "desc": "https://youtu.be/UnITm_sO2sU\n\n歌词:\nЗнамя Ленина над нами,\nСтроить счастье мы пришли. (Мы пришли)\nПишем юными руками\nБиографию Земли. (Земли!)\n\nСлава вперёдсмотрящему,\nСлава вперёд идущему,\nПуть наш - из настоящего\nК звёздному грядущему!\n\nПуть наш - из наст",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1dBpceLERQ",
+   "url": "https://www.bilibili.com/video/BV1dBpceLERQ",
+   "title": "俄语||“希望吹过我的风，还能绕几圈去拥抱你”〖Дай Мне Минуту С Тобой〗",
+   "by": "就像那一粒沙",
+   "len": "3:26",
+   "desc": "感谢您支持我的视频，可以给个免费的赞再走吗~\n\n今日歌曲：отрава музыка - Дай Мне Минуту С Тобой\n\n图片，音频均来自网络，请支持原版创作\n若侵权，告知我会立刻删除\n\n歌单信息可以看动态，发布于2024/03/03，感谢各位的支持和喜欢",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vm421N7RV",
+   "url": "https://www.bilibili.com/video/BV1vm421N7RV",
+   "title": "阿德林冷门作品Эмоциональные качели (情绪摇摆) ─── 我们的世界空荡荡的，情绪波澜起伏。",
+   "by": "爱听phonk的男孩",
+   "len": "2:10",
+   "desc": "阿德林冷门phonk，真的很好听。\n专辑封面那一段俄语：\nАся ограничила вам доступ к своей странице.\n阿西娅限制您访问其页面",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ru411S7JS",
+   "url": "https://www.bilibili.com/video/BV1ru411S7JS",
+   "title": "【中俄双字】听起来很甜　Монеточка(Monetochka) - Пост-Пост（后的后）【格瓦斯字幕组】",
+   "by": "格瓦斯字幕组",
+   "len": "3:48",
+   "desc": "Монеточка／Monetochka　- Пост-Пост（后的后）\nhttps://youtu.be/6xr_nVyNMMY\n来还欠下小伙伴的债了\n如题，就是那种听起来很甜\n但是一看歌词就会发现好像并不是那么回事儿的歌\n2022 02 15 修正了一个翻译错误",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18z1szQEEp",
+   "url": "https://www.bilibili.com/video/BV18z1szQEEp",
+   "title": "Пятница привет",
+   "by": "LighthouseTheory",
+   "len": "0:24",
+   "desc": "Пятница. Самое ожидаемое событие недели \n\n#LighthouseTheory #MadMax #FuryRoad #БезумныйМакс #МузыкальныйЮмор",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CA1TzWEkK",
+   "url": "https://www.bilibili.com/video/BV1CA1TzWEkK",
+   "title": "【双语熟肉】Фантазия на темы песен об авиации《以航空歌曲主题改编的幻想曲》（1982）",
+   "by": "鲍里斯_亚历山德罗夫",
+   "len": "1:50",
+   "desc": "视频截自1982年苏军《无敌与传奇》音乐会\n①Всё выше\n《飞得更高》\n作曲：尤里·阿布拉莫维奇·海特\n作词：帕维尔·戴维多维奇·格尔曼\n②А небо начинается с земли\n《天空始于大地》\n作曲：伊戈尔·伊万诺维奇·拉耶夫斯基\n作词：米哈伊尔·弗拉基米罗维奇·米哈尔科夫\n            （米哈伊尔·安德罗诺夫为笔名）\n合唱：苏军莫斯科军区国土防空军歌舞团\n指挥：伊戈尔·伊万诺维奇·拉耶夫斯基\n配译：@鲍里斯_亚历山德罗夫",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ykQNBSEx5",
+   "url": "https://www.bilibili.com/video/BV1ykQNBSEx5",
+   "title": "阿拉·普加乔娃 《带我同行》\"Позови меня с собой\" 1998年维捷布斯克“斯拉夫巴扎”音乐节",
+   "by": "北部湖泊",
+   "len": "4:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Av411J7fv",
+   "url": "https://www.bilibili.com/video/BV1Av411J7fv",
+   "title": "冬不拉学习课程 Домбыра үйрену сабақтары (Sabira Bibatyr)",
+   "by": "账号已注销",
+   "len": "92:51",
+   "desc": "https://www.youtube.com/channel/UC9Jwwk-gqfI1f7nO6b8jzUQ\n哈萨克语冬不拉教学",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ZCYe62E4T",
+   "url": "https://www.bilibili.com/video/BV1ZCYe62E4T",
+   "title": "【1080P/60】【硬曲/日推音乐/一小时循环歌单循环】| “她の男友小曲”Её парень: Slowed",
+   "by": "小涂の音乐",
+   "len": "122:13",
+   "desc": "☉ 本频道内容仅供学习交流与分享。若您欣赏作品，请通过正版渠道支持创作者♫。\n☉ 频道素材源自网络公开信息，音频版权归原作者。如遇版权问题，请及时告知，我们将立即核实并下架处理。感谢理解！",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Qr4y1X7ds",
+   "url": "https://www.bilibili.com/video/BV1Qr4y1X7ds",
+   "title": "俄语演唱版-德国儿歌 小鳄鱼之歌 ШНАППИ-КРОКОДИЛ Русская версия (Schnappi das kleine Krokodil)",
+   "by": "Quetzal0512",
+   "len": "2:16",
+   "desc": "https://www.youtube.com/watch?v=82zlyMFxKDE\nПесню \"Шнаппи-крокодил\" исполняет  ВОКАЛЬНЫЙ АНСАМБЛЬ \"ЭДЕЛЬВЕЙС\" (Санкт-Петербург)\nhttps://vk.com/edelweis_news\n\nТекст песни\nШнаппи-Шнаппи малютка крокодил\nОн из Египта, там где речка Нил\nВчера в Кануки я скуча",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1As411e7dp",
+   "url": "https://www.bilibili.com/video/BV1As411e7dp",
+   "title": "【中俄字幕】超唯美星空MV - 远离轨道（Внеорбитные ）重制",
+   "by": "鹅妹字幕组",
+   "len": "3:1",
+   "desc": "YouTube 翻译：@俄语周维拉 时间轴：@hait君 微博：@鹅妹字幕组\n歌手：Юлианна Караулова 歌名：Внеорбитные\n一首好听到爆的俄语歌曲，MV也美到爆炸，可惜点击实在太少，重新制作了片头，并重新投到官方ID上。\n和另外一首同样超级好听的歌：《你与众不同》的歌手是同一人，《你与众不同》：av7105278\nhttps://www.youtube.com/watch?v=WT6utbhYAhI&amp;nohtml5",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17W411p73X",
+   "url": "https://www.bilibili.com/video/BV17W411p73X",
+   "title": "俄罗斯歌曲【Елена Темникова】 - Вдох （入口）2017",
+   "by": "堵路口斯基",
+   "len": "3:40",
+   "desc": "作品类型: 官方MV\n作品语种: 俄语\n歌手: Елена Темникова \n曲名: Вдох \n简介补充: 转自俄网【 Елена Темникова 】Вдох \n俄罗斯女歌手叶列那，捷穆尼郭娃演唱",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bt421a7BF",
+   "url": "https://www.bilibili.com/video/BV1bt421a7BF",
+   "title": "Матушка земля",
+   "by": "bbd371",
+   "len": "2:53",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla торцевая пластина с ребрами 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1m44y1a7R4",
+   "url": "https://www.bilibili.com/video/BV1m44y1a7R4",
+   "title": "LUX：Carsten Nicolai – unicolor（中文字幕）",
+   "by": "SOTIMusic",
+   "len": "4:34",
+   "desc": "近期，由德国艺术家Carsten Nicolai（Alva Noto）在2014年创作的艺术作品“unicolor”在展览LUX: New Wave of Contemporary Art中展出。\n\nCarsten Nicolai以声音艺术家Alva Noto的身份与著名音乐家坂本龍一的长期合作广为人知。在这部采访中，Carsten向我们讲述了他的新作品“unicolor”背后的想法，以及柏林墙倒塌后，在柏林进行的音乐实验如何开启了他持续的艺术创新生涯。\n\n翻译/校准：SOTI Music",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mPKn6QEfK",
+   "url": "https://www.bilibili.com/video/BV1mPKn6QEfK",
+   "title": "Andreea Banica - Acelasi iubit",
+   "by": "天使之翼202009",
+   "len": "3:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wi1xzCEUq",
+   "url": "https://www.bilibili.com/video/BV1Wi1xzCEUq",
+   "title": "TIGA KALI PERCOBAAN AVANZA INI TIDAK BISA NAIK",
+   "by": "Sikarimofficial",
+   "len": "15:56",
+   "desc": "Kali ini ada mobil avanza tumben sekali gak bisa naik, padahal penggerak belakang",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nwsHeEECn",
+   "url": "https://www.bilibili.com/video/BV1nwsHeEECn",
+   "title": "Tekla Bądarzewska-Baranowska - A Maiden's Prayer, Op. 4",
+   "by": "醉揖清风洗我狂",
+   "len": "5:58",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1MM411f7Cb",
+   "url": "https://www.bilibili.com/video/BV1MM411f7Cb",
+   "title": "立陶宛网红模特Neringa kriziute tiktok精彩合集",
+   "by": "汤沐烟江",
+   "len": "2:23",
+   "desc": "tiktok",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16S4y1x7AA",
+   "url": "https://www.bilibili.com/video/BV16S4y1x7AA",
+   "title": "一起欣赏Natalia Coelho近乎无敌的舞台状态",
+   "by": "环球健身精彩瞬间",
+   "len": "0:46",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ifXCBjEw5",
+   "url": "https://www.bilibili.com/video/BV1ifXCBjEw5",
+   "title": "【翻牌】Nataliya Kuznetsova近期社媒合集（有想看的肌肉女欢迎留言）",
+   "by": "Fitness_Girls",
+   "len": "6:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ks4y1X7D9",
+   "url": "https://www.bilibili.com/video/BV1ks4y1X7D9",
+   "title": "好看的Katharina Mazepa",
+   "by": "无梗琉璃",
+   "len": "2:36",
+   "desc": "细枝硕果爱了",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rv4TejE2i",
+   "url": "https://www.bilibili.com/video/BV1rv4TejE2i",
+   "title": "Rina palenkova",
+   "by": "卡神说流量卡",
+   "len": "2:52",
+   "desc": "rip",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SQ4y1U79W",
+   "url": "https://www.bilibili.com/video/BV1SQ4y1U79W",
+   "title": "Tekla Badarzewska - The Maiden's Prayer",
+   "by": "美拉德观测局",
+   "len": "3:18",
+   "desc": "用著名制作人Brian Eno的观点来说，她的竖琴音乐是令人沉迷而陶醉的，而且也总能很好地和环境融洽在一起。荔妮的Maiden's Prayer专辑是一张多元文化的专辑，专辑里的音乐元素涉及中东，远东，凯尔特，西欧和阿巴拉契亚（美国东部一地区）。而荔妮的长期合作者George Tortorelli呢，则在专辑里演奏了各种风琴、风笛和打击乐器。",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13ojK6jEvw",
+   "url": "https://www.bilibili.com/video/BV13ojK6jEvw",
+   "title": "超清档案：Natalia Kuznetsova (2)",
+   "by": "如子视像-新号",
+   "len": "8:20",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zt41117MC",
+   "url": "https://www.bilibili.com/video/BV1Zt41117MC",
+   "title": "俄罗斯歌手 Tatiana Kotova",
+   "by": "绚濑星群",
+   "len": "1:34",
+   "desc": "https://www.youtube.com/watch?v=dtuUH7060pU\nТатьяна Котова съемка для журнала",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Jvth6ZEb9",
+   "url": "https://www.bilibili.com/video/BV1Jvth6ZEb9",
+   "title": "Nataliya Kuznetsova",
+   "by": "chilams",
+   "len": "8:18",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DM41137fV",
+   "url": "https://www.bilibili.com/video/BV1DM41137fV",
+   "title": "Create concrete lofted slabs in Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "4:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona",
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1P9KF6ZEF6",
+   "url": "https://www.bilibili.com/video/BV1P9KF6ZEF6",
+   "title": "乌克兰尤物Louisa Khovanski",
+   "by": "账号已注销",
+   "len": "0:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fx411a7LX",
+   "url": "https://www.bilibili.com/video/BV1Fx411a7LX",
+   "title": "【Jiri Kylian】Bella Figura - 配乐 - G. Torelli - Concerto Grosso Op.8 no.6 in G",
+   "by": "不如看舞",
+   "len": "6:11",
+   "desc": "https://www.youtube.com/watch?v=WKvNoI2nvRk\n朱塞佩·托雷利作曲，Jiri Kylian在其著名舞作 Bella Figura 中用作配乐。所用段落如封面所示。",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wv411P7nb",
+   "url": "https://www.bilibili.com/video/BV1Wv411P7nb",
+   "title": "Kairat Nurtas - концерт \"Мен ғашықпын\"",
+   "by": "舰长Booo",
+   "len": "119:54",
+   "desc": "海拉提•努尔塔斯演唱会《Мен ғашықпын》",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Bm4y1F7FY",
+   "url": "https://www.bilibili.com/video/BV1Bm4y1F7FY",
+   "title": "Yenlik & rauana - PIL (Gakku Dauysy 2022)",
+   "by": "mikemeken",
+   "len": "1:55",
+   "desc": "https://www.youtube.com/watch?v=u4BrsaaH4LU",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1icyBzwE9t",
+   "url": "https://www.bilibili.com/video/BV1icyBzwE9t",
+   "title": "Aja ni bahna laa k",
+   "by": "Preetos_World",
+   "len": "0:13",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla blacha czołowa usztywniona"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV134AuzqEQc",
+   "url": "https://www.bilibili.com/video/BV134AuzqEQc",
+   "title": "Ritmada Celestial de Atenas",
+   "by": "43095",
+   "len": "1:26",
+   "desc": "Ritmada Celestial de Atenas",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Tx411Y7eJ",
+   "url": "https://www.bilibili.com/video/BV1Tx411Y7eJ",
+   "title": "【莫扎特歌剧】卢乔·西拉 Lucio Silla (涅托皮尔指挥)",
+   "by": "OriginLab",
+   "len": "148:16",
+   "desc": "DVD自压\n莫扎特十六岁时创作的《卢乔·西拉》是一部正歌剧，叙述一个古罗马独裁者卢乔·西拉为了结束内战愿娶敌人盖尤斯‧马略将军之女朱尼亚为妻，但朱尼亚已许配给流放者切契利奥。她欲杀卢乔·西拉，他宽容她而退位。",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gr4y1Z7kb",
+   "url": "https://www.bilibili.com/video/BV1Gr4y1Z7kb",
+   "title": "Catalina Palma Circus",
+   "by": "柔术舞艺",
+   "len": "2:18",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1M5411e7WX",
+   "url": "https://www.bilibili.com/video/BV1M5411e7WX",
+   "title": "西班牙著名次女高音Berganza贝尔冈扎各时期歌剧及音乐会收录「更新」",
+   "by": "喬治阿槑",
+   "len": "2137:53",
+   "desc": "Teresa Berganza\n贝尔冈扎（Teresa Berganza，1935- ），西班牙著名次女高音、女中音歌唱家。曾在马德里音乐学院学习钢琴，同时作为第二专业师从 E·舒曼的一个学生L·罗德琳格兹·阿兰高学习声乐。1954年在音乐学院声乐比赛中获一等奖，次年又在马德里举行首场音乐会，1957年在伊莎贝尔·卡斯特罗声乐比赛中获一等奖。在1957-1958年的演出季中，她在斯卡拉剧院饰罗西尼歌剧《奥里伯爵》中的伊莎利尔，大获成功·她在英国首演的歌剧是《费加罗的婚礼》中的凯鲁比诺，1958年夏在美国首",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SJtv6WE1J",
+   "url": "https://www.bilibili.com/video/BV1SJtv6WE1J",
+   "title": "Bico da impressora ralando na placa? Ou nos objetos de impressão? #impressao3D",
+   "by": "Calangomix",
+   "len": "2:49",
+   "desc": "Já tentou de tudo e não funcionou? Bico da impressora 3D com problema? Veja essa dica de manutenção impressora 3D que vai te ajudar de mais!!!",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kXet6gEJx",
+   "url": "https://www.bilibili.com/video/BV1kXet6gEJx",
+   "title": "Assur Semiramide  《deh!ti ferma ,ti placa 》samuel Ramey",
+   "by": "SILVIOSHEN",
+   "len": "8:41",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KkmABMEZF",
+   "url": "https://www.bilibili.com/video/BV1KkmABMEZF",
+   "title": "Tekla 曲板展开  SSTekla",
+   "by": "SST钢构人",
+   "len": "6:12",
+   "desc": "Tekla曲板展开节点应用   SSTekla",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1AbyLzyESW",
+   "url": "https://www.bilibili.com/video/BV1AbyLzyESW",
+   "title": "Chiquitita la novia - Canciones Clásicas EspañolasVII - Fernando Obradors",
+   "by": "大攀雀",
+   "len": "2:39",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13V4y1y77B",
+   "url": "https://www.bilibili.com/video/BV13V4y1y77B",
+   "title": "tekla官方研讨会尝试",
+   "by": "TeklaGHer",
+   "len": "15:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rh411b7tR",
+   "url": "https://www.bilibili.com/video/BV1rh411b7tR",
+   "title": "【4K】【中意双语】Måneskin - Torna a casa",
+   "by": "M木桩",
+   "len": "3:50",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1AN41147L2",
+   "url": "https://www.bilibili.com/video/BV1AN41147L2",
+   "title": "【阿根廷】La Konga, Luciano Pereyra - SI TE VAS (Video Oficial)",
+   "by": "brit99",
+   "len": "3:20",
+   "desc": "https://www.youtube.com/watch?v=INvYHpjmGas",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BK4y1Y7wG",
+   "url": "https://www.bilibili.com/video/BV1BK4y1Y7wG",
+   "title": "Astor Piazzola - LIBERTANGO  CANTARINA CLARINETE",
+   "by": "CLARIFLY艺术学院",
+   "len": "2:33",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ec1WzfELP",
+   "url": "https://www.bilibili.com/video/BV1Ec1WzfELP",
+   "title": "Partes da novela Cara e Coroa",
+   "by": "Gironatv",
+   "len": "1:2",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kK4y1V7LP",
+   "url": "https://www.bilibili.com/video/BV1kK4y1V7LP",
+   "title": "PEMA Automated Fabrication and Welding -TEKLA Integration",
+   "by": "miaoqq123",
+   "len": "2:4",
+   "desc": "油管搬运，方便参看",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yXEGzgEvQ",
+   "url": "https://www.bilibili.com/video/BV1yXEGzgEvQ",
+   "title": "Patricia Castillo",
+   "by": "hipsolmi",
+   "len": "0:16",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla placa de testa rigidizada"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XuXd4faaEOY",
+   "url": "https://www.youtube.com/watch?v=XuXd4faaEOY",
+   "title": "Finally, All Misunderstandings Are Cleared – The Family Comes Together for a Meal",
+   "by": "PHAT MOVIE",
+   "len": "55:19",
+   "desc": "After so many painful misunderstandings, worries, and emotional moments, the truth has finally come to light. The family can now ...",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qe4y1w7zF",
+   "url": "https://www.bilibili.com/video/BV1qe4y1w7zF",
+   "title": "Top 18 song khmer original 2020 _Best khmer song 2020",
+   "by": "账号已注销",
+   "len": "53:44",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hi4y1v7Hu",
+   "url": "https://www.bilibili.com/video/BV1Hi4y1v7Hu",
+   "title": "【印尼语中字MV】Kenangan Terindah 最美好的回忆",
+   "by": "风下之乡Robin",
+   "len": "4:11",
+   "desc": "本人自制翻译字幕。\nKenangan Terindah 发行于 2008年8月，为印尼 Samsons 乐队演唱。本MV为 2023年2月印尼男歌手 Mahen 的翻唱作品。",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WAbLzBEoE",
+   "url": "https://www.bilibili.com/video/BV1WAbLzBEoE",
+   "title": "Kỹ Sĩ Và Ánh Sao",
+   "by": "兰色忧伤",
+   "len": "3:27",
+   "desc": "https://url.cloud.huawei.com/wJFBlRdYVW\nhttps://url.cloud.huawei.com/wJFBlRdYVW",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fy4y1a7s9",
+   "url": "https://www.bilibili.com/video/BV1Fy4y1a7s9",
+   "title": "【越南MV】中文字幕《我是宝物》Em Là Châu Báu | TLinh x MCK x CB",
+   "by": "越南音乐V-POP",
+   "len": "3:6",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XL411g7VE",
+   "url": "https://www.bilibili.com/video/BV1XL411g7VE",
+   "title": "如何使用tekla创建波浪板",
+   "by": "黄老师钢结构tekla教学",
+   "len": "1:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ev411s7Zb",
+   "url": "https://www.bilibili.com/video/BV1Ev411s7Zb",
+   "title": "Một Con Vịt - Nhạc Thiếu Nhi",
+   "by": "仮面ライダー太阳之子",
+   "len": "1:52",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1LunH6uEzh",
+   "url": "https://www.bilibili.com/video/BV1LunH6uEzh",
+   "title": "【泰语中字】Cykko - ถ้าบอกว่าฉันไม่ใช่คนไทย(如果我不是泰国小哥) (Official Music Video)",
+   "by": "Thaimv泰国音乐",
+   "len": "2:56",
+   "desc": "这首歌是Cykko（CY）创作演唱的泰语说唱，2026‑10‑22正式发布MV 。创作者本人是长期生活在泰国的中国人，整首歌取材于自己真实的异国暗恋经历，也是在泰国华人圈爆火的一首作品 。\nCY常年旅居泰国，会泰语但带着外国人的口音。他喜欢上一位泰国女孩，内心却充满自卑与不安：我是中国人，不是泰国本地人，口音怪怪的，泰语说得也不够流利，那我还有追求你的资格吗？\n\nVocalist: Cykko\nLyricist: Cykko\nComposer: Cykko\nProducer: Monkey Yang,  ",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GE411C7Xs",
+   "url": "https://www.bilibili.com/video/BV1GE411C7Xs",
+   "title": "Tena ft bigdoqqq - សង្សារ_គេ_ Songsa Ke",
+   "by": "小不砸",
+   "len": "3:51",
+   "desc": "转自https://youtu.be/bu3xKd3sJO4",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ac9EYeE5B",
+   "url": "https://www.bilibili.com/video/BV1Ac9EYeE5B",
+   "title": "【汉喃字幕】Vũ Trụ Có Anh (宇宙有你) Phương Mỹ Chi (feat. Pháo) (方美芝、炮)",
+   "by": "ChaunceyTaylor",
+   "len": "3:48",
+   "desc": "本视频采用越南国语字（上）、汉喃字（中）和汉字（下）字幕。汉喃字参考越南汉喃字复兴委员会于2022年公布的《常用标准汉喃字表》，汉字翻译依照逐字对照翻译的原则进行。",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV168411W7NE",
+   "url": "https://www.bilibili.com/video/BV168411W7NE",
+   "title": "Tekla节点插件视频教程-ST106B箱形柱与钢梁连接",
+   "by": "Tekla石头哥",
+   "len": "7:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Vx411t7m8",
+   "url": "https://www.bilibili.com/video/BV1Vx411t7m8",
+   "title": "越南流行歌曲-Yêu Một Người Có Lẽ",
+   "by": "账号已注销",
+   "len": "4:7",
+   "desc": "https://youtu.be/NsGPZmB-br0\n越南流行歌曲-Yêu Một Người Có Lẽ",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u6h86jECZ",
+   "url": "https://www.bilibili.com/video/BV1u6h86jECZ",
+   "title": "Nghiêng Nước Nghiêng Thành - Bảo Anh x Masew _ Official Lyric Video Chị Chị Em E",
+   "by": "洒家是魔王",
+   "len": "2:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kq4y1W7eE",
+   "url": "https://www.bilibili.com/video/BV1Kq4y1W7eE",
+   "title": "tekla关于编号说明",
+   "by": "知牧科技学院学习中心",
+   "len": "10:56",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JT411H7mi",
+   "url": "https://www.bilibili.com/video/BV1JT411H7mi",
+   "title": "2023.04.18 如何导入DWG文件到TEKLA",
+   "by": "钢刀VIP虫",
+   "len": "6:6",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla mã bích có sườn 27"
+   ]
+  }
+ ]
+}

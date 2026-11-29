@@ -12,7 +12,11 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T32 | End plates (EP) | main session | 2026-11-28 15:50 | 2026-11-29 01:20 | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items); CI 46208334018 green; ✓ |
 | T24 | End plates (EP) | main session | 2026-11-29 01:45 | 2026-11-29 02:05 | 0.3 | 0 | 0 | - | BLOCKED: no T24 video (20 queries, 4 screened: 34 / 142); moved to the end of EP |
 | T34 | End plates (EP) | main session | 2026-11-29 02:05 | 2026-11-29 03:35 | 1.0 | 0.5 | 1 (no help page: Tekla 2023+ renamed 34) | v1: 2 (rule B configured gap for T34) | one video only; Scrape.do frames (ads, 3 frames per call); Apify account 2 HD run 0.632; v69 made two bolt groups, Tekla one (frame 4:30); CI 46218892920 red on Robolectric's Maven Central download (fixed: Google's mirror), CI 46219940960 green; ✓ |
-| T115 | End plates (EP) | main session | 2026-11-29 03:10 | 2026-11-29 03:15 | 0.1 | 0 | 0 | - | BLOCKED: no T115 video yet (Data API quota out after 5 queries; find.py 2 queries); moved to the end of EP |
+| T115 | End plates (EP) | main session | 2026-11-29 03:10 | 2026-11-29 03:15 | 0.1 | 0 | 0 | - | BLOCKED: no T115 video (Data API 5 queries, find.py 2, vsearch.py 5 queries on YouTube / Bilibili / Vimeo / tekla.com); moved to the end of EP |
+| T27s | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T65 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T97 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
+| T111 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
@@ -56,3 +60,10 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 02:21 | T34 | 837yJ6xiNrQ | 1:57 2:03 2:09 | canvas | 3 | 25 | 750 |
 | 2026-11-29 02:24 | T34 | 837yJ6xiNrQ | 2:42 2:55 3:10 | canvas | 0 | 25 | 725 |
 | 2026-11-29 02:45 | T34 | 837yJ6xiNrQ | 3:45 4:05 4:30 | canvas | 3 | 25 | 700 |
+| 2026-11-29 03:55 | T27s | (search) | tekla stiffened end plate x 10 queries (EN, ZH, RU, PL, ES, VI) | search | 0 | 30 | 670 |
+| 2026-11-29 03:55 | T65 | (search) | partial stiff end plate x 6 (EN, ZH, RU) | search | 0 | 10 | 660 |
+| 2026-11-29 03:55 | T97 | (search) | HQ end plate x 6 (EN, ZH, RU) | search | 0 | 12 | 648 |
+| 2026-11-29 03:55 | T111 | (search) | compensating flange plates x 5 (EN, ZH) | search | 0 | 10 | 638 |
+| 2026-11-29 03:55 | T24 | (search) | two sided end plate (24) x 6 (EN, ZH, RU) | search | 0 | 12 | 626 |
+| 2026-11-29 03:55 | T115 | (search) | two sided end plate (115) x 5 (EN, ZH) | search | 0 | 10 | 616 |
+| 2026-11-29 03:55 | T65 (all EP) | (search) | videos.trimble.com library search "end plate", rendered | search | 0 | 5 | 611 |

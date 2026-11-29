@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T27s, T65, T97, T111, T112, T119, T48, T50, T24 (BLOCKED 2026-11-29: no video, moved to the end), T115 (BLOCKED 2026-11-29: no video yet, moved to the end); then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T112, T119, T48, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111; then CP: T14, T2, T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -227,6 +227,20 @@ goldens, the report). Never sit idle waiting for CI.
 ## T112 · note: another renamed number (2026-11-29)
 - The catalog's T112 is "Two-sided end plate with compensating flange plates" (EP); Tekla's 2025 help `conn_112_help` is "Concrete beam-beam
   (112)". Handle as T34 (the catalog decides; older-version videos; the help page belongs to the renamed component).
+
+## Video search without the YouTube Data API (owner, 2026-11-29)
+- Owner: don't wait for the Data API quota; search by the component's Tekla name (old and new names, other languages) on YouTube,
+  Google video search, tekla.com / Tekla's own videos, Vimeo and Bilibili; at most ~30 Scrape.do credits per component; a video found =
+  do that component, none = BLOCKED, move on.
+- Tool `tools/video/vsearch.py --comp <code> --num <n> --names ... --queries ...` -> `tests/steel/videos/<code>/vsearch.json`:
+  YouTube's public results page (direct, free, parses every video), Bilibili's search API (direct, with the site's cookie), Vimeo and
+  tekla.com search (direct, Scrape.do 1 credit when refused); Google video search through Scrape.do's residential proxy (10 credits a
+  query) parsed nothing on T27s (30 credits), so it is off by default (`--sources` to add it). Trimble's video library
+  (videos.trimble.com) search returns the same featured webinars for any query, even rendered (5 credits).
+- **Result 2026-11-29:** no video for T27s (Stiffened end plate), T65 (Partial stiff end plate), T97 (HQ End plate), T111 (End plate with
+  compensating flange plates), T24, T115 (Two sided end plate): all BLOCKED, at the end of the EP list. Hits that name a similar
+  component (T27s: an API plugin "Stiffened End Plate"; T24: the 34 / 142 videos already screened) are not that component.
+  Scrape.do: 89 credits for the six (611 of 1,000 left). Videos found by keyless search: T119 (3), T50 (3).
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).
