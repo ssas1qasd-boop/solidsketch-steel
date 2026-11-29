@@ -25,7 +25,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **EP done** except BLOCKED (no video): T24, T115, T27s, T65, T97, T111, T112, T48.
 - **T14 ✓** (PR #7): Column - 2 beams (14) new generator (`web/v70/t14.js`, `FamT14.kt`); Tekla's other 14 = Joining plates (beam-beam).
 - **T2 ✓** (PR #8): Seating cap plate (2) new generator (`web/v70/t2.js`, `FamT2.kt`).
-- **Next:** CP: T27 (candidate sgBzqi2n2Yg, Gani sk, Bolted Cap Plate (27) at 04:20; v69's T27 is already close: one cap plate + bolts + stiffeners); then SD: T1002 (candidate PCsGOmzmrhU), T1020, T1026, Tcap (candidates in tests/steel/videos/<code>/vsearch.json), then SD
+- **T27 ✓** (PR #9): Bolted cap plate (27) new generator (`web/v70/t27.js`, `FamT27.kt`); one video + help page. **CP family done** (T14, T2, T27).
+- **Next:** SD: T1002 (candidate PCsGOmzmrhU, Structural Arena, 'Cap plate detail (1002)' at 03:00 / 08:51), T1020, T1026, Tcap; then Shear tabs (T146 first: two-video check only).
+- **Budgets (end of 2026-11-29):** Apify account 2 USD 3.83 of 4.00 (stopped for the month); Scrape.do ~290 credits; Gemini: every Flash model's daily quota used up (resets 08:00 UTC). (candidates in tests/steel/videos/<code>/vsearch.json), then SD
   (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.
 - **Frames:** Scrape.do ~440 credits left; Apify account 2 USD 1.26 of 4.00 (account 1 stopped at 3.85).
 
