@@ -1,12 +1,12 @@
-# Emulator UI run 46218892920 (de14dc5)
+# Emulator UI run 46219940960 (c5bc8a6)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
-- unit tests incl. UI golden (gate before the APK): failure
+- unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: success
-- connectedDebugAndroidTest exit code: 0 (152 s)
-- job time until this step: 688 s = 11.5 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (176 s)
+- job time until this step: 775 s = 12.9 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -20,107 +20,30 @@ Night mode: yes
 [ ] com.android.internal.systemui.navbar.gestural
 ```
 
-JUnit (unit + instrumented): 64 tests, 19 failed
-
-```
-com.solidsketchapp.steel.UiScreensTest.s01_main: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s05_dialog_t144: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s07_menu: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s06_dialog_t144_bolts: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s03_grid_sheet: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s02_steel_grid: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiScreensTest.s04_catalog: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.GridLabelsFollowViewTest.labelsFollowEveryViewChange: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.catalogBoxes: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.dialogT144Boxes: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.visibleGridSheet: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.visibleCatalog: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.visibleMain: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.portalSheetBoxes: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.visibleDialogT144: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.panelBoxes: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.overlayFollowsEveryCameraState: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.visiblePortalSheet: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
-
-```
-com.solidsketchapp.steel.UiGoldenTest.gridSheetBoxes: java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:14-robolectric-10818077-i7
-```
+JUnit (unit + instrumented): 64 tests, 0 failed
 
 | step | ok | ms | message |
 |---|---|---|---|
-| start | ✓ | 1528 |  |
-| steel | ✓ | 2965 |  |
-| grid | ✓ | 4982 |  |
-| orbit | ✓ | 1177 |  |
-| pan | ✓ | 1013 |  |
-| zoom | ✓ | 1185 |  |
-| column | ✓ | 1984 |  |
-| properties_apply | ✓ | 4780 |  |
-| beam | ✓ | 2358 |  |
-| properties_modify | ✓ | 3775 |  |
-| catalog | ✓ | 3308 |  |
-| endplate_dialog | ✓ | 2026 |  |
-| endplate_pick | ✓ | 3066 |  |
-| cleat_dialog | ✓ | 5481 |  |
-| save_open | ✓ | 1221 |  |
-| portal_create | ✓ | 13749 |  |
-| portal_modify | ✓ | 17584 |  |
+| start | ✓ | 2112 |  |
+| steel | ✓ | 4279 |  |
+| grid | ✓ | 5500 |  |
+| orbit | ✓ | 1016 |  |
+| pan | ✓ | 1012 |  |
+| zoom | ✓ | 1666 |  |
+| column | ✓ | 2476 |  |
+| properties_apply | ✓ | 4553 |  |
+| beam | ✓ | 2613 |  |
+| properties_modify | ✓ | 4136 |  |
+| catalog | ✓ | 3995 |  |
+| endplate_dialog | ✓ | 2364 |  |
+| endplate_pick | ✓ | 3126 |  |
+| cleat_dialog | ✓ | 6006 |  |
+| save_open | ✓ | 1341 |  |
+| portal_create | ✓ | 15784 |  |
+| portal_modify | ✓ | 21822 |  |
 
 connected.log (end):
 ```
-> Task :app:mergeDebugNativeLibs UP-TO-DATE
 > Task :app:stripDebugDebugSymbols UP-TO-DATE
 > Task :app:validateSigningDebug UP-TO-DATE
 > Task :app:writeDebugAppMetadata UP-TO-DATE
@@ -155,10 +78,11 @@ Starting 2 tests on emulator-5554 - 15
 
 emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
+emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1795921914165.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1795922753607.json
 
-BUILD SUCCESSFUL in 2m 31s
+BUILD SUCCESSFUL in 2m 55s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
