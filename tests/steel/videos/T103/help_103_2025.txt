@@ -1,0 +1,409 @@
+
+Squeezed tube (103) | Trimble Help
+      Skip to main content
+      Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+close
+web
+English
+web
+chevron_left
+English
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+Tube connections
+chevron_right
+Squeezed tube (103)
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+  Apply
+                  Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notes
+Expand
+Installation and licensing workflow
+Expand
+Get familiar with Tekla Structures
+Expand
+Create drawings
+Expand
+Share models and files
+Expand
+Plan and track projects
+Expand
+Analyze models
+Expand
+Manage Tekla Structures
+Expand
+Advanced options
+Expand
+Template attributes in drawing and report templates
+Expand
+Create models
+Expand
+System components
+Expand
+Steel components
+Expand
+Built-up components
+Expand
+Clip angle connections
+Expand
+Cold rolled connections
+Expand
+End plate connections and details
+Expand
+Frames
+Expand
+Haunch connections
+Expand
+Joist connections
+Expand
+Moment connections
+Expand
+Notch connections and details
+Expand
+Offshore connections
+Expand
+Opening connections
+Expand
+Other connections, details, and detailing tools
+Expand
+Base plates
+Expand
+Bent plate connections
+Expand
+Bracing components
+Expand
+Platework
+Expand
+Purlin connections
+Expand
+Safety details
+Expand
+Seated connections and details
+Expand
+Shear tab connections
+Expand
+Splice connections
+Expand
+Stairs, handrails and ladders
+Expand
+Stiffeners and gussets
+Expand
+Tower components
+Expand
+Tube connections
+Expand
+Squeezed tube bolted (102)
+Squeezed tube (103)
+Tube-Chamfer
+Tube-CrossingSaddle
+Tube-MitreSaddle+Hole
+Tube-Saddle+Hole
+Tube-SlottedHole
+Welded connections and details
+Expand
+Advanced steel component properties
+Expand
+Concrete components
+Expand
+        Print page
+        Print page and subpages
+                  Squeezed tube (103)
+  Modified: 31 Oct 2019
+  Tekla Structures 2025
+  2025
+Tekla Structures
+Squeezed tube (103)
+            creates a squeezed part between two tube profiles. The squeezed part can be either a
+            tube that is squeezed at one end and then welded to a plate, or a contour plate. It is
+            also possible to define a connection where no squeezed tubes or contour plates are
+            created, but the profiles are connected with cuts, fittings, and welds.
+Objects created
+Squeezed tube and/or
+                            contour plate 
+Use for
+Situation
+Description 
+Tube that
+                                        is squeezed at one end and welded to a plate. 
+Tube that
+                                        is squeezed at one end and welded to a plate. 
+Contour
+                                        plate. 
+Selection order
+Select the main part.
+Select the secondary
+                            part. 
+The squeezed part is
+                            created. 
+Picture tab
+Use the 
+Picture
+ tab to define the shape and dimensions of
+            the squeezed part, and whether the profiles are connected with a squeezed part or with
+            cuts, fittings, or welds.
+Squeezed
+                    part
+The first five
+                    options create squeezed tubes and contour plates. 
+The last six options
+                    do not create new parts but line cuts, fittings and welds. 
+Option 
+Description 
+Example 
+Default 
+Main and secondary parts are tube profiles. 
+A
+                                        plate is used as a connecting profile, with one wide end and
+                                        one parallel end. 
+A
+                                        squeezed part and a contour plate are created. 
+The tube profile reduces to a contour plate. You can define
+                                        the length of the squeezed part using dimension
+b
+. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+Same as the 
+Default
+ option. 
+Use dimensions 
+a
+ and
+b
+ to define the length of the
+                                        wide part and the parallel part of the plate. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+Use dimensions 
+a
+ and
+b
+ to define the plate length. The
+                                        plate widens along its length. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+Use dimensions 
+a
+ and
+b
+ to define the plate length. The
+                                        widening starts at the squeezed part and continues along the
+                                        contour plate. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is adapted to the main part using a
+                                        fitting and a line cut. 
+Use dimension 
+c
+ to define an offset
+                                        from the centerline of the main part (default value =
+15 mm
+). 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is adapted to the main part using a
+                                        fitting and two line cuts. 
+Use dimension 
+d
+ to define the
+                                        distance to the center of the main part. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is shortened with a fitting. 
+Optionally, the secondary part can be welded to the main
+                                        part. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is shortened with a line cut. 
+Optionally, the secondary part can be welded to the main
+                                        part. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is shortened with a line cut. 
+Optionally, the secondary part can be welded to the main
+                                        part. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+No new parts are created. 
+The secondary part is shortened with a line cut. 
+Optionally, the secondary part can be welded to main part. 
+Use dimension 
+t
+ to define the gap
+                                        between the plate and the main part. 
+Parts tab
+Use the 
+Parts
+ tab to define the thickness and width of the
+            squeezed part end. 
+Option 
+Description 
+Squeezed part
+Thickness and width of the squeezed part end. 
+The
+                                        front end of the squeezed part has the same profile as the
+                                        secondary part. 
+The
+                                        squeezed part end and the contour plate are of the same
+                                        size. 
+Option 
+Description 
+Default 
+Pos_No
+Prefix and start number for the part position number. 
+Some components have a second row of fields where you can enter the assembly position number. 
+The default part start number is defined in the 
+Components
+ settings in 
+File menu
+ > 
+Settings
+ > 
+Options
+. 
+Material
+Material grade. 
+The default material is defined in the 
+Part material
+ box in the 
+Components
+ settings in 
+File menu
+ > 
+Settings
+ > 
+Options
+. 
+Name
+Name that is shown in drawings and reports. 
+Class
+Part class number. 
+Comment
+Add a comment about the part. 
+Parameters tab
+Use the 
+Parameters
+ tab to define whether the secondary
+            part is welded to the main part, whether the secondary part, the squeezed part and the
+            contour plate are handled as a single part, and how the squeezed part is flattened. 
+Option 
+Description 
+B squeezed part
+Define how the squeezed part is flattened. 
+The options are: 
+((De – t) * pi + t ) / 2
+                                                (default) 
+(De * pi) / 2
+De
+ = secondary tube profile 
+Welding
+Define whether the
+                    secondary part is welded to the main part. 
+Option 
+Description 
+Default 
+Secondary part is welded to the main part. 
+AutoDefaults can change this option. 
+Secondary part is welded to the main part. 
+Secondary part is not welded to the main part. 
+Part
+                    add
+Define whether the
+                    secondary part, the squeezed part and the contour plate are handled as a single
+                    part. 
+Option 
+Description 
+Default 
+Secondary part, the squeezed part and the contour plate are
+                                        not handled as a single part. 
+AutoDefaults can change this option. 
+Secondary part, the squeezed part and the contour plate are
+                                        not handled as a single part. 
+Secondary part, the squeezed part and the contour plate are
+                                        handled as a single part. 
+The squeezed part gets the profile properties from the
+                                        secondary part. 
+General tab
+Click the link below to find out more: 
+General tab
+Analysis tab
+Click the link below to find out more:
+Analysis tab
+Welds
+Click the link below to find out more:
+Create welds
+Was this helpful?
+Yes
+No
+How could we improve the content?
+  Submit
+Leave this field blank
+Previous
+Next
+Table of Contents

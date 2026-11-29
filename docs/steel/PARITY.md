@@ -391,6 +391,19 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T32t · Welded tee (32) in the Shear tabs catalog (main session, 2026-11-29)
+- **Catalog:** v69 lists Tekla's Welded tee (32) twice: T32 (End plates; ✓ in v70, `web/v70/t32.js`) and T32t (Shear tabs: the ST
+  family's tab with a 12 mm "TEE FLANGE" plate, `tee: 1`). Tekla has ONE component 32.
+- **Change (`web/v70/t32t.js`; app `FamT32.applies` + `Fam.st`, `StRegen.owner`):** T32t saved after v70 (`t32: 1`, T32's defaults) is
+  built by T32's welded tee: same generator, dialog (TKD.T32t = TKD.T32), defaults and assembly rule (the tee with the secondary, as T32).
+  Older models keep v69's tab.
+- **Videos:** T32's two (YQsLNA3kXNM Tritio Darma, Jel5ROnXVHs Gani sk; tests/steel/videos/T32/VIDEO_1 / 2.txt, owner frames); no new frames.
+- **Cases** (`tools/golden/cases/t32t.js`): every T32 case repeated as T32t; each T32t golden equals its T32 twin (parts, bolts, weights,
+  NC, drawings). S9 T32t goldens change (v69's tab -> the welded tee).
+- **Owner question (not changed):** Tekla's tee is shop-welded to the MAIN part ("welded to the main part and bolted to the secondary
+  beam web"), so Tekla puts it in the main part's assembly; v70 T32 (and so T32t) puts it in the secondary's (the EP family rule). Changing
+  it would alter T32's accepted goldens (assembly marks / weights per assembly), so it waits for the owner.
+
 ## T35 · Shear Pl Simple (35) (main session, 2026-11-29)
 - **Videos:** 1 `4fnkuZZYnjs` (Tritio Darma, Tekla 2021, mm: Parts Shear Plate t 10, Btm Web Ext 10 x 100; Bolts size 12, 1 row),
   2 `0sJWxzgqeiA` (Keyack Technology Solutions, inch: "use Shear Pl Simple (35) instead of Shear plate simple (146) for skewed shear

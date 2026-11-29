@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T32t",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "As t32_std_hea300_ipe360 (Welded tee (32)), placed from the Shear tabs catalog (T32t): HEA300 column, IPE360 beam on its flange, Welded tee (32) with the defaults (tee = the IPE360 cut in half; gap 10; 2 bolts at 100 centred; 1 column 50 from the face).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t32t_std_hea300_ipe360",
+ "pageErrors": []
+}

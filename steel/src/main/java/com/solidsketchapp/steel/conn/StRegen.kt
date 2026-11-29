@@ -141,6 +141,7 @@ class StRegen(private val build: StBuild, private val booleans: BooleanEngine, p
         if (fam == "CL") return p[0]
         if (c.type == "Tsep") return if (name == "COUNTER PLATE") p.getOrNull(1) else if ((c.q["pweld"] as? JsonPrimitive)?.contentOrNull == "0") null else p[0]   // v70 C18 (web stOwner wrapper; R13: a loose plate is its own assembly)
         if ((c.type == "T133" || c.type == "T135") && name == "STUB") return p[0]
+        if (c.type == "T32t" && StBuild.jsNum(c.q["t32"] ?: JsonPrimitive("")) == 1.0 && name == "TEE") return sec   // v70 T32t: built by T32 (EP family rule: the tee goes with the secondary, as T32)
         return when (fam) {
             "EP", "CA", "BE" -> if (Regex("FRONT|STUB|STIFF|SHIM").containsMatchIn(name)) p[0] else if (p.getOrNull(2) != null && ix >= 0 && name == "END PLATE" && ix > 0) p[2] else sec
             "MF" -> if ("CONTINUITY" in name) p[0] else sec

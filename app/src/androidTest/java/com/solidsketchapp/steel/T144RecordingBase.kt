@@ -91,11 +91,12 @@ abstract class T144RecordingBase {
         for (i in 0 until m.vertexCount) for (k in 0..2) { val v = m.positions[i * 3 + k].toDouble(); lo[k] = minOf(lo[k], v); hi[k] = maxOf(hi[k], v) }
         return Vec3((lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2) }
     protected fun q(type: String, k: String): String? = mode().comps!!.conns().lastOrNull { it.type == type }?.q?.get(k)?.let { (it as? JsonPrimitive)?.contentOrNull }
-    protected fun openCatalog(search: String) {
+    /** Opens the first catalog hit for [search] (with [last], the last one: e.g. T32t "Welded tee (32)" in Shear tabs, after T32 in End plates). */
+    protected fun openCatalog(search: String, last: Boolean = false) {
         press("Components"); waitFor("the catalog") { compose.onAllNodes(hasText("Applications & components")).fetchSemanticsNodes().isNotEmpty() }
         compose.onAllNodes(hasSetTextAction())[0].performTextReplacement(search); pause(1200)
-        val all = compose.onAllNodes(hasText("Properties") and hasClickAction()); val ns = all.fetchSemanticsNodes()
-        all[ns.indices.filter { ns[it].boundsInRoot.width > 0f }.minBy { ns[it].boundsInRoot.top }].performClick()
+        val all = compose.onAllNodes(hasText("Properties") and hasClickAction()); val ns = all.fetchSemanticsNodes(); val vis = ns.indices.filter { ns[it].boundsInRoot.width > 0f }
+        all[if (last) vis.maxBy { ns[it].boundsInRoot.top } else vis.minBy { ns[it].boundsInRoot.top }].performClick()
         waitFor("the dialog") { compose.onAllNodes(hasText("Pick parts") and hasClickAction()).fetchSemanticsNodes().isNotEmpty() }; pause(1000)
     }
     /** Pick parts: the two parts at the given points (another pair if a tap missed), until a component of [type] is added. */

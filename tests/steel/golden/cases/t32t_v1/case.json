@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T32t",
+   [
+    0,
+    1
+   ],
+   {
+    "blrule": "tekla",
+    "bolt": 16,
+    "cols": 2,
+    "ext": "",
+    "extb": "",
+    "gap": 10,
+    "gauge": 50,
+    "grade": "8.8",
+    "pitch": 50,
+    "pitches": "",
+    "posV": "",
+    "refV": "Middle",
+    "rows": 2,
+    "sw": "Site",
+    "tol": 5,
+    "tprof": "",
+    "tside": "left"
+   }
+  ]
+ ],
+ "description": "As t32_v1 (Welded tee (32)), placed from the Shear tabs catalog (T32t): Video 1 (YQsLNA3kXNM, Tritio Darma, mm): UB406*140*39 main beam, UB178*102*19 secondary into its web, tops flush (built-up equivalents BI398-6.4-141.8-8.6 / BI177.8-4.8-101.2-7.9, NOT the catalog sections). Picture blank (values tried and cleared), gap default 10; tee profile = the secondary (final Parts not settled: UB178*102*19 or H-200X100X5.5X8); Secondary bolts (owner frames 05:30 / 06:00): M16, tolerance 5, Site, vertical Middle, 2 rows at 50, 2 columns at 50, the other boxes blank (defaults).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     6000
+    ],
+    "p2": [
+     0,
+     3000,
+     6000
+    ],
+    "prof": "BI398-6.4-141.8-8.6"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     5000,
+     0,
+     6000
+    ],
+    "prof": "BI177.8-4.8-101.2-7.9"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t32t_v1",
+ "pageErrors": []
+}
