@@ -306,9 +306,10 @@ goldens, the report). Never sit idle waiting for CI.
   "Column - 2 beam (14)" in Tekla 2021's catalog). Tekla 2021's other "Joining plates (14)" joins two beams (or two columns) end to end with
   plates: a different component (the CP candidates QHVImAx8X1k, e6IewHNZopI, u4dHC-IQ6MY all show it; frame sd_QHVImAx8X1k_2-20.png; Tekla
   4M8R0fyfyAY 01:20 shows both in one search). `conn_14_help` (no `_steel`) is now the concrete Corbel connection (14).
-- **Video:** `4M8R0fyfyAY` (Gani sk, "Tutorial 51 | How to Create Apex Connection", inch); VIDEO_1.txt. No second video: name searches in
-  EN / DE / ES / RU / PT / ZH on YouTube, Bilibili, Vimeo, tekla.com (30 Scrape.do credits) and Gemini checks of 4 more candidates found none.
-  Acceptance: the one video + Tekla's help page (as T101).
+- **Videos:** 1 `4M8R0fyfyAY` (Gani sk, "Tutorial 51 | How to Create Apex Connection", inch; the dialog with values), VIDEO_1.txt;
+  2 `osCPGIaVb_Y` (DECODE BD, Tekla v21.1: the 14 from the Recent list at an apex with its standard settings, 10:20-10:40; found while
+  checking T2's candidates; Apify HD frames 08:40-10:50), VIDEO_2.txt. The name searches (EN / DE / ES / RU / PT / ZH; 30 Scrape.do credits)
+  had not found it: its title names only the seating cap.
 - **v69 was wrong:** v69's CP family put one cap plate on the column top and bolted the beams' bottom flanges to it. Tekla's 14: plates 1 / 2
   = the beams' end plates back to back over the column centre (Bolts 1-2, horizontal through both); plates 3 / 4 = cap plates between the
   column and each beam (Bolts 3 / Bolts 4, through the cap plate and that beam's bottom flange); "Plate 3 + 4": 2 plates (each on its

@@ -1,0 +1,172 @@
+{
+ "component": "T2",
+ "video": "osCPGIaVb_Y",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=osCPGIaVb_Y",
+  "start": "8:40",
+  "end": "10:50",
+  "every": 10,
+  "maxFrames": 14,
+  "quality": "hd"
+ },
+ "cap": 0.7,
+ "run": "ZqUZ5hGtSX5KZXF9J",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.656,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 14,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 1.9201193151192295,
+ "items": [
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 520,
+   "ts": "0:08:40",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-08-40.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 530,
+   "ts": "0:08:50",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-08-50.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 540,
+   "ts": "0:09:00",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-00.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 550,
+   "ts": "0:09:10",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-10.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 560,
+   "ts": "0:09:20",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-20.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 570,
+   "ts": "0:09:30",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-30.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 580,
+   "ts": "0:09:40",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-40.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 590,
+   "ts": "0:09:50",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-09-50.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 600,
+   "ts": "0:10:00",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-00.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 610,
+   "ts": "0:10:10",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-10.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 620,
+   "ts": "0:10:20",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-20.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 630,
+   "ts": "0:10:30",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-30.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 640,
+   "ts": "0:10:40",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-40.jpg"
+  },
+  {
+   "videoId": "osCPGIaVb_Y",
+   "t": 650,
+   "ts": "0:10:50",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "osCPGIaVb_Y_0-10-50.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "osCPGIaVb_Y",
+   "title": "3. Modeling End Bay with Seating Cap Connection in Tekla Structure v21.1",
+   "frames": 14,
+   "every": 10,
+   "source": "media",
+   "resolution": "640x360",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 5532392,
+   "proxy": "residential",
+   "variableCostUsd": 0.061679,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

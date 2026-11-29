@@ -360,6 +360,80 @@
     "noWarning": "Tekla shows only the pick prompts and selection counts on the status bar, no warning"
    }
   },
+  "t14_v2": {
+   "k": "T14",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       7416.585232580489
+      ],
+      "p2": [
+       5977.168188550473,
+       0,
+       6893.65077609454
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       7416.585232580489
+      ],
+      "p2": [
+       -5977.168188550473,
+       0,
+       6893.65077609454
+      ]
+     }
+    ]
+   ],
+   "q": {},
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    -8.72,
+    0,
+    7108.67
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "10:40",
+      "where": "frame osCPGIaVb_Y_0-10-40.jpg (status bar not readable at 640 x 360)",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "not readable (10:40: the component's yellow selection lines)",
+    "noWarning": "No warning readable in the frames"
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [

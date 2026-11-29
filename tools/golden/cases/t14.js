@@ -38,4 +38,17 @@ module.exports = [
     conns: [['T14', [0, 1, 2], { t1: 7.9375, t2: 7.9375, t3: 14.2875, t4: 14.2875, cpt: '2 plates', et1: 0, et2: 0, eb1: 1.5875, eb2: 1.5875, co3: -3.175, co4: -3.175, ci3: 1.5875, ci4: 1.5875,
       bolt: 20, tol: 1.5875, rows: 4, pitch: 76.2, pitches: '', e: 50.8, cols: 2, gauge: 88.9, b3n: 2, b3p: 88.9, b3e: 50.8, b3c: 2, b3g: 101.6, b4n: 2, b4p: 88.9, b4e: 50.8, b4c: 2, b4g: 101.6 }]],
   },
+  {
+    name: 't14_v2',
+    description: 'Video 2 (osCPGIaVb_Y, DECODE BD, "Modeling End Bay with Seating Cap Connection", Tekla v21.1): Column - 2 beam (14) picked from the catalog\'s Recent list (10:20) at the apex over an interior column, with its standard settings (no dialog shown); frame 10:40 (Apify HD 640 x 360, elevation): two end plates back to back between the rafters, bolts through them in the rafters\' upper half, thin cap plates on the column top, 2 bolts along each rafter on each side. Profiles never named (HEA300 column / IPE400 rafters falling 5 deg stand in, NOT from the video; slope estimated from the frame).',
+    videoFaithful: true,
+    videoStatus: {
+      tekla: [{ t: '10:40', where: 'frame osCPGIaVb_Y_0-10-40.jpg (status bar not readable at 640 x 360)', text: '' }],
+      expect: [],
+      symbol: 'not readable (10:40: the component\'s yellow selection lines)',
+      noWarning: 'No warning readable in the frames',
+    },
+    members: [COL('HEA300'), beam('IPE400', 400, -5, 1, 15, 145, 6000), beam('IPE400', 400, -5, -1, 15, 145, 6000)],
+    conns: [['T14', [0, 1, 2], {}]],
+  },
 ];
