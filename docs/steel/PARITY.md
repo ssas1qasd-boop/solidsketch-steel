@@ -57,7 +57,7 @@ Each section covers one connection where v69 differs from Tekla (shown by `tests
 ## Group 1 Tekla parity: the two-video method (owner standing rule, 2026-11-28)
 **Scope:** Group 1 is End plates (23), Shear tabs (32) and Clip angles (10): 65 components (`tk_catalog.json`).
 - **Order (owner, 2026-11-28), family by family; a family is finished before the next starts:**
-  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2, T27; then SD: T1002, T1020, T1026, Tcap.
+  1. **End plates:** T144 (done 2026-11-28), then EP: T142, T101, T29, T32, T34, T119, T50, then the BLOCKED ones (no video, 2026-11-29): T24, T115, T27s, T65, T97, T111, T112, T48; then CP: T14 (✓ 2026-11-29), T2 (✓ 2026-11-29), T27; then SD: T1002, T1020, T1026, Tcap.
   2. **Shear tabs:** T146 first, then T35, T34s, T103, T118; T36, T147, T149, T38t; T81, T184, T185, T185s, T39f; T17, T32t, T38, T40s, T43w, T64, T80; then column / tube: T182, T186, T187, T188, T41s, T129, T131, T47, T189; then T43 (MF), T46 (TU).
   3. **Clip angles:** T141 first, then T143, T3, T31, T82, T116, T25, T33, T117, T44.
   - A **BLOCKED** component (cause written in TIMES.md "blocked by") moves to the end of its family's list.
@@ -343,6 +343,9 @@ goldens, the report). Never sit idle waiting for CI.
 - **Goldens** (`tools/golden/cases/t2.js`): std / odd / sloped (10 deg) / no end plate / rising (5 deg) + t2_v1 / t2_v2: rule B 0, app = web.
   The S8 t2 comp goldens (standard / odd / skewed / sloped / gx_gy_ext: a beam running on over the column head) change from v69's plate to
   Tekla's 2 (green); v69's keys gx / gy / ext / tp no longer apply there.
+
+- **Status: ✓** (2026-11-29): CI 46261116957 on 98c5074 green, both recordings to the end, parity PNGs t2_v1 / t2_v2; delivered
+  through PR #8 (merge commit).
 
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
