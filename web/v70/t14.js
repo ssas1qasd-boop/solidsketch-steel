@@ -9,7 +9,7 @@
   // ('t14: 1', three parts); older models keep v69's cap plate.
   Object.assign(CONN.T14.def, { t14: 1, t1: 10, t2: 10, b1: '', h1: '', b2: '', h2: '', t3: 15, t4: 15, b3: '', b4: '', cpt: '2 plates',
     et1: 0, et2: 0, eb1: 0, eb2: 0, gep: 0, co3: 0, co4: 0, ci3: 0, ci4: 0,
-    rows: 2, pitch: 70, pitches: '', e: 50, cols: 2, gauge: 100, b3n: 2, b3p: 70, b3e: 40, b3c: 2, b3g: 100, b4n: 2, b4p: 70, b4e: 40, b4c: 2, b4g: 100 });
+    rows: 2, pitch: 70, pitches: '', e: 50, cols: 2, gauge: '', b3n: 2, b3p: 70, b3e: 40, b3c: 2, b3g: '', b4n: 2, b4p: 70, b4e: 40, b4c: 2, b4g: '' });   // spacing across blank = the width less 2 x max(35, 1.5 d)
   Object.assign(ST_LBL, { t14: 'Column - 2 beams (14) as Tekla (end plates + cap plates)', t1: 'Plate 1 (end plate, beam 1) thickness', t2: 'Plate 2 (end plate, beam 2) thickness',
     b1: 'Plate 1 width', h1: 'Plate 1 height', b2: 'Plate 2 width', h2: 'Plate 2 height', t3: 'Plate 3 (cap plate, beam 1) thickness', t4: 'Plate 4 (cap plate, beam 2) thickness',
     b3: 'Plate 3 width', b4: 'Plate 4 width', cpt: 'Plate 3 + 4', et1: 'Plate 1 top beyond the beam top', et2: 'Plate 2 top beyond the beam top', eb1: 'Plate 1 bottom beyond the beam bottom',
@@ -23,7 +23,7 @@
     const capBolts = (k, which) => ({ name: 'Bolts ' + which, pic: 'bolts', dims: [
       TKF(k + 'e', '3', { at: [8, 18], tip: 'Bolt edge distance from the cap plate\'s outer end' }), TKF(k + 'n', '4', { at: [8, 50], tip: 'Number of bolts along the beam' }),
       TKF(k + 'p', '5', { at: [8, 66], tip: 'Bolt spacing along the beam' }), TKF(k + 'c', '4', { at: [64, 95], tip: 'Number of bolts across the beam' }),
-      TKF(k + 'g', '5', { at: [83, 95], tip: 'Bolt spacing across the beam' })], groups: basic() });
+      TKF(k + 'g', '5', { at: [83, 95], ph: 'auto', tip: 'Bolt spacing across the beam (blank = the narrower of the beam flange and the cap plate, less 2 x max(35, 1.5 d))' })], groups: basic() });
     TKD.T14 = { help: 'conn_14_help_steel', tabs: [
       { name: 'Picture', pic: 'apex', dims: [
         TKF('et1', '1', { at: [8, 14], tip: 'Plate 1 top beyond the beam 1 top (negative = below)' }), TKF('et2', '1', { at: [88, 14], tip: 'Plate 2 top beyond the beam 2 top' }),
@@ -38,7 +38,7 @@
       { name: 'Bolts 1-2', pic: 'bolts', dims: [
         TKF('e', '6', { at: [8, 18], tip: 'Vertical bolt group position: from the beam top to the uppermost bolt' }), TKF('rows', '4', { at: [8, 50], tip: 'Number of bolts, vertical' }),
         TKF('pitch', '5', { at: [8, 66], tip: 'Bolt spacing, vertical' }), TKF('pitches', '5', { type: 'list', at: [8, 34], tip: 'Bolt spacing, vertical (one value per space)', ph: 'e.g. 75 75' }),
-        TKF('cols', '4', { at: [64, 95], tip: 'Number of bolts, horizontal' }), TKF('gauge', '5', { at: [83, 95], tip: 'Bolt spacing, horizontal' })], groups: basic() },
+        TKF('cols', '4', { at: [64, 95], tip: 'Number of bolts, horizontal' }), TKF('gauge', '5', { at: [83, 95], ph: 'auto', tip: 'Bolt spacing, horizontal (blank = the end plate width less 2 x max(35, 1.5 d))' })], groups: basic() },
       capBolts('b3', '3'), capBolts('b4', '4'), tkWeldsTab()].filter(Boolean) };
   }
   {
@@ -93,14 +93,14 @@
       const tkL = q.blrule === 'tekla', bTop = Math.min(zAt(G1, G1.topP, x1o), zAt(G2, G2.topP, x2o));
       let n = Math.max(1, num(q.rows, 2) | 0); const ps = v49Pitches(q, n); if (String(q.pitches || '').trim()) n = ps.length + 1;
       const ys = [bTop - num(q.e, 50) * U]; for (let i = 1; i < n; i++) ys.push(ys[i - 1] - (ps[i - 1] || ps[ps.length - 1] || 70) * U);
-      const nc = Math.max(1, num(q.cols, 2) | 0), gg = num(q.gauge, 100) * U;
+      const edg = Math.max(35, 1.5 * q.bolt), nc = Math.max(1, num(q.cols, 2) | 0), gg = num(q.gauge, Math.max(0, Math.min(bw1, bw2) / U - 2 * edg)) * U;
       const grip12 = t1 + t2 + gep + (tkL ? 0 : 2 * U), bl12 = [];
       for (const z of ys) for (let j = 0; j < nc; j++) bl12.push(F.P(x1o + (tkL ? 0 : 0.1 * U), (j - (nc - 1) / 2) * gg, z));
       const B12 = stBolts(bl12, Xd.clone().negate().toArray(), q.bolt, grip12, U);
       for (const hc of B12.holes) { ep1 = ep1.subtract(hc); ep2 = ep2.subtract(hc); }
       // ---- Bolts 3 / 4: through the cap plate and the beam's bottom flange (heads under the cap plate)
       const capBolts = (S, G, Rr, k, bid) => {
-        const nb = Math.max(1, num(q[k + 'n'], 2) | 0), pb = num(q[k + 'p'], 70) * U, eb = num(q[k + 'e'], 40) * U, cb = Math.max(1, num(q[k + 'c'], 2) | 0), gb = num(q[k + 'g'], 100) * U;
+        const nb = Math.max(1, num(q[k + 'n'], 2) | 0), pb = num(q[k + 'p'], 70) * U, eb = num(q[k + 'e'], 40) * U, cb = Math.max(1, num(q[k + 'c'], 2) | 0), gb = num(q[k + 'g'], Math.max(0, Math.min(Rr.b, S.W / U) - 2 * edg)) * U;
         const grip = S.t + Rr.tf * U + (tkL ? 0 : 2 * U), bl = [];
         let dir, P0;
         if (S.one) {   // 1 plate: vertical bolts along the beam's plan direction from the plate's outer end

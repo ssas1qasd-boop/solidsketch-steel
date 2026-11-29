@@ -26,7 +26,7 @@ object FamT14 {
         val v = if (e.isString) com.solidsketchapp.steel.model.StGrid.jsNumber(e.content) else (e.content.toDoubleOrNull() ?: Double.NaN); return if (v.isFinite()) v else d }
 
     private class G(val r: MemberFrame, val d: D3, val up: D3, val bot: D3, val topP: D3)
-    private class Cap(val fi: Joints.Frame3, val sIn: Double, val sOut: Double, val t: Double, val k: Double, val one: Boolean, val plate: com.solidsketchapp.core.api.Mesh)
+    private class Cap(val fi: Joints.Frame3, val sIn: Double, val sOut: Double, val t: Double, val k: Double, val one: Boolean, val plate: com.solidsketchapp.core.api.Mesh, val w: Double)
 
     /** Returns false when the beams are not on opposite sides of the column (then v69's cap plate runs). */
     fun gen(x: FamCtx): Boolean {
@@ -58,14 +58,14 @@ object FamT14 {
             fun s(xp: Double) = (xp - ((g.bot - top) dot xd)) / (g.d dot xd)
             val fi = Joints.Frame3(g.bot.add(g.d, s(0.0)), g.d, yi)
             val za = zAt(g, g.bot, xa); val zb = zAt(g, g.bot, xb)
-            return Cap(fi, s(xIn) - s(0.0), s(xOut) - s(0.0), t, k, false, quad(xa, xb, za - k, zb - k, za, zb, w))
+            return Cap(fi, s(xIn) - s(0.0), s(xOut) - s(0.0), t, k, false, quad(xa, xb, za - k, zb - k, za, zb, w), w)
         }
         val s3: Cap; val s4: Cap?; var zCap = 0.0
         if (!one) { s3 = side(g1, 1, t3, num(x, "co3", 0.0), num(x, "ci3", 0.0), num(x, "b3", 0.0)); s4 = side(g2, -1, t4, num(x, "co4", 0.0), num(x, "ci4", 0.0), num(x, "b4", 0.0)) }
         else {   // 1 plate: horizontal, under the lower of the two beams' bottoms over the column
             val co = num(x, "co3", 0.0); val w = if (num(x, "b3", 0.0) > 0) num(x, "b3", 0.0) else cY + 2 * co
             zCap = minOf(zAt(g1, g1.bot, 0.0), zAt(g1, g1.bot, cX / 2 + co), zAt(g2, g2.bot, 0.0), zAt(g2, g2.bot, -cX / 2 - co))
-            s3 = Cap(f, 0.0, 0.0, t3, 0.0, true, f.box(-cX / 2 - co, cX / 2 + co, -w / 2, w / 2, zCap - t3, zCap)); s4 = null
+            s3 = Cap(f, 0.0, 0.0, t3, 0.0, true, f.box(-cX / 2 - co, cX / 2 + co, -w / 2, w / 2, zCap - t3, zCap), w); s4 = null
         }
         // ---- plates 1 / 2: the end plates between the beam's bottom face - eb and top face + et (h given: from the top down)
         val bw1 = num(x, "b1", r1.b); val bw2 = num(x, "b2", r2.b); val h1 = num(x, "h1", 0.0); val h2 = num(x, "h2", 0.0)
@@ -81,13 +81,13 @@ object FamT14 {
         var n = max(1, num(x, "rows", 2.0).toInt()); val ps = Fam.pitches(x, n); if (x.s("pitches").trim().isNotEmpty()) n = ps.size + 1
         val ys = ArrayList<Double>(); ys += bTop - num(x, "e", 50.0)
         for (i in 1 until n) ys += ys[i - 1] - (ps.getOrNull(i - 1)?.takeIf { it != 0.0 } ?: ps.lastOrNull()?.takeIf { it != 0.0 } ?: 70.0)
-        val nc = max(1, num(x, "cols", 2.0).toInt()); val gg = num(x, "gauge", 100.0)
+        val edg = max(35.0, 1.5 * x.n("bolt")); val nc = max(1, num(x, "cols", 2.0).toInt()); val gg = num(x, "gauge", max(0.0, min(bw1, bw2) - 2 * edg))
         val grip12 = t1 + t2 + gep + (if (tkL) 0.0 else 2.0)
         val bl12 = ArrayList<D3>(); for (z in ys) for (j in 0 until nc) bl12 += f.p(x1o + (if (tkL) 0.0 else 0.1), (j - (nc - 1) / 2.0) * gg, z)
         val b12 = x.group(bl12, -xd, x.n("bolt"), grip12)
         // ---- Bolts 3 / 4: through the cap plate and the beam's bottom flange (heads under the cap plate)
         fun capBolts(s: Cap, g: G, k: String, bid: String): BoltGroup {
-            val nb = max(1, num(x, k + "n", 2.0).toInt()); val pb = num(x, k + "p", 70.0); val eb = num(x, k + "e", 40.0); val cb = max(1, num(x, k + "c", 2.0).toInt()); val gb = num(x, k + "g", 100.0)
+            val nb = max(1, num(x, k + "n", 2.0).toInt()); val pb = num(x, k + "p", 70.0); val eb = num(x, k + "e", 40.0); val cb = max(1, num(x, k + "c", 2.0).toInt()); val gb = num(x, k + "g", max(0.0, min(g.r.b, s.w) - 2 * edg))
             val grip = s.t + g.r.tf + (if (tkL) 0.0 else 2.0); val bl = ArrayList<D3>(); val dir: D3
             if (s.one) { val sg = if (g === g1) 1 else -1; val xo = sg * (cX / 2 + num(x, "co3", 0.0))
                 for (i in 0 until nb) for (j in 0 until cb) bl += f.p(xo - sg * (eb + i * pb), (j - (cb - 1) / 2.0) * gb, zCap - s.t - (if (tkL) 0.0 else 0.1)); dir = zd }
