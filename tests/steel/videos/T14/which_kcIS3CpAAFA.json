@@ -1,0 +1,44 @@
+{
+ "url": "https://www.youtube.com/watch?v=kcIS3CpAAFA",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "components": [
+    {
+     "title_as_shown": "PEB Member",
+     "t": "01:24",
+     "parts_picked": "Two points (bottom and top of the column)",
+     "dialog_tabs": [
+      "Parameters",
+      "Parts",
+      "Assembly"
+     ]
+    },
+    {
+     "title_as_shown": "PEB Base Plate",
+     "t": "03:53",
+     "parts_picked": "Column, then a point for position",
+     "dialog_tabs": []
+    },
+    {
+     "title_as_shown": "PEB End Plate to Flange Rotated",
+     "t": "04:31",
+     "parts_picked": "Rafter, then Column",
+     "dialog_tabs": [
+      "Picture",
+      "Bolts",
+      "Parts",
+      "Para"
+     ]
+    },
+    {
+     "title_as_shown": "PEB Member Updater",
+     "t": "05:03",
+     "parts_picked": "Column and Rafter",
+     "dialog_tabs": []
+    }
+   ],
+   "notes": "The components are applied twice in the video to create two separate interior columns. The details provided represent the first instance of each application. Dialog tabs are only listed for components where the dialog window was opened."
+  }
+ ]
+}
