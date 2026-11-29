@@ -140,6 +140,11 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
   marked a per-minute limit as daily and skipped gemini-3.6-flash on 2026-11-28 while it still had requests.
 - **Quota used up mid-component:** work on code, goldens and CI until the daily reset at 10:00 Cairo time (08:00 UTC), then continue the reads.
 - **(Until 2026-11-29) Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
+- **Scrape.do works for frames (owner, 2026-11-29): use it** for every frame the components need (`tools/video/sdframe.py`). Known limits:
+  some videos fail with 502 ROTATION_FAILED (not charged; the tool retries 3 times; calls longer than about 20 s of browser time always
+  fail, so the tool sends at most 3 timestamps per call); monetized videos play a pre-roll ad first (the tool skips it); some calls
+  return no frame (status 200, charged): retry those timestamps in a later call. Videos it never gets: frames from Gemini reads
+  ("read without frames") or the owner.
 - **Frames through Scrape.do (owner, 2026-11-29; replaces the line above for frames and Apify while its credits last):** the owner asked
   for a test of the two new keys (a YouTube frame at a timestamp: JS render + residential proxy, seek, pause, screenshot), once each:
   `SCRAPEDO_API_KEY` **works**; `HASDATA_API_KEY` answered **504 Gateway Time-out** (one call, not retried). Use `tools/video/sdframe.py`:
@@ -169,6 +174,17 @@ goldens, the report). Never sit idle waiting for CI.
 - **No video found:** 20 YouTube Data API queries (English, Russian, Chinese, Vietnamese; `youtube_search.json`), `find.py`, 4 candidates
   screened (`screen.json`): 837yJ6xiNrQ uses **34** (01:12-02:35, kept for T34), _Au1wpEDNzw and YCIyLguxW8c use **142**, J2OINltOa4I's
   description says 142. Moved to the end of the EP list (Group 1 rule: BLOCKED). Retry later with new searches, or the owner's video.
+
+## T34 · Two side end plate (34): the catalog decides which component (owner, 2026-11-29)
+- **Catalog:** `tk_catalog.json` and v69's TK list: **T34 = "Two side end plate"** (End plates, EP, picks main + secondary + secondary,
+  `two: 1`); a separate **T34s = "Shear plate (34)"** (Shear tabs, ST). T34 therefore follows the two-sided end plate.
+- **Rename:** Tekla's current help `conn_34_help` (2023, 2025) is "Shear plate (34)": Tekla reused the number 34 for the shear plate (our
+  T34s); the 2017-2022 help pages answer 404. The two-sided end plate "Two Side Endplate (34)" is seen in Tekla 2020 (video 1: dialog title,
+  catalog entry). So T34 uses **Tekla 2020 videos**; the 2023 / 2025 help page is for the renamed component and is used for T34s, not T34.
+  The delivery report notes the rename.
+- **Video 1:** 837yJ6xiNrQ (Builder's Code MM, Tekla 2020, mm): `tests/steel/videos/T34/VIDEO_1.txt` (values read from Scrape.do frames).
+  Dialog: Picture (column 1 between beams 2 and 3; per side outer / inner top fields, bottom, gap, offset), Parts, Parameters, General,
+  Bolts (two groups, group 2 blank = group 1), Copes 2, Copes 3, Design, Analysis.
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).
