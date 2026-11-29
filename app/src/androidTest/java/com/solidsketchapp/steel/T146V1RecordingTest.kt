@@ -26,9 +26,9 @@ class T146V1RecordingTest : T142RecordingBase() {
             openCatalog("146")   // by number: "Shear plate simple" also finds Shear plate simple (35)
             tab("Plates"); field("t", "12"); field("tb", "150"); shot("dialog146_plates")
             tab("Bolts"); field("rows", "2"); field("pitch", "70"); field("e", "40"); field("cols", "2"); field("pitchH", "55"); shot("dialog146_bolts")
-            // seen from above: the main beam's and the secondary's top flanges
+            // seen from above: the main beam's (+y side: -y runs off the screen towards the camera) and the secondary's top flanges
             val cam = { look(Vec3(800.0, 0.0, 4000.0), Vec3(0.25, -0.45, 1.0), 6000.0) }
-            val pairs = listOf(-1500.0 to 2000.0, -1800.0 to 2500.0, -1200.0 to 1600.0, -2100.0 to 3000.0).map { (my, bx) -> Vec3(0.0, my, 4000.0) to Vec3(bx, 0.0, 4000.0) }
+            val pairs = listOf(700.0 to 1500.0, 1000.0 to 2000.0, 500.0 to 1200.0, 1300.0 to 2500.0).map { (my, bx) -> Vec3(0.0, my, 4000.0) to Vec3(bx, 0.0, 4000.0) }
             pickParts("T146", cam, pairs)
             assertTrue("tab ${count("SHEAR TAB")}", count("SHEAR TAB") == 1)
             views(c, "v1", 1000.0)
