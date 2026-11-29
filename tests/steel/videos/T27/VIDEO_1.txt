@@ -1,0 +1,20 @@
+T27 · Bolted cap plate (27) · VIDEO 1 (the only one readable; acceptance with Tekla's help page conn_27_help_bolted_cap_plate)
+URL: https://www.youtube.com/watch?v=sgBzqi2n2Yg  (Gani sk, "Tekla Structures Tutorial 47 | How to Create Bolted Cap Plate", inch)
+Reads: gemini-3.5-flash component list (which_sgBzqi2n2Yg.json: Bolted Cap Plate (27) at 04:20, picks right beam, column, left beam); Apify
+HD frames 04:00-06:10 every 10 s (frames/sgBzqi2n2Yg_*.jpg, 640 x 350). The day's Gemini quota was used up: no pass-1 read; the values
+below are read from the frames.
+Catalog search "27" (04:00): Bolted Cap Plate (27) and Stiffened end plate (27) (our T27s). Dialog "Tekla Structures  Bolted Cap Plate (27)"
+(04:20-06:10); tabs Picture, Parts, Parameters, General, Bolts, Stiffeners.
+Geometry (04:10 / 06:10): two beams meeting end to end over the column top, one base plate under the joint, bolts through the beams' bottom
+flanges; no stiffeners visible.
+Values (frames):
+- Picture (04:20): all offsets 0.
+- Parts (04:50): Base Plate t 1/2, b 8", h 1'-5"; Stiffeners blank.
+- Bolts (06:00): 3/4, Default, tolerance 1/16, thread in mat Yes, Site; vertical Middle, 2 at 4"; horizontal Middle, 4 at 3" 6" 3"; Edge
+  Tolerance for Deleting Bolts 1"; Eliminate Bolts blank.
+- Status: "Pick main part" (04:00); symbol green (06:10).
+Profiles not readable (HEA300 / IPE400 stand in; IPE400 so that the 4" gauge clears the 1" edge tolerance, as wide-flange beams).
+Second video: osCPGIaVb_Y (DECODE BD) used Bolted Cap Plate (27) before 08:40 (its Recent list), but the Apify run for 06:20-08:40 came
+back as 160 x 90 storyboard frames (not readable) and Apify reached USD 3.83 of 4.00 this month: not used.
+Result (t27_v1): base plate 12.7 x 203.2 x 431.8, 2 x 2 M20 per beam (2 across at 101.6; along 76.2 / 152.4 / 76.2, the joint between);
+rule B 0; rule check green.

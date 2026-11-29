@@ -347,6 +347,20 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status: ✓** (2026-11-29): CI 46261116957 on 98c5074 green, both recordings to the end, parity PNGs t2_v1 / t2_v2; delivered
   through PR #8 (merge commit).
 
+## T27 · Bolted cap plate (27): one video + Tekla's help page (main session, 2026-11-29)
+- **Video:** `sgBzqi2n2Yg` (Gani sk, Tutorial 47, inch; Apify HD frames 04:00-06:10, values read from the frames: the Gemini quota was used
+  up); VIDEO_1.txt; help `conn_27_help_bolted_cap_plate`. A second use in osCPGIaVb_Y (DECODE BD) could not be read (storyboard frames
+  only; Apify at USD 3.83 of 4.00).
+- **v69 was wrong:** a cap plate with stiffeners on ONE beam (picks column, beam). Tekla's 27 ("a column or a beam to a maximum of 10
+  beams using a base plate"): one base plate on the column top under the beams (two meeting end to end in the video; picks beam, column,
+  beam), a bolt grid (across / along the beams, Middle / Middle) through the plate and the beams' bottom flanges; a bolt with no flange over
+  it within the edge tolerance is deleted. New generator: web `web/v70/t27.js`, app `FamT27.kt`; the catalog's pick list becomes main + 2
+  secondaries (the column found among the three parts, so the video's order works). Not built: stiffeners (W profiles), corner cuts,
+  condensation holes. Only for components saved after v70 (`t27: 1`, three parts, one vertical); the two-part S8 cases keep v69.
+- **Defaults:** base plate 20 over the column (Picture 4 / 3 offsets 0), bolts 2 across (blank = the narrowest flange less 2 x max(35, 1.5 d)),
+  4 along (blank = even over the plate less 2 x 40), edge tolerance 25.
+- **Goldens** (`tools/golden/cases/t27.js`): std / odd / main part a beam / given size + t27_v1: rule B 0, app = web; S8 unchanged.
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)
