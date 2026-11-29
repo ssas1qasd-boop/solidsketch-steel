@@ -9,7 +9,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T101 | End plates (EP) | main session | 2026-11-28 12:36 | 2026-11-28 13:20 | 0.6 | 0.2 | 1 (+ Tekla help page) | v1: 3 | delivered from 64f0c85 (CI 46147687451); no second video (34 queries, 20 screened); profiles and the horizontal bolt count not readable without frames (screenshot API blocked by YouTube: Error 153 / Video unavailable) |
 
 | T29 | End plates (EP) | main session | 2026-11-28 13:20 | 2026-11-28 15:45 | 1.6 | 0.8 | 2 | v1: 3, v2: 1 | Apify HD frames USD 0.632 (v1 08:26-09:08); owner frames for v2 and v1 08:24 / 09:05 |
-| T32 | End plates (EP) | main session | 2026-11-28 15:50 | (CI pending) | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items) |
+| T32 | End plates (EP) | main session | 2026-11-28 15:50 | 2026-11-29 01:20 | | | 2 | v1: 4 owner frames, v2: 4 owner frames | v69 had T32 as an end plate; Tekla's 32 is a Welded tee (new generator, web + app FamT32); Apify at the USD 4 stop (3.85): owner frames; full suite ok on 28f2c7a (only the parked C06 items); CI 46208334018 green; ✓ |
 
 ## Apify Frameskim ledger
 (owner rule 2026-11-28: stop at USD 4.00 of 5.00 a month, then phone screenshots; tools/video/frameskim.py writes this)
