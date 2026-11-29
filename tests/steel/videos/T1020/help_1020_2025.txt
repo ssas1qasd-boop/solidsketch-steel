@@ -1,0 +1,316 @@
+LProf base detail (1020) | Trimble Help
+Skip to main content
+Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+closewebEnglish
+webchevron_leftEnglish
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+End plate connections and details
+chevron_right
+LProf base detail (1020)
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+Apply
+Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+Seating cap plate (2)
+Column - 2 beams (14)
+Two-sided end plate (24)
+Stiffened end plate (27)
+End plate (29)
+Spacer plate (48)
+Double plate (50)
+Partial stiff end plate (65)
+HQ End plate (97)
+End plate (101)
+End plate with compensating flange plates (111)
+Two-sided end plate with compensating flange plates (112)
+Two sided end plate (115)
+Stub connection (119)
+Two sided end plate (142)
+End plate (144)
+End plate detail (1002)
+Connection plate (1026)
+Cap plate detail
+Bolted cap plate (27)
+Simple end plate (32)
+Two side end plate (34)
+LProf base detail (1020)
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+Print page
+Print page and subpages
+LProf base detail (1020)
+Modified: 12 Aug 2025
+Tekla Structures 2025
+2025
+Tekla Structures
+LProf base detail
+(1020) adds a cleat profile to the end of a beam or a column to provide a
+base for a connection.
+Objects created
+Cleat profile
+Bolts
+Welds
+Use for
+Situation
+Description
+Cleat profile
+is added to the end of a beam.
+Selection order
+Select the main part (beam
+or column that has a C or compound C profile).
+Pick a position on the
+beam or column.
+The detail is created
+automatically when you pick the position.
+Part identification key
+Description
+1
+Cleat profile
+Picture tab
+Use the Picture tab to define the cleat profile
+clearance from the main part.
+Cleat profile clearance
+Description
+Default
+1
+Clearance
+between the bottom of the cleat profile and the end of
+the beam or column.
+20 mm
+Parts tab
+Use the
+Parts tab to define the part properties.
+Part
+Option
+Description
+Default
+Cleat profile
+Select the profile from the profile catalog.
+L 100*100*10
+Option
+Description
+Default
+Pos_No
+Prefix and start number for the part position number.
+Some components have a second row of fields where you can enter the assembly position number.
+The default part start number is defined in the
+Components settings in
+File menu > Settings > Options.
+Material
+Material grade.
+The default material is defined in the
+Part material box in the
+Components settings in
+File menu > Settings > Options.
+Name
+Name that is shown in drawings and reports.
+Parameters tab
+Use the Parameters tab to define the cleat profile
+location, edge distance, and whether holes or bolts are created.
+Cleat location
+Option
+Description
+Default
+Cleat
+profile is created on both sides.
+AutoDefaults can change this option.
+Cleat
+profile is created on the right side.
+Cleat
+profile is created on the left side.
+Create bolts or holes
+Option
+Description
+Default
+Holes are created in the cleat legs that form the
+base.
+AutoDefaults can change this option.
+Bolts are created in the cleat legs that form the
+base.
+Cleat edge distance
+Description
+Default
+1
+Distance of the cleat from the edge of the beam or column
+flange.
+Profile height – 2*(flange t + r + 10 mm)
+Bolts tab
+Use the Bolts tab to define the bolt group dimensions
+and bolt properties.
+Bolt group dimensions
+Description
+1
+Bolt edge distance.
+Edge distance is the distance from the center of a bolt to the edge of the part.
+2
+Number of bolts.
+3
+Bolt spacing.
+Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values.
+Description
+1
+Bolts to base. Define the distance from the back of the
+cleat to the bolts in the leg of the cleat.
+2
+Number of bolts.
+3
+Bolt spacing.
+Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values.
+Bolt basic properties
+Option
+Description
+Default
+Bolt size
+Bolt diameter.
+Available sizes are defined in the bolt assembly catalog.
+Bolt standard
+Bolt standard to be used inside the component.
+Available standards are defined in the bolt assembly catalog.
+Tolerance
+Gap between the bolt and the hole.
+Thread in mat
+Defines whether the thread may be within the bolted parts when bolts are used with a shaft.
+This has no effect when full-threaded bolts are used.
+Yes
+Cut length
+Defines the depth at which Tekla Structures searches for the sections of the bolted parts. You can determine whether the bolt
+will go through one flange or two.
+Bolting direction
+Option
+Description
+Default
+Bolting direction 1
+AutoDefaults can change this option.
+Bolting direction 1
+Bolting direction 2
+Slotted holes
+You can define slotted, oversized, or tapped holes.
+Option
+Description
+Default
+1
+Vertical dimension of slotted hole.
+0, which results in a round
+hole.
+2
+Horizontal dimension of slotted hole, or allowance for
+oversized holes.
+0, which results in a round
+hole.
+Hole type
+Slotted creates slotted holes.
+Oversized creates oversized
+holes.
+No hole does not create
+holes.
+Tapped creates tapped holes.
+Rotate slots
+When the hole type is Slotted,
+this option rotates the slotted holes.
+Bolt assembly
+The selected check boxes define which component objects (bolt, washers, and nuts) are used in the bolt assembly.
+If you want to create a hole only, clear all the check boxes.
+To modify the bolt assembly in an existing component, select the
+Effect in modify check box and click
+Modify.
+Bolt length increase
+Define how much the bolt length is increased. Use this option when, for example, painting requires the bolt length to be increased.
+General tab
+Click the link below to find out more:
+General tab
+Analysis tab
+Click the link below to find out more:
+Analysis tab
+Welds
+Click the link below to find out more:
+Create welds
+Was this helpful?Yes
+No
+How could we improve the content?
+Submit
+Leave this field blank
+Previous
+Next
+Table of Contents
