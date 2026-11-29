@@ -380,6 +380,18 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status: ✓** (2026-11-29): CI 46266310270 on 87aa50e green, the recording to the end, parity PNG t1002_v1; delivered through PR #10
   (merge commit).
 
+## Tcap · Cap plate detail (main session, 2026-11-29)
+- **Videos:** 1 `PCsGOmzmrhU` (Structural Arena, Tekla 2025: the presenter's PDF 8 THK cap plate 430 x 170, 15 typ.; Scrape.do frames);
+  VIDEO_1.txt; help `conn_help_cap_plate_detail`. Candidate 2: `HRcZrDHWn8E` (Gani sk, Tutorial 32 "Cap Plate detail component";
+  Scrape.do frames failed / pending).
+- **v69 was wrong:** the cap plate 15 beyond the member on every side, at least 15 thick (Math.max(t, 15): the video's 8 impossible).
+  Tekla's (help): blank size = the profile height / width plus 2 x the vertical / horizontal edge distance (defaults 10 / 0), a given size
+  centred plus the offsets, thickness blank = 1.5 x the web thickness, circular plates (the default on pipes) = diameter + 2 x the edge
+  distance. New: web `web/v70/tcap.js`, app `FamTcap.kt` (from FamSD); the plate on the member end (video 06:30); corner chamfers not built;
+  the offsets' sign not seen in a video. Only for components saved after v70 (`tcap: 1`).
+- **Goldens** (`tools/golden/cases/tcap.js`): std / beam / CHS / given size + tcap_v1: rule B 0, app = web; the S9 tcap comp goldens (6)
+  change from v69's plate (green).
+
 ## T1026: BLOCKED, no video (2026-11-29): vsearch.py (YouTube, Bilibili) and the YouTube Data API: nothing naming Connection plate (1026). Help saved.
 
 ## T1020: BLOCKED, no video (2026-11-29): vsearch.py 6 queries (YouTube, Bilibili): nothing naming LProf base detail (1020). Help saved (tests/steel/videos/T1020/help_1020_2025.txt).

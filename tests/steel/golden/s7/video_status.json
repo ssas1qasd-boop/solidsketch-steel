@@ -1590,6 +1590,52 @@
     "symbol": "green (05:40; frame sd_l_J6fReQnSI_8-40.png)",
     "noWarning": "No warning in the video"
    }
+  },
+  "tcap_v1": {
+   "k": "Tcap",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI400-8.9-140-16",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "cpt": 8,
+    "ev": 15,
+    "eh": 15
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6000
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "03:00",
+      "where": "status bar (frame sd_PCsGOmzmrhU_3-00.png)",
+      "text": "The object properties were modified."
+     }
+    ],
+    "expect": [],
+    "symbol": "not readable",
+    "noWarning": "No warning readable in the frames"
+   }
   }
  }
 }
