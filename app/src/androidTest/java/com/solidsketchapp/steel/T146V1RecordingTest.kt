@@ -23,8 +23,8 @@ class T146V1RecordingTest : T142RecordingBase() {
             member("BEAM", """{"prof":"IPE450","p1":[0,-3000,4000],"p2":[0,3000,4000]}"""); pause(800)
             member("BEAM", """{"prof":"IPE300","p1":[0,0,4000],"p2":[6000,0,4000]}"""); pause(1000)
             shot("members")
-            openCatalog("Shear plate simple")
-            tab("Plates"); field("t", "12"); shot("dialog146_plates")   // the 150 tab length is the default for these bolts (gap 15 + 40 + 55 + 40)
+            openCatalog("146")   // by number: "Shear plate simple" also finds Shear plate simple (35)
+            tab("Plates"); field("t", "12"); field("tb", "150"); shot("dialog146_plates")
             tab("Bolts"); field("rows", "2"); field("pitch", "70"); field("e", "40"); field("cols", "2"); field("pitchH", "55"); shot("dialog146_bolts")
             // seen from above: the main beam's and the secondary's top flanges
             val cam = { look(Vec3(800.0, 0.0, 4000.0), Vec3(0.25, -0.45, 1.0), 6000.0) }

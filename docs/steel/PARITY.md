@@ -386,8 +386,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Videos:** 1 `LYAoWG4MWF4` (Mohamed Magdi, mm: tab 12 x 150 x 150, 2 x 2 bolts; Bolts tab not framed: spacings read without frames),
   2 `MrhM4X9opLo` (FACE EDUCATION, inch: tab 1/2", gap 1/16", 4 rows x 3 columns at 3", Top 3 1/2", edges 1 1/2"); VIDEO_1 / VIDEO_2.txt.
 - **Cases** (`tools/golden/cases/t146v.js`, video-faithful): t146_v1 / t146_v2: rule B 0, rule check green, app = web.
-- **App dialog gap found (not changed here):** the web's Plates tab has 'Tab plate b' (`tb`, C17); the app's parts table shows "auto"
-  because `tb` is not in CONN.T146.def (inputs come from def keys). Not needed by the videos (the default tab length matches); a later fix.
+- **Catalog name clash (recordings):** "Shear plate simple" is also component 35 (our T35, next on the list); the catalog search by that
+  name opens 35, whose dialog has no `tb` / `refV`. The recordings search by number ("146"). No app gap: 146's dialog has all its fields.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 
 ## Tcap · Cap plate detail (main session, 2026-11-29)
