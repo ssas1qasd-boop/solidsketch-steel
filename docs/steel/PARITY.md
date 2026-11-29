@@ -130,8 +130,29 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
   503 ("high demand") = busy: retry later (60 / 120 / 180 s), never counted as a quota. The old test ("PerDay" anywhere in the error)
   marked a per-minute limit as daily and skipped gemini-3.6-flash on 2026-11-28 while it still had requests.
 - **Quota used up mid-component:** work on code, goldens and CI until the daily reset at 10:00 Cairo time (08:00 UTC), then continue the reads.
-- **Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
+- **(Until 2026-11-29) Never use proxies, cookies or download workarounds for YouTube** (no yt-dlp tricks, no logged-in sessions, no third-party downloaders). Only the YouTube Data API, Gemini's own YouTube input and YouTube's public still images (`i.ytimg.com`).
+- **Frames through Scrape.do (owner, 2026-11-29; replaces the line above for frames and Apify while its credits last):** the owner asked
+  for a test of the two new keys (a YouTube frame at a timestamp: JS render + residential proxy, seek, pause, screenshot), once each:
+  `SCRAPEDO_API_KEY` **works**; `HASDATA_API_KEY` answered **504 Gateway Time-out** (one call, not retried). Use `tools/video/sdframe.py`:
+  - `python3 tools/video/sdframe.py --comp <code> --video <id> --t 1:24 2:05 ...` renders the watch page (render + super = residential,
+    US), asks the player for hd1080, and for each timestamp seeks, pauses and draws the `<video>` on a canvas: true 1920 x 1080 frames,
+    no YouTube UI, no captions, several timestamps in ONE call (tested 2 per call on T32 YQsLNA3kXNM 2:30 / 3:40; keep it to about 10);
+    `--shot` = the page screenshot instead (one timestamp per call);
+  - cost: 25 credits per call of the 1,000 a month (free plan); the tool reads the remaining credits, refuses below 25 and writes every
+    call to `docs/steel/parity/TIMES.md` "Scrape.do ledger"; when the credits run out, ask the owner for phone screenshots;
+  - only the timestamps the component needs (found first from the YouTube Data API, chapters / description / captions, the Tekla help
+    page, or a Gemini timestamp read); dialog values are read from these frames (by Gemini static reads on the frames, or by Claude
+    reading the frame directly when Gemini's daily quota is used up, said per value in `VIDEO_*.txt`).
+- **Gemini quota used up before 08:00 UTC (owner, 2026-11-29):** do not wait. Find the timestamps from the YouTube Data API (chapters,
+  description, captions) and the Tekla help page, take frames with `sdframe.py`, and read the dialog values from the frames yourself
+  (marked "read from frame by Claude" in `VIDEO_*.txt`). Values with no frame at all are marked **"read without frames"** and confirmed
+  later. Use Gemini again after the reset.
 - **Screenshot API (owner, 2026-11-28):** a screenshot of the YouTube EMBED page (`https://www.youtube.com/embed/<id>?start=<s>`) through the screenshot API key in the environment is allowed: it is not a download. Test the key with one call first; never print it.
+
+## CI while working (owner, 2026-11-29)
+While a CI run is going, poll its status every 3–5 minutes (`gh run view <id>` / `gh run list`, or the GitHub MCP actions tools) and
+continue with it as soon as it finishes; meanwhile work on the next task that does not depend on it (the next component's videos,
+goldens, the report). Never sit idle waiting for CI.
 
 ## Weights (owner, 2026-11-26)
 **Target:** Tekla's per-part weights (`st.tkW`, 63,705.8 kg; Part List 63,711.7).

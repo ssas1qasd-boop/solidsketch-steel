@@ -23,3 +23,11 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-28 15:09 | T29 | -rjRW7J65oA | 6:35-7:05 / 5 s / 7 | hd | 0.65 | 0.6320 (posted late; Apify month total 2.5842) | 2.5842 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | YQsLNA3kXNM | 5:20-6:20 / 8 s / 8 | hd | 0.65 | 0.6320 | 3.2162 | 2026-11-28 - 2026-12-27 |
 | 2026-11-28 15:58 | T32 | Jel5ROnXVHs | 4:20-5:12 / 7 s / 8 | hd | 0.65 | 0.6320 | 3.8483 | 2026-11-28 - 2026-12-27 |
+
+## Scrape.do ledger
+(owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
+
+| date (UTC) | component | video | timestamps | mode | frames | credits | credits left |
+|---|---|---|---|---|---|---|---|
+| 2026-11-29 01:39 | T32 (key test 1 of 2, page screenshot by hand) | YQsLNA3kXNM | 2:30 | shot | 1 | 25 | 975 |
+| 2026-11-29 01:39 | T32 (key test 2 of 2) | YQsLNA3kXNM | 2:30 3:40 | canvas | 2 | 25 | 950 |
