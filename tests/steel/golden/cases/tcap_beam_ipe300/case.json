@@ -1,0 +1,40 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "Tcap",
+   [
+    0
+   ],
+   {
+    "cpt": 15
+   }
+  ]
+ ],
+ "description": "IPE300 beam end, Cap plate detail, t 15 given.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "tcap_beam_ipe300",
+ "pageErrors": []
+}

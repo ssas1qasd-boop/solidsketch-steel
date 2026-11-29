@@ -1,0 +1,11 @@
+Tcap · Cap plate detail · VIDEO 1
+URL: https://www.youtube.com/watch?v=PCsGOmzmrhU  (Structural Arena, "How to Create a Cap Plate in Tekla Structures | Step-by-Step Tutorial", Tekla 2025, mm)
+Reads: gemini component list (which_PCsGOmzmrhU.json: "Cap plate detail" at 03:00 / 08:51); Scrape.do frames 03:00, 03:40, 04:30, 05:00,
+06:30, 08:51, 09:20, 10:10, 11:00 (frames/sd_PCsGOmzmrhU_*.png). The day's Gemini quota was used up: values from the frames.
+03:00 / 08:51: the catalog search "cap": Bolted Cap Plate (27), Cap plate detail, Column Tube Seating (100), End plate detail (1002), ...
+03:40 / 05:00: the presenter's PDF "A-A": 8 THK. CAP PLATE 430 (215 + 215) x 170 (85 + 85), 15 typ. beyond the I section; a PIPE400*10
+column beside it. 04:30: the dialog "Cap plate detail", tabs Picture, Parts, Welds, General: one edge distance box 15.00 (the PDF: 15 typ. on
+both axes). 06:30 / 11:00: Parts: Cap plate t 8, Pos_No p 1, material IS2062 / E295, name CAP PLATE, class 99; the plate on top of the I
+column. 09:20 / 10:10: drawings: the round cap plate on the pipe column (dimensions not readable).
+Read without frames: the second edge distance (15 per the PDF). Profile: ISMB400 equivalent (400 x 140).
+Result (tcap_v1): cap plate 8, 430 x 170 on the column top; rule B 0.

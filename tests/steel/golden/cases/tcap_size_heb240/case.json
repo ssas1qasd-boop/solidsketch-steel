@@ -1,0 +1,43 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "Tcap",
+   [
+    0
+   ],
+   {
+    "cpb": 300,
+    "cph": 280,
+    "cpt": 20,
+    "ov": 20
+   }
+  ]
+ ],
+ "description": "HEB240 column, given cap plate 20 x 300 x 280 (thickness, width, height) moved 20 by the vertical offset.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "tcap_size_heb240",
+ "pageErrors": []
+}

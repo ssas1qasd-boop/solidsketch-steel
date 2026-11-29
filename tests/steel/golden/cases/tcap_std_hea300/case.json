@@ -1,0 +1,38 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "Tcap",
+   [
+    0
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column, Cap plate detail with the defaults: 310 x 300 (290 + 2 x 10, 300 + 2 x 0), t 12.75 (1.5 x 8.5).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "tcap_std_hea300",
+ "pageErrors": []
+}
