@@ -1,0 +1,22 @@
+T119 · Stub connection (119) · VIDEO 1
+URL: https://www.youtube.com/watch?v=mSadxBSb5kM  (Gani sk, "Tekla Structures Tutorial 59 | How to Create Stub Connection", 11:35, inch)
+Reads: gemini-3.6-flash / gemini-3.8-flash static reads (read_v1.json, pieces of 90 s at 1 fps, high resolution); Apify HD frames
+(frames/mSadxBSb5kM_0-0M-SS.jpg, 640x350, account 2 USD 0.632) for the dialog title and the plan view.
+Dialog: "Tekla Structures  Stub connection (119)" (frames 2:17-9:59); tabs Picture, Parts, Parameters, General, Bolts.
+Members: W16X50 column, W16X50 beam (read 01:45 / 10:26); the beam frames into the column WEB (frame 9:59, plan view: the stub between the
+column flanges). Built with built-up equivalents BI413-9.7-179.6-16 (the W16X50 dimensions; NOT the catalog section).
+Values (time):
+- Picture: stub length (1) 10" = 254 (02:40, 03:06, 04:02; a try at 2' at 03:45, the parity option of the recording).
+- Parts: top / bottom / middle plate t 1/4" = 6.35 (04:23-05:26, 06:00); end plate 1 t 1/2" (05:45 / 06:15; a 1/4" at 05:58 retyped);
+  end plate 2 t 1/2" (06:17).
+- Parameters: top / bottom plates and middle plates: No chamfer (06:47 / 06:52).
+- Bolts: 5/8" (M16), standard Default, tolerance 1/16", thread in mat Yes (07:14-07:30); vertical: Middle, 3 bolts at 5" = 127, edges 4"
+  = 101.6 top and bottom (07:49-07:58); horizontal: 2 at 4" = 101.6, edges 2" = 50.8 (08:31-08:39).
+- Plan view (frame 9:59): the top plate fills the clear width between the column flanges at the web and tapers to the beam's flange
+  width, straight 3 1/2" before the end plate (the presenter measures it: status "Pick first point to measure"; Gemini read it as a
+  "flange extension" at 10:12 / 10:16, it is not a dialog value).
+- Status bar: "Information: polygon depth value put as zero" (09:00, 10:20); symbol green (09:03 selected, 10:32).
+- Final (10:20-10:30): Modify / Apply / OK; the stub 10", end plates with 3 bolts vertically.
+Result in our build (t119_v1): stub 254 from the web face, top / bottom plates 381 wide at the web (W16X50's clear depth) tapering to
+179.6, straight 88.9 before end plate 1; end plates 12.7 x 203.2 x 457.2 (2 x 4" + 4" / 18" from the bolts and edges); 3 x 2 M16;
+rule B 0. Our weld-size check flags "Stub to main part a=6 too big for 6.4 mm" (yellow); Tekla has no such check (green): reported.

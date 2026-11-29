@@ -19,6 +19,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T111 | End plates (EP) | main session | 2026-11-29 03:40 | 2026-11-29 03:58 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py: YouTube results page, Bilibili, Vimeo, tekla.com, Trimble video library; names in several languages) |
 | T112 | End plates (EP) | main session | 2026-11-29 04:00 | 2026-11-29 04:02 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch.py, 5 queries; renamed in Tekla 2025: Concrete beam-beam) |
 | T119 | End plates (EP) | main session | 2026-11-29 04:02 | | | | 1 (+ help page) | | in progress: video 1 mSadxBSb5kM (Gani sk); UxjL9vIRb58 is a PEB extension; p_SAHyvisWU unreachable (Apify no frames, Scrape.do empty) |
+| T48 | End plates (EP) | main session | 2026-11-29 10:55 | 2026-11-29 11:00 | 0.1 | 0 | 0 | - | BLOCKED: no video (the one hit uses Batten plates S85) |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)

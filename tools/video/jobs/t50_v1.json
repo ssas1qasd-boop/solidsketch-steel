@@ -1,0 +1,56 @@
+{
+ "url": "https://www.youtube.com/watch?v=J3GIZNzDbNE",
+ "component": "Double plate (50)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "context": "Tekla Structures 2020, mm, Arabic narration (Mohamed Magdi, '06I Double Plate 50'). Double plate (50) dialog 01:08-09:42 (tabs Picture, Parts, Parameters, General, Flange, Bolt, Web Bolts, Dot, Analysis).",
+ "pieces": [
+  {
+   "start": "00:00",
+   "end": "01:10",
+   "ask": "the members: profiles (property pane, labels, typed text), which part is the main part and the secondary, slope / skew."
+  },
+  {
+   "start": "01:05",
+   "end": "02:35",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "02:30",
+   "end": "04:00",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "03:55",
+   "end": "05:25",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "05:20",
+   "end": "06:50",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "06:45",
+   "end": "08:15",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "08:10",
+   "end": "09:40",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "09:35",
+   "end": "10:00",
+   "ask": "every Double plate (50) dialog tab shown in this piece (Picture, Parts, Parameters, General, Flange / Flange bolts, Web bolts, Design, Analysis): each field's label and exact value as typed (plate thicknesses / sizes, gaps, edge distances, bolt size, standard, rows / columns, spacings, vertical reference), with times; Modify / Apply / OK presses; status bar text; the component symbol colour. Read number boxes digit by digit."
+  },
+  {
+   "start": "09:40",
+   "end": "11:10",
+   "ask": "the final 3D result of the Double plate (50): plates (count, sizes), bolts (count, size, layout), welds; status bar text; symbol colour; any later dialog edits."
+  }
+ ],
+ "pause": 40
+}

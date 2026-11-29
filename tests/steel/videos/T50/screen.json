@@ -1,0 +1,122 @@
+{
+ "component": "Double plate (50)",
+ "videos": {
+  "J3GIZNzDbNE": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "50",
+      "name": "Double plate",
+      "start": "01:08",
+      "end": "09:42",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Flange",
+       "Bolt",
+       "Web Bolts",
+       "Dot",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title / catalog / spoken"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The presenter selects 'Double plate (50)' from the Applications & components catalog and opens its properties dialog.",
+    "tekla_version": "2020",
+    "units": "mm",
+    "language": "English"
+   }
+  },
+  "l_J6fReQnSI": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "50",
+      "name": "Double plate",
+      "start": "02:56",
+      "end": "08:32",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Flange Bolts",
+       "Web Bolts",
+       "Design",
+       "Analysis"
+      ],
+      "values_typed": true,
+      "how_seen": "dialog title"
+     }
+    ],
+    "uses_target": true,
+    "target_evidence": "The presenter adds and edits the 'Double plate (50)' component starting at 02:19.",
+    "tekla_version": "Educational version",
+    "units": "mm",
+    "language": "Indonesian"
+   }
+  },
+  "P0UTlGyTft0": {
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "read": {
+    "components": [
+     {
+      "number": "S86",
+      "name": "Industrial pipe",
+      "start": "01:07",
+      "end": "01:15",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters"
+      ],
+      "values_typed": false,
+      "how_seen": "catalog"
+     },
+     {
+      "number": "76",
+      "name": "Stanchions",
+      "start": "01:20",
+      "end": "02:23",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters"
+      ],
+      "values_typed": true,
+      "how_seen": "catalog"
+     },
+     {
+      "number": "87",
+      "name": "Stanchion double plate",
+      "start": "04:57",
+      "end": "05:50",
+      "tabs": [
+       "Picture",
+       "Parts",
+       "Parameters",
+       "General",
+       "Bolts"
+      ],
+      "values_typed": true,
+      "how_seen": "catalog"
+     }
+    ],
+    "uses_target": false,
+    "target_evidence": "The user specifically searches for and selects 'Stanchion double plate (87)' at 03:56 to define the connection type; component 50 is not mentioned or used in the video.",
+    "tekla_version": "2020",
+    "units": "inch",
+    "language": "English"
+   }
+  }
+ }
+}

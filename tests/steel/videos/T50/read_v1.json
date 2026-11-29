@@ -1,0 +1,135 @@
+{
+ "url": "https://www.youtube.com/watch?v=J3GIZNzDbNE",
+ "component": "Double plate (50)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    70
+   ],
+   "span": [
+    "00:00",
+    "01:10"
+   ],
+   "ask": "the members: profiles (property pane, labels, typed text), which part is the main part and the secondary, slope / skew.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 20622,
+    "candidatesTokenCount": 787,
+    "totalTokenCount": 22579,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 391
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 20231
+     }
+    ],
+    "thoughtsTokenCount": 1170,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main",
+      "profile": "I-profile column (End gable column)",
+      "t": "00:50",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary 1",
+      "profile": "I-profile rafter (Left rafter)",
+      "t": "00:54",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary 2",
+      "profile": "I-profile rafter (Right rafter)",
+      "t": "00:56",
+      "how": "picked in model view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top ridge clearance / gap",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Plate extension top left",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Column cap plate position",
+      "value": "",
+      "t": "01:08",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:44",
+      "button": "Double plate (50) component icon"
+     },
+     {
+      "t": "00:58",
+      "button": "Middle mouse button (scroll wheel click)"
+     },
+     {
+      "t": "01:07",
+      "button": "Double click on component green symbol"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:44",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:52",
+      "text": "Pick secondary part (at the maximum 2 parts)",
+      "sure": true
+     },
+     {
+      "t": "00:56",
+      "text": "Maximum number of secondary items picked. To finish, press the middle mouse button.",
+      "sure": true
+     },
+     {
+      "t": "00:59",
+      "text": "Bolt edge distance of the bolt with id c2be0a32-92fe-46b9-b57c-ff58ebcda41 is too small -- Pick main part",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:00",
+      "colour": "green",
+      "selected": false,
+      "how": "generated automatically after middle-click creation",
+      "sure": true
+     }
+    ],
+    "geometry": "Double plate connection joining an end gable column cap to two inclined rafters meeting at the ridge with cap plate and double end plates welded/bolted.",
+    "notes": "Tekla Structures component 50 (Double plate) used to connect gable column to apex rafters."
+   }
+  }
+ ]
+}
