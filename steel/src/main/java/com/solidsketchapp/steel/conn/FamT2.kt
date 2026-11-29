@@ -45,7 +45,7 @@ object FamT2 {
         val xeo = -cX / 2 + num(x, "d2", -10.0); val xb = if (thru) -BIG else if (hasE) xeo + teV else -cX / 2 + num(x, "d1", 0.0)
         val hl = num(x, "hl", 0.0); val hu = num(x, "hu", 0.0)
         val xl0 = if (hl > 0) -hl / 2 else -cX / 2 - p3; val xl1 = if (hl > 0) hl / 2 else cX / 2 + p3
-        val xu0 = if (hu > 0) cX / 2 + p3 - hu else max(xb, xl0); val xu1 = cX / 2 + p3
+        val xu0 = if (hu > 0) -hu / 2 else max(xb, xl0); val xu1 = if (hu > 0) hu / 2 else cX / 2 + p3   // a given length: centred, as the lower one
         val wl = if (num(x, "bl", 0.0) > 0) num(x, "bl", 0.0) else cY + 2 * p3; val wu = if (num(x, "bu", 0.0) > 0) num(x, "bu", 0.0) else wl
         fun zb(xx: Double) = zAt(bot, xx)
         val ku = tu * kz; val kl = tl * kz

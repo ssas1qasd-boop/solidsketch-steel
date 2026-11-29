@@ -328,6 +328,22 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status: ✓** (2026-11-29): CI 46257366473 on aa5ee61 green, both recordings to the end, parity PNGs t14_v1 / t14_v2; delivered
   through PR #7 (merge commit).
 
+## T2 · Seating cap plate (2): two videos (main session, 2026-11-29)
+- **Videos:** 1 `JIeF2Tmq_r4` (Focus Tekla & Revit, Tekla 2020: the dialog with the presenter's PDF detail; Apify HD frames 04:10-06:10),
+  2 `osCPGIaVb_Y` (DECODE BD, v21.1: the standard settings on the end bay column, 09:10); VIDEO_1.txt / VIDEO_2.txt; help `conn_2_help`.
+- **v69 was wrong:** one cap plate on the column top with the beam's bottom flange bolted to it. Tekla's 2: a lower cap plate welded to
+  the column head and an upper cap plate welded to the beam, bolted together, plus an end plate at the beam end. New generator: web
+  `web/v70/t2.js`, app `FamT2.kt` (outlines in the beam's vertical plane, as T14); both cap plates parallel to the beam's bottom (the column
+  cut under them); the end plate's outer face at Picture 2 from the column's far edge (-10), from the upper cap plate's underside
+  (+ Parameters 2) to the beam top (- Parameters 1); none when its thickness is blank (the beam end then at Picture 1); a beam running on
+  over the column (near end more than 1.5 column depths beyond the far edge) gets neither end plate nor cut. Given plate lengths centre the
+  plates on the column. Only for components saved after v70 (`t2: 1`, a vertical main part).
+- **Defaults:** lower 20, upper 15, end plate 10, Picture 2 -10, Parameters 0; bolts 2 x 2, spacing along blank = the upper plate's length
+  less 2 x the edge distance (40), across blank = the plates' width less 2 x max(35, 1.5 d): outside the beam flange, as Tekla's seat.
+- **Goldens** (`tools/golden/cases/t2.js`): std / odd / sloped (10 deg) / no end plate / rising (5 deg) + t2_v1 / t2_v2: rule B 0, app = web.
+  The S8 t2 comp goldens (standard / odd / skewed / sloped / gx_gy_ext: a beam running on over the column head) change from v69's plate to
+  Tekla's 2 (green); v69's keys gx / gy / ext / tp no longer apply there.
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)

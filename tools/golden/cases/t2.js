@@ -35,4 +35,17 @@ module.exports = [
     members: [COL('HEA300'), member('RAFTER', { prof: 'IPE400', p1: [-3000, 0, 7436.6 - 3000 * 0.087489 - 145 * 0.087489], p2: [6000, 0, 7436.6 + 6000 * 0.087489 - 145 * 0.087489] })],
     conns: [['T2', [0, 1], {}]],
   },
+  {
+    name: 't2_v1',
+    description: 'Video 1 (JIeF2Tmq_r4, Focus Tekla & Revit, Tekla 2020, mm): UC356x406x287 column, UB356x127x33 beam on its head (built-up equivalents BI393.6-22.6-399-36.5 / BI349-6-125.4-8.5, NOT catalog sections), the beam running on over the column (EL +5.500 TOS, frames 04:40-06:00); Seating cap plate (2) from the presenter\'s PDF detail (frames 05:00-05:30: 10 mm cap plate 594 x 419, bolts 494 x 319, edges 50): Parts upper cap plate t 10 (lower and end plate thickness blank: the default lower plate, no end plate), both plates 594 x 419 (the dialog\'s b / h left blank: the PDF size); Bolts default size (M20), 2 x 2: 494 across, 319 along, edges 50 (frame 06:10). The 494 / 319 directions are not readable (494 across the beam chosen: outside its flange).',
+    videoFaithful: true,
+    videoStatus: {
+      tekla: [{ t: '07:30', where: 'status bar (gemini-3.6-flash static read, read_v1.json)', text: 'Selected component attribute does not match the current component properties.' }],
+      expect: [],
+      symbol: 'green (06:00; yellow while selected at 05:53)',
+      noWarning: 'Tekla shows only the attribute-match information line, no warning',
+    },
+    members: [COL('BI393.6-22.6-399-36.5'), member('BEAM', { prof: 'BI349-6-125.4-8.5', p1: [-3000, 0, 7000 + 349 + 30], p2: [3000, 0, 7000 + 349 + 30] })],
+    conns: [['T2', [0, 1], { tu: 10, te: '', bl: 594, hl: 419, bu: 594, hu: 419, bolt: 20, tol: 2, rows: 2, pitch: 319, cols: 2, gauge: 494, e: 50 }]],
+  },
 ];

@@ -1,0 +1,10 @@
+T2 · Seating cap plate (2) · VIDEO 2
+URL: https://www.youtube.com/watch?v=osCPGIaVb_Y  (DECODE BD, "3. Modeling End Bay with Seating Cap Connection in Tekla Structure v21.1")
+Reads: gemini-3-flash-preview component list (which_osCPGIaVb_Y.json); Apify HD frames 08:40-10:50 every 10 s (frames/osCPGIaVb_Y_*.jpg,
+640 x 360; shared with T14 video 2 and T27).
+Use: 09:10 / 10:10 "Seating cap plate (2)" selected in the catalog's Recent list, applied on the end bay column with its standard settings
+(08:50: the Seating cap (37) dialog, a different component). Frame 09:10 (elevation on grid A): the rafter running on over the column head,
+bolts at the head, green symbol.
+Profiles never named (HEA300 / IPE400 rising 5 deg stand in).
+Result (t2_v2): the defaults: lower cap plate 20, upper 15, both over the column, 2 x 2 bolts outside the rafter flange; no end plate (the
+rafter runs on); rule B 0; rule check green.

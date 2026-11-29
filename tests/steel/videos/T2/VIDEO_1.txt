@@ -1,0 +1,16 @@
+T2 · Seating cap plate (2) · VIDEO 1
+URL: https://www.youtube.com/watch?v=JIeF2Tmq_r4  (Focus Tekla & Revit, "Tekla Structures 2020: Cap Plate Connection and Stifn. PLT with PDF", mm)
+Reads: gemini-3.5-flash component list (which_JIeF2Tmq_r4.json), gemini-3.6-flash static pass 1 (read_v1.json); Apify HD frames 04:10-06:10
+every 10 s (frames/JIeF2Tmq_r4_*.jpg, 640 x 360).
+Dialog "Tekla Structures  Seating cap plate (2)" (04:06-06:24, 09:40-10:05); tabs Picture, Parts, Parameters, General, Bolts, Design, Analysis.
+Members (gemini, 02:48 / 02:52): column UC356x406x287, beam UB356x127x33 (built-up equivalents in the case); the beam runs on over the
+column (EL +5.500 TOS, frames 04:40-06:00).
+The presenter's PDF "CAP DETAIL" (frames 05:00-05:30): 10 mm cap plate 594 x 419, bolts 494 x 319, edges 50, 10 mm stiffeners, UC356x406.
+Values (frames):
+- Parts (04:30): upper cap plate t 10; lower cap plate and end plate blank (the default lower plate; Tekla: a blank end plate is not created).
+- Bolts (06:10): default size (M20 per gemini at 09:40), tolerance 2; vertical: edges 50 / 50, 2 at 319; horizontal: edge 50, 2 at 494.
+- Status: "Selected component attribute does not match the current component properties." (07:30, information); symbol yellow while
+  selected (05:53), green (06:00).
+Read without frames: which direction 494 / 319 lies (494 across the beam chosen: outside the 125 flange, as the PDF's 594 plate).
+Result (t2_v1): lower cap plate 20 and upper cap plate 10, both 594 x 419, 2 x 2 M20 at 319 x 494; no end plate (blank; the beam runs on);
+rule B 0; rule check green.

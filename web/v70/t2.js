@@ -53,7 +53,7 @@
       const xeo = -cX / 2 + num(q.d2, -10) * U, xb = thru ? -BIG : hasE ? xeo + teV : -cX / 2 + num(q.d1, 0) * U;   // end plate outer face; the beam end
       const hl = num(q.hl, 0) * U, hu = num(q.hu, 0) * U;
       const xl0 = hl > 0 ? -hl / 2 : -cX / 2 - p3, xl1 = hl > 0 ? hl / 2 : cX / 2 + p3;           // lower cap plate along the beam
-      const xu0 = hu > 0 ? cX / 2 + p3 - hu : Math.max(xb, xl0), xu1 = cX / 2 + p3;                // upper cap plate: from the beam end
+      const xu0 = hu > 0 ? -hu / 2 : Math.max(xb, xl0), xu1 = hu > 0 ? hu / 2 : cX / 2 + p3;        // upper cap plate: from the beam end (a given length: centred, as the lower one)
       const Wl = num(q.bl, 0) * U > 0 ? num(q.bl, 0) * U : cY + 2 * p3, Wu = num(q.bu, 0) * U > 0 ? num(q.bu, 0) * U : Wl;
       const zb = x => zAt(bot, x), ku = tu * kz, kl = tl * kz;
       let pu = quad(xu0, xu1, zb(xu0) - ku, zb(xu1) - ku, zb(xu0), zb(xu1), Wu);

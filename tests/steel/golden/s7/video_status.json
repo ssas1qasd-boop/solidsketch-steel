@@ -759,6 +759,136 @@
     "level": 2
    }
   },
+  "t2_v2": {
+   "k": "T2",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE400",
+      "p1": [
+       -3000,
+       0,
+       7161.447095
+      ],
+      "p2": [
+       6000,
+       0,
+       7948.848095
+      ]
+     }
+    ]
+   ],
+   "q": {},
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    -2982.57,
+    0,
+    6962.21
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "09:10",
+      "where": "frame osCPGIaVb_Y_0-09-10.jpg (status bar not readable at 640 x 360)",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (09:10, frame osCPGIaVb_Y_0-09-10.jpg)",
+    "noWarning": "No warning readable in the frames"
+   }
+  },
+  "t2_v1": {
+   "k": "T2",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI393.6-22.6-399-36.5",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI349-6-125.4-8.5",
+      "p1": [
+       -3000,
+       0,
+       7379
+      ],
+      "p2": [
+       3000,
+       0,
+       7379
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tu": 10,
+    "te": "",
+    "bl": 594,
+    "hl": 419,
+    "bu": 594,
+    "hu": 419,
+    "bolt": 20,
+    "tol": 2,
+    "rows": 2,
+    "pitch": 319,
+    "cols": 2,
+    "gauge": 494,
+    "e": 50
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    -3000,
+    0,
+    7204.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "07:30",
+      "where": "status bar (gemini-3.6-flash static read, read_v1.json)",
+      "text": "Selected component attribute does not match the current component properties."
+     }
+    ],
+    "expect": [],
+    "symbol": "green (06:00; yellow while selected at 05:53)",
+    "noWarning": "Tekla shows only the attribute-match information line, no warning"
+   }
+  },
   "t29_v1": {
    "k": "T29",
    "members": [

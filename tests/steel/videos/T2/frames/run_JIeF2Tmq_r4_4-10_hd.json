@@ -1,0 +1,163 @@
+{
+ "component": "T2",
+ "video": "JIeF2Tmq_r4",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=JIeF2Tmq_r4",
+  "start": "4:10",
+  "end": "6:10",
+  "every": 10,
+  "maxFrames": 13,
+  "quality": "hd"
+ },
+ "cap": 0.7,
+ "run": "EOvdEeup6FlKIAm3F",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.652,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 13,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 2.5722010244125872,
+ "items": [
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 250,
+   "ts": "0:04:10",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-04-10.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 260,
+   "ts": "0:04:20",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-04-20.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 270,
+   "ts": "0:04:30",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-04-30.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 280,
+   "ts": "0:04:40",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-04-40.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 290,
+   "ts": "0:04:50",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-04-50.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 300,
+   "ts": "0:05:00",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-00.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 310,
+   "ts": "0:05:10",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-10.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 320,
+   "ts": "0:05:20",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-20.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 330,
+   "ts": "0:05:30",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-30.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 340,
+   "ts": "0:05:40",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-40.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 350,
+   "ts": "0:05:50",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-05-50.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 360,
+   "ts": "0:06:00",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-06-00.jpg"
+  },
+  {
+   "videoId": "JIeF2Tmq_r4",
+   "t": 370,
+   "ts": "0:06:10",
+   "width": 640,
+   "height": 360,
+   "source": "media",
+   "file": "JIeF2Tmq_r4_0-06-10.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "JIeF2Tmq_r4",
+   "title": "Tekla Structures 2020: Cap Plate Connection and Stifn. PLT with PDF in Tekla Structures 2020 Part 4",
+   "frames": 13,
+   "every": 10,
+   "source": "media",
+   "resolution": "640x360",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 10959400,
+   "proxy": "residential",
+   "variableCostUsd": 0.105095,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}
