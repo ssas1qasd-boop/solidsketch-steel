@@ -1,0 +1,172 @@
+{
+ "component": "T27",
+ "video": "sgBzqi2n2Yg",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=sgBzqi2n2Yg",
+  "start": "4:00",
+  "end": "6:10",
+  "every": 10,
+  "maxFrames": 14,
+  "quality": "hd"
+ },
+ "cap": 0.7,
+ "run": "5Q7TnDdheILUrG8kX",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.656,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 14,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 3.2282777992675213,
+ "items": [
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 240,
+   "ts": "0:04:00",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-00.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 250,
+   "ts": "0:04:10",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-10.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 260,
+   "ts": "0:04:20",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-20.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 270,
+   "ts": "0:04:30",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-30.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 280,
+   "ts": "0:04:40",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-40.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 290,
+   "ts": "0:04:50",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-04-50.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 300,
+   "ts": "0:05:00",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-00.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 310,
+   "ts": "0:05:10",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-10.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 320,
+   "ts": "0:05:20",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-20.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 330,
+   "ts": "0:05:30",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-30.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 340,
+   "ts": "0:05:40",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-40.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 350,
+   "ts": "0:05:50",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-05-50.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 360,
+   "ts": "0:06:00",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-06-00.jpg"
+  },
+  {
+   "videoId": "sgBzqi2n2Yg",
+   "t": 370,
+   "ts": "0:06:10",
+   "width": 640,
+   "height": 350,
+   "source": "media",
+   "file": "sgBzqi2n2Yg_0-06-10.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "sgBzqi2n2Yg",
+   "title": "Tekla Structures Tutorial 47 | How to Create Bolted Cap Plate in Tekla Structures",
+   "frames": 14,
+   "every": 10,
+   "source": "media",
+   "resolution": "640x350",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 6456388,
+   "proxy": "residential",
+   "variableCostUsd": 0.069071,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

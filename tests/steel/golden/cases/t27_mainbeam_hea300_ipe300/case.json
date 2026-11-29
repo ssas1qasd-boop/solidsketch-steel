@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T27",
+   [
+    1,
+    0,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "Picks as the video: a beam first (main part), then the column and the other beam; the same joint as the standard case.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7320
+    ],
+    "p2": [
+     6000,
+     0,
+     7320
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7320
+    ],
+    "p2": [
+     -6000,
+     0,
+     7320
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t27_mainbeam_hea300_ipe300",
+ "pageErrors": []
+}

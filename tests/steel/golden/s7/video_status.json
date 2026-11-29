@@ -889,6 +889,91 @@
     "noWarning": "Tekla shows only the attribute-match information line, no warning"
    }
   },
+  "t27_v1": {
+   "k": "T27",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       7412.7
+      ],
+      "p2": [
+       6000,
+       0,
+       7412.7
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       7412.7
+      ],
+      "p2": [
+       -6000,
+       0,
+       7412.7
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bpt": 12.7,
+    "bpb": 203.2,
+    "bph": 431.8,
+    "bolt": 20,
+    "tol": 1.5875,
+    "nv": 2,
+    "sv": "101.6",
+    "nh": 4,
+    "sh": "76.2 152.4 76.2",
+    "etol": 25.4
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    7106.35
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "04:00",
+      "where": "status bar (frame sgBzqi2n2Yg_0-04-00.jpg)",
+      "text": "Pick main part"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (06:10, frame sgBzqi2n2Yg_0-06-10.jpg)",
+    "noWarning": "No warning readable in the frames"
+   }
+  },
   "t29_v1": {
    "k": "T29",
    "members": [

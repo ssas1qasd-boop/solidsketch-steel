@@ -1,0 +1,78 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T27",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bpb": 200,
+    "bph": 400,
+    "bpt": 15,
+    "sh": "70 150 70",
+    "sv": "70"
+   }
+  ]
+ ],
+ "description": "HEA240 column, two IPE270 beams, base plate 15 x 200 x 400 (given size), bolts 2 across at 70, 4 along at 70 150 70.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7285
+    ],
+    "p2": [
+     6000,
+     0,
+     7285
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7285
+    ],
+    "p2": [
+     -6000,
+     0,
+     7285
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t27_size_hea240_ipe270",
+ "pageErrors": []
+}

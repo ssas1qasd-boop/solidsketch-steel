@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T27",
+   [
+    1,
+    0,
+    2
+   ],
+   {
+    "bolt": 20,
+    "bpb": 203.2,
+    "bph": 431.8,
+    "bpt": 12.7,
+    "etol": 25.4,
+    "nh": 4,
+    "nv": 2,
+    "sh": "76.2 152.4 76.2",
+    "sv": "101.6",
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 1 (sgBzqi2n2Yg, Gani sk, Tutorial 47, inch): two beams meeting end to end over a column (picks right beam, column, left beam; profiles not readable: HEA300 / IPE400 stand in, NOT from the video; IPE400 so that the 4\" gauge clears the 1\" edge tolerance, as the video's wide-flange beams); Parts base plate 1/2\" x 8\" x 1'-5\" (12.7 x 203.2 x 431.8); Bolts 3/4\" (M20), tolerance 1/16\", across 2 at 4\" (101.6), along 4 at 3\" 6\" 3\" (76.2 152.4 76.2), both Middle, edge tolerance for deleting 1\" (frames 04:50 / 06:00, Apify HD).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7412.7
+    ],
+    "p2": [
+     6000,
+     0,
+     7412.7
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7412.7
+    ],
+    "p2": [
+     -6000,
+     0,
+     7412.7
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t27_v1",
+ "pageErrors": []
+}
