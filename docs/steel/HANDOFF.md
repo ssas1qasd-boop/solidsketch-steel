@@ -32,7 +32,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T35 ✓** (PR #13): Shear Pl Simple (35): Tekla's skewed tab in the v70 FAM.ST chain (`t35 = 1`; web/v70/t35.js, app Fam.st), new Bolts field bx.
 - **Shear tabs screening (2026-11-29 16:50):** BLOCKED (no video): T34s, T118, T36, T149, T38t, T81, T185, T185s, T39f, T17, T38, T40s, T43w, T64, T80, T182, T41s, T131, T47, T189, T43, T46. Frames pending: T103 (1 video, no help page), T147, T184, T187 (1 each), T129 (2). T186 = C20 (R13: two-video check only).
 - **T32t ✓** (PR #14): the same Tekla component as T32: built by T32's generator (web/v70/t32t.js), T32's videos. Owner question open: the tee's assembly (Tekla: main part; v70: secondary).
-- **Next:** T129 (2 videos, frames needed), then T147 / T184 / T187 / T103 with frames; Gemini reads from 08:00 UTC.
+- **Clip angles screening (2026-11-29 17:35):** BLOCKED (no video): T31, T82, T116, T25, T33, T117, T44. Candidates: T141 (OqDUxVPyBg0, zrVMzn37N9M, OAkirC4K1Uk), T143 (v60v5c8beZs, Mpgzpn4P0GE); T3 generic only.
+- **Frames exhausted until 08:00 UTC 2026-11-30:** Scrape.do 19 credits (YouTube answers its browser with no frames / ROTATION_FAILED; stopped for the month), Apify stopped (account 2 USD 3.83), Gemini Flash quotas reset 08:00 UTC. Thumbnails (i.ytimg.com, free) saved in tests/steel/videos/<code>/frames.
+- **Next (from 08:00 UTC):** Gemini static reads (time-range clipped) of T141 (OqDUxVPyBg0 whole 5:14, zrVMzn37N9M), T143, T129 (KdLpbvZPCx8, 5D3UFfJ1fLA), then T147 / T184 / T187 / T103; thumbnails as the parity frames where no frame can be taken.
 - **Budgets:** Scrape.do 83 credits left this month (2 frame calls max); Apify stopped (account 2 at 3.83); Gemini Flash quotas reset 08:00 UTC.
 - **Budgets (end of 2026-11-29):** Apify account 2 USD 3.83 of 4.00 (stopped for the month); Scrape.do ~290 credits; Gemini: every Flash model's daily quota used up (resets 08:00 UTC). (candidates in tests/steel/videos/<code>/vsearch.json), then SD
   (T1002, T1020, T1026, Tcap), Shear tabs (T146: two-video check only, no rebuild), Clip angles.
