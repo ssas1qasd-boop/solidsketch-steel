@@ -112,8 +112,8 @@ abstract class T144RecordingBase {
     protected fun landscape(on: Boolean) { ua.setRotation(if (on) android.app.UiAutomation.ROTATION_FREEZE_90 else android.app.UiAutomation.ROTATION_FREEZE_0); pause(2500) }
     protected fun endPlateCentre() = centre(act.testDoc.bodyIds().last { (mode().stOf(it)?.get("name") as? JsonPrimitive)?.contentOrNull == "END PLATE" })
 
-    protected fun reopen144(tabName: String) {
-        act.runOnUiThread { act.testViewport.selection.setSelected(listOf(act.testDoc.bodyIds().last { (mode().stOf(it)?.get("name") as? JsonPrimitive)?.contentOrNull == "END PLATE" })) }; pause(800)
+    protected fun reopen144(tabName: String, part: String = "END PLATE") {
+        act.runOnUiThread { act.testViewport.selection.setSelected(listOf(act.testDoc.bodyIds().last { (mode().stOf(it)?.get("name") as? JsonPrimitive)?.contentOrNull == part })) }; pause(800)
         press("Components")
         waitFor("the 144's dialog") { compose.onAllNodes(hasText(tabName) and hasClickAction()).fetchSemanticsNodes().isNotEmpty() }; pause(800)
     }

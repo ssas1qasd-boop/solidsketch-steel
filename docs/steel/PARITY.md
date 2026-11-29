@@ -1275,3 +1275,34 @@ suite's golden list after the change). Before: the plate square to the beam ran 
 its shims and the main part) is subtracted from the air along that component's bolts; T142 with one bolt group: gap + gap2. Any other air
 still fails. Golden case `t101_gap5_hea300_ipe360` (gap 5: 0 failures). Effect: T101's gated cases run with Tekla's default gap 2 again;
 t142_v1 (the video's 2 / 2) 10 findings -> 0; T142's own default stays 0 / 0 (Tekla's 142 help gives no default; the End plate family's 0).
+
+## T32 · Welded tee (32): two videos (Group 1, main session, 2026-11-29)
+- **References:** video 1 `YQsLNA3kXNM` (Tritio Darma, mm), video 2 `Jel5ROnXVHs` (Gani sk, inch); `tests/steel/videos/T32/VIDEO_1.txt`,
+  `VIDEO_2.txt` (partial model reads, HD frames, the owner's 8 frames); Tekla's help `conn_32_help` (`help_32_2025.txt`).
+- **v69 was wrong:** it had 32 as "Simple end plate (32)" (EP family). Tekla's 32 is a **welded tee**: a tee cut from an I-profile, its
+  flange welded to the main part, its stem bolted beside the secondary web. Web `web/v70/t32.js`, app `FamT32.kt` (dispatch at the start of
+  `Fam.ep`); renamed "Welded tee" / "Welded tee (32)" (catalog search "end plate" no longer finds it: `tests/steel/golden/s7/dialog.json`).
+  Only components saved after v70 (`t32: 1`); older models keep v69's end plate.
+- **Tekla's dialog:** Picture (1 / 2 the tee's edge distance from the secondary's top / bottom, blank = the bolts + edge distance 3; 3 gap,
+  default 10), Parts (tee profile, blank = the secondary's own; Pos_No / material / name / finish listed), Parameters (tee left / right of
+  the web), General, Primary bolts (listed, not used: both videos weld the flange; video 2's final 3D has no bolts in it), Secondary bolts
+  (vertical reference Top / Middle / Below and distance 7, rows 4, spacing 5, edge 3; horizontal distance 2 from the tee flange, columns,
+  spacing, far edge 3), Design, Analysis, Welds.
+- **Geometry:** flange b x tf of the tee profile on the main part's face (face frame, `ep70Face`), the stem tw beside the secondary web on the
+  chosen side, from half-way into the flange to the last column + the far edge; the tee kept inside the secondary's clear depth (flange +
+  root) and, into a beam web (coped), max(10, r + 1) clear of the main part's flanges; bolts through stem + secondary web (Tekla grip, Tekla
+  length when chosen); the secondary cut at max(gap, tf) from the face. **Skewed in plan:** the flange on the face, the stem along the beam's
+  own horizontal direction (owner rule "Skewed beams"); a first version kept the stem in the face frame: rule B 4 x "no hole" in the beam
+  web, fixed.
+- **Default vertical reference Middle** (Tekla's dialog default Top 50 put the tee against the flange of shallow sections: edge warnings).
+- **Cases** (`tools/golden/cases/t32.js`): std / odd (HEA200 tee, right side, 3 x 2) / sloped / beam web / skew (rule B 0 each) and the videos:
+  `t32_v1` (BI equivalents of UB406*140*39 / UB178*102*19, M16, tol 5, Middle, 2 x 2 at 50; rule B 0; green; Tekla keeps an unreadable
+  "...is too small" edge message: reported, not matched) and `t32_v2` (W16X40 / W12X40 equivalents, tee WT4X9 = half W8X18, 3/4" bolts as
+  M20, Top 4", 3 at 2 1/2", edge 1 1/2", 2" from the flange, 2 columns at 2 1/2"; rule B 0; green as the video). App = web (`S7T144Test`).
+- **S9 component goldens:** the five `t32_*` cases of `s9_ep_ca_be` are now tees. `t32_hea` (HEA260 secondary, 3 rows at 100 with Picture
+  20 / 20, an end-plate input) goes red: the three rows need 200 mm, the tee fits 177 mm between the flanges and roots, so two bolts are
+  outside the tee ("2 bolts are outside the plates"); this is the honest result for those inputs.
+- **Recording tests** `T32V1RecordingTest` (parity option: tee on the right side, Modify), `T32V2RecordingTest` (parity option: vertical
+  Middle, Modify).
+- **Not settled from the videos:** the Picture and Primary bolts final values, video 1's tee profile (UB178*102*19 or H-200X100X5.5X8; the
+  secondary's own used), video 2's PL1/4 plate.

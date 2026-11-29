@@ -32,13 +32,14 @@ class S7CatalogTest {
         for (c in data.tk.components) {
             val d = ui.conn.getValue(c.id)
             // v69 moves three tube components to other families after building CONN (L15458, L15461)
-            assertEquals(c.name, d.label); assertEquals(mapOf("T102t" to "GU", "T103t" to "GU", "Ttc" to "WF")[c.id] ?: c.family, d.fam); assertEquals(c.group, d.grp)
+            // v70 renames T32 to Tekla's "Welded tee" (web web/v70/t32.js; v69 "Simple end plate")
+            assertEquals(mapOf("T32" to "Welded tee")[c.id] ?: c.name, d.label); assertEquals(mapOf("T102t" to "GU", "T103t" to "GU", "Ttc" to "WF")[c.id] ?: c.family, d.fam); assertEquals(c.group, d.grp)
             assertEquals(data.tk.pickOrders[c.pick] ?: data.tk.pickOrders.getValue("ms"), d.parts)
             assertTrue(c.id, ui.catalog.first { it.first == c.group }.second.contains(c.id))
         }
         assertEquals(setOf("Tcl", "Ttg", "Ttgx", "Tsag", "Teh", "Tsep", "stairtreads", "Tcolcap"), ui.conn.keys - data.tk.components.map { it.id }.toSet())
         assertEquals(listOf("@numbering", "@checks"), ui.catalog.last().second)
-        assertEquals("End plate (144)", ui.conn.getValue("T144").tekla)
+        assertEquals("End plate (144)", ui.conn.getValue("T144").tekla); assertEquals("Welded tee (32)", ui.conn.getValue("T32").tekla)
     }
 
     @Test fun searchEqualsV69() {

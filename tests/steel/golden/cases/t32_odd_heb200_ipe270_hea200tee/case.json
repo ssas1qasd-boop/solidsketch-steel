@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T32",
+   [
+    0,
+    1
+   ],
+   {
+    "cols": 2,
+    "gauge": 60,
+    "pitch": 70,
+    "posV": "",
+    "refV": "Middle",
+    "rows": 3,
+    "tprof": "HEA200",
+    "tside": "right"
+   }
+  ]
+ ],
+ "description": "HEB200 column, IPE270 beam on its flange, tee from HEA200, on the right side, 3 rows at 70, 2 columns at 60, Middle.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB200",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t32_odd_heb200_ipe270_hea200tee",
+ "pageErrors": []
+}

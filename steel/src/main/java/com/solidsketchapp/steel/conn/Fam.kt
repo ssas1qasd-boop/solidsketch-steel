@@ -128,6 +128,7 @@ object Fam {
     fun ep(x: FamCtx) {
         val t29c = x.conn?.type == "T29" && optNum(x, "t29") == 1.0
         val refV = x.s("refV").let { if (t29c && (it == "Default" || it.isEmpty())) "Middle" else it }   // v70 T29: vertical Default = centred
+        if (FamT32.applies(x) && FamT32.gen(x)) return   // v70 T32: Tekla's welded tee (web web/v70/t32.js)
         if (FamT142.applies(x) && FamT142.gen(x)) return   // v70 T142: Tekla's one bolt group through the three parts (web web/v70/t142.js)
         fun one(bm: JsonObject, bmId: String, sharedGrip: Double) {
             val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val (u, o) = epFace(j); val xu = (j.x dot u).let { if (it == 0.0) 1.0 else it }
