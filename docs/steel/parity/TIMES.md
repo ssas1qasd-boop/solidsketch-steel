@@ -23,6 +23,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T48 | End plates (EP) | main session | 2026-11-29 10:55 | 2026-11-29 11:00 | 0.1 | 0 | 0 | - | BLOCKED: no video (the one hit uses Batten plates S85) |
 | T14 | Cap plates (CP) | main session | 2026-11-29 10:46 | 2026-11-29 11:47 | 1.0 | 0.2 | 2 | v1: 3 (sloped cap / end plate clip, spacing defaults, weld size), v2: 0 | two components numbered 14 (Joining plates vs Column - 2 beams): the first candidates were the wrong one; v2 found in T2's search; Scrape.do frames often failed (ROTATION_FAILED / no frames), Apify HD for v2; v1 slope read without frames |
 | T2 | Cap plates (CP) | main session | 2026-11-29 11:50 | 2026-11-29 12:36 | 0.7 | 0.2 | 2 | v1: 2 (continuous beam: no end plate / cut; given plate lengths centred), v2: 0; cases: 1 (rising case's gauge inside the flange) | v69 had one cap plate (new generator); v1 frames by Apify HD (Scrape.do gave no frames); the 494 / 319 directions not readable |
+| T27 | Cap plates (CP) | main session | 2026-11-29 12:20 | 2026-11-29 13:05 | 0.6 | 0.2 | 1 (+ Tekla help page) | v1: 1 (stand-in flange too narrow for the 4" gauge + 1" tolerance) | Gemini daily quota used up on every model (values read from Apify HD frames); second use in osCPGIaVb_Y unreadable (storyboard frames); Apify at USD 3.83 of 4.00 |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
@@ -43,7 +44,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 2.57 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.83 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -52,6 +53,8 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 07:10 | T119 | p_SAHyvisWU | 1:00-13:00 / 102 s / 8 | hd | 0.65 | 0.0000 | 1.2641 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 11:25 | T2 | osCPGIaVb_Y | 8:40-10:50 / 10 s / 14 | hd | 0.70 | 0.6560 | 1.9201 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:10 | T2 | JIeF2Tmq_r4 | 4:10-6:10 / 10 s / 13 | hd | 0.70 | 0.6520 | 2.5722 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 12:38 | T27 | sgBzqi2n2Yg | 4:00-6:10 / 10 s / 14 | hd | 0.70 | 0.6560 | 3.2283 | 2026-11-28 - 2026-12-27 |
+| 2026-11-29 12:44 | T27 | osCPGIaVb_Y | 6:20-8:40 / 10 s / 15 | hd | 0.70 | 0.6000 | 3.8284 | 2026-11-28 - 2026-12-27 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)

@@ -1,0 +1,77 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T27",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bpt": 25,
+    "nh": 6,
+    "o4": 10,
+    "sh": "60"
+   }
+  ]
+ ],
+ "description": "HEB240 column, two IPE360 beams, base plate 25, 10 beyond the column edges, bolts 2 x 6 at 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7385
+    ],
+    "p2": [
+     6000,
+     0,
+     7385
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7385
+    ],
+    "p2": [
+     -6000,
+     0,
+     7385
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t27_odd_heb240_ipe360",
+ "pageErrors": []
+}
