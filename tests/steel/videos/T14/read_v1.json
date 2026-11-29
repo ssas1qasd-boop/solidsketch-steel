@@ -1,0 +1,339 @@
+{
+ "url": "https://www.youtube.com/watch?v=QHVImAx8X1k",
+ "component": "Joining plates (14)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 52208,
+   "candidatesTokenCount": 2226,
+   "totalTokenCount": 58191,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 51842
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 366
+    }
+   ],
+   "thoughtsTokenCount": 3757,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "first beam",
+     "profile": "H200X204X12X12",
+     "t": "01:23",
+     "how": "picked",
+     "sure": true
+    },
+    {
+     "role": "second beam",
+     "profile": "H200X204X12X12",
+     "t": "01:25",
+     "how": "picked",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "01:38",
+     "end": "05:00",
+     "values": "50 at 02:18, 50 at 02:38, -50 at 02:44, 200 at 03:05, 50 at 03:32, -50 at 03:34, -50 at 03:46, -50 at 03:51, 50 at 04:12, 0 at 04:43"
+    },
+    {
+     "tab": "Parts",
+     "start": "05:00",
+     "end": "05:09",
+     "values": ""
+    },
+    {
+     "tab": "Picture",
+     "start": "05:09",
+     "end": "05:12",
+     "values": "50 at 05:09"
+    },
+    {
+     "tab": "Parts",
+     "start": "05:12",
+     "end": "06:07",
+     "values": "100 at 05:21, 10 at 05:30"
+    },
+    {
+     "tab": "Parameters",
+     "start": "06:07",
+     "end": "06:21",
+     "values": ""
+    },
+    {
+     "tab": "Picture",
+     "start": "06:21",
+     "end": "06:34",
+     "values": "15 at 06:24"
+    },
+    {
+     "tab": "Parameters",
+     "start": "06:34",
+     "end": "07:27",
+     "values": "75 at 06:48, 75 at 06:51, 2 at 06:58"
+    },
+    {
+     "tab": "General",
+     "start": "07:27",
+     "end": "07:28",
+     "values": ""
+    },
+    {
+     "tab": "Bolts",
+     "start": "07:28",
+     "end": "07:44",
+     "values": "12 at 07:32"
+    },
+    {
+     "tab": "Holes",
+     "start": "07:44",
+     "end": "07:46",
+     "values": ""
+    },
+    {
+     "tab": "Bolts",
+     "start": "07:46",
+     "end": "09:55",
+     "values": "3 at 07:56, 50 at 07:58, 100 at 08:11, 2 at 08:17, 100 at 08:18, 150 at 08:24, 50 at 08:52, 50 at 08:53, 100 at 09:17, 100 at 09:23, 50 at 09:36"
+    },
+    {
+     "tab": "Holes",
+     "start": "09:55",
+     "end": "10:05",
+     "values": ""
+    },
+    {
+     "tab": "Design",
+     "start": "10:05",
+     "end": "10:09",
+     "values": ""
+    },
+    {
+     "tab": "Analysis",
+     "start": "10:09",
+     "end": "10:27",
+     "values": ""
+    },
+    {
+     "tab": "Picture",
+     "start": "10:27",
+     "end": "11:20",
+     "values": "empty at 10:27, empty at 10:35, 10 at 10:40, 10 at 10:42, 10 at 10:44, 20 at 10:52, -20 at 10:54, 10 at 11:05, 10 at 11:08, 10 at 11:09"
+    }
+   ],
+   "presses": [
+    {
+     "t": "02:20",
+     "button": "Modify"
+    },
+    {
+     "t": "02:39",
+     "button": "Modify"
+    },
+    {
+     "t": "02:47",
+     "button": "Modify"
+    },
+    {
+     "t": "03:08",
+     "button": "Modify"
+    },
+    {
+     "t": "03:24",
+     "button": "Modify"
+    },
+    {
+     "t": "03:35",
+     "button": "Modify"
+    },
+    {
+     "t": "03:47",
+     "button": "Modify"
+    },
+    {
+     "t": "03:52",
+     "button": "Modify"
+    },
+    {
+     "t": "04:14",
+     "button": "Modify"
+    },
+    {
+     "t": "04:29",
+     "button": "Modify"
+    },
+    {
+     "t": "04:44",
+     "button": "Modify"
+    },
+    {
+     "t": "05:10",
+     "button": "Modify"
+    },
+    {
+     "t": "05:23",
+     "button": "Modify"
+    },
+    {
+     "t": "05:31",
+     "button": "Modify"
+    },
+    {
+     "t": "05:54",
+     "button": "Modify"
+    },
+    {
+     "t": "06:26",
+     "button": "Modify"
+    },
+    {
+     "t": "06:53",
+     "button": "Modify"
+    },
+    {
+     "t": "07:00",
+     "button": "Modify"
+    },
+    {
+     "t": "07:39",
+     "button": "Modify"
+    },
+    {
+     "t": "08:00",
+     "button": "Modify"
+    },
+    {
+     "t": "08:13",
+     "button": "Modify"
+    },
+    {
+     "t": "08:19",
+     "button": "Modify"
+    },
+    {
+     "t": "08:26",
+     "button": "Modify"
+    },
+    {
+     "t": "09:05",
+     "button": "Modify"
+    },
+    {
+     "t": "09:20",
+     "button": "Modify"
+    },
+    {
+     "t": "09:24",
+     "button": "Modify"
+    },
+    {
+     "t": "09:40",
+     "button": "Modify"
+    },
+    {
+     "t": "10:25",
+     "button": "Modify"
+    },
+    {
+     "t": "10:32",
+     "button": "Modify"
+    },
+    {
+     "t": "10:37",
+     "button": "Modify"
+    },
+    {
+     "t": "10:46",
+     "button": "Modify"
+    },
+    {
+     "t": "11:00",
+     "button": "Modify"
+    },
+    {
+     "t": "11:11",
+     "button": "Modify"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "01:22",
+     "text": "Pick first part",
+     "sure": true
+    },
+    {
+     "t": "01:24",
+     "text": "Pick second part",
+     "sure": true
+    },
+    {
+     "t": "01:28",
+     "text": "Component created successfully.",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "01:28",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "01:35",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "02:41",
+     "colour": "yellow",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "02:47",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "08:13",
+     "colour": "red",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "08:19",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "Component 14 'Joining plates' connects two beams with plates and bolts."
+  }
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}
