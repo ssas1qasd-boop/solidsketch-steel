@@ -1,0 +1,36 @@
+{
+ "url": "https://www.youtube.com/watch?v=JIeF2Tmq_r4",
+ "model": "gemini-3.5-flash",
+ "answer": {
+  "components": [
+   {
+    "title_as_shown": "Tekla Structures Seating cap plate (2)",
+    "t": "04:06",
+    "parts_picked": "Column (main part), Beam (secondary part)",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts",
+     "Design",
+     "Analysis"
+    ]
+   },
+   {
+    "title_as_shown": "Tekla Structures Stiffeners (1003)",
+    "t": "12:03",
+    "parts_picked": "Beam (main part), reference position point",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Design",
+     "Analysis"
+    ]
+   }
+  ],
+  "notes": "The bottom triangular web stiffener plates were created manually using the Steel > Plate tool rather than an automated catalog connection component."
+ }
+}

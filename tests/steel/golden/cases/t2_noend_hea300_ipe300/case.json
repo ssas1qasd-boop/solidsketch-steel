@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {
+    "d1": 20,
+    "te": ""
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE300 beam, no end plate (thickness blank): the beam ends 20 inside the column's far edge.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -195,
+     0,
+     7335
+    ],
+    "p2": [
+     6000,
+     0,
+     7335
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t2_noend_hea300_ipe300",
+ "pageErrors": []
+}

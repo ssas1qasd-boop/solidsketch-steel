@@ -1,0 +1,22 @@
+{
+ "url": "https://www.youtube.com/watch?v=sgBzqi2n2Yg",
+ "model": "gemini-3.5-flash",
+ "answer": {
+  "components": [
+   {
+    "title_as_shown": "Bolted Cap Plate (27)",
+    "t": "04:20",
+    "parts_picked": "right beam, column, left beam",
+    "dialog_tabs": [
+     "Picture",
+     "Parts",
+     "Parameters",
+     "General",
+     "Bolts",
+     "Stiffeners"
+    ]
+   }
+  ],
+  "notes": "The component applied is Bolted Cap Plate (27) from the Tekla Applications & components catalog."
+ }
+}

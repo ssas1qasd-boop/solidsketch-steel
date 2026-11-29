@@ -1,0 +1,136 @@
+{
+ "url": "https://www.youtube.com/watch?v=JIeF2Tmq_r4",
+ "component": "Seating cap plate (2)",
+ "model_asked": "gemini-3.5-flash",
+ "pass1": {
+  "model_asked": "gemini-3.5-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 60492,
+   "candidatesTokenCount": 845,
+   "totalTokenCount": 63043,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 60100
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 392
+    }
+   ],
+   "thoughtsTokenCount": 1706,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main part (column)",
+     "profile": "UC356x406x287",
+     "t": "02:48",
+     "how": "mouse pick in 3D viewport",
+     "sure": true
+    },
+    {
+     "role": "secondary part (beam)",
+     "profile": "UB356x127x33",
+     "t": "02:52",
+     "how": "mouse pick in 3D viewport",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Parts",
+     "start": "04:10",
+     "end": "04:46",
+     "values": "Lower cap plate thickness: 10 mm"
+    },
+    {
+     "tab": "Bolts",
+     "start": "04:47",
+     "end": "06:24",
+     "values": "Edge distance: 50 mm, Bolt spacing X: 319 mm, Bolt spacing Y: 494 mm"
+    },
+    {
+     "tab": "Bolts",
+     "start": "09:40",
+     "end": "10:05",
+     "values": "Bolt size: M20, Bolt standard: DEFAULT, Tolerance: 2 mm"
+    }
+   ],
+   "presses": [
+    {
+     "t": "05:59",
+     "button": "Modify"
+    },
+    {
+     "t": "06:23",
+     "button": "Modify"
+    },
+    {
+     "t": "07:29",
+     "button": "Apply"
+    },
+    {
+     "t": "07:30",
+     "button": "OK"
+    },
+    {
+     "t": "10:04",
+     "button": "Modify"
+    },
+    {
+     "t": "10:05",
+     "button": "Apply"
+    },
+    {
+     "t": "10:06",
+     "button": "OK"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "02:37",
+     "text": "Pick main part (column)",
+     "sure": true
+    },
+    {
+     "t": "02:50",
+     "text": "Pick secondary part (beam)",
+     "sure": true
+    },
+    {
+     "t": "07:30",
+     "text": "Selected component attribute does not match the current component properties.",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "02:53",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "05:53",
+     "colour": "yellow",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "06:00",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "Applied component 'Seating cap plate (2)' connecting beam UB356x127x33 to column UC356x406x287 according to PDF design details."
+  }
+ },
+ "pass2": [],
+ "rotations": []
+}

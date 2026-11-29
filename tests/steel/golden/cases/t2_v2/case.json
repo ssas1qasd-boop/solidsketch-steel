@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T2",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Video 2 (osCPGIaVb_Y, DECODE BD, \"Modeling End Bay with Seating Cap Connection\", Tekla v21.1): Seating cap plate (2) picked from the catalog's Recent list (09:10, 10:10) on the end bay column, the rafter running on over the column head, with its standard settings (no dialog shown); frame 09:10 (Apify HD 640 x 360, elevation): the rafter on the column head, bolts at the head, green symbol. Profiles never named (HEA300 column / IPE400 rafter rising 5 deg stand in, NOT from the video). The rafter runs on: no end plate, no cut.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     7161.447095
+    ],
+    "p2": [
+     6000,
+     0,
+     7948.848095
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t2_v2",
+ "pageErrors": []
+}
