@@ -377,6 +377,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Goldens** (`tools/golden/cases/t1002.js`): std / column base / SHS / CHS / given size + t1002_v1: rule B 0, app = web. The S9 t1002
   comp goldens (6 cases) change from v69's plate (green); v69's key `t` no longer applies there (the thickness is `ept`).
 
+## T1020: BLOCKED, no video (2026-11-29): vsearch.py 6 queries (YouTube, Bilibili): nothing naming LProf base detail (1020). Help saved (tests/steel/videos/T1020/help_1020_2025.txt).
+
 ## T112: BLOCKED, no video (2026-11-29): vsearch.py 5 queries (EN, ZH) on YouTube / Bilibili / Vimeo / tekla.com: nothing.
 
 ## Weights (owner, 2026-11-26)
