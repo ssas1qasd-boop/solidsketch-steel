@@ -1299,6 +1299,79 @@
     "noWarning": "No warning readable in the frames"
    }
   },
+  "t184_v1": {
+   "k": "T184",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI152-5.8-102-7.1",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE160",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       5196.152422706632,
+       2999.9999999999995,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "g1": 13,
+    "g2": 12.9,
+    "g3": 15.9,
+    "t": 10,
+    "tol": 1.59,
+    "refV": "Top",
+    "posV": 25,
+    "rows": 2,
+    "pitch": 60,
+    "e": 25,
+    "eh": 45,
+    "cols": 1
+   },
+   "ok": true,
+   "status": 2,
+   "msgs": [
+    "Full depth (184) #1: Bolt edge distance of the bolt 1 (M20) in SHEAR TAB is too small: 10 mm < 30 mm (1.5·d)"
+   ],
+   "symPos": [
+    0,
+    0,
+    6922
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:56",
+      "where": "status bar (Gemini read, read_v1_cOJ7ymAG2q0.json)",
+      "text": "1 bolt or a bolt group."
+     }
+    ],
+    "expect": [],
+    "symbol": "yellow while selected (thumbnail); not read otherwise",
+    "noWarning": "No warning read in the clip"
+   }
+  },
   "t2_v2": {
    "k": "T2",
    "members": [
