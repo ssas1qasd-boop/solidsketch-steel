@@ -1372,6 +1372,91 @@
     "noWarning": "No warning read in the clip"
    }
   },
+  "t187_v1": {
+   "k": "T187",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEB300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE330",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "scr": "both",
+    "gap": 10,
+    "t": 10,
+    "sn": 20,
+    "bolt": 20,
+    "tol": 2,
+    "rows": 3,
+    "pitch": 80,
+    "cols": 2,
+    "pitchH": 60,
+    "e": 40,
+    "eh": 40,
+    "refV": "Top",
+    "posV": 50,
+    "stt1": 10,
+    "stb1": 95,
+    "sth1": 95,
+    "stt2": 10,
+    "stb2": 95,
+    "sth2": 95,
+    "stt3": 10,
+    "stb3": 95,
+    "sth3": 95,
+    "stt4": 10,
+    "stb4": 95,
+    "sth4": 95
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6835
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "04:30",
+      "where": "Gemini read (read_v1_Ve2g3MATVwE.json): no status bar text read",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "not read",
+    "noWarning": "No warning read"
+   }
+  },
   "t2_v2": {
    "k": "T2",
    "members": [
