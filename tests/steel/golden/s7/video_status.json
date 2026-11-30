@@ -476,6 +476,142 @@
     "noWarning": "No warning readable in the frames"
    }
   },
+  "t141_v1": {
+   "k": "T141",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "pNS": "L100*75*8",
+    "pFS": "L100*75*8",
+    "oNS": "sw",
+    "oFS": "sw",
+    "rows": 4,
+    "pitch": 70,
+    "e2": 45
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6800
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "04:53",
+      "where": "status bar (gemini-3.6-flash static read, read_v1_OqDUxVPyBg0.json)",
+      "text": "Polygon depth value put as zero"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (04:53, after the edge distance 45; yellow before: \"Bolt edge distance ... is too small\")",
+    "noWarning": "Tekla shows only the information line once the edge distance is 45"
+   }
+  },
+  "t141_v2": {
+   "k": "T141",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "rot": "Top",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "pNS": "L76.2*76.2*12.7",
+    "pFS": "L76.2*76.2*12.7",
+    "gm": 88.9,
+    "bolt": 20,
+    "tol": 1.5875,
+    "refV": "Top",
+    "posV": 101.6,
+    "rows": 3,
+    "pitch": 76.2
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6775
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "07:43",
+      "where": "status bar (gemini-3.6-flash static read, read_v2_zrVMzn37N9M.json)",
+      "text": "Bolt edge distance of the bolt with id 7627 is too small"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (07:35 / 08:31)",
+    "noWarning": "Tekla shows an edge distance warning line at 07:43 (the symbol stays green)"
+   }
+  },
   "t142_v1": {
    "k": "T142",
    "members": [
