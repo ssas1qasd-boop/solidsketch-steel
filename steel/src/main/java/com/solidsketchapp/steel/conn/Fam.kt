@@ -340,6 +340,10 @@ object Fam {
             val mainBeam = abs(j.m.a.z) < 0.9; val mr = j.m.r + 1
             if (x.t("full") || x.t("top")) { val yT = if (mainBeam && j.yTop.isFinite()) j.yTop - mr else bp.h / 2 - bp.tf - 5; val yB = if (mainBeam && j.yBot.isFinite()) j.yBot + mr else -(bp.h / 2 - bp.tf - 5)
                 y1 = max(y1, yT); if (x.t("full")) y0 = min(y0, yB) }
+            // v70 T147: Tekla's tab welded to the main top flange: up to the flange's underside, its web corner chamfered past the root radius
+            val k147 = x.conn?.type == "T147" && optNum(x, "t147") == 1.0 && x.t("top") && mainBeam && j.yTop.isFinite() && !j.flange
+            val c147 = optNum(x, "c147").let { if (it > 0) it else (if (j.m.r != 0.0) j.m.r else 10.0) + 5 }
+            if (k147) y1 = j.yTop
             // v70 C17: a hanger under a sloped main part: measured from the main part's face at the secondary web's uphill face; the tab ends on the face plane
             val hang = x.s("hang") == "face"; val ku = (j.zb dot j.uDir) / ((j.x dot j.uDir).let { if (it == 0.0) 1.0 else it })
             val xFT = if (hang) minOf(j.xFace - bp.tw / 2 * ku, j.xFace + bp.tw / 2 * ku) else j.xFace
@@ -375,7 +379,8 @@ object Fam {
             else for (m in j.cutEnd(xF2 + (if (v186 && x.n("gap") < 0) 0.0 else x.n("gap")))) x.cut(bmId, m)
             // v70 C20: a skewed secondary's tab ends on the main part's web face (Tekla welds it there), not square to the beam
             val webClip = if (v186 && !j.flange && abs(j.x dot j.m.es) <= 0.9999) listOf(Joints.Frame3(j.m.c1, j.m.es, j.m.a).box(-j.m.tw / 2, j.m.tw / 2, -BIG, BIG, -BIG, BIG)) else emptyList()
-            val back35 = if (f35 != null) listOf(f35.box(-BIG, 0.0, -BIG, BIG, -BIG, BIG)) else emptyList()
+            val back35 = (if (f35 != null) listOf(f35.box(-BIG, 0.0, -BIG, BIG, -BIG, BIG)) else emptyList()) +
+                (if (k147) listOf(Joints.Frame3(j.e, j.x, j.y).poly(listOf(doubleArrayOf(xsT - 1, y1 + 1), doubleArrayOf(xsT + c147, y1 + 1), doubleArrayOf(xsT - 1, y1 - c147 - 1)), -BIG, BIG)) else emptyList())
             tabs.forEach { x.plate("SHEAR TAB", it, x.n("t"), minus = back35 + faceCut + bb.holes + webClip) }
             for (sgn in listOf(1, -1)) { val fy0 = sgn * (bp.h / 2 - bp.tf - bp.r); val fy1 = sgn * bp.h / 2
                 if (if (sgn > 0) y1 > fy0 else y0 < fy0) for (sg in sides) x.cut(bmId, j.box(j.xFace - 1, x1 + 20, min(fy0, fy1) - 1, max(fy0, fy1) + 1, sg * (z0 - 0.5), sg * (bp.b / 2 + 5))) }
