@@ -401,6 +401,7 @@ goldens, the report). Never sit idle waiting for CI.
   flange strip 4; no stiffener unless given. Only `t184 = 1` on a main beam's web.
 - **Cases** (`tools/golden/cases/t184.js`): standard, deep, stiffener + 2 columns, skew 30 (rule B 0); t184_v1 (video-faithful, the
   channel as an IPE160 stand-in, rule B 0).
+- **Status: ✓ (2026-11-30 11:55)** PR #18: CI 46409939328 (T184V1 to the end, model saved), docs/steel/parity/t184_v1.png; app = web (0.0 mm).
 
 ## T129 · Beam with stiffener (129) (main session, 2026-11-30)
 - **Videos:** 1 `KdLpbvZPCx8` (Gani sk, inch: W16X40 / W10X33, cut 1", tab 1/2" chamfers 1/2", 3/4" bolts Top 3", 3 at 2 1/2" one
