@@ -730,6 +730,90 @@
     "noWarning": "Tekla shows no warning on the status bar after Modify (only the information line). The beams sit on the column web (full-model re-read), so the bolts run end plate 1 - web - end plate 2 (the flange version with 360 mm bolts and 263.8 mm of air along each shank is gone)"
    }
   },
+  "t143_v1": {
+   "k": "T143",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       -6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "pNS": "L101.6*101.6*9.525",
+    "pFS": "L101.6*101.6*9.525",
+    "pNS2": "L101.6*101.6*9.525",
+    "pFS2": "L101.6*101.6*9.525",
+    "rows": 4,
+    "pitch": 76.2,
+    "e": 34.925,
+    "refV": "Top",
+    "posV": 76.2
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6796.8
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:43",
+      "where": "Gemini 3.6 Flash static read (read_v2_Mpgzpn4P0GE.json): no status bar text read",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (thumbnail: the 143 symbol on the girder)",
+    "noWarning": "No warning read in the clip"
+   }
+  },
   "t144_v1": {
    "k": "T144",
    "members": [
