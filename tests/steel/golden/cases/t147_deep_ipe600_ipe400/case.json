@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T147",
+   [
+    0,
+    1
+   ],
+   {
+    "pitch": 70,
+    "rows": 4,
+    "t": 12
+   }
+  ]
+ ],
+ "description": "IPE600 main beam, IPE400 secondary, 4 rows at 70, tab 12.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE600"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t147_deep_ipe600_ipe400",
+ "pageErrors": []
+}

@@ -391,6 +391,28 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
+- **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only
+  settings: Top FS / Bottom FS t 0, near side stiffeners 3/8", Top NS b 4"; then No stiffeners; bolts default, tolerance 1/16") + help
+  `conn_186_help` (2025, pictures). Values read by Gemini 3 Flash preview (static) without frames; the thumbnail IS a frame of the
+  dialog (Stiffeners tab) and the joint. VIDEO_1.txt. A second 186 video was not found (one video + help page).
+- **R13 (C20) fix kept:** the generator is not rebuilt. One bug found by the video: a stiffener thickness 0 (Tekla: not created) made the
+  186 throw (a zero-thickness plate). Now skipped (`colStiff70` 'v70 T186 video', app `Fam.kt`); every R13 golden and match unchanged.
+- **Cases** (`tools/golden/cases/t186v.js`): t186_v1 (video-faithful, built-up equivalents, rule B 0).
+- **Status: ✓ (2026-11-30 13:05)** PR #20: CI 46421596607 (T186V1 to the end, model saved), docs/steel/parity/t186_v1.png; app = web (0.0 mm); R13 unchanged.
+
+## T147 · Welded to top flange (147) (main session, 2026-11-30)
+- **Video:** 1 `KYdjYuRgjAs` (Tawatchai Pinpiti, 41:08, inch: W24X55 / W16X31, gap 1", tab 1/2", 7/8" bolts 4 at 3", edge 1 1/2", a
+  notch against the root radius; values read by Gemini 3 Flash preview (static) without frames; the GuJKYGDLnMw thumbnail is a frame of
+  the presenter's detail) + help `conn_147_help` (2025, pictures). VIDEO_1.txt.
+- **v69:** the ST tab with `top` stopping r + 1 under the flange, no chamfer. Tekla's 147 ("a single shear tab welded to the main beam
+  web and the TOP FLANGE, bolted to the secondary web"): the v70 FAM.ST chain (`v70 T147`, app `Fam.st`) takes the tab up to the main
+  top flange's underside and chamfers its web / flange corner (`c147`, blank = root radius + 5); Picture gap default 20. Only `t147 = 1`
+  on a main beam's web (top set). `web/v70/t147.js` (defaults, TKD.T147 = 146's + the chamfer).
+- **Cases** (`tools/golden/cases/t147.js`): standard, deep, chamfer 30 on HEA400 (r 27; a chamfer under r overlaps, as in Tekla) (rule B
+  0); t147_v1 (video-faithful, built-up equivalents, rule B 0).
+- **Status: ✓ (2026-11-30 12:55)** PR #20: CI 46417730658 (T147V1 to the end, model saved), docs/steel/parity/t147_v1.png; app = web (0.0 mm); R13 unchanged.
+
 ## T187 · Column with stiffeners S (187) (main session, 2026-11-30)
 - **Video:** 1 `Ve2g3MATVwE` (GEAR Channel, 7:00, mm; values read by Gemini 3 Flash preview without frames: gap 10, tab 10, notches
   20 x 20, four stiffeners 10 x 95 x 95, M20 tolerance 2, 3 at 80, 2 at 60, edges 40) + help `conn_187_help` (2025): "connects a column

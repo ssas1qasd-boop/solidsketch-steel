@@ -1299,6 +1299,72 @@
     "noWarning": "No warning readable in the frames"
    }
   },
+  "t147_v1": {
+   "k": "T147",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI598.2-9.9-178-12.8",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI403.4-7-140.3-11.2",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "gap": 25.4,
+    "t": 12.7,
+    "bolt": 22,
+    "tol": 1.5875,
+    "rows": 4,
+    "pitch": 76.2,
+    "e": 38.1
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6749.6
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "12:12",
+      "where": "status bar (Gemini pass-1 read, read_v1_KYdjYuRgjAs.json)",
+      "text": "Component 147 created"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (12:12 .. 28:39)",
+    "noWarning": "No warning read"
+   }
+  },
   "t184_v1": {
    "k": "T184",
    "members": [
@@ -1370,6 +1436,72 @@
     "expect": [],
     "symbol": "yellow while selected (thumbnail); not read otherwise",
     "noWarning": "No warning read in the clip"
+   }
+  },
+  "t186_v1": {
+   "k": "T186",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI306.3-8.8-253.9-14.6",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI449.6-7.6-152.4-10.8",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "scr": "both",
+    "stt1": 9.525,
+    "stb1": 101.6,
+    "stt2": 9.525,
+    "stt3": 0,
+    "stt4": 0,
+    "tol": 1.5875
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6775.2
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:43",
+      "where": "status bar (Gemini read, read_v1_lYG_CPzBR40.json)",
+      "text": "Information: polygon depth value put as zero"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (00:42 .. 05:00; yellow only on the AutoConnection run at 07:38)",
+    "noWarning": "Tekla shows only the information line"
    }
   },
   "t187_v1": {

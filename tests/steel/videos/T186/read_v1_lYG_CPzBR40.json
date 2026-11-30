@@ -1,0 +1,1585 @@
+{
+ "url": "https://www.youtube.com/watch?v=lYG_CPzBR40",
+ "component": "Column with stiffeners (186)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 70187,
+   "candidatesTokenCount": 2271,
+   "totalTokenCount": 135373,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 378
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 69809
+    }
+   ],
+   "thoughtsTokenCount": 62915,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "W12x53",
+      "t": "00:34",
+      "how": "narrator",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "W18x35",
+      "t": "00:41",
+      "how": "narrator",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Stiffeners",
+      "start": "01:12",
+      "end": "02:48",
+      "values": "far side thicknesses set to 0; load 'stiffeners_NS_only'; change stiffener type to flange only"
+     },
+     {
+      "tab": "Plates",
+      "start": "03:57",
+      "end": "04:06",
+      "values": "clear corner clips"
+     },
+     {
+      "tab": "Welds",
+      "start": "04:14",
+      "end": "04:52",
+      "values": "weld 5 set to 1/4\"; all welds set to 1/4\""
+     },
+     {
+      "tab": "Plates",
+      "start": "04:53",
+      "end": "05:09",
+      "values": "clear corner clips"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "05:10",
+      "end": "05:14",
+      "values": "set to 'No stiffeners'"
+     },
+     {
+      "tab": "General",
+      "start": "05:14",
+      "end": "05:32",
+      "values": "connection code '186_no_stiffeners'; connection code '186_NS_only'"
+     },
+     {
+      "tab": "Bolts",
+      "start": "06:11",
+      "end": "06:58",
+      "values": "slot value set to 0"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "07:02",
+      "end": "07:24",
+      "values": "none"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "07:46",
+      "end": "08:02",
+      "values": "none"
+     },
+     {
+      "tab": "General",
+      "start": "08:02",
+      "end": "08:12",
+      "values": "change connection code"
+     },
+     {
+      "tab": "General",
+      "start": "08:30",
+      "end": "08:40",
+      "values": "change connection code"
+     },
+     {
+      "tab": "General",
+      "start": "08:51",
+      "end": "09:01",
+      "values": "change connection code"
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:27",
+      "button": "Modify"
+     },
+     {
+      "t": "01:35",
+      "button": "Modify"
+     },
+     {
+      "t": "01:43",
+      "button": "Modify"
+     },
+     {
+      "t": "01:57",
+      "button": "Modify"
+     },
+     {
+      "t": "02:05",
+      "button": "Modify"
+     },
+     {
+      "t": "02:21",
+      "button": "Modify"
+     },
+     {
+      "t": "02:45",
+      "button": "Modify"
+     },
+     {
+      "t": "04:05",
+      "button": "Modify"
+     },
+     {
+      "t": "04:28",
+      "button": "Modify"
+     },
+     {
+      "t": "04:44",
+      "button": "Modify"
+     },
+     {
+      "t": "04:52",
+      "button": "OK"
+     },
+     {
+      "t": "07:24",
+      "button": "Modify"
+     },
+     {
+      "t": "07:36",
+      "button": "Apply"
+     },
+     {
+      "t": "07:36",
+      "button": "OK"
+     },
+     {
+      "t": "08:13",
+      "button": "Modify"
+     },
+     {
+      "t": "08:39",
+      "button": "Modify"
+     },
+     {
+      "t": "09:21",
+      "button": "Apply"
+     },
+     {
+      "t": "09:21",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:33",
+      "text": "Information: polygon depth value put as zero - Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:38",
+      "text": "Pick secondary part at the maximum 1",
+      "sure": true
+     },
+     {
+      "t": "00:42",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "01:27",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "01:35",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "01:43",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "01:57",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "02:05",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "02:21",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "02:45",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "04:05",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "04:28",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "04:44",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "07:24",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "08:13",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "08:39",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:42",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "00:49",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "07:38",
+      "colour": "yellow",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "07:44",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "08:00",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "08:31",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "08:51",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "09:12",
+      "colour": "yellow",
+      "selected": true,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "The component is applied to a W12x53 column and a W18x35 beam. Auto-connect creates yellow symbols for the connections."
+   }
+  ]
+ },
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    300
+   ],
+   "span": [
+    "00:00",
+    "05:00"
+   ],
+   "ask": "the members (profiles, column web or flange), pick order, the 186 dialog tabs and every field label and value.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 87084,
+    "candidatesTokenCount": 1998,
+    "totalTokenCount": 94720,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 86700
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 384
+     }
+    ],
+    "thoughtsTokenCount": 5638,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "main part",
+       "profile": "wide flange",
+       "t": "00:35",
+       "how": "picked",
+       "sure": true
+      },
+      {
+       "role": "secondary part",
+       "profile": "wide flange",
+       "t": "00:42",
+       "how": "picked",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Stiffeners",
+       "label": "Top FS t",
+       "value": "",
+       "t": "01:15",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Top FS t",
+       "value": "0",
+       "t": "01:20",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Bottom FS t",
+       "value": "0",
+       "t": "01:22",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Top FS t",
+       "value": "",
+       "t": "01:33",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Bottom FS t",
+       "value": "",
+       "t": "01:34",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Top FS t",
+       "value": "0",
+       "t": "02:02",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "Bottom FS t",
+       "value": "0",
+       "t": "02:03",
+       "sure": true
+      },
+      {
+       "tab": "standard",
+       "label": "Load dropdown",
+       "value": "Stiffeners_NS_only",
+       "t": "02:12",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "5 Size (left)",
+       "value": "1/4",
+       "t": "04:23",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "5 Size (right)",
+       "value": "1/4",
+       "t": "04:25",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "6 Size (left)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "6 Size (right)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "7 Size (left)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "7 Size (right)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "8 Size (left)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "8 Size (right)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "9 Size (left)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "9 Size (right)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "10 Size (left)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      },
+      {
+       "tab": "Welds",
+       "label": "10 Size (right)",
+       "value": "1/4",
+       "t": "04:42",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "00:27",
+       "button": "Column with stiffeners (186)"
+      },
+      {
+       "t": "00:46",
+       "button": "Interrupt"
+      },
+      {
+       "t": "01:24",
+       "button": "Modify"
+      },
+      {
+       "t": "01:34",
+       "button": "Modify"
+      },
+      {
+       "t": "01:41",
+       "button": "Modify"
+      },
+      {
+       "t": "01:56",
+       "button": "Modify"
+      },
+      {
+       "t": "02:03",
+       "button": "Modify"
+      },
+      {
+       "t": "02:13",
+       "button": "Load"
+      },
+      {
+       "t": "02:20",
+       "button": "Modify"
+      },
+      {
+       "t": "02:43",
+       "button": "Modify"
+      },
+      {
+       "t": "02:57",
+       "button": "Save"
+      },
+      {
+       "t": "04:03",
+       "button": "Modify"
+      },
+      {
+       "t": "04:13",
+       "button": "Welds..."
+      },
+      {
+       "t": "04:27",
+       "button": "Modify"
+      },
+      {
+       "t": "04:44",
+       "button": "Modify"
+      },
+      {
+       "t": "04:47",
+       "button": "OK"
+      },
+      {
+       "t": "04:52",
+       "button": "Save as"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "00:34",
+       "text": "Pick main part",
+       "sure": true
+      },
+      {
+       "t": "00:38",
+       "text": "Pick secondary part (at the maximum 1)",
+       "sure": true
+      },
+      {
+       "t": "00:43",
+       "text": "Information: polygon depth value put as zero - Pick main part",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "00:43",
+       "colour": "green",
+       "selected": false,
+       "how": "applied",
+       "sure": true
+      },
+      {
+       "t": "00:49",
+       "colour": "green",
+       "selected": true,
+       "how": "clicked",
+       "sure": true
+      }
+     ],
+     "geometry": "A wide flange column is connected to a wide flange beam using a shear tab. The shear tab is welded to the column web and bolted to the beam web. Stiffener plates are located at the top and bottom of the shear tab, welded to the column web and flanges. The far-side stiffeners are removed during the process.",
+     "notes": "The user demonstrates how to create an extended shear tab connection using component 186, specifically focusing on removing far-side stiffeners and adjusting weld sizes and plate geometry."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    300,
+    600
+   ],
+   "span": [
+    "05:00",
+    "10:00"
+   ],
+   "ask": "every dialog field label and value (Picture, Plates, Stiffeners, Bolts), Modify presses, the 3D.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 87082,
+    "candidatesTokenCount": 2958,
+    "totalTokenCount": 93642,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 86700
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 382
+     }
+    ],
+    "thoughtsTokenCount": 3602,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "W12X53",
+      "t": "08:07",
+      "how": "Properties pane",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W14X22",
+      "t": "07:16",
+      "how": "label in 3D",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W12X14",
+      "t": "07:16",
+      "how": "label in 3D",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W18X35",
+      "t": "07:16",
+      "how": "label in 3D",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Plates",
+      "label": "t",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "b",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "h",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Pos_No (first)",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Pos_No (second)",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Material",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Name",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Finish",
+      "value": "",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "1 (dropdown)",
+      "value": "rectangular icon",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "2 (dropdown)",
+      "value": "centered icon",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "3 (dropdown)",
+      "value": "horizontal icon",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS t",
+      "value": "0\"",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top FS t",
+      "value": "0\"",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom NS t",
+      "value": "0\"",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom FS t",
+      "value": "0\"",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4 (dropdown)",
+      "value": "stiffener icon",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4 (dropdown)",
+      "value": "no stiffener icon",
+      "t": "05:11",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Up direction",
+      "value": "auto",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Locked",
+      "value": "No",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "99",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "186_NS_Stiffen",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "186_No_Stiffer",
+      "t": "05:16",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "NS_Stiffeners",
+      "t": "05:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "Default",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "1/16",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "1 (input)",
+      "value": "0\"",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "2 (input)",
+      "value": "3\"",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "3 (input)",
+      "value": "3/16",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "3 (input)",
+      "value": "0",
+      "t": "06:46",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Hole type",
+      "value": "Slotted",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Rotate slots",
+      "value": "Parallel",
+      "t": "06:09",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Slots in",
+      "value": "Plates",
+      "t": "06:09",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "05:09",
+      "button": "Stiffeners tab"
+     },
+     {
+      "t": "05:14",
+      "button": "General tab"
+     },
+     {
+      "t": "05:20",
+      "button": "Save as"
+     },
+     {
+      "t": "05:23",
+      "button": "Load"
+     },
+     {
+      "t": "05:42",
+      "button": "Load"
+     },
+     {
+      "t": "05:47",
+      "button": "Save as"
+     },
+     {
+      "t": "06:09",
+      "button": "Bolts tab"
+     },
+     {
+      "t": "06:58",
+      "button": "Load"
+     },
+     {
+      "t": "07:00",
+      "button": "Close dialog"
+     },
+     {
+      "t": "07:21",
+      "button": "Edit ribbon tab"
+     },
+     {
+      "t": "07:24",
+      "button": "Components menu"
+     },
+     {
+      "t": "07:26",
+      "button": "Create AutoConnections"
+     },
+     {
+      "t": "07:36",
+      "button": "Create connections"
+     },
+     {
+      "t": "08:11",
+      "button": "Modify (Properties pane)"
+     },
+     {
+      "t": "08:37",
+      "button": "Undo"
+     },
+     {
+      "t": "08:42",
+      "button": "Redo"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "05:00",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "07:37",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "08:12",
+      "text": "The object properties are changed.",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "05:00",
+      "colour": "green",
+      "selected": true,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "07:37",
+      "colour": "green",
+      "selected": false,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "07:43",
+      "colour": "green",
+      "selected": true,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "07:47",
+      "colour": "green",
+      "selected": true,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "08:16",
+      "colour": "green",
+      "selected": true,
+      "how": "3D view",
+      "sure": true
+     }
+    ],
+    "geometry": "The joint consists of a shear tab welded to the column and bolted to the beam web. Stiffeners are added to the column web when the beam connects to it. When the column is rotated, the connection type updates automatically to include or exclude stiffeners based on the beam's position relative to the column web or flange.",
+    "notes": "The user demonstrates how to configure and use AutoConnections to apply shear tab connections with or without stiffeners automatically based on predefined rules."
+   }
+  },
+  {
+   "seconds": [
+    600,
+    900
+   ],
+   "span": [
+    "10:00",
+    "15:00"
+   ],
+   "ask": "every dialog field label and value changed; the 3D: tab, stiffeners, bolts.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 87077,
+    "candidatesTokenCount": 1619,
+    "totalTokenCount": 92233,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 86700
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 377
+     }
+    ],
+    "thoughtsTokenCount": 3537,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "W12X53",
+      "t": "13:30",
+      "how": "properties pane",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W12X63",
+      "t": "14:53",
+      "how": "3D view label",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "AutoConnection Setup",
+      "label": "Beam to column flange -> Default",
+      "value": "Shear plate simple (146)",
+      "t": "10:00",
+      "sure": true
+     },
+     {
+      "tab": "AutoDefaults Setup",
+      "label": "Column with stiffeners (186) -> To Column Web",
+      "value": "Stiffeners_NS_only_j186",
+      "t": "10:00",
+      "sure": true
+     },
+     {
+      "tab": "Autodefault rules",
+      "label": "Rule set name",
+      "value": "To Column Web",
+      "t": "11:00",
+      "sure": true
+     },
+     {
+      "tab": "Autodefault rules",
+      "label": "Secondary beam to column web",
+      "value": "TRUE",
+      "t": "11:00",
+      "sure": true
+     },
+     {
+      "tab": "Autodefault rules",
+      "label": "Primary profile type",
+      "value": "1",
+      "t": "11:00",
+      "sure": true
+     },
+     {
+      "tab": "Attribute Files",
+      "label": "Selected",
+      "value": "Stiffeners_NS_only_j186",
+      "t": "11:49",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "modify connection type",
+      "value": "standard",
+      "t": "11:56",
+      "sure": true
+     },
+     {
+      "tab": "AutoConnection Setup",
+      "label": "Beam to column flange -> Default",
+      "value": "Column with stiffeners (186)",
+      "t": "12:40",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "No_Stiffeners",
+      "t": "13:58",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "AutoDefaults rule group",
+      "value": "Shear_Tabs",
+      "t": "13:58",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "AutoConnection rule group",
+      "value": "Shear_Tabs",
+      "t": "13:58",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "NS_Stiffeners",
+      "t": "14:07",
+      "sure": true
+     },
+     {
+      "tab": "Inquire object",
+      "label": "Rule group",
+      "value": "Shear_Tabs",
+      "t": "14:18",
+      "sure": true
+     },
+     {
+      "tab": "Inquire object",
+      "label": "Passed autodefault rules",
+      "value": "Default",
+      "t": "14:18",
+      "sure": true
+     },
+     {
+      "tab": "Inquire object",
+      "label": "Attribute File List",
+      "value": "No_Stiffeners.j186",
+      "t": "14:18",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "10:58",
+      "button": "Edit Rule Set..."
+     },
+     {
+      "t": "11:32",
+      "button": "Close"
+     },
+     {
+      "t": "12:10",
+      "button": "Close"
+     },
+     {
+      "t": "12:46",
+      "button": "Apply"
+     },
+     {
+      "t": "12:47",
+      "button": "OK"
+     },
+     {
+      "t": "13:25",
+      "button": "OK"
+     },
+     {
+      "t": "13:33",
+      "button": "Modify"
+     },
+     {
+      "t": "14:30",
+      "button": "Close"
+     },
+     {
+      "t": "14:37",
+      "button": "Modify"
+     },
+     {
+      "t": "14:56",
+      "button": "Select objects in components"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "13:34",
+      "text": "The object properties have been changed.",
+      "sure": true
+     },
+     {
+      "t": "14:38",
+      "text": "The object properties have been changed.",
+      "sure": true
+     },
+     {
+      "t": "14:53",
+      "text": "Properties Please wait...",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "10:00",
+      "colour": "green",
+      "selected": false,
+      "how": "3D view",
+      "sure": true
+     },
+     {
+      "t": "11:55",
+      "colour": "green",
+      "selected": true,
+      "how": "double-clicked",
+      "sure": true
+     }
+    ],
+    "geometry": "The joint consists of a W12X53 column with two beams framing into it. One beam (W12X63) frames into the column web using connection 186 with a shear plate and near-side stiffeners. Another beam frames into the column flange using connection 186 with a shear plate but no stiffeners, as determined by AutoDefaults rules.",
+    "notes": "The video demonstrates the interaction between AutoConnection (selecting the connection number) and AutoDefaults (selecting the specific attribute file) based on framing conditions like beam-to-web vs beam-to-flange."
+   }
+  },
+  {
+   "seconds": [
+    900,
+    1204
+   ],
+   "span": [
+    "15:00",
+    "20:04"
+   ],
+   "ask": "every dialog field label and value changed; the final 3D: tab, stiffeners, bolts; status bar and symbol colour.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 87954,
+    "candidatesTokenCount": 1923,
+    "totalTokenCount": 96422,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 384
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 87570
+     }
+    ],
+    "thoughtsTokenCount": 6545,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "W12X53",
+      "t": "15:00",
+      "how": "label in model",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "W12X53",
+      "t": "15:00",
+      "how": "label in model",
+      "sure": true
+     },
+     {
+      "role": "stiffener",
+      "profile": "PL3/8\"*3 15/16\"",
+      "t": "15:03",
+      "how": "inquire part",
+      "sure": true
+     },
+     {
+      "role": "stiffener",
+      "profile": "PL3/8\"*4 3/4\"",
+      "t": "17:31",
+      "how": "inquire part",
+      "sure": true
+     },
+     {
+      "role": "stiffener",
+      "profile": "PL3/8\"*4\"",
+      "t": "18:47",
+      "how": "inquire part",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Stiffeners",
+      "label": "modify connection type",
+      "value": "standard",
+      "t": "17:00",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "modify connection type",
+      "value": "Stiffeners_NS_only",
+      "t": "17:13",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "10",
+      "value": "defaults",
+      "t": "17:01",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "10",
+      "value": "web",
+      "t": "17:22",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "10",
+      "value": "flange",
+      "t": "17:49",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b (Top NS)",
+      "value": "",
+      "t": "17:01",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b (Top NS)",
+      "value": "4\"",
+      "t": "18:11",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b (Top NS)",
+      "value": "4'13/16\"",
+      "t": "18:39",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "11",
+      "value": "0\"",
+      "t": "18:25",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "12",
+      "value": "0\"",
+      "t": "18:25",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b (Top FS)",
+      "value": "",
+      "t": "17:01",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b (Top FS)",
+      "value": "4'13/16\"",
+      "t": "18:59",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "15:02",
+      "button": "Inquire -> Part"
+     },
+     {
+      "t": "15:51",
+      "button": "Advanced options"
+     },
+     {
+      "t": "16:32",
+      "button": "Close (Advanced options)"
+     },
+     {
+      "t": "16:59",
+      "button": "Double-click component symbol"
+     },
+     {
+      "t": "17:12",
+      "button": "Load"
+     },
+     {
+      "t": "17:23",
+      "button": "Modify"
+     },
+     {
+      "t": "17:28",
+      "button": "Inquire -> Part"
+     },
+     {
+      "t": "17:48",
+      "button": "Modify"
+     },
+     {
+      "t": "18:11",
+      "button": "Modify"
+     },
+     {
+      "t": "18:25",
+      "button": "Modify"
+     },
+     {
+      "t": "18:39",
+      "button": "Modify"
+     },
+     {
+      "t": "18:44",
+      "button": "Inquire -> Part"
+     },
+     {
+      "t": "18:59",
+      "button": "Modify"
+     },
+     {
+      "t": "19:14",
+      "button": "Show with exact lines"
+     },
+     {
+      "t": "19:21",
+      "button": "Profile properties"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "15:00",
+      "text": "Use shift+scroll wheel to view different component hierarchy levels",
+      "sure": true
+     },
+     {
+      "t": "17:23",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "18:25",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "18:39",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "18:59",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "15:00",
+      "colour": "green",
+      "selected": false,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "16:59",
+      "colour": "green",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "17:00",
+      "colour": "yellow",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "17:23",
+      "colour": "green",
+      "selected": true,
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "geometry": "Column with stiffeners (186) connecting a beam to a column. Stiffeners are plates between column flanges. A shear tab is welded to the column web and bolted to the beam web.",
+    "notes": "The user investigates why a stiffener width is rounded to 3 15/16\" instead of 4\". He checks the advanced option XS_STANDARD_STIFFENER_WIDTH_TOLERANCE (6.35mm). He then manually overrides the stiffener width in the component dialog to achieve a 4\" plate by accounting for the column's k-radius (13/16\")."
+   }
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

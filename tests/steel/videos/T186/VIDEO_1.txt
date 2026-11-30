@@ -1,0 +1,15 @@
+T186 · Column with stiffeners (186) · VIDEO 1 (one video + Tekla's help page conn_186_help; two-video check of the R13 C20 fix)
+URL: https://www.youtube.com/watch?v=lYG_CPzBR40  (Keyack Technology Solutions, "Column with Stiffeners (186) in Tekla Structures", 20:04, inch)
+Reads: gemini-3-flash-preview static, pass 1 + 4 pieces of 5 min (read_v1_lYG_CPzBR40.json), WITHOUT frames. The thumbnail
+(frames/lYG_CPzBR40_maxres.jpg) IS a frame: the 186 dialog, Stiffeners tab, saved settings "Stiffeners_NS_only", and an extended shear
+tab on a column web with the near side stiffeners. Help pictures: frames/help_00..02.png (conn_186_help, 2025).
+Members (00:34-00:41, narrator; 08:07 Properties): W12X53 column, W18X35 beam into its web. Built: BI306.3-8.8-253.9-14.6 /
+BI449.6-7.6-152.4-10.8 (built-up equivalents; NOT catalog sections).
+Stiffeners (01:15-02:57): Top FS / Bottom FS t 0 (near side only), saved as Stiffeners_NS_only; (05:10) No stiffeners (a second setting,
+saved as No_Stiffeners for AutoDefaults). Stiffener plates 3/8" (15:03 inquire: PL3/8"*3 15/16", then Top NS b 4" at 18:11).
+Plates (03:57): corner clips cleared (not modelled). Welds (04:14): all 1/4" (weld record only). Bolts (06:09): Default size / standard,
+tolerance 1/16", slotted 0 (round holes). Status bar: only "Information: polygon depth value put as zero"; symbol green (yellow only on
+the AutoConnection run at 07:38, not this joint's settings).
+Found on the way: v70's 186 stiffeners threw on t 0 (Tekla: t 0 = that stiffener is not created). Fixed (web colStiff70 / app Fam.kt):
+a t 0 stiffener is skipped. No R13 golden or match changes (R13 never uses t 0).
+Result (t186_v1): tab 10, 5 bolts (generator defaults), 2 near side stiffeners 9.525 (Top NS b 101.6); rule B 0; app = web.

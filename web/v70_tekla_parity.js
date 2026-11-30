@@ -276,6 +276,8 @@
         let top = NaN; if (q.refV === 'Top' && isFinite(pv)) top = hb - pv * U; else if (q.refV === 'Below' && isFinite(pv)) top = -hb + pv * U + sp; else if (q.refV === 'Middle') top = sp / 2 - (isFinite(pv) ? pv : 0) * U;
         if (isFinite(top)) { y1 = top + q.e * U; y0 = top - sp - q.e * U; } }
       const mainBeam = Math.abs(J.M.a.z) < 0.9; const mr = ((J.M.r || 0) + 1) * U; if (q.full || q.top) { const yT = mainBeam && isFinite(J.yTop) ? J.yTop - mr : (Bp.h / 2 - Bp.tf - 5) * U, yB = mainBeam && isFinite(J.yBot) ? J.yBot + mr : -(Bp.h / 2 - Bp.tf - 5) * U; if (q.top || q.full) y1 = Math.max(y1, yT); if (q.full) y0 = Math.min(y0, yB); }
+      const k147 = X.c && X.c.type === 'T147' && +q.t147 === 1 && q.top && mainBeam && isFinite(J.yTop) && !J.flange, c147 = ((+q.c147 > 0 ? +q.c147 : (J.M.r || 10) + 5)) * U;   /* v70 T147: Tekla's tab welded to the main top flange: up to the flange's underside, its web corner chamfered past the root radius */
+      if (k147) y1 = J.yTop;
       const hang = q.hang === 'face', sd0 = q.side === -1 ? -1 : 1;   /* v70 C17: a hanger under a sloped main part: everything measured from the main part's face at the tab's own plane (R12 gable hangers) */
       const xFT = hang ? Math.min(...[Bp.tw / 2 * U, -Bp.tw / 2 * U].map(z => J.xFace - z * J.Zb.dot(J.u) / (J.X.dot(J.u) || 1))) : J.xFace;   /* the face at the secondary web's uphill face (R12: 190 / 49.056 at all 14) */
       const xs0 = q.through ? J.xFace - (J.M.h - J.M.tw * 0) * U : xFT; const xe = (q.colstiff && !J.flange && !mainBeam && J.M.p.kind === 'I') ? (J.M.b / 2 - J.M.tw / 2) * U : 0; const xF2 = xFT + xe; const eH = q.eh === '' || q.eh === undefined || !isFinite(+q.eh) ? e : +q.eh * U;   /* v70: horizontal edge distance (Tekla 146 Bolts tab) */ const xb0 = +q.bx > 0 ? xF2 + q.bx * U : xF2 + q.gap * U + eH;   /* v70 T35: the bolt group's distance from the main part along the secondary (Tekla 35 Bolts tab; blank = gap + edge distance, v69) */ const x1 = +q.tb > 0 ? xs0 + q.tb * U : xb0 + eH + (nC - 1) * q.pitchH * U;   /* v70 C20: Plates tab 'Tab plate b' sets the tab's length from the main part */ const z0 = Bp.tw / 2 * U; const sides = q.side === 2 || q.two ? [1, -1] : q.side === -1 ? [-1] : [1];
@@ -288,6 +290,7 @@
       const sn = (+q.sn > 0 ? +q.sn : 15) * U;   /* v70 T187: the shaped tab's corner notch (Plates tab; v69 15) */
       let tabs = sides.map(sg => { const F = stFrame3(J.E, J.X, J.Y); return q.shaped ? F.poly([[xsT, y0], [x1 - sn, y0], [x1, y0 + sn], [x1, y1 - sn], [x1 - sn, y1], [xsT, y1]], sg * z0, sg * (z0 + t)) : F.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)); });
       if (sk35) { const back = F35.box(-BIG35, 0, -BIG35, BIG35, -BIG35, BIG35); tabs = tabs.map(x => x.subtract(back)); }
+      if (k147) { const F = stFrame3(J.E, J.X, J.Y), ch = F.poly([[xsT - 1 * U, y1 + 1 * U], [xsT + c147, y1 + 1 * U], [xsT - 1 * U, y1 - c147 - 1 * U]], -BIG35, BIG35); tabs = tabs.map(x => x.subtract(ch)); }
       if (hang) { const Pf = J.Pc.clone().addScaledVector(J.u, J.fOff), nn = J.u.clone().negate(), big = 20000 * U;   /* the main part's face plane: the tab ends on it */
         const ax = new THREE.Vector3().crossVectors(Math.abs(nn.z) < 0.9 ? new THREE.Vector3(0, 0, 1) : new THREE.Vector3(1, 0, 0), nn).normalize(), ay = new THREE.Vector3().crossVectors(nn, ax);
         const hs = stBox3(Pf, ax, ay, -big, big, -big, big, 0, big); tabs = tabs.map(x => x.subtract(hs)); }
@@ -698,7 +701,7 @@
       const t = num(q['stt' + k], Math.max(8, Bp.tf)) * U; const b = num(q['stb' + k], (out - num(q.sgap1, 0) * U - (w0 - M.tw / 2 * U)) / U) * U; const L = num(q['sth' + k], 2 * uin / U) * U / 2; const w1 = w0 + b;
       const s = P.clone().sub(M.c1).dot(N) / (M.a.dot(N) || 1); const Oz = M.c1.clone().addScaledVector(M.a, s); const z0 = lv === 'top' ? -gap - t : gap, z1 = z0 + t;
       if (near) edges[lv] = Oz.clone().sub(J.E).dot(J.X) + sg * w1 * M.es.dot(J.X) + L * Math.abs(dE.dot(J.X));
-      if (o.dry) continue;
+      if (o.dry || !(t > 0)) continue;   // v70 T186 video: t 0 = this stiffener is not created (Tekla; e.g. the Stiffeners_NS_only settings)
       const corner = (x0, xs) => { if (!(ch1 > 0 && ch2 > 0)) return [[x0, w0]];
         if (q.sct === 'convex' || q.sct === 'concave') { const o2 = []; for (let i = 0; i <= 8; i++) { const f = i / 8 * Math.PI / 2; o2.push(q.sct === 'concave' ? [x0 + xs * ch1 * Math.sin(f), w0 + ch2 * Math.cos(f)] : [x0 + xs * (ch1 - ch1 * Math.cos(f)), w0 + ch2 - ch2 * Math.sin(f)]); } return o2; }
         return [[x0, w0 + ch2], [x0 + xs * ch1, w0]]; };

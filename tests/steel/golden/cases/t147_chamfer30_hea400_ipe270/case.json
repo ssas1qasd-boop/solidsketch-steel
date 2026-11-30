@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T147",
+   [
+    0,
+    1
+   ],
+   {
+    "c147": 30,
+    "pitch": 70,
+    "rows": 2
+   }
+  ]
+ ],
+ "description": "HEA400 main beam (root radius 27), IPE270 secondary, chamfer 30, 2 rows at 70.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t147_chamfer30_hea400_ipe270",
+ "pageErrors": []
+}

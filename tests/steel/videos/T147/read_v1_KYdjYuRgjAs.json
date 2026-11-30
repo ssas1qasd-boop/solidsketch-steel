@@ -1,0 +1,190 @@
+{
+ "url": "https://www.youtube.com/watch?v=KYdjYuRgjAs",
+ "component": "Welded to top flange (147)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 143551,
+   "candidatesTokenCount": 1205,
+   "totalTokenCount": 146167,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 415
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 143136
+    }
+   ],
+   "thoughtsTokenCount": 1411,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "W24x55",
+      "t": "07:28",
+      "how": "label in plan view",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "W16x31",
+      "t": "07:24",
+      "how": "label in plan view",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "08:19",
+      "end": "08:23",
+      "values": "gap = 1, cut depth = -25"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "09:05",
+      "end": "09:18",
+      "values": "no stiffeners selected (white icon)"
+     },
+     {
+      "tab": "Plates",
+      "start": "09:18",
+      "end": "09:38",
+      "values": "thickness = 1/2, material = A572-GR50"
+     },
+     {
+      "tab": "Welds",
+      "start": "12:38",
+      "end": "13:22",
+      "values": "weld 1 = 5/16, weld 3 = 5/16"
+     },
+     {
+      "tab": "Bolts",
+      "start": "17:20",
+      "end": "18:00",
+      "values": "bolt size = 7/8, bolt standard = A325N, tolerance = 1/16, number of bolts = 4, bolt spacing = 3, edge distance = 1.5"
+     },
+     {
+      "tab": "Notch",
+      "start": "26:42",
+      "end": "28:40",
+      "values": "notch dimensions set to 0.25, 1/2, 1/4 etc. to avoid clash with main part radius"
+     }
+    ],
+    "presses": [
+     {
+      "t": "09:36",
+      "button": "Apply"
+     },
+     {
+      "t": "12:28",
+      "button": "Modify"
+     },
+     {
+      "t": "13:13",
+      "button": "Apply"
+     },
+     {
+      "t": "13:21",
+      "button": "Modify"
+     },
+     {
+      "t": "18:00",
+      "button": "Modify"
+     },
+     {
+      "t": "18:00",
+      "button": "Apply"
+     },
+     {
+      "t": "26:53",
+      "button": "Modify"
+     },
+     {
+      "t": "26:53",
+      "button": "Apply"
+     },
+     {
+      "t": "28:38",
+      "button": "Modify"
+     },
+     {
+      "t": "28:38",
+      "button": "Apply"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "12:11",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "12:12",
+      "text": "Component 147 created",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "12:12",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "12:30",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "13:22",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "18:01",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "26:54",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "28:39",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "The narrator configures component 147 (Welded to top flange) to connect a W16x31 beam to a W24x55 main beam, adjusting plate thickness, bolt spacing, and notches to match design standards."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T147",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 22,
+    "e": 38.1,
+    "gap": 25.4,
+    "pitch": 76.2,
+    "rows": 4,
+    "t": 12.7,
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 1 (KYdjYuRgjAs, Tawatchai Pinpiti, \"tekla appendix 15 Beam To Beam component 147\", 41:08, inch): W24X55 main beam, W16X31 secondary (built-up equivalents BI598.2-9.9-178-12.8 / BI403.4-7-140.3-11.2, NOT catalog sections), tops flush; Welded to top flange (147): Picture gap 1\" (25.4); no stiffeners; Plates t 1/2\" (12.7) A572-GR50; Bolts 7/8\" (M22), A325N, tolerance 1/16\", 4 rows at 3\" (76.2), edge 1 1/2\" (38.1); the detail drawing (another upload of the same video, GuJKYGDLnMw thumbnail): 4 at 3\" typ., 1 1/2\" min. Values read by Gemini 3 Flash preview (pass 1, static) without frames.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "BI598.2-9.9-178-12.8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "BI403.4-7-140.3-11.2"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t147_v1",
+ "pageErrors": []
+}

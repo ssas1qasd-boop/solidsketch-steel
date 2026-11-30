@@ -1,0 +1,12 @@
+T147 · Welded to top flange (147) · VIDEO 1 (one video + Tekla's help page conn_147_help)
+URL: https://www.youtube.com/watch?v=KYdjYuRgjAs  (Tawatchai Pinpiti, "tekla appendix 15 Beam To Beam component 147", 41:08, inch)
+Reads: gemini-3-flash-preview static pass 1 (read_v1_KYdjYuRgjAs.json), WITHOUT frames. Frame: frames/GuJKYGDLnMw_maxres.jpg, the
+thumbnail of another upload of the same video: the presenter's detail drawing (the tab welded under the top flange, 4 bolts at 3" typ.,
+1 1/2" min.). Help pictures: frames/help_00..04.png (conn_147_help, 2025).
+Members (07:24-07:28, plan labels): W24X55 main beam, W16X31 secondary. Built: BI598.2-9.9-178-12.8 / BI403.4-7-140.3-11.2 (built-up
+equivalents; NOT catalog sections), tops flush.
+Picture (08:19): gap 1" (25.4) ("cut depth -25" read: not used). Stiffeners (09:05): none. Plates (09:18): t 1/2" (12.7) A572-GR50.
+Welds (12:38): 5/16" (not built: weld size only in the weld record). Bolts (17:20): 7/8" (M22) A325N, tolerance 1/16", 4 at 3" (76.2),
+edge 1 1/2" (38.1). Notch (26:42): small notch values "to avoid the clash with the main part radius" (our chamfer c147, default r + 5).
+Status bar 12:12 "Component 147 created"; symbol green 12:12 .. 28:39.
+Result (t147_v1): tab 12.7 up to the main top flange, chamfered at the web corner, 4 x M22 at 76.2; rule B 0; app = web.
