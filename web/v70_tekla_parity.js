@@ -285,7 +285,8 @@
       const s35 = Math.abs(J.Zb.dot(J.M.es)), sk35 = X.c && X.c.type === 'T35' && +q.t35 === 1 && !J.flange && s35 > 0.0017 && s35 < 0.9987, c35 = Math.sqrt(Math.max(0, 1 - s35 * s35));   /* skewed in plan: the secondary's web leans to the main web (a slope in elevation does not) */
       const F35 = sk35 ? stFrame3(J.P(J.xFace, 0, 0), J.M.es.clone().multiplyScalar(Math.sign(J.X.dot(J.M.es))), J.Y) : null, BIG35 = 60000 * U;   /* x = out of the web face towards the secondary, y = the secondary's own y (copes) */
       const xsT = hang ? xs0 - (Math.abs(J.Zb.dot(J.u)) / (Math.abs(J.X.dot(J.u)) || 1) * t + 5 * U) : sk35 ? xs0 - ((z0 + t) * s35 / c35 + 1 * U) : xs0;   /* C17: the tab reaches the sloped face, then is cut by the main part */
-      let tabs = sides.map(sg => { const F = stFrame3(J.E, J.X, J.Y); return q.shaped ? F.poly([[xsT, y0], [x1 - 15 * U, y0], [x1, y0 + 15 * U], [x1, y1 - 15 * U], [x1 - 15 * U, y1], [xsT, y1]], sg * z0, sg * (z0 + t)) : F.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)); });
+      const sn = (+q.sn > 0 ? +q.sn : 15) * U;   /* v70 T187: the shaped tab's corner notch (Plates tab; v69 15) */
+      let tabs = sides.map(sg => { const F = stFrame3(J.E, J.X, J.Y); return q.shaped ? F.poly([[xsT, y0], [x1 - sn, y0], [x1, y0 + sn], [x1, y1 - sn], [x1 - sn, y1], [xsT, y1]], sg * z0, sg * (z0 + t)) : F.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)); });
       if (sk35) { const back = F35.box(-BIG35, 0, -BIG35, BIG35, -BIG35, BIG35); tabs = tabs.map(x => x.subtract(back)); }
       if (hang) { const Pf = J.Pc.clone().addScaledVector(J.u, J.fOff), nn = J.u.clone().negate(), big = 20000 * U;   /* the main part's face plane: the tab ends on it */
         const ax = new THREE.Vector3().crossVectors(Math.abs(nn.z) < 0.9 ? new THREE.Vector3(0, 0, 1) : new THREE.Vector3(1, 0, 0), nn).normalize(), ay = new THREE.Vector3().crossVectors(nn, ax);
@@ -729,7 +730,7 @@
       cut(Bm.id, J.box(J.xFace - 1 * U, xe + sp * U, Math.min(fy0, fy1), Math.max(fy0, fy1), -(Bp.b / 2 + 5) * U, (Bp.b / 2 + 5) * U)); }
   };
   { const st70 = FAM.ST; FAM.ST = X => {
-      if (!(X.c && X.c.type === 'T186' && X.q.scr)) return st70(X);
+      if (!(X.c && (X.c.type === 'T186' || X.c.type === 'T187') && X.q.scr)) return st70(X);   // v70 T187: Column with stiffeners S = 186 with the shaped tab
       const n0 = X.out.parts.length; const r = st70(Object.assign({}, X, { q: Object.assign({}, X.q, { colstiff: 0, stiff: 0 }) }));
       if (r !== null) for (const Bm of [X.B, X.B2].filter(Boolean)) {   // a skewed secondary: the tab ends on the main part's web face (Tekla welds it there), not square to the beam
         const J = stJoint(X.A, Bm), M = J.M; if (Math.abs(J.X.dot(M.es)) > 0.9999 || J.flange) continue; const U = X.U, BIG = 60000 * U;

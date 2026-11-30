@@ -325,7 +325,7 @@ object Fam {
     fun st(x: FamCtx) {
         if (FamT129.applies(x) && FamT129.gen(x)) return   // v70 T129: Tekla's full depth shear tab (web web/v70/t129.js)
         if (FamT32.applies(x) && FamT32.gen(x)) return   // v70 T32t: Tekla's welded tee (32), the same generator as T32 (web web/v70/t32t.js)
-        val v186 = x.conn?.type == "T186" && x.s("scr").isNotEmpty()   // v70 C20 (web FAM.ST wrapper): Tekla's 186
+        val v186 = (x.conn?.type == "T186" || x.conn?.type == "T187") && x.s("scr").isNotEmpty()   // v70 C20 (web FAM.ST wrapper): Tekla's 186; v70 T187 = 186 with the shaped tab
         fun one(bm: JsonObject, bmId: String) {
             val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val t = x.n("t"); val e = x.n("e"); val nC = max(1, jsInt(x.n("cols")))
             val n0 = if (x.t("rows")) jsInt(x.n("rows")) else max(2, tkRows(bp.h)); val yc = (j.yHi + j.yLo) / 2
@@ -357,7 +357,8 @@ object Fam {
             val s35 = abs(j.zb dot j.m.es); val sk35 = x.conn?.type == "T35" && optNum(x, "t35") == 1.0 && !j.flange && s35 > 0.0017 && s35 < 0.9987; val c35 = sqrt(max(0.0, 1 - s35 * s35))   // skewed in plan (a slope in elevation is not)
             val f35 = if (sk35) Joints.Frame3(j.p(j.xFace, 0.0, 0.0), j.m.es * Math.signum(j.x dot j.m.es), j.y) else null
             val xsT = if (hang) xs0 - (abs(j.zb dot j.uDir) / (abs(j.x dot j.uDir).let { if (it == 0.0) 1.0 else it }) * t + 5) else if (sk35) xs0 - ((z0 + t) * s35 / c35 + 1) else xs0
-            val tabs = sides.map { sg -> if (x.t("shaped")) f.poly(listOf(doubleArrayOf(xsT, y0), doubleArrayOf(x1 - 15, y0), doubleArrayOf(x1, y0 + 15), doubleArrayOf(x1, y1 - 15), doubleArrayOf(x1 - 15, y1), doubleArrayOf(xsT, y1)), sg * z0, sg * (z0 + t)) else f.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)) }
+            val sn = optNum(x, "sn").let { if (it > 0) it else 15.0 }   // v70 T187: the shaped tab's corner notch (v69 15)
+            val tabs = sides.map { sg -> if (x.t("shaped")) f.poly(listOf(doubleArrayOf(xsT, y0), doubleArrayOf(x1 - sn, y0), doubleArrayOf(x1, y0 + sn), doubleArrayOf(x1, y1 - sn), doubleArrayOf(x1 - sn, y1), doubleArrayOf(xsT, y1)), sg * z0, sg * (z0 + t)) else f.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)) }
             val faceCut = if (hang) { val pf = j.pc.add(j.uDir, if (j.flange) j.m.h / 2 else j.m.tw / 2); val nn = -j.uDir; val ax = ((if (abs(nn.z) < 0.9) D3.Z else D3(1.0, 0.0, 0.0)) cross nn).normalize(); val ay = nn cross ax
                 listOf(Joints.box3(pf, ax, ay, -20000.0, 20000.0, -20000.0, 20000.0, 0.0, 20000.0)) } else emptyList()
             val bl = ArrayList<D3>(); val yb0 = y1 - (if (x.t("full") || x.t("top")) max(x.n("e"), (y1 - y0) / 2 - (n - 1) * x.n("pitch") / 2) else x.n("e"))

@@ -1,0 +1,8 @@
+T187 · Column with stiffeners S (187) · VIDEO 1 (one video + Tekla's help page conn_187_help)
+URL: https://www.youtube.com/watch?v=Ve2g3MATVwE  (GEAR Channel, "Use to Column with stiffeners S -187 in Tekla Structures.", 7:00, mm)
+Reads: gemini-3-flash-preview static, pass 1 + 3 pieces (read_v1_Ve2g3MATVwE.json), WITHOUT frames (no frame of the joint).
+Members: profiles not visible (inferred HEB300 column / IPE300 beam, not sure). Built: HEB300 / IPE330 (3 rows at 80 need 240 of clear web).
+Picture (00:38-01:04): gap 10. Plates (01:04-01:42): tab t 10, notches 20 x 20, tab to beam flange 10.
+Stiffeners (01:42-02:47): Top / Bottom NS / FS t 10, b 95, h 95. Bolts (03:11-04:53): 20, 7990, tolerance 2; 50 from the top, 2 at 60,
+3 at 80, edges 40 / 40. Doubler plate tab: none.
+Result (t187_v1): shaped tab 10 (notch 20), four stiffeners 10 x 95 x 95, 3 x 2 M20; rule B 0; rule check green; app = web.
