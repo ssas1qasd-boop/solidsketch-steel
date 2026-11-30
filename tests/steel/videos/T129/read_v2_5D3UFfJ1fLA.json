@@ -1,0 +1,1338 @@
+{
+ "url": "https://www.youtube.com/watch?v=5D3UFfJ1fLA",
+ "component": "Beam with stiffener (129)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 33421,
+   "candidatesTokenCount": 1492,
+   "totalTokenCount": 37715,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 369
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 33052
+    }
+   ],
+   "thoughtsTokenCount": 2802,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main beam",
+     "profile": "UB406*140*39",
+     "t": "01:04",
+     "how": "picked",
+     "sure": true
+    },
+    {
+     "role": "secondary beam",
+     "profile": "UB254*102*28",
+     "t": "01:07",
+     "how": "picked",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "01:18",
+     "end": "02:46",
+     "values": "plate offsets: 30, 30; gap: 50; bottom gap: 30"
+    },
+    {
+     "tab": "Plates",
+     "start": "02:46",
+     "end": "03:46",
+     "values": "thickness: 10; notch size: 100"
+    },
+    {
+     "tab": "Stiffeners",
+     "start": "03:46",
+     "end": "05:25",
+     "values": "thickness: 10; offsets: 50, 50; size: 200, 200"
+    },
+    {
+     "tab": "General",
+     "start": "05:25",
+     "end": "05:30",
+     "values": "default"
+    },
+    {
+     "tab": "Bolt",
+     "start": "05:30",
+     "end": "06:46",
+     "values": "size: 12; tolerance: 5; count: 3; spacing: 40; edge: 50; count: 2; spacing: 50"
+    },
+    {
+     "tab": "Notch",
+     "start": "06:46",
+     "end": "06:53",
+     "values": "default"
+    },
+    {
+     "tab": "Haunch",
+     "start": "06:53",
+     "end": "07:20",
+     "values": "default"
+    },
+    {
+     "tab": "Design",
+     "start": "07:20",
+     "end": "07:22",
+     "values": "default"
+    },
+    {
+     "tab": "Analysis",
+     "start": "07:22",
+     "end": "07:24",
+     "values": "default"
+    }
+   ],
+   "presses": [
+    {
+     "t": "01:42",
+     "button": "Modify"
+    },
+    {
+     "t": "01:57",
+     "button": "Modify"
+    },
+    {
+     "t": "02:16",
+     "button": "Modify"
+    },
+    {
+     "t": "02:53",
+     "button": "Modify"
+    },
+    {
+     "t": "03:09",
+     "button": "Modify"
+    },
+    {
+     "t": "03:25",
+     "button": "Modify"
+    },
+    {
+     "t": "03:38",
+     "button": "Modify"
+    },
+    {
+     "t": "03:56",
+     "button": "Modify"
+    },
+    {
+     "t": "04:15",
+     "button": "Modify"
+    },
+    {
+     "t": "04:52",
+     "button": "Modify"
+    },
+    {
+     "t": "05:08",
+     "button": "Modify"
+    },
+    {
+     "t": "05:22",
+     "button": "Modify"
+    },
+    {
+     "t": "05:36",
+     "button": "Modify"
+    },
+    {
+     "t": "06:01",
+     "button": "Modify"
+    },
+    {
+     "t": "06:04",
+     "button": "Modify"
+    },
+    {
+     "t": "06:10",
+     "button": "Modify"
+    },
+    {
+     "t": "06:21",
+     "button": "Modify"
+    },
+    {
+     "t": "06:30",
+     "button": "Modify"
+    },
+    {
+     "t": "06:39",
+     "button": "Modify"
+    },
+    {
+     "t": "07:05",
+     "button": "Modify"
+    },
+    {
+     "t": "07:18",
+     "button": "Modify"
+    },
+    {
+     "t": "07:25",
+     "button": "Modify"
+    },
+    {
+     "t": "07:25",
+     "button": "Apply"
+    },
+    {
+     "t": "07:25",
+     "button": "OK"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "01:10",
+     "text": "060bb8e-0208-458b-914e-3731837e711b is too small - Pick main part",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "01:10",
+     "colour": "yellow",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "01:18",
+     "colour": "yellow",
+     "selected": true,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "The status bar message appears to be a persistent error or warning from the user's session."
+  }
+ },
+ "pass2": [
+  {
+   "seconds": [
+    30,
+    150
+   ],
+   "span": [
+    "00:30",
+    "02:30"
+   ],
+   "ask": "the members (profile names), pick order; the Beam with stiffener (129) dialog tabs and every field label and value.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35056,
+    "candidatesTokenCount": 917,
+    "totalTokenCount": 38890,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34680
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 376
+     }
+    ],
+    "thoughtsTokenCount": 2917,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "main beam",
+       "profile": "UB457*191*82",
+       "t": "01:04",
+       "how": "picked first",
+       "sure": true
+      },
+      {
+       "role": "secondary beam",
+       "profile": "UB254*102*28",
+       "t": "01:08",
+       "how": "picked second",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "top plate offset",
+       "value": "30.00",
+       "t": "01:42",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "bottom plate offset",
+       "value": "30.00",
+       "t": "01:42",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "gap to main flange",
+       "value": "50.00",
+       "t": "01:56",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "gap to sec bottom flange",
+       "value": "30.00",
+       "t": "02:15",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "gap to sec top flange",
+       "value": "30.00",
+       "t": "02:27",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "00:47",
+       "button": "Modify"
+      },
+      {
+       "t": "00:53",
+       "button": "Modify"
+      },
+      {
+       "t": "01:42",
+       "button": "Modify"
+      },
+      {
+       "t": "01:56",
+       "button": "Modify"
+      },
+      {
+       "t": "02:15",
+       "button": "Modify"
+      },
+      {
+       "t": "02:27",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "01:02",
+       "text": "Pick main part",
+       "sure": true
+      },
+      {
+       "t": "01:05",
+       "text": "Pick secondary part",
+       "sure": true
+      },
+      {
+       "t": "01:09",
+       "text": "Component 129 is created",
+       "sure": true
+      },
+      {
+       "t": "01:09",
+       "text": "Plate thickness for component 3733817e711b is too small -- Pick main part",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "01:09",
+       "colour": "yellow",
+       "selected": false,
+       "how": "created",
+       "sure": true
+      }
+     ],
+     "geometry": "A secondary beam (UB254*102*28) is connected to the web of a main beam (UB457*191*82) using an end plate bolted to the main beam web. Stiffeners are added to the main beam web, aligned with the secondary beam flanges.",
+     "notes": "The yellow symbol indicates a warning, specifically that the plate thickness is too small as noted in the status bar."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    150,
+    270
+   ],
+   "span": [
+    "02:30",
+    "04:30"
+   ],
+   "ask": "every dialog field label and value (Picture, Parts: stiffener / plate t b h; Bolts); Modify presses; the 3D.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35057,
+    "candidatesTokenCount": 1948,
+    "totalTokenCount": 39064,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 377
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34680
+     }
+    ],
+    "thoughtsTokenCount": 2059,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Main beam",
+       "profile": "I-profile",
+       "t": "02:30",
+       "how": "3D model",
+       "sure": true
+      },
+      {
+       "role": "Secondary beam",
+       "profile": "I-profile",
+       "t": "02:30",
+       "how": "3D model",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "top left dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "top right dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "middle left dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "middle right dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "bottom left dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "bottom right dimension",
+       "value": "",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "top dropdown",
+       "value": "stiffener on one side",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "bottom dropdown",
+       "value": "stiffener on both sides",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "right dropdown",
+       "value": "stiffener on both sides",
+       "t": "02:30",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "t",
+       "value": "10",
+       "t": "02:50",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "top chamfer dropdown",
+       "value": "chamfered",
+       "t": "02:56",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "top chamfer dimension",
+       "value": "100",
+       "t": "03:08",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "top chamfer dimension",
+       "value": "",
+       "t": "03:13",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "plate position dropdown",
+       "value": "back",
+       "t": "03:23",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "plate position dropdown",
+       "value": "front",
+       "t": "03:27",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "bottom chamfer dropdown",
+       "value": "chamfered",
+       "t": "03:32",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "bottom chamfer dimension",
+       "value": "100",
+       "t": "03:34",
+       "sure": true
+      },
+      {
+       "tab": "Plates",
+       "label": "bottom chamfer dimension",
+       "value": "",
+       "t": "03:40",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "t",
+       "value": "10",
+       "t": "03:53",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "stiffener type dropdown",
+       "value": "full",
+       "t": "04:04",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "stiffener type dropdown",
+       "value": "full with chamfer",
+       "t": "04:12",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "top left chamfer",
+       "value": "50",
+       "t": "04:21",
+       "sure": true
+      },
+      {
+       "tab": "Stiffeners",
+       "label": "top right chamfer",
+       "value": "50",
+       "t": "04:23",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "02:45",
+       "button": "Plates tab"
+      },
+      {
+       "t": "02:58",
+       "button": "Modify"
+      },
+      {
+       "t": "03:09",
+       "button": "Modify"
+      },
+      {
+       "t": "03:14",
+       "button": "Modify"
+      },
+      {
+       "t": "03:24",
+       "button": "Modify"
+      },
+      {
+       "t": "03:28",
+       "button": "Modify"
+      },
+      {
+       "t": "03:35",
+       "button": "Modify"
+      },
+      {
+       "t": "03:41",
+       "button": "Modify"
+      },
+      {
+       "t": "03:46",
+       "button": "Stiffeners tab"
+      },
+      {
+       "t": "03:55",
+       "button": "Modify"
+      },
+      {
+       "t": "04:06",
+       "button": "Modify"
+      },
+      {
+       "t": "04:15",
+       "button": "Modify"
+      },
+      {
+       "t": "04:24",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "02:30",
+       "text": "09b0bbe-0208-450b-914e-3733817e711b is too small",
+       "sure": true
+      },
+      {
+       "t": "02:30",
+       "text": "0 Pan Current phase: 1, Phase 1 1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "02:30",
+       "colour": "green",
+       "selected": true,
+       "how": "yellow bounding box",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a shear plate (tab plate) welded to the main beam web and bolted to the secondary beam web with 4 bolts. Stiffeners are added to the main beam web at the connection location.",
+     "notes": "The user is demonstrating the configuration of the 'Beam with stiffener (129)' component, adjusting plate thickness, chamfers, and stiffener types."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    270,
+    390
+   ],
+   "span": [
+    "04:30",
+    "06:30"
+   ],
+   "ask": "every dialog field label and value changed; the 3D: stiffener plate shape, bolts; status bar and symbol.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35053,
+    "candidatesTokenCount": 2799,
+    "totalTokenCount": 39837,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 373
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34680
+     }
+    ],
+    "thoughtsTokenCount": 1985,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main beam",
+      "profile": "sure",
+      "t": "04:30",
+      "how": "3D view",
+      "sure": false
+     },
+     {
+      "role": "secondary beam",
+      "profile": "sure",
+      "t": "04:30",
+      "how": "3D view",
+      "sure": false
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Stiffeners",
+      "label": "t",
+      "value": "10.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "b",
+      "value": "",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "h",
+      "value": "",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "h",
+      "value": "200",
+      "t": "05:06",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "h",
+      "value": "",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Pos_No",
+      "value": "",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Material",
+      "value": "",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Name",
+      "value": "",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4",
+      "value": "1",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4",
+      "value": "2",
+      "t": "04:49",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4",
+      "value": "1",
+      "t": "05:00",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4",
+      "value": "2",
+      "t": "05:09",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "4",
+      "value": "1",
+      "t": "05:19",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Up direction",
+      "value": "auto",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Locked",
+      "value": "No",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "99",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Connection code",
+      "value": "",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "AutoDefaults rule group",
+      "value": "None",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "AutoConnection rule group",
+      "value": "None",
+      "t": "05:25",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "Default",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "12",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "3.00",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "5.00",
+      "t": "05:40",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Hole type",
+      "value": "Default",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Rotate Slots",
+      "value": "Default",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Slots in",
+      "value": "",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Effect in modify",
+      "value": "checked",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "7",
+      "value": "Default",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "7",
+      "value": "Top",
+      "t": "06:00",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "8",
+      "value": "",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "8",
+      "value": "3",
+      "t": "05:52",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "8",
+      "value": "2",
+      "t": "06:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "",
+      "t": "05:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "40.00",
+      "t": "05:55",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "50.00",
+      "t": "06:08",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "300",
+      "t": "06:15",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "30.00",
+      "t": "06:17",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "9",
+      "value": "50.00",
+      "t": "06:28",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:31",
+      "button": "Modify"
+     },
+     {
+      "t": "04:45",
+      "button": "Modify"
+     },
+     {
+      "t": "04:50",
+      "button": "Modify"
+     },
+     {
+      "t": "05:00",
+      "button": "Modify"
+     },
+     {
+      "t": "05:07",
+      "button": "Modify"
+     },
+     {
+      "t": "05:11",
+      "button": "Modify"
+     },
+     {
+      "t": "05:16",
+      "button": "Modify"
+     },
+     {
+      "t": "05:21",
+      "button": "Modify"
+     },
+     {
+      "t": "05:34",
+      "button": "Modify"
+     },
+     {
+      "t": "05:57",
+      "button": "Modify"
+     },
+     {
+      "t": "06:01",
+      "button": "Modify"
+     },
+     {
+      "t": "06:09",
+      "button": "Modify"
+     },
+     {
+      "t": "06:18",
+      "button": "Modify"
+     },
+     {
+      "t": "06:25",
+      "button": "Modify"
+     },
+     {
+      "t": "06:29",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:30",
+      "text": "09b0bbe-0208-450b-914e-3733817e711b is too small",
+      "sure": true
+     },
+     {
+      "t": "04:30",
+      "text": "0 Pan Current phase: 1, Phase 1 1 objects and 0 handles selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:30",
+      "colour": "yellow",
+      "selected": true,
+      "how": "highlighted",
+      "sure": true
+     }
+    ],
+    "geometry": "A stiffener plate is added to the web of the main beam. The secondary beam is bolted to this stiffener. The stiffener plate alternates between being on one side of the web and both sides. The bolt configuration changes from 2x2 to 3x2 and back to 2x2 with varying vertical spacing.",
+    "notes": "The user modifies stiffener and bolt parameters to adjust the connection geometry."
+   }
+  },
+  {
+   "seconds": [
+    390,
+    570
+   ],
+   "span": [
+    "06:30",
+    "09:30"
+   ],
+   "ask": "the final 3D: plates, bolts, cuts; dialog values; status bar text and symbol colour.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 52382,
+    "candidatesTokenCount": 1617,
+    "totalTokenCount": 116914,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 52012
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 370
+     }
+    ],
+    "thoughtsTokenCount": 62915,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "main beam",
+       "profile": "UB254*102*28",
+       "t": "06:30",
+       "how": "from drawing",
+       "sure": true
+      },
+      {
+       "role": "secondary beam",
+       "profile": "UB254*102*28",
+       "t": "06:30",
+       "how": "from drawing",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolts",
+       "label": "Bolt size",
+       "value": "12",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt standard",
+       "value": "Default",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Tolerance",
+       "value": "3.00",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Thread in mat",
+       "value": "Default",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Hole type",
+       "value": "Default",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Rotate Slots",
+       "value": "Default",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Slots in",
+       "value": "Default",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Effect in modify",
+       "value": "checked",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Top",
+       "value": "checked",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "2 (horizontal bolt count)",
+       "value": "2",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "50.00 (horizontal bolt spacing)",
+       "value": "50.00",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "2 (vertical bolt count)",
+       "value": "2",
+       "t": "06:36",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "50 (vertical bolt spacing)",
+       "value": "50",
+       "t": "06:37",
+       "sure": true
+      },
+      {
+       "tab": "Haunch",
+       "label": "Top plate t",
+       "value": "10.00",
+       "t": "07:01",
+       "sure": true
+      },
+      {
+       "tab": "Haunch",
+       "label": "Bottom plate t",
+       "value": "10.00",
+       "t": "07:03",
+       "sure": true
+      },
+      {
+       "tab": "Haunch",
+       "label": "Top plate t",
+       "value": "",
+       "t": "07:15",
+       "sure": true
+      },
+      {
+       "tab": "Haunch",
+       "label": "Bottom plate t",
+       "value": "",
+       "t": "07:16",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "06:39",
+       "button": "Modify"
+      },
+      {
+       "t": "06:45",
+       "button": "Notch"
+      },
+      {
+       "t": "06:52",
+       "button": "Haunch"
+      },
+      {
+       "t": "07:04",
+       "button": "Modify"
+      },
+      {
+       "t": "07:17",
+       "button": "Modify"
+      },
+      {
+       "t": "07:20",
+       "button": "Design"
+      },
+      {
+       "t": "07:21",
+       "button": "Analysis"
+      },
+      {
+       "t": "07:22",
+       "button": "Design"
+      },
+      {
+       "t": "07:23",
+       "button": "Modify"
+      },
+      {
+       "t": "07:24",
+       "button": "OK"
+      },
+      {
+       "t": "07:55",
+       "button": "Perform numbering"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "06:30",
+       "text": "0 Pan",
+       "sure": true
+      },
+      {
+       "t": "07:24",
+       "text": "1 objects and 0 handles selected",
+       "sure": true
+      },
+      {
+       "t": "07:53",
+       "text": "Assembly drawings created successfully.",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "06:30",
+       "colour": "green",
+       "selected": true,
+       "how": "component symbol",
+       "sure": true
+      }
+     ],
+     "geometry": "The secondary beam is connected to the web of the main beam via a shear plate. The shear plate is bolted to the secondary beam web with a 2x2 grid of bolts. Stiffeners are present on the main beam web, aligned with the secondary beam flanges. A top notch is applied to the secondary beam to clear the main beam flange.",
+     "notes": "The user explores adding haunch plates but ultimately removes them. The final joint uses a shear plate connection with stiffeners on the main beam."
+    }
+   ]
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

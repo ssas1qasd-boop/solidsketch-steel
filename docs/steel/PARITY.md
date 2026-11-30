@@ -391,6 +391,22 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T129 · Beam with stiffener (129) (main session, 2026-11-30)
+- **Videos:** 1 `KdLpbvZPCx8` (Gani sk, inch: W16X40 / W10X33, cut 1", tab 1/2" chamfers 1/2", 3/4" bolts Top 3", 3 at 2 1/2" one
+  column (the thumbnail IS a frame of the finished joint), web stiffener 1/4"), 2 `5D3UFfJ1fLA` (Tritio Darma, mm: UB406 / UB254,
+  gap 50, tab 10, stiffener 10, M12 Top 2 x 2 at 50); values read by Gemini 3.6 Flash / 3 Flash preview (static) WITHOUT frames;
+  help `conn_129_help` (2025) with its Picture tab pictures (the shape). VIDEO_1 / VIDEO_2.txt.
+- **v69 was wrong:** T129 was the generic ST tab (a short tab on the main part's face) with stiffener plates. Tekla's 129 is a FULL DEPTH
+  shear tab welded to the main BEAM's web between its flanges, reaching out past the main flange edge under the secondary (the bolts
+  there), its lower edge diagonal down to the main bottom flange at 3 from the flange edge; the secondary square at 1 beyond the main
+  flange edge (not coped into the main part), its bottom flange stripped 4 beyond the tab; chamfers at the web corners (clear of the root
+  radius); an optional beam stiffener on the web's other side.
+- **New (`web/v70/t129.js`, app `FamT129.kt`; only `t129 = 1` on a main beam's web, else v69):** the shape above with Picture 1 gap,
+  2 g2, 3 d3, 4 strip, Plates tab t + chamfer tc, Stiffeners stt, Bolts (146's, with Tekla's vertical position). Not built: haunch
+  plates, the beam end / flange / web cut options (square only), the bottom variant (5 / 6).
+- **Cases** (`tools/golden/cases/t129.js`): standard, deep secondary, stiffener + 2 columns, Top (rule B 0); t129_v1 / t129_v2
+  (video-faithful, rule B 0). S9 T129 goldens: the beam-web cases change (the full depth tab); column cases keep v69.
+
 ## T143 · Two sided clip angle (143) (main session, 2026-11-30)
 - **Video:** 1 `Mpgzpn4P0GE` (1:01, inch: W16X40 girder and beams, four L4X4X3/8; the thumbnail IS a frame of the 143 Bolts tab: 4 at
   3*3" both sides, edges 1 3/8", 3" from the top) + help `conn_143_help` (2025). The other candidate `v60v5c8beZs` (The How's of Tekla)
