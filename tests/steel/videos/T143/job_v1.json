@@ -1,0 +1,8 @@
+{"url": "https://www.youtube.com/watch?v=v60v5c8beZs", "component": "Two sided clip angle (143)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "The How's of Tekla Structures, 'How to Create Two Sided Clip Angle Connection?' (10:43): two secondary beams from both sides into one main part (column web or girder web) joined with Tekla's Two sided clip angle (143): clip angles bolted to each secondary web and through the main part's web.",
+ "pieces": [
+  {"start": "00:30", "end": "02:30", "ask": "the members (profile names), the pick order (main part, secondary 1, secondary 2); the Two sided clip angle (143) dialog tabs and every field label and value."},
+  {"start": "02:30", "end": "04:30", "ask": "every dialog field label and value (Parts: angle profiles, position; Bolts: rows, spacing, edge distances, the shared bolts through the main part); Modify presses; the 3D: angles per side, shared bolts."},
+  {"start": "04:30", "end": "06:30", "ask": "every dialog field label and value changed; the 3D: angles, legs, bolts; status bar text and symbol colour."},
+  {"start": "06:30", "end": "08:30", "ask": "every dialog field label and value; the 3D; status bar and symbol."},
+  {"start": "08:30", "end": "10:43", "ask": "the final 3D: angles, bolts (shared through the main part or separate); dialog values; status bar and symbol colour."}]}
