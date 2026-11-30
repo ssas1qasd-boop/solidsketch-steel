@@ -1,0 +1,182 @@
+{
+ "url": "https://www.youtube.com/watch?v=OqDUxVPyBg0",
+ "component": "Clip angle (141)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 18595,
+   "candidatesTokenCount": 1314,
+   "totalTokenCount": 21497,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 383
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 18212
+    }
+   ],
+   "thoughtsTokenCount": 1588,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main part (column)",
+     "profile": "not specified",
+     "t": "00:28",
+     "how": "picked in model view",
+     "sure": true
+    },
+    {
+     "role": "secondary part (beam)",
+     "profile": "not specified",
+     "t": "00:30",
+     "how": "picked in model view",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "00:24",
+     "end": "00:43",
+     "values": "Default connection settings"
+    },
+    {
+     "tab": "Bolts",
+     "start": "00:43",
+     "end": "01:04",
+     "values": "Bolt distance/spacing: 4*70"
+    },
+    {
+     "tab": "Picture",
+     "start": "01:04",
+     "end": "03:41",
+     "values": "Profile P1 and P2 modified to L100*80*8, L100*70*8, and swapped to L70*100*8"
+    },
+    {
+     "tab": "Bolts",
+     "start": "03:41",
+     "end": "03:55",
+     "values": "Bolt position set to 40"
+    },
+    {
+     "tab": "Picture",
+     "start": "03:55",
+     "end": "04:38",
+     "values": "Angle orientation option changed"
+    },
+    {
+     "tab": "Bolts",
+     "start": "04:38",
+     "end": "05:03",
+     "values": "Bolt edge distance adjusted to 45"
+    }
+   ],
+   "presses": [
+    {
+     "t": "00:51",
+     "button": "Modify"
+    },
+    {
+     "t": "01:30",
+     "button": "Modify"
+    },
+    {
+     "t": "02:01",
+     "button": "Modify"
+    },
+    {
+     "t": "02:52",
+     "button": "Modify"
+    },
+    {
+     "t": "03:30",
+     "button": "Modify"
+    },
+    {
+     "t": "03:51",
+     "button": "Modify"
+    },
+    {
+     "t": "04:15",
+     "button": "Modify"
+    },
+    {
+     "t": "04:51",
+     "button": "Modify"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "00:32",
+     "text": "polygon depth value put as zero",
+     "sure": true
+    },
+    {
+     "t": "00:51",
+     "text": "polygon depth value put as zero",
+     "sure": true
+    },
+    {
+     "t": "01:36",
+     "text": "Short edge distance of the bolt with id 6429957-fa5e-43f4-ab1d-400e4bdac93f is too small",
+     "sure": true
+    },
+    {
+     "t": "02:02",
+     "text": "Short edge distance of the bolt with id 6429957-fa5e-43f4-ab1d-400e4bdac93f is too small",
+     "sure": true
+    },
+    {
+     "t": "02:54",
+     "text": "Short edge distance of the bolt with id 6429957-fa5e-43f4-ab1d-400e4bdac93f is too small",
+     "sure": true
+    },
+    {
+     "t": "03:52",
+     "text": "polygon depth value put as zero",
+     "sure": true
+    },
+    {
+     "t": "04:16",
+     "text": "Short edge distance of the bolt with id c0df9ffb-c750-47d7-aba1-c1ae363151cf is too small",
+     "sure": true
+    },
+    {
+     "t": "04:52",
+     "text": "polygon depth value put as zero",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "00:32",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "01:35",
+     "colour": "yellow",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "04:52",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "Demonstrates changing clip angle orientation on Tekla Structures Clip angle (141) connection via profile leg order and orientation dropdown settings."
+  }
+ },
+ "pass2": []
+}
