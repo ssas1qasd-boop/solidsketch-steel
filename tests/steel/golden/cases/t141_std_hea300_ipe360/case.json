@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T141",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column (flange to the beam), IPE360 beam, Clip angle (141) with the defaults: two L90*90*10 (v69 blank profile), as v69.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t141_std_hea300_ipe360",
+ "pageErrors": []
+}

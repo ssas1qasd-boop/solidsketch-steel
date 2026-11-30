@@ -391,6 +391,23 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T141 · Clip angle (141) (main session, 2026-11-30)
+- **Videos:** 1 `OqDUxVPyBg0` (The How's of Tekla Structures, mm: profiles L100*80*8 -> L100*75*8, the orientation option, primary
+  edge 40 -> 45, 4 rows at 70), 2 `zrVMzn37N9M` (Gani sk, Tekla 21, inch: L3X3X1/2, 3/4" bolts, Top 4", 3 rows at 3", bolt spacing across
+  3 1/2"); both read by Gemini 3.6 Flash (static, clipped) WITHOUT frames (frame tools stopped); help `conn_141_help` (2025).
+- **v69 was short of Tekla:** two equal angles `L{leg}*{leg}*{t}` only, no profile choice, no position / orientation options, the bolt
+  group always centred; on a sloped secondary the angles turned with the rafter and cut into the column (rule B overlap on v69's own
+  sloped case), and the square end cut let the rafter's corner run into the column.
+- **Fixed (`web/v70/t141.js`, app `FamT141.kt` from FamCA; only `t141 = 1`, blank fields = v69):** Parts Profile NS / FS (unequal angles),
+  Clip angle position (both / near / far side), orientation per side (Not switched: the longer leg on the secondary; Switched: on the main
+  part), Parts bolt spacing across the angles (`gm`), Bolts primary edge distance (`e2`) and Tekla's vertical position (`refV` / `posV`,
+  on the secondary's own section); the angles built flat on the main part's face (heel = face x secondary web plane); the square end
+  cut keeps the gap at the nearest section corner (level: v69's xFace + gap). Dialog `TKD.T141` (Picture, Parts, Stiffeners off, Bolts,
+  General, Welds).
+- **Cases** (`tools/golden/cases/t141.js`): standard (= v69), beam web L100*75*8, switched L120*80*10 + e2, near side + Top, sloped 8 deg
+  + gm (rule B 0); t141_v1 / t141_v2 (video-faithful, rule B 0). S9 goldens: the sloped / skewed T141 cases change (the face frame).
+- **Not built:** stiffeners, haunch plates, seat angle, staggering, plate washers, welded attachment types, bevel end cut.
+
 ## T32t · Welded tee (32) in the Shear tabs catalog (main session, 2026-11-29)
 - **Catalog:** v69 lists Tekla's Welded tee (32) twice: T32 (End plates; ✓ in v70, `web/v70/t32.js`) and T32t (Shear tabs: the ST
   family's tab with a 12 mm "TEE FLANGE" plate, `tee: 1`). Tekla has ONE component 32.

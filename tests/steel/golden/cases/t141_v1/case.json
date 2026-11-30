@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T141",
+   [
+    0,
+    1
+   ],
+   {
+    "e2": 45,
+    "oFS": "sw",
+    "oNS": "sw",
+    "pFS": "L100*75*8",
+    "pNS": "L100*75*8",
+    "pitch": 70,
+    "rows": 4
+   }
+  ]
+ ],
+ "description": "Video 1 (OqDUxVPyBg0, The How's of Tekla Structures, \"How to Change Clip Angle Orientation on System Component 141?\", mm): a beam into a column (profiles never named: HEA300 / IPE400 stand in, NOT from the video); Clip angle (141): Parts Profile NS / FS L100*80*8 -> L100*70*8 -> (typed L70*100*8 to swap the legs) -> L100*75*8 with the Clip angle orientation option (04:14), here Switched on both sides; Bolts: 4 rows at 70 (00:48), primary bolts edge distance 40 -> 45 (04:45: the warning gone, symbol green). Values read by Gemini 3.6 Flash (static) without frames.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t141_v1",
+ "pageErrors": []
+}

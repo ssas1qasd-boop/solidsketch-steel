@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T141",
+   [
+    0,
+    1
+   ],
+   {
+    "gm": 100,
+    "pNS": "L100*80*8"
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE360 rafter at 8 deg, two L100*80*8, bolt spacing across 100.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7843
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t141_sloped_hea300_ipe360_8deg",
+ "pageErrors": []
+}

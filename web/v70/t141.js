@@ -5,10 +5,11 @@
   // side); Clip angle orientation per side: "Not switched: the longer leg is connected to the secondary part; Switched: the longer leg is
   // connected to the main part" (video 1 04:14); Bolts tab: the primary bolts' edge distance (video 1 40 -> 45: the bolt to the toe of the
   // leg on the main part). The secondary bolts keep v69's far edge distance e. Only for components saved after v70 ('t141: 1'); older models
-  // keep v69's angles. Not built: stiffeners, haunch, seat angle, staggering, plate washers, welded attachment types.
-  Object.assign(CONN.T141.def, { t141: 1, pNS: '', pFS: '', cpos: 'both', oNS: '', oFS: '', e2: '' });
+  // keep v69's angles. Video 2 (Gani sk, inch): Parts 'bolt spacing' across the two angles (the primary bolt lines, 3 -> 3 1/2"), Bolts
+  // vertical position Top 4" (measured on the secondary's own section, as Tekla's 146 / v70 C14). Not built: stiffeners, haunch, seat angle, staggering, plate washers, welded attachment types.
+  Object.assign(CONN.T141.def, { t141: 1, pNS: '', pFS: '', cpos: 'both', oNS: '', oFS: '', e2: '', gm: '', refV: '', posV: '' });
   Object.assign(ST_LBL, { t141: 'Clip angle (141) as Tekla (profiles NS / FS, position, orientation)', pNS: 'Profile NS', pFS: 'Profile FS', cpos: 'Clip angle position',
-    oNS: 'Clip angle orientation (near side)', oFS: 'Clip angle orientation (far side)', e2: 'Primary bolts edge distance (to the toe of the leg on the main part)' });
+    oNS: 'Clip angle orientation (near side)', oFS: 'Clip angle orientation (far side)', e2: 'Primary bolts edge distance (to the toe of the leg on the main part)', gm: 'Bolt spacing across the angles (primary bolt lines)' });
   {
     const T4 = TKD.T144.tabs, tab = n => T4.find(t => t.name === n), bt = tab('Bolts'), grp = n => (bt.groups.find(g => g[0] === n) || [n, []])[1];
     const offG = (h, l) => [h, l.map(x => TKF('_' + x, x, { off: 'Not used by this component in SolidSketch' }))];
@@ -19,12 +20,14 @@
         ['Clip angles', [TKF('pNS', 'Profile NS', { type: 'list', ph: 'L{leg}*{leg}*{t}', note: 'An angle L a*b*t (unequal legs allowed)' }), TKF('pFS', 'Profile FS', { type: 'list', ph: 'as Profile NS' }),
           TKF('leg', 'Angle leg (blank profile)'), TKF('t', 'Angle thickness (blank profile)')]],
         ['Clip angle position', [TKF('cpos', 'Clip angle position', { type: 'sel', dv: 'both', opts: [tkOpt('both', 'Near side and far side clip angles are created'), tkOpt('ns', 'Near side clip angle is created'), tkOpt('fs', 'Far side clip angle is created')] })]],
-        ['Clip angle orientation', [orient('oNS'), orient('oFS')]], offG('Not built', ['Bolt spacing and weld gap', 'Center of the bolt gage line'])] },
+        ['Clip angle orientation', [orient('oNS'), orient('oFS')]],
+        ['Bolt spacing', [TKF('gm', '1 · Bolt spacing (across the angles, primary bolt lines)', { ph: 'from the edge distance' })]], offG('Not built', ['Weld gap', 'Center of the bolt gage line'])] },
       { name: 'Stiffeners', groups: [offG('Not built', ['Stiffeners'])] },
       { name: 'Bolts', pic: 'bolts', dims: [
         TKF('rows', '3', { at: [8, 50], tip: 'Number of bolts' }), TKF('pitch', '4', { at: [8, 34], tip: 'Bolt spacing' }), TKF('e', '5', { at: [8, 82], tip: 'Secondary bolts edge distance (to the angle end on the secondary part)' }),
-        TKF('e2', '5', { at: [64, 82], tip: 'Primary bolts edge distance (to the toe of the leg on the main part; blank = v69)', dv: '' })],
-        groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
+        TKF('e2', '5', { at: [64, 82], tip: 'Primary bolts edge distance (to the toe of the leg on the main part; blank = v69)', dv: '' }),
+        TKF('posV', '1', { at: [8, 8], tip: 'Dimension for the vertical bolt group position (from the reference 2)', dv: '' })],
+        groups: [['Vertical position', [TKF('refV', '2 · Vertical measurement', { type: 'sel', dv: '', opts: [tkOpt('', 'Centred (v69)'), tkOpt('Top', 'Top', 'top'), tkOpt('Middle', 'Middle', 'mid'), tkOpt('Below', 'Below', 'bot')] })]], ['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
       tab('General'), tab('Welds') ].filter(Boolean) };
   }
   {
@@ -34,20 +37,30 @@
       const { U, q, A, cut, plate, bolts } = X;
       const one = (Bm, shared) => {
         const J = stJoint(A, Bm), Bp = J.B, e = q.e * U; let n = q.rows ? q.rows | 0 : Math.max(2, tkRows(Bp.h)); const room = J.yHi - J.yLo - 2 * (Bp.tf + (Bp.r || 10) + 5) * U; while (n > 1 && ((n - 1) * q.pitch + 2 * q.e) * U > room) n--;
-        const hp = ((n - 1) * q.pitch + 2 * q.e) * U, yc = (J.yHi + J.yLo) / 2, w = Bp.tw / 2 * U, x0 = J.xFace;
-        const sides = q.cpos === 'ns' ? [1] : q.cpos === 'fs' ? [-1] : [1, -1]; const F = stFrame3(J.P(0, yc + hp / 2, 0), J.X, J.Zb);
-        // per side: the profile, the leg on the secondary (along X) and the leg on the main part (along Zb)
+        const hp = ((n - 1) * q.pitch + 2 * q.e) * U, w = Bp.tw / 2 * U, x0 = J.xFace; let yc = (J.yHi + J.yLo) / 2;
+        { const pv = blank(q.posV) ? NaN : +q.posV, sp = (n - 1) * q.pitch * U, hb = Bp.h / 2 * U; let top = NaN;   // Tekla's vertical position, on the secondary's own section
+          if (q.refV === 'Top' && isFinite(pv)) top = hb - pv * U; else if (q.refV === 'Below' && isFinite(pv)) top = -hb + pv * U + sp; else if (q.refV === 'Middle') top = sp / 2 - (isFinite(pv) ? pv : 0) * U;
+          if (isFinite(top)) yc = top - sp / 2; }
+        const sides = q.cpos === 'ns' ? [1] : q.cpos === 'fs' ? [-1] : [1, -1];
+        // the angle frame on the main part's face (a sloped secondary: the angles stay flat on the face, as Tekla; level: v69's frame):
+        // n = the face normal towards the secondary, d = the heel line (face plane x the secondary's web plane), s = the secondary leg's direction
+        const M = J.M, n0 = (J.flange ? M.eh : M.es).clone(), nf = n0.multiplyScalar(n0.dot(J.X) >= 0 ? 1 : -1).normalize();
+        const d = new THREE.Vector3().crossVectors(nf, J.Zb).normalize(), sv = new THREE.Vector3().crossVectors(J.Zb, d).normalize();
+        const Pf = J.Pc.clone().addScaledVector(nf, J.fOff), Q = J.P(0, yc + hp / 2, 0), O = Q.clone().addScaledVector(sv, Pf.clone().sub(Q).dot(nf) / (sv.dot(nf) || 1));
+        const F = stFrame3(O, sv, J.Zb), Pz = (x, y, z) => F.P(x, y, z);   // z: down the heel line from the angle top
+        // per side: the profile, the leg on the secondary (along s) and the leg on the main part (along Zb)
         const S = sides.map(sg => { const ns = sg > 0, pr = angle(ns ? q.pNS : (blank(q.pFS) ? q.pNS : q.pFS), q.leg, q.t), lo = Math.max(pr.a, pr.b), sh = Math.min(pr.a, pr.b), sw = (ns ? q.oNS : q.oFS) === 'sw';
           return { sg, pr, t: pr.t * U, Ls: (sw ? sh : lo) * U, Lm: (sw ? lo : sh) * U, prof: `L${pr.a}*${pr.b}*${pr.t}` }; });
-        let angs = S.map(s => F.poly([[x0, w], [x0 + s.Ls, w], [x0 + s.Ls, w + s.t], [x0 + s.t, w + s.t], [x0 + s.t, w + s.Lm], [x0, w + s.Lm]].map(p => [p[0], s.sg * p[1]]), 0, hp));
-        const Lsec = Math.min(...S.map(s => s.Ls)), tS = S.reduce((a, s) => a + s.t, 0);
-        const bw = []; for (let i = 0; i < n; i++) bw.push(J.P(x0 + Lsec - e, yc - hp / 2 + e + i * q.pitch * U, S[0].sg * (w + S[0].t + 0.1 * U)));
+        let angs = S.map(s => F.poly([[0, w], [s.Ls, w], [s.Ls, w + s.t], [s.t, w + s.t], [s.t, w + s.Lm], [0, w + s.Lm]].map(p => [p[0], s.sg * p[1]]), 0, hp));
+        const Lsec = Math.min(...S.map(s => s.Ls)), tS = S.reduce((a, s) => a + s.t, 0), zr = i => hp - e - i * q.pitch * U;
+        const bw = []; for (let i = 0; i < n; i++) bw.push(Pz(Lsec - e, S[0].sg * (w + S[0].t + 0.1 * U), zr(i)));
         const B1 = stBolts(bw, J.Zb.clone().multiplyScalar(-S[0].sg).toArray(), q.bolt, tS + Bp.tw * U + 2 * U, U); for (const hc of B1.holes) { angs = angs.map(a => a.subtract(hc)); cut(Bm.id, hc); }
         if (!q.weldMain && !shared) { const bp = [];
-          for (const s of S) { const gz = blank(q.e2) ? w + s.t + (s.Lm - s.t) * 0.55 : w + s.Lm - +q.e2 * U; for (let i = 0; i < n; i++) bp.push(J.P(x0 + s.t + 0.1 * U, yc - hp / 2 + e + i * q.pitch * U, s.sg * gz)); }
+          for (const s of S) { const gz = !blank(q.gm) ? +q.gm / 2 * U : blank(q.e2) ? w + s.t + (s.Lm - s.t) * 0.55 : w + s.Lm - +q.e2 * U; for (let i = 0; i < n; i++) bp.push(Pz(s.t + 0.1 * U, s.sg * gz, zr(i))); }
           const tm = Math.max(...S.map(s => s.t)), grip = tm + J.tPrim * U + (X.B2 && q.shared ? tm : 0) + 2 * U;
-          const B2 = stBolts(bp, J.X.clone().negate().toArray(), q.bolt, grip, U); for (const hc of B2.holes) { angs = angs.map(a => a.subtract(hc)); cut(A.id, hc); } bolts(B2, bp.length, grip / U + 2 * q.bolt); }
-        J.cutEnd(J.xFace + q.gap * U, cut, Bm.id); angs.forEach((a, i) => plate('CLIP ANGLE', a, S[i].pr.t, S[i].prof)); bolts(B1, bw.length, tS / U + Bp.tw + 2 * q.bolt);
+          const B2 = stBolts(bp, sv.clone().negate().toArray(), q.bolt, grip, U); for (const hc of B2.holes) { angs = angs.map(a => a.subtract(hc)); cut(A.id, hc); } bolts(B2, bp.length, grip / U + 2 * q.bolt); }
+        { const xn = J.X.dot(nf) || 1, yn = J.Y.dot(nf), hb = Bp.h / 2 * U;   // the square cut: the nearest section corner keeps the gap to the face (sloped secondary; level: v69's xFace + gap)
+          J.cutEnd(J.xFace + Math.max(hb * yn / xn, -hb * yn / xn, 0) + q.gap * U / xn, cut, Bm.id); } angs.forEach((a, i) => plate('CLIP ANGLE', a, S[i].pr.t, S[i].prof)); bolts(B1, bw.length, tS / U + Bp.tw + 2 * q.bolt);
       };
       one(X.B, false); if (X.B2) one(X.B2, !!q.shared);
       return X.out;

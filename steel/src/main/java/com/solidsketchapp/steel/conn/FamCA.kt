@@ -16,6 +16,7 @@ object FamCA {
     const val PORTED = true
 
     fun gen(x: FamCtx) {
+        if (FamT141.applies(x)) { FamT141.gen(x); return }   // v70 T141: Tekla's clip angle (web web/v70/t141.js)
         fun one(bm: kotlinx.serialization.json.JsonObject, bmId: String, shared: Boolean) {
             val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val t = x.n("t"); val l = x.n("leg"); val e = x.n("e"); val pitch = x.n("pitch")
             var n = if (x.t("rows")) jsInt(x.n("rows")) else max(2, Fam.tkRows(bp.h))
