@@ -1,0 +1,3 @@
+{"url": "https://www.youtube.com/watch?v=cOJ7ymAG2q0", "component": "Full depth (184)", "model": "gemini-3.6-flash", "mode": "static", "pass1": false, "pause": 70,
+ "context": "Short clip (1:01, Tekla 2024, inch): a skewed beam into a girder joined with Tekla's Full depth (184) shear plate.",
+ "pieces": [{"start": "00:00", "end": "01:01", "ask": "the members (profiles), every Full depth (184) dialog tab and field label and value (Picture, Plates: tab t b h, material; Stiffeners; Bolts: size, rows, spacing, edge distances, position), the 3D: the tab shape (full depth between the girder flanges?), bolts, skew; status bar and symbol colour."}]}
