@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T184",
+   [
+    0,
+    1
+   ],
+   {
+    "cols": 2,
+    "pitchH": 60,
+    "stt": 10
+   }
+  ]
+ ],
+ "description": "IPE600 main beam, IPE330 secondary, a 10 mm stiffener on the main web's other side, 2 columns at 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE600"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE330"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t184_stiff_ipe600_ipe330",
+ "pageErrors": []
+}

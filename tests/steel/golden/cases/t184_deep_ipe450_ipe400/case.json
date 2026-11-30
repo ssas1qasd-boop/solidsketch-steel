@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T184",
+   [
+    0,
+    1
+   ],
+   {
+    "g2": 10,
+    "g3": 10,
+    "pitch": 75,
+    "rows": 3,
+    "t": 12
+   }
+  ]
+ ],
+ "description": "IPE450 main beam, IPE400 secondary, 3 rows at 75, tab 12, gaps 10 / 10.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE450"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t184_deep_ipe450_ipe400",
+ "pageErrors": []
+}

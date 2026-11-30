@@ -1,0 +1,8 @@
+T184 · Full depth (184) · VIDEO 1 (one video + Tekla's help page conn_184_help)
+URL: https://www.youtube.com/watch?v=cOJ7ymAG2q0  ("20240319 Tekla Beam to Beam Shear Plate Bolt Connection Full depth (184) Vlog 18", 1:01)
+Reads: gemini-3-flash-preview static, 00:00-01:01 (read_v1_cOJ7ymAG2q0.json), WITHOUT frames; the thumbnail (frames/cOJ7ymAG2q0_maxres.jpg)
+IS a frame: the Full depth (184) dialog, Plates tab (tab plate t 10.00, S.S.), and the skewed joint in 3D (the tab, 2 bolts, the symbol).
+Members: W150X18 girder, C150X12 secondary (skewed). Built: BI152-5.8-102-7.1 / IPE160 skewed 30 deg (the channel NOT modelled).
+Picture (00:18): 1 13.00, 2 12.90, 3 15.90 (7 15.00, 8 22.00: weld gap / plate offset, not built). Bolts (00:29): Default, 1.59, Yes,
+Site; edges 45 / 25 / 25, 2 at 60, Top (horizontal 35 / 35 not used: one column).
+Result (t184_v1): tab 10, 2 x M20 at 60 (Top 25); rule B 0; rule check green; app = web.
