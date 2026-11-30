@@ -391,6 +391,19 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T143 · Two sided clip angle (143) (main session, 2026-11-30)
+- **Video:** 1 `Mpgzpn4P0GE` (1:01, inch: W16X40 girder and beams, four L4X4X3/8; the thumbnail IS a frame of the 143 Bolts tab: 4 at
+  3*3" both sides, edges 1 3/8", 3" from the top) + help `conn_143_help` (2025). The other candidate `v60v5c8beZs` (The How's of Tekla)
+  models the joint by hand (not 143). VIDEO_1.txt.
+- **Change (`web/v70/t141.js` "T143", app `FamT141`; only `t143 = 1`):** built by the T141 generator (profiles, position, orientation,
+  bolt spacing across, primary edge distance, vertical position, angles flat on the face, gap-keeping cut) with Parts Profile 2 NS / 2 FS
+  for the second secondary; dialog `TKD.T143` = T141's + Profile 2 NS / FS.
+- **v69 was wrong:** the primary bolts are shared through the main part's web (one group from the first side) but the second side's angles
+  had no holes for them (rule B BOLTS on v69's own T143 cases). Now those holes are cut.
+- **Cases** (`tools/golden/cases/t143.js`): standard (v69 defaults + the holes), beam web L100*75*8, two profiles (2 NS), sloped 6 deg + gm
+  (rule B 0); t143_v1 (video-faithful, rule B 0). S9 T143 goldens change (the holes; sloped / skewed: the face frame).
+- **Status: ✓ (2026-11-30 09:30)** PR #16: CI 46387558060 (T143V1 to the end, model saved), docs/steel/parity/t143_v1.png; app = web (0.0 mm).
+
 ## T141 · Clip angle (141) (main session, 2026-11-30)
 - **Videos:** 1 `OqDUxVPyBg0` (The How's of Tekla Structures, mm: profiles L100*80*8 -> L100*75*8, the orientation option, primary
   edge 40 -> 45, 4 rows at 70), 2 `zrVMzn37N9M` (Gani sk, Tekla 21, inch: L3X3X1/2, 3/4" bolts, Top 4", 3 rows at 3", bolt spacing across
