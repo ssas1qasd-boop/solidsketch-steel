@@ -399,7 +399,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **R13 (C20) fix kept:** the generator is not rebuilt. One bug found by the video: a stiffener thickness 0 (Tekla: not created) made the
   186 throw (a zero-thickness plate). Now skipped (`colStiff70` 'v70 T186 video', app `Fam.kt`); every R13 golden and match unchanged.
 - **Cases** (`tools/golden/cases/t186v.js`): t186_v1 (video-faithful, built-up equivalents, rule B 0).
-- **Status:** in progress (PR pending).
+- **Status: ✓ (2026-11-30 13:05)** PR #20: CI 46421596607 (T186V1 to the end, model saved), docs/steel/parity/t186_v1.png; app = web (0.0 mm); R13 unchanged.
 
 ## T147 · Welded to top flange (147) (main session, 2026-11-30)
 - **Video:** 1 `KYdjYuRgjAs` (Tawatchai Pinpiti, 41:08, inch: W24X55 / W16X31, gap 1", tab 1/2", 7/8" bolts 4 at 3", edge 1 1/2", a
