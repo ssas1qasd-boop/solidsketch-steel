@@ -1,0 +1,7 @@
+{"url": "https://www.youtube.com/watch?v=5D3UFfJ1fLA", "component": "Beam with stiffener (129)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "Tritio Darma, 'Tekla Structures 2021 - Component Beam With Stiffeners (129)' (9:30): a secondary beam into a main beam joined with Tekla's Beam with stiffener (129).",
+ "pieces": [
+  {"start": "00:30", "end": "02:30", "ask": "the members (profile names), pick order; the Beam with stiffener (129) dialog tabs and every field label and value."},
+  {"start": "02:30", "end": "04:30", "ask": "every dialog field label and value (Picture, Parts: stiffener / plate t b h; Bolts); Modify presses; the 3D."},
+  {"start": "04:30", "end": "06:30", "ask": "every dialog field label and value changed; the 3D: stiffener plate shape, bolts; status bar and symbol."},
+  {"start": "06:30", "end": "09:30", "ask": "the final 3D: plates, bolts, cuts; dialog values; status bar text and symbol colour."}]}

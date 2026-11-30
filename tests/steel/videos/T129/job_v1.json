@@ -1,0 +1,7 @@
+{"url": "https://www.youtube.com/watch?v=KdLpbvZPCx8", "component": "Beam with stiffener (129)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "Gani sk, 'Tekla Structures Tutorial 30 How to Create Beam with Stiffener 129 Connection' (10:11): a secondary beam into a main beam (or column) joined with Tekla's Beam with stiffener (129): a stiffener / shear plate on the main part, bolted to the secondary web.",
+ "pieces": [
+  {"start": "01:00", "end": "03:00", "ask": "the members (profile names), pick order; the Beam with stiffener (129) dialog tabs and every field label and value."},
+  {"start": "03:00", "end": "05:00", "ask": "every dialog field label and value (Picture, Plates / stiffener: thickness, width, height, chamfers; Bolts: size, rows, spacing, edge distances); Modify presses; the 3D."},
+  {"start": "05:00", "end": "07:00", "ask": "every dialog field label and value changed; the 3D: the stiffener plate (full depth between the main part flanges?), bolts; status bar and symbol."},
+  {"start": "07:00", "end": "10:11", "ask": "the final 3D: plates, bolts, cuts; dialog values; status bar text and symbol colour."}]}
