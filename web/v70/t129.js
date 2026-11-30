@@ -7,15 +7,15 @@
   // at 1 beyond the main flange edge (no cope into the main part) and its bottom flange is stripped 4 beyond the tab where the tab crosses
   // it; chamfers at the tab's web corners (Plates tab). An optional beam stiffener on the main web's other side (Stiffeners tab).
   // Only for components saved after v70 ('t129: 1') on a main BEAM's web; older ones and other cases keep v69's tab.
-  Object.assign(CONN.T129.def, { t129: 1, gap: 10, g2: 0, d3: '', strip: 20, tc: '', eh: '', refV: '', posV: '', stt: '' });
-  Object.assign(ST_LBL, { t129: 'Beam with stiffener (129) as Tekla (full depth shear tab)', g2: 'Shear tab gap to the main part flanges', d3: 'Tab corner distance from the main flange edge',
+  Object.assign(CONN.T129.def, { t129: 1, g1: 10, g2: 0, d3: '', strip: 20, tc: '', eh: '', refV: '', posV: '', stt: '' });
+  Object.assign(ST_LBL, { t129: 'Beam with stiffener (129) as Tekla (full depth shear tab)', g1: 'Cut of the secondary part (beyond the main flange edge)', g2: 'Shear tab gap to the main part flanges', d3: 'Tab corner distance from the main flange edge',
     strip: 'Strip of the secondary flange beyond the tab', tc: 'Shear tab chamfer at the web corners', stt: 'Beam stiffener thickness (blank: none)' });
   {
     const T4 = TKD.T146.tabs, tab = n => T4.find(t => t.name === n), cp = t => Object.assign({}, t, { dims: (t.dims || []).slice(), groups: (t.groups || []).map(g => [g[0], g[1].slice()]) });
     const offG = (h, l) => [h, l.map(x => TKF('_' + x, x, { off: 'Not used by this component in SolidSketch' }))];
     TKD.T129 = { help: 'conn_129_help', tabs: [
       { name: 'Picture', pic: 'icon', dims: [
-        TKF('gap', '1', { at: [60, 15], tip: 'Cut of the secondary part: its end beyond the main part flange edge', dv: 10 }),
+        TKF('g1', '1', { at: [60, 15], tip: 'Cut of the secondary part: its end beyond the main part flange edge', dv: 10 }),
         TKF('g2', '2', { at: [10, 20], tip: 'Shear tab gap to the main part flanges', dv: 0 }),
         TKF('d3', '3', { at: [40, 85], tip: 'Distance from the shear tab corner to the main part flange edge (blank: 10)', dv: '' }),
         TKF('strip', '4', { at: [60, 75], tip: 'Size of the strip made to the secondary part flange, from the shear tab edge', dv: 20 })],
@@ -38,15 +38,19 @@
       while (n > 1 && ((n - 1) * q.pitch + 2 * q.e) * U > room + 1e-9) n--;
       const sp = (n - 1) * q.pitch * U, e = q.e * U, eH = blank(q.eh) ? e : +q.eh * U; let top = sp / 2;
       { const pv = blank(q.posV) ? NaN : +q.posV; if (q.refV === 'Top' && isFinite(pv)) top = hs - pv * U; else if (q.refV === 'Below' && isFinite(pv)) top = -hs + pv * U + sp; else if (q.refV === 'Middle') top = sp / 2 - (isFinite(pv) ? pv : 0) * U; }
-      const xs = xTip + (+q.gap || 0) * U, xb0 = xs + eH, x1 = xb0 + (nC - 1) * q.pitchH * U + eH;
+      const xs = xTip + (blank(q.g1) ? 10 : +q.g1) * U, xb0 = xs + eH, x1 = xb0 + (nC - 1) * q.pitchH * U + eH;
       const yo = Math.max(top - sp - e, yB + tc), xd = Math.min(xTip - (blank(q.d3) ? 10 : +q.d3) * U, x1 - 1 * U);
       const F = stFrame3(J.E, J.X, J.Y);
-      let tabM = F.poly([[xw, yB + tc], [xw + tc, yB], [xd, yB], [x1, yo], [x1, yT], [xw + tc, yT], [xw, yT - tc]], Math.min(sg * z0, sg * (z0 + t)), Math.max(sg * z0, sg * (z0 + t)));
+      // a secondary skewed in plan (as T35): the tab reaches back past the web face and is clipped on it
+      const s29 = Math.abs(J.Zb.dot(M.es)), sk = s29 > 0.0017 && s29 < 0.9987, xwb = sk ? xw - (z0 + t) * s29 / Math.sqrt(1 - s29 * s29) - 1 * U : xw;
+      let tabM = F.poly([[xwb, yB + tc], [xw + tc, yB], [xd, yB], [x1, yo], [x1, yT], [xw + tc, yT], [xwb, yT - tc]], Math.min(sg * z0, sg * (z0 + t)), Math.max(sg * z0, sg * (z0 + t)));
+      if (sk) { const Fb = stFrame3(J.P(J.xFace, 0, 0), M.es.clone().multiplyScalar(Math.sign(J.X.dot(M.es)) || 1), J.Y); tabM = tabM.subtract(Fb.box(-BIG, 0, -BIG, BIG, -BIG, BIG)); }
       const bl = []; for (let j = 0; j < nC; j++) for (let i = 0; i < n; i++) bl.push(J.P(xb0 + j * q.pitchH * U, top - i * q.pitch * U, sg * (z0 + t + 0.1 * U)));
       const grip = t + Bp.tw * U + 2 * U, BB = stBolts(bl, J.Zb.clone().multiplyScalar(-sg).toArray(), q.bolt, grip, U);
       for (const hc of BB.holes) { tabM = tabM.subtract(hc); cut(Bm.id, hc); }
       // the secondary: square at 1 beyond the main flange edge; its bottom flange stripped to the tab's outer edge + 4 where the tab reaches below it
-      cut(Bm.id, J.box(-BIG, xs, -BIG / 10, BIG / 10, -BIG / 10, BIG / 10));
+      if (sk) { const Fb = stFrame3(J.P(J.xFace, 0, 0), M.es.clone().multiplyScalar(Math.sign(J.X.dot(M.es)) || 1), J.Y); cut(Bm.id, Fb.box(-BIG, (M.b / 2 - M.tw / 2) * U + (blank(q.g1) ? 10 : +q.g1) * U, -BIG, BIG, -BIG, BIG)); }   // skewed: parallel to the main web
+      else cut(Bm.id, J.box(-BIG, xs, -BIG / 10, BIG / 10, -BIG / 10, BIG / 10));
       const yBf = -hs + Bp.tf * U; if (yB < yBf) cut(Bm.id, J.box(-BIG, x1 + (blank(q.strip) ? 20 : +q.strip) * U, -hs - 1 * U, yBf + ((Bp.r || 0) + 1) * U, -BIG / 10, BIG / 10));
       if (yT0 > hs - Bp.tf * U) { /* tops flush: the secondary's top flange sits on the main top flange level (no cut needed: it ends at xs, past the flange) */ }
       plate('SHEAR TAB', tabM, q.t); bolts(BB, bl.length, grip / U + 2 * q.bolt);

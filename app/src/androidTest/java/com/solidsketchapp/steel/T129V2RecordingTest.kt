@@ -23,7 +23,7 @@ class T129V2RecordingTest : T142RecordingBase() {
             member("BEAM", """{"prof":"BI260.4-6.3-102.2-10","p1":[0,0,7000],"p2":[6000,0,7000]}"""); pause(1000)
             shot("members")
             openCatalog("Beam with stiffener (129)")
-            tab("Picture"); field("gap", "50"); field("d3", "30"); tab("Plates"); field("t", "10"); shot("dialog129_plates")
+            tab("Picture"); field("g1", "50"); field("d3", "30"); tab("Plates"); field("t", "10"); shot("dialog129_plates")
             tab("Stiffeners"); field("stt", "10"); shot("dialog129_stiffeners")
             tab("Bolts"); pick("bolt", "M12"); field("tol", "3"); pick("refV", "Top"); pause(500); field("posV", "50"); field("rows", "2"); field("pitch", "50"); field("cols", "2"); field("pitchH", "50"); shot("dialog129_bolts")
             // from above: the main beam's top flange (+y side; -y runs off the screen towards the camera), the secondary's top flange

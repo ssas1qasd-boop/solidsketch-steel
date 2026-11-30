@@ -402,10 +402,12 @@ goldens, the report). Never sit idle waiting for CI.
   flange edge (not coped into the main part), its bottom flange stripped 4 beyond the tab; chamfers at the web corners (clear of the root
   radius); an optional beam stiffener on the web's other side.
 - **New (`web/v70/t129.js`, app `FamT129.kt`; only `t129 = 1` on a main beam's web, else v69):** the shape above with Picture 1 gap,
-  2 g2, 3 d3, 4 strip, Plates tab t + chamfer tc, Stiffeners stt, Bolts (146's, with Tekla's vertical position). Not built: haunch
+  2 g2, 3 d3, 4 strip, Plates tab t + chamfer tc, Stiffeners stt, Bolts (146's, with Tekla's vertical position); Picture 1 is the new
+  key `g1` (Tekla default 10; v69's `gap` 15 kept for the column cases that keep v69's tab); a skewed secondary: the tab clipped on the
+  main web face, the secondary cut parallel to the web (as T35). Not built: haunch
   plates, the beam end / flange / web cut options (square only), the bottom variant (5 / 6).
-- **Cases** (`tools/golden/cases/t129.js`): standard, deep secondary, stiffener + 2 columns, Top (rule B 0); t129_v1 / t129_v2
-  (video-faithful, rule B 0). S9 T129 goldens: the beam-web cases change (the full depth tab); column cases keep v69.
+- **Cases** (`tools/golden/cases/t129.js`): standard, deep secondary, stiffener + 2 columns, Top, skew 30 (rule B 0); t129_v1 /
+  t129_v2 (video-faithful, rule B 0). S9 T129 goldens: only the beam-web skewed case changes (column cases keep v69).
 
 ## T143 · Two sided clip angle (143) (main session, 2026-11-30)
 - **Video:** 1 `Mpgzpn4P0GE` (1:01, inch: W16X40 girder and beams, four L4X4X3/8; the thumbnail IS a frame of the 143 Bolts tab: 4 at

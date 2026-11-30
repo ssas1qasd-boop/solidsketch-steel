@@ -38,17 +38,21 @@ object FamT129 {
         val sp = (n - 1) * pitch; val eH = if (blank(x, "eh")) e else num(x, "eh", e); var top = sp / 2
         run { val pv = num(x, "posV", Double.NaN)
             when { s(x, "refV") == "Top" && pv.isFinite() -> top = hs - pv; s(x, "refV") == "Below" && pv.isFinite() -> top = -hs + pv + sp; s(x, "refV") == "Middle" -> top = sp / 2 - (if (pv.isFinite()) pv else 0.0) } }
-        val xs = xTip + num(x, "gap", 0.0); val xb0 = xs + eH; val x1 = xb0 + (nC - 1) * x.n("pitchH") + eH
+        val xs = xTip + num(x, "g1", 10.0); val xb0 = xs + eH; val x1 = xb0 + (nC - 1) * x.n("pitchH") + eH
         val yo = max(top - sp - e, yB + tc); val xd = min(xTip - (if (blank(x, "d3")) 10.0 else num(x, "d3", 10.0)), x1 - 1)
         val f = Joints.Frame3(j.e, j.x, j.y)
+        // a secondary skewed in plan (as T35): the tab reaches back past the web face and is clipped on it
+        val s29 = abs(j.zb dot m.es); val sk = s29 > 0.0017 && s29 < 0.9987; val xwb = if (sk) xw - (z0 + t) * s29 / kotlin.math.sqrt(1 - s29 * s29) - 1 else xw
+        val back = if (sk) listOf(Joints.Frame3(j.p(j.xFace, 0.0, 0.0), m.es * (Math.signum(j.x dot m.es).let { if (it == 0.0) 1.0 else it }), j.y).box(-BIG, 0.0, -BIG, BIG, -BIG, BIG)) else emptyList()
         val zA = sg * z0; val zBb = sg * (z0 + t)
-        val tab = f.poly(listOf(doubleArrayOf(xw, yB + tc), doubleArrayOf(xw + tc, yB), doubleArrayOf(xd, yB), doubleArrayOf(x1, yo), doubleArrayOf(x1, yT), doubleArrayOf(xw + tc, yT), doubleArrayOf(xw, yT - tc)), min(zA, zBb), max(zA, zBb))
+        val tab = f.poly(listOf(doubleArrayOf(xwb, yB + tc), doubleArrayOf(xw + tc, yB), doubleArrayOf(xd, yB), doubleArrayOf(x1, yo), doubleArrayOf(x1, yT), doubleArrayOf(xw + tc, yT), doubleArrayOf(xwb, yT - tc)), min(zA, zBb), max(zA, zBb))
         val bl = ArrayList<D3>(); for (jj in 0 until nC) for (i in 0 until n) bl += j.p(xb0 + jj * x.n("pitchH"), top - i * pitch, sg * (z0 + t + 0.1))
         val grip = t + bp.tw + 2; val bb = x.group(bl, j.zb * (-sg), x.n("bolt"), grip)
         for (hc in bb.holes) x.cut(bmId, hc)
-        x.cut(bmId, j.box(-BIG, xs, -BIG / 10, BIG / 10, -BIG / 10, BIG / 10))
+        if (sk) x.cut(bmId, Joints.Frame3(j.p(j.xFace, 0.0, 0.0), m.es * (Math.signum(j.x dot m.es).let { if (it == 0.0) 1.0 else it }), j.y).box(-BIG, m.b / 2 - m.tw / 2 + num(x, "g1", 10.0), -BIG, BIG, -BIG, BIG))   // skewed: parallel to the main web
+        else x.cut(bmId, j.box(-BIG, xs, -BIG / 10, BIG / 10, -BIG / 10, BIG / 10))
         val yBf = -hs + bp.tf; if (yB < yBf) x.cut(bmId, j.box(-BIG, x1 + (if (blank(x, "strip")) 20.0 else num(x, "strip", 20.0)), -hs - 1, yBf + bp.r + 1, -BIG / 10, BIG / 10))
-        x.plate("SHEAR TAB", tab, t, minus = bb.holes); x.bolts(bb, bl.size, grip + 2 * x.n("bolt"))
+        x.plate("SHEAR TAB", tab, t, minus = back + bb.holes); x.bolts(bb, bl.size, grip + 2 * x.n("bolt"))
         x.weld("Shear tab to main part", x.n("a"), 2 * ((yT - yB) + (xd - xw)), listOf(doubleArrayOf(xw, yB, sg * z0), doubleArrayOf(xw, yT, sg * z0), doubleArrayOf(xw, yT, sg * (z0 + t)), doubleArrayOf(xw, yB, sg * (z0 + t))).map { j.p(it[0], it[1], it[2]) })
         val stt = if (blank(x, "stt")) 0.0 else num(x, "stt", 0.0)
         if (stt > 0) { val xm = xw - m.tw / xu; val xe = xm - (m.b / 2 - m.tw / 2 - 5) / xu; val za = sg * z0; val zb = sg * z0 + sg * stt
