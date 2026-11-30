@@ -1,0 +1,892 @@
+{
+ "url": "https://www.youtube.com/watch?v=zrVMzn37N9M",
+ "component": "Clip angle (141)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 35068,
+   "candidatesTokenCount": 1393,
+   "totalTokenCount": 37485,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 369
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 34699
+    }
+   ],
+   "thoughtsTokenCount": 1024,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "main part (Column)",
+      "profile": "W-shape",
+      "t": "01:44",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "secondary part (Beam)",
+      "profile": "W-shape",
+      "t": "01:46",
+      "how": "picked in model view",
+      "sure": true
+     },
+     {
+      "role": "Clip Angle (Angle NS & FS)",
+      "profile": "L3X3X1/2",
+      "t": "03:16",
+      "how": "selected from Profile catalog in Parts tab",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "02:10",
+      "end": "02:56",
+      "values": "Gap angle edge to beam edge: 3/4\" changed to 1/2\""
+     },
+     {
+      "tab": "Parts",
+      "start": "02:56",
+      "end": "04:12",
+      "values": "Profile NS: L3X3X1/2, Profile FS: L3X3X1/2"
+     },
+     {
+      "tab": "Bolts",
+      "start": "04:12",
+      "end": "06:51",
+      "values": "Primary bolt size: 3/4\", Top distance: 4\", Horiz edge: 2\", Horiz bolts: 2 @ 4\", Vert bolts: 1"
+     },
+     {
+      "tab": "Parts",
+      "start": "06:51",
+      "end": "07:22",
+      "values": "Bolt-to-bolt distance in angle leg: 3\" changed to 3.5\""
+     },
+     {
+      "tab": "Bolts",
+      "start": "07:22",
+      "end": "07:42",
+      "values": "Horiz bolts: 3 @ 3\""
+     },
+     {
+      "tab": "Picture",
+      "start": "08:08",
+      "end": "08:20",
+      "values": "Saved settings applied to secondary connection"
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:39",
+      "button": "Modify"
+     },
+     {
+      "t": "02:52",
+      "button": "Modify"
+     },
+     {
+      "t": "03:38",
+      "button": "Modify"
+     },
+     {
+      "t": "04:26",
+      "button": "Modify"
+     },
+     {
+      "t": "04:34",
+      "button": "Modify"
+     },
+     {
+      "t": "05:07",
+      "button": "Modify"
+     },
+     {
+      "t": "05:21",
+      "button": "Modify"
+     },
+     {
+      "t": "05:43",
+      "button": "Modify"
+     },
+     {
+      "t": "06:16",
+      "button": "Modify"
+     },
+     {
+      "t": "06:31",
+      "button": "Modify"
+     },
+     {
+      "t": "07:03",
+      "button": "Modify"
+     },
+     {
+      "t": "07:13",
+      "button": "Modify"
+     },
+     {
+      "t": "07:34",
+      "button": "Modify"
+     },
+     {
+      "t": "07:41",
+      "button": "Apply, OK"
+     },
+     {
+      "t": "08:10",
+      "button": "Apply, OK"
+     },
+     {
+      "t": "09:01",
+      "button": "Apply, OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:44",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "01:46",
+      "text": "Pick secondary part (1st at the maximum)",
+      "sure": true
+     },
+     {
+      "t": "07:42",
+      "text": "Bolt edge distance of the bolt with sit at 7627 is too small",
+      "sure": true
+     },
+     {
+      "t": "08:27",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "08:29",
+      "text": "Pick secondary part (1st at the maximum)",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:50",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "02:08",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "08:30",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "Tutorial shows creation and modification of Clip Angle connection (141) in Tekla Structures older version."
+   }
+  ]
+ },
+ "pass2": [
+  {
+   "seconds": [
+    90,
+    210
+   ],
+   "span": [
+    "01:30",
+    "03:30"
+   ],
+   "ask": "the members' profile names (property pane, typed text); the Clip angle (141) dialog tabs opened and every field label and value (Picture: cut length, upper / lower edge, strip, gap; Parts: profile NS / FS, clip angle position and orientation options).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35091,
+    "candidatesTokenCount": 1029,
+    "totalTokenCount": 38105,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 410
+     }
+    ],
+    "thoughtsTokenCount": 1985,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part (column)",
+      "profile": "I-profile / Column (purple)",
+      "t": "01:44",
+      "how": "picked first as main part",
+      "sure": true
+     },
+     {
+      "role": "secondary part (beam)",
+      "profile": "I-profile / Beam (green)",
+      "t": "01:46",
+      "how": "picked second as secondary part",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top clearance / edge distance (angle to beam top)",
+      "value": "3/4",
+      "t": "02:37",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top clearance / edge distance (angle to beam top)",
+      "value": "1/2",
+      "t": "02:46",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile NS",
+      "value": "L3X3X1/2",
+      "t": "03:20",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "01:34",
+      "button": "Select Clip angle (141) from catalog list"
+     },
+     {
+      "t": "01:38",
+      "button": "Switch to Thumbnail view in Component Catalog"
+     },
+     {
+      "t": "01:42",
+      "button": "Click Clip angle (141) thumbnail"
+     },
+     {
+      "t": "01:44",
+      "button": "Pick main part (Column)"
+     },
+     {
+      "t": "01:46",
+      "button": "Pick secondary part (Beam)"
+     },
+     {
+      "t": "01:53",
+      "button": "Close Component Catalog window"
+     },
+     {
+      "t": "02:10",
+      "button": "Double click connection symbol to open Component Properties"
+     },
+     {
+      "t": "02:39",
+      "button": "Click Modify"
+     },
+     {
+      "t": "02:52",
+      "button": "Click Modify"
+     },
+     {
+      "t": "02:56",
+      "button": "Select Parts tab"
+     },
+     {
+      "t": "03:09",
+      "button": "Click Profile NS selection button (...)"
+     },
+     {
+      "t": "03:20",
+      "button": "Click Apply and OK in Profile Catalog window"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:42",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "01:44",
+      "text": "Pick secondary part (at maximum 1)",
+      "sure": true
+     },
+     {
+      "t": "01:50",
+      "text": "Starting application C:/Program Files/Tekla Structures/21.0/applications/steel1.exe...",
+      "sure": true
+     },
+     {
+      "t": "01:53",
+      "text": "Current phase: 1 | 0 object(s) selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:50",
+      "colour": "green",
+      "selected": true,
+      "how": "connection created successfully, showing green cone component symbol",
+      "sure": true
+     }
+    ],
+    "geometry": "Clip angle (141) connection between an I-column flange and an I-beam web using double clip angles with 3 bolts per line.",
+    "notes": "Demonstrates applying Clip angle (141) component in Tekla Structures, adjusting top offset to 1/2 in Picture tab, and selecting angle profile L3x3x1/2 in Parts tab."
+   }
+  },
+  {
+   "seconds": [
+    210,
+    330
+   ],
+   "span": [
+    "03:30",
+    "05:30"
+   ],
+   "ask": "every dialog field label and value (Parts, Bolts: bolt size, standard, rows, spacing, edge distances, the bolt groups on the main part and the secondary); Modify / Apply presses; the 3D: how many angles, legs, bolts.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35085,
+    "candidatesTokenCount": 1182,
+    "totalTokenCount": 37880,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 404
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     }
+    ],
+    "thoughtsTokenCount": 1613,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Main part (Column)",
+      "profile": "W-shape column (Purple)",
+      "t": "03:30",
+      "how": "Visible in 3D view on left/behind connection",
+      "sure": true
+     },
+     {
+      "role": "Secondary part (Beam)",
+      "profile": "W-shape beam (Green)",
+      "t": "03:30",
+      "how": "Framing into column flange",
+      "sure": true
+     },
+     {
+      "role": "Clip Angles (NS & FS)",
+      "profile": "L3X3X1/2",
+      "t": "03:31",
+      "how": "Selected from profile catalog L3 profiles",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Profile catalog",
+      "label": "Height (h)",
+      "value": "3\"",
+      "t": "03:30",
+      "sure": true
+     },
+     {
+      "tab": "Profile catalog",
+      "label": "Width (b)",
+      "value": "3\"",
+      "t": "03:30",
+      "sure": true
+     },
+     {
+      "tab": "Profile catalog",
+      "label": "Flange thickness 1 (t1)",
+      "value": "1/2",
+      "t": "03:30",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile NS",
+      "value": "L3X3X1/2",
+      "t": "03:34",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile FS",
+      "value": "L3X3X1/2",
+      "t": "03:34",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Primary bolts - Bolt size",
+      "value": "3/4",
+      "t": "04:32",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Primary bolts - Bolt standard",
+      "value": "Default",
+      "t": "04:39",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Primary bolts - Tolerance",
+      "value": "1/16",
+      "t": "04:45",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Angle position vertical drop-down",
+      "value": "Top",
+      "t": "05:14",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top of beam to first bolt distance",
+      "value": "4\"",
+      "t": "05:20",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:31",
+      "button": "Apply (Profile catalog)"
+     },
+     {
+      "t": "03:32",
+      "button": "OK (Profile catalog)"
+     },
+     {
+      "t": "03:39",
+      "button": "Modify (Clip Angle dialog)"
+     },
+     {
+      "t": "04:26",
+      "button": "Modify (Clip Angle dialog)"
+     },
+     {
+      "t": "04:34",
+      "button": "Modify (Clip Angle dialog)"
+     },
+     {
+      "t": "05:07",
+      "button": "Modify (Clip Angle dialog)"
+     },
+     {
+      "t": "05:22",
+      "button": "Modify (Clip Angle dialog)"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "03:30",
+      "text": "1 + 0 object(s) selected",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "03:30",
+      "colour": "green",
+      "selected": false,
+      "how": "Component symbol displayed as green cone at beam-column intersection",
+      "sure": true
+     }
+    ],
+    "geometry": "Double clip angle connection (L3x3x1/2) connecting secondary green beam web to primary purple column flange with 3 bolts per line, adjusted bolt diameter to 3/4 inch and top edge distance to 4 inches.",
+    "notes": "Demonstrates changing angle profile sizes from catalog and updating bolt dimensions/positions in Tekla Structures Clip Angle (141) component macro."
+   }
+  },
+  {
+   "seconds": [
+    330,
+    450
+   ],
+   "span": [
+    "05:30",
+    "07:30"
+   ],
+   "ask": "every dialog field label and value changed; the 3D after Modify: number of angles (near side only or both), angle profile, bolts in each leg; status bar and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35072,
+    "candidatesTokenCount": 1323,
+    "totalTokenCount": 37195,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 391
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     }
+    ],
+    "thoughtsTokenCount": 800,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Column",
+       "profile": "W-shape",
+       "t": "05:30",
+       "how": "3D view",
+       "sure": true
+      },
+      {
+       "role": "Beam",
+       "profile": "W-shape",
+       "t": "05:30",
+       "how": "3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts - Edge distance top/edge",
+       "value": "2\"",
+       "t": "05:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts - Number of bolts (horizontal)",
+       "value": "2",
+       "t": "05:36",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts - Spacing (horizontal)",
+       "value": "4\"",
+       "t": "05:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts - Edge distance bottom/edge",
+       "value": "2\"",
+       "t": "05:42",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Primary bolts - Number of bolts (vertical)",
+       "value": "2",
+       "t": "06:13",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Primary bolts - Spacing (vertical)",
+       "value": "3\"",
+       "t": "06:14",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Primary bolts - Number of bolts (vertical)",
+       "value": "1",
+       "t": "06:28",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Primary bolts - Spacing (vertical)",
+       "value": "",
+       "t": "06:29",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Distance between bolts on opposite angle legs",
+       "value": "3\"",
+       "t": "06:59",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Distance between bolts on opposite angle legs",
+       "value": "3 1/2",
+       "t": "07:12",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts - Number of bolts (horizontal)",
+       "value": "3",
+       "t": "07:29",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "05:44",
+       "button": "Modify"
+      },
+      {
+       "t": "06:16",
+       "button": "Modify"
+      },
+      {
+       "t": "06:31",
+       "button": "Modify"
+      },
+      {
+       "t": "06:52",
+       "button": "Parts tab"
+      },
+      {
+       "t": "07:03",
+       "button": "Modify"
+      },
+      {
+       "t": "07:13",
+       "button": "Modify"
+      },
+      {
+       "t": "07:23",
+       "button": "Bolts tab"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "05:30",
+       "text": "Current phase: 1 | 1 + 0 object(s) selected",
+       "sure": true
+      },
+      {
+       "t": "05:47",
+       "text": "Pick position",
+       "sure": true
+      },
+      {
+       "t": "06:03",
+       "text": "Bolt edge distance of L3X3X1/2: 2\" is less than 1 1/4\" ...",
+       "sure": false
+      }
+     ],
+     "symbol": [
+      {
+       "t": "05:30",
+       "colour": "green",
+       "selected": true,
+       "how": "3D view cone symbol green",
+       "sure": true
+      },
+      {
+       "t": "06:17",
+       "colour": "yellow",
+       "selected": true,
+       "how": "3D view cone symbol yellow",
+       "sure": true
+      },
+      {
+       "t": "06:32",
+       "colour": "green",
+       "selected": true,
+       "how": "3D view cone symbol green",
+       "sure": true
+      }
+     ],
+     "geometry": "Clip angle (141) connection attached to secondary beam web and column flange with double angles, custom bolt pattern spacing and edge distances updated dynamically.",
+     "notes": "Demonstrates adjusting bolt counts, edge distances, horizontal/vertical spacing in Bolts tab and gauge spacing in Parts tab for Tekla Structures Clip Angle connection."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    450,
+    599
+   ],
+   "span": [
+    "07:30",
+    "09:59"
+   ],
+   "ask": "the final 3D: angles, legs, bolts; any dialog values; status bar text and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 43162,
+    "candidatesTokenCount": 882,
+    "totalTokenCount": 45644,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 42787
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 375
+     }
+    ],
+    "thoughtsTokenCount": 1600,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "main part (column)",
+      "profile": "I-section column",
+      "t": "08:28",
+      "how": "picked column main part",
+      "sure": true
+     },
+     {
+      "role": "secondary part (beam)",
+      "profile": "I-section beam",
+      "t": "08:29",
+      "how": "picked beam secondary part",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Secondary bolts vertical spacing",
+      "value": "3 3\"",
+      "t": "07:33",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile NS",
+      "value": "L3X3X1/2",
+      "t": "08:15",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile FS",
+      "value": "L3X3X1/2",
+      "t": "08:15",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:34",
+      "button": "Modify"
+     },
+     {
+      "t": "07:41",
+      "button": "Apply"
+     },
+     {
+      "t": "07:42",
+      "button": "OK"
+     },
+     {
+      "t": "08:09",
+      "button": "Apply"
+     },
+     {
+      "t": "08:11",
+      "button": "OK"
+     },
+     {
+      "t": "08:18",
+      "button": "Apply"
+     },
+     {
+      "t": "08:19",
+      "button": "OK"
+     },
+     {
+      "t": "08:24",
+      "button": "Clip angle (141)"
+     },
+     {
+      "t": "09:01",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "07:43",
+      "text": "Bolt edge distance of the bolt with id 7627 is too small",
+      "sure": true
+     },
+     {
+      "t": "08:27",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "08:29",
+      "text": "Pick secondary part (at the maximum 1)",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "07:35",
+      "colour": "green",
+      "selected": true,
+      "how": "component green symbol wireframe in 3D view",
+      "sure": true
+     },
+     {
+      "t": "08:31",
+      "colour": "green",
+      "selected": false,
+      "how": "newly generated component symbol over column-beam connection",
+      "sure": true
+     }
+    ],
+    "geometry": "Double clip angle (L3x3x1/2) connection attaching a steel I-beam web to an I-column flange with 3 vertical bolts on each side.",
+    "notes": "Tutorial showing how to edit bolt spacing, save/apply properties of Clip Angle (141) macro, and apply the saved connection to another joint."
+   }
+  }
+ ],
+ "rotations": []
+}

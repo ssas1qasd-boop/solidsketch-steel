@@ -1,0 +1,7 @@
+{"url": "https://www.youtube.com/watch?v=zrVMzn37N9M", "component": "Clip angle (141)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "Gani sk, 'Tekla Old version Tutorial 12 | How to Create Clip Angle Connection': a beam framing into a column flange (purple column, green beam) joined with Tekla's Clip angle (141): bolted angles, values typed in the dialog tabs.",
+ "pieces": [
+  {"start": "01:30", "end": "03:30", "ask": "the members' profile names (property pane, typed text); the Clip angle (141) dialog tabs opened and every field label and value (Picture: cut length, upper / lower edge, strip, gap; Parts: profile NS / FS, clip angle position and orientation options)."},
+  {"start": "03:30", "end": "05:30", "ask": "every dialog field label and value (Parts, Bolts: bolt size, standard, rows, spacing, edge distances, the bolt groups on the main part and the secondary); Modify / Apply presses; the 3D: how many angles, legs, bolts."},
+  {"start": "05:30", "end": "07:30", "ask": "every dialog field label and value changed; the 3D after Modify: number of angles (near side only or both), angle profile, bolts in each leg; status bar and symbol colour."},
+  {"start": "07:30", "end": "09:59", "ask": "the final 3D: angles, legs, bolts; any dialog values; status bar text and symbol colour."}]}

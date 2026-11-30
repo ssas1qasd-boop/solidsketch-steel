@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T141",
+   [
+    0,
+    1
+   ],
+   {
+    "e2": 40,
+    "oFS": "sw",
+    "oNS": "sw",
+    "pNS": "L120*80*10",
+    "pitch": 70,
+    "rows": 4
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE400 beam, two L120*80*10 switched (the longer leg on the column), primary bolts edge distance 40, 4 rows at 70.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t141_switched_hea300_ipe400",
+ "pageErrors": []
+}

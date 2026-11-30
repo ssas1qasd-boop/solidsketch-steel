@@ -1,0 +1,818 @@
+{
+ "url": "https://www.youtube.com/watch?v=v60v5c8beZs",
+ "component": "Two sided clip angle (143)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 37646,
+   "candidatesTokenCount": 108,
+   "totalTokenCount": 38364,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 390
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 37256
+    }
+   ],
+   "thoughtsTokenCount": 610,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [],
+   "tabs": [],
+   "presses": [],
+   "status_bar": [],
+   "symbol": [],
+   "units": "mm",
+   "notes": "This tutorial demonstrates the step-by-step manual creation of a two-sided clip angle connection (using beam profile L90x90x10, polygon cuts, and manual bolt placement) rather than applying the parametric component 'Two sided clip angle (143)'."
+  }
+ },
+ "pass2": [
+  {
+   "seconds": [
+    30,
+    150
+   ],
+   "span": [
+    "00:30",
+    "02:30"
+   ],
+   "ask": "the members (profile names), the pick order (main part, secondary 1, secondary 2); the Two sided clip angle (143) dialog tabs and every field label and value.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35090,
+    "candidatesTokenCount": 881,
+    "totalTokenCount": 37263,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 409
+     }
+    ],
+    "thoughtsTokenCount": 1292,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Main girder / column",
+      "profile": "I-section",
+      "t": "00:35",
+      "how": "Visual inspection in 2D view",
+      "sure": true
+     },
+     {
+      "role": "Secondary beam left",
+      "profile": "I-section",
+      "t": "01:05",
+      "how": "Selected for Fit part end",
+      "sure": true
+     },
+     {
+      "role": "Secondary beam right",
+      "profile": "I-section",
+      "t": "01:16",
+      "how": "Selected for Fit part end",
+      "sure": true
+     }
+    ],
+    "fields": [],
+    "presses": [
+     {
+      "t": "00:45",
+      "button": "Work area -> Using two points"
+     },
+     {
+      "t": "00:51",
+      "button": "Ctrl + 2"
+     },
+     {
+      "t": "01:04",
+      "button": "Edit -> Fit part end"
+     },
+     {
+      "t": "01:12",
+      "button": "Enter location value 10"
+     },
+     {
+      "t": "01:20",
+      "button": "Enter location value 10"
+     },
+     {
+      "t": "01:27",
+      "button": "Edit -> Polygon cut"
+     },
+     {
+      "t": "01:53",
+      "button": "Right click -> Copy"
+     },
+     {
+      "t": "02:24",
+      "button": "Edit -> Points -> Projected points on line"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:46",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "01:05",
+      "text": "Pick part to be fitted (multiple parts with area pick)",
+      "sure": true
+     },
+     {
+      "t": "01:09",
+      "text": "Pick first point on cutting line",
+      "sure": true
+     },
+     {
+      "t": "01:13",
+      "text": "Pick second point on cutting line",
+      "sure": true
+     },
+     {
+      "t": "01:27",
+      "text": "Select object to be cut (multiple objects with area selection)",
+      "sure": true
+     },
+     {
+      "t": "01:31",
+      "text": "Pick polygon position",
+      "sure": true
+     },
+     {
+      "t": "02:26",
+      "text": "Pick first point on line",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:30",
+      "colour": "not visible",
+      "selected": false,
+      "how": "Manual cutting phase prior to component application",
+      "sure": true
+     }
+    ],
+    "geometry": "Two horizontal secondary beams are shortened by 10 mm clearance relative to the web of the central main I-beam using Fit Part End. A top flange notch (polygon cut of 85 mm x 25 mm) is created on one beam to clear the top flange of the main member and copied to the opposite secondary beam.",
+    "notes": "Demonstrates manual beam end fitting and polygon notch cutting techniques in Tekla Structures to prepare framing members for joint connection."
+   }
+  },
+  {
+   "seconds": [
+    150,
+    270
+   ],
+   "span": [
+    "02:30",
+    "04:30"
+   ],
+   "ask": "every dialog field label and value (Parts: angle profiles, position; Bolts: rows, spacing, edge distances, the shared bolts through the main part); Modify presses; the 3D: angles per side, shared bolts.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35096,
+    "candidatesTokenCount": 785,
+    "totalTokenCount": 37030,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 415
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     }
+    ],
+    "thoughtsTokenCount": 1149,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Clip Angle",
+      "profile": "L90*90*10",
+      "t": "02:58",
+      "how": "Manually modeling steel beam as angle profile",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "General",
+      "label": "Name",
+      "value": "CLIP ANGLE",
+      "t": "02:51",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Profile",
+      "value": "L90*90*10",
+      "t": "03:01",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Material",
+      "value": "S275",
+      "t": "02:48",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "2",
+      "t": "02:48",
+      "sure": true
+     },
+     {
+      "tab": "Position",
+      "label": "On plane",
+      "value": "Left 0.00 mm",
+      "t": "02:48",
+      "sure": true
+     },
+     {
+      "tab": "Position",
+      "label": "Rotation",
+      "value": "Top 0.000000",
+      "t": "02:48",
+      "sure": true
+     },
+     {
+      "tab": "Position",
+      "label": "At depth",
+      "value": "Middle 0.00 mm",
+      "t": "02:48",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:44",
+      "button": "Steel -> Beam"
+     },
+     {
+      "t": "03:14",
+      "button": "Right Click -> Move"
+     },
+     {
+      "t": "04:28",
+      "button": "Edit -> Points -> On line"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:30",
+      "text": "Pick point to project",
+      "sure": true
+     },
+     {
+      "t": "02:45",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "04:29",
+      "text": "Pick first point on line",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:30",
+      "colour": "not visible",
+      "selected": false,
+      "how": "Manual modeling using beam command",
+      "sure": true
+     }
+    ],
+    "geometry": "Manual positioning of L90*90*10 angle clip along beam web with 160 mm length.",
+    "notes": "Demonstrates manual modeling of clip angle connections when custom control over geometry is required."
+   }
+  },
+  {
+   "seconds": [
+    270,
+    390
+   ],
+   "span": [
+    "04:30",
+    "06:30"
+   ],
+   "ask": "every dialog field label and value changed; the 3D: angles, legs, bolts; status bar text and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35076,
+    "candidatesTokenCount": 1237,
+    "totalTokenCount": 37313,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 395
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     }
+    ],
+    "thoughtsTokenCount": 1000,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "secondary",
+      "profile": "L90*90*10",
+      "t": "04:35",
+      "how": "selected clip angle for copy rotate",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Copy - Rotate",
+      "label": "Number of copies",
+      "value": "1",
+      "t": "04:37",
+      "sure": true
+     },
+     {
+      "tab": "Copy - Rotate",
+      "label": "Number of copies",
+      "value": "3",
+      "t": "04:49",
+      "sure": true
+     },
+     {
+      "tab": "Copy - Rotate",
+      "label": "Angle",
+      "value": "180.000000",
+      "t": "04:37",
+      "sure": true
+     },
+     {
+      "tab": "Copy - Rotate",
+      "label": "Angle",
+      "value": "90.000000",
+      "t": "04:52",
+      "sure": true
+     },
+     {
+      "tab": "Point Input",
+      "label": "Distances",
+      "value": "50.00",
+      "t": "05:51",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Size",
+      "value": "20.00 mm",
+      "t": "06:18",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Standard",
+      "value": "8.8XOX",
+      "t": "06:18",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Bolt dist X",
+      "value": "2*80.00",
+      "t": "06:20",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Bolt dist X",
+      "value": "0",
+      "t": "06:22",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Bolt dist Y",
+      "value": "80.00",
+      "t": "06:20",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Bolt dist Y",
+      "value": "0",
+      "t": "06:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Dx",
+      "value": "40.00 mm",
+      "t": "06:25",
+      "sure": true
+     },
+     {
+      "tab": "Bolt",
+      "label": "Dx",
+      "value": "0.00 mm",
+      "t": "06:26",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:53",
+      "button": "Copy"
+     },
+     {
+      "t": "05:06",
+      "button": "Ctrl+2"
+     },
+     {
+      "t": "05:48",
+      "button": "Points -> Along extension of two points"
+     },
+     {
+      "t": "05:54",
+      "button": "Apply"
+     },
+     {
+      "t": "06:16",
+      "button": "Steel -> Bolt"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:30",
+      "text": "Pick first point on line",
+      "sure": true
+     },
+     {
+      "t": "04:31",
+      "text": "Pick second point on line",
+      "sure": true
+     },
+     {
+      "t": "04:38",
+      "text": "Pick origin point for rotation",
+      "sure": true
+     },
+     {
+      "t": "06:29",
+      "text": "Pick part to bolt to",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:30",
+      "colour": "not visible",
+      "selected": false,
+      "how": "none",
+      "sure": true
+     }
+    ],
+    "geometry": "Four L90x90x10 clip angles surrounding the connection area arranged via 90-degree rotated copies about the center point. Construction point placed at 50mm distance from top edge along extension to position bolt group.",
+    "notes": "Instructor copies angle 3 times around Z-axis at 90 degrees, creates offset point at 50mm for gauge positioning, and opens Bolt properties to clear default distances."
+   }
+  },
+  {
+   "seconds": [
+    390,
+    510
+   ],
+   "span": [
+    "06:30",
+    "08:30"
+   ],
+   "ask": "every dialog field label and value; the 3D; status bar and symbol.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35067,
+    "candidatesTokenCount": 1156,
+    "totalTokenCount": 37161,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 386
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34681
+     }
+    ],
+    "thoughtsTokenCount": 938,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Main beam",
+       "profile": "I-profile",
+       "t": "06:30",
+       "how": "Carries the secondary beams",
+       "sure": true
+      },
+      {
+       "role": "Secondary beam",
+       "profile": "I-profile",
+       "t": "06:34",
+       "how": "Framed into main beam web",
+       "sure": true
+      },
+      {
+       "role": "Clip angle plate",
+       "profile": "L-profile",
+       "t": "06:37",
+       "how": "Bolted to beam web",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolt",
+       "label": "Shape",
+       "value": "Array",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolt",
+       "label": "Bolt dist X",
+       "value": "0.00",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolt",
+       "label": "Bolt dist Y",
+       "value": "0.00",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolt",
+       "label": "Bolt dist Y",
+       "value": "80.00",
+       "t": "06:58",
+       "sure": true
+      },
+      {
+       "tab": "Holes",
+       "label": "Tolerance",
+       "value": "2.00 mm",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Holes",
+       "label": "Hole type",
+       "value": "Slotted",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Position",
+       "label": "Rotation",
+       "value": "Top",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Offset from",
+       "label": "Dx Start",
+       "value": "0.00 mm",
+       "t": "06:30",
+       "sure": true
+      },
+      {
+       "tab": "Offset from",
+       "label": "Dx Start",
+       "value": "40.00 mm",
+       "t": "07:03",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "06:43",
+       "button": "Middle Mouse Button"
+      },
+      {
+       "t": "06:51",
+       "button": "Right Click -> Context Menu"
+      },
+      {
+       "t": "07:07",
+       "button": "Right Click -> Copy"
+      },
+      {
+       "t": "07:26",
+       "button": "Enter Numeric Location: 10"
+      },
+      {
+       "t": "07:37",
+       "button": "Right Click -> Bolt Parts"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "06:30",
+       "text": "Pick part to bolt to",
+       "sure": true
+      },
+      {
+       "t": "06:48",
+       "text": "Bolt edge distance of the bolt with id {28b43ac-589d-4c40-b023-671f5437e949} is too small - Pick part to bolt to",
+       "sure": true
+      },
+      {
+       "t": "08:28",
+       "text": "Bolt edge distance of the bolt with id {e6ad509a-76ae-498a-b9cb-8ca7d028541} is too small - Pick part to bolt to",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "06:47",
+       "colour": "yellow",
+       "selected": true,
+       "how": "Bolts highlighted in model space",
+       "sure": true
+      }
+     ],
+     "geometry": "Two clip angle plates connected back-to-back across the main beam web, bolted through the beam web and angle legs with bolt arrays.",
+     "notes": "Demonstrates manual placement, offset modification, copying, and checking bolt parts connectivity in Tekla Structures."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    510,
+    643
+   ],
+   "span": [
+    "08:30",
+    "10:43"
+   ],
+   "ask": "the final 3D: angles, bolts (shared through the main part or separate); dialog values; status bar and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 38828,
+    "candidatesTokenCount": 900,
+    "totalTokenCount": 40342,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 38432
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 396
+     }
+    ],
+    "thoughtsTokenCount": 614,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Main beam / Primary beam",
+       "profile": "I-profile / Universal Beam",
+       "t": "08:30",
+       "how": "Modeled as main structural member running continuously",
+       "sure": true
+      },
+      {
+       "role": "Secondary beam",
+       "profile": "I-profile / Universal Beam",
+       "t": "08:30",
+       "how": "Framing perpendicularly into the main beam web",
+       "sure": true
+      },
+      {
+       "role": "Clip angle",
+       "profile": "L-profile / Angle",
+       "t": "08:30",
+       "how": "Manually placed and bolted to connect secondary beam web to main beam web",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolt properties - Position",
+       "label": "Rotation",
+       "value": "Top",
+       "t": "08:33",
+       "sure": true
+      },
+      {
+       "tab": "Bolt properties - Position",
+       "label": "Rotation",
+       "value": "Front",
+       "t": "08:37",
+       "sure": true
+      },
+      {
+       "tab": "Bolt properties - Bolt",
+       "label": "Bolt type",
+       "value": "Site",
+       "t": "10:08",
+       "sure": true
+      },
+      {
+       "tab": "Bolt properties - Bolt",
+       "label": "Bolt type",
+       "value": "Workshop",
+       "t": "10:10",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "08:37",
+       "button": "Modify"
+      },
+      {
+       "t": "08:54",
+       "button": "Right click -> Move"
+      },
+      {
+       "t": "09:02",
+       "button": "Right click -> Move"
+      },
+      {
+       "t": "09:08",
+       "button": "Bolt command"
+      },
+      {
+       "t": "10:11",
+       "button": "Modify"
+      },
+      {
+       "t": "10:21",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "08:30",
+       "text": "Bolt edge distance of the bolt with id e6ad509a-76ae-498a-b9cb-8ca7fd028541 is too small",
+       "sure": true
+      },
+      {
+       "t": "09:17",
+       "text": "Bolt edge distance of the bolt with id c6861487-1c7e-4fac-b196-61ea04cac5b1 is too small -- Pick part to bolt to",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "08:30",
+       "colour": "not visible",
+       "selected": false,
+       "how": "Custom component symbol is not present because connection was built manually using individual plates and bolts",
+       "sure": true
+      }
+     ],
+     "geometry": "Double clip angle connection joining a secondary I-beam to a continuous primary I-beam web using angle cleats and bolted assemblies.",
+     "notes": "Demonstrates manual creation and positioning of bolts, adjusting bolt rotation settings, moving bolt groups, and changing bolt location attribute from Site to Workshop for shop fabrication."
+    }
+   ]
+  }
+ ],
+ "rotations": []
+}

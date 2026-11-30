@@ -1,0 +1,182 @@
+{
+ "url": "https://www.youtube.com/watch?v=Mpgzpn4P0GE",
+ "component": "Two sided clip angle (143)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": null,
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    61
+   ],
+   "span": [
+    "00:00",
+    "01:01"
+   ],
+   "ask": "the members (profiles), the Two sided clip angle (143) dialog values (angle profiles, bolts: size, rows, spacing, edge distances, gauge), the 3D: angles and bolts on each side, shared bolts; status bar and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 17722,
+    "candidatesTokenCount": 1150,
+    "totalTokenCount": 20289,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 378
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 17344
+     }
+    ],
+    "thoughtsTokenCount": 1417,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "Primary beam",
+      "profile": "W16X40",
+      "t": "00:01",
+      "how": "Highlighted on model",
+      "sure": true
+     },
+     {
+      "role": "Secondary beam 1",
+      "profile": "W16X40",
+      "t": "00:07",
+      "how": "Picked as secondary part",
+      "sure": true
+     },
+     {
+      "role": "Secondary beam 2",
+      "profile": "W16X40",
+      "t": "00:08",
+      "how": "Picked as second secondary part",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Parts",
+      "label": "Profile NS",
+      "value": "L4X4X3/8",
+      "t": "00:16",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile FS",
+      "value": "L4X4X3/8",
+      "t": "00:16",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile 2 NS",
+      "value": "L4X4X3/8",
+      "t": "00:16",
+      "sure": true
+     },
+     {
+      "tab": "Parts",
+      "label": "Profile 2 FS",
+      "value": "L4X4X3/8",
+      "t": "00:16",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Primary side bolt spacing",
+      "value": "2 3\"",
+      "t": "00:18",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Primary side bolt spacing",
+      "value": "4 3*3\"",
+      "t": "00:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Secondary side bolt spacing",
+      "value": "2 3\"",
+      "t": "00:18",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Secondary side bolt spacing",
+      "value": "5 4*3\"",
+      "t": "00:35",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Secondary side bolt spacing",
+      "value": "4 3*3\"",
+      "t": "00:43",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:27",
+      "button": "Modify"
+     },
+     {
+      "t": "00:37",
+      "button": "Modify"
+     },
+     {
+      "t": "00:45",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:07",
+      "text": "Pick secondary parts (at the maximum 2 parts)",
+      "sure": true
+     },
+     {
+      "t": "00:38",
+      "text": "Bolt edge distance of the bolt with id f96c79bd-976b-42d3-902c-19ba5cc04ca6 is too small",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:10",
+      "colour": "green",
+      "selected": false,
+      "how": "Created component symbol",
+      "sure": true
+     },
+     {
+      "t": "00:38",
+      "colour": "yellow",
+      "selected": false,
+      "how": "Warning state due to small bolt edge distance",
+      "sure": true
+     },
+     {
+      "t": "00:46",
+      "colour": "green",
+      "selected": false,
+      "how": "Returned to valid state after spacing correction",
+      "sure": true
+     }
+    ],
+    "geometry": "Two-sided clip angle connection (143) joining two secondary beams to a primary beam web using L4X4X3/8 double clip angles with shared bolts through the main beam web.",
+    "notes": "Demonstrates modifying bolt pattern counts and spacing, triggering and resolving bolt edge distance warning."
+   }
+  }
+ ],
+ "rotations": []
+}

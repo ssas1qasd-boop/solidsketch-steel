@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T141",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "gm": 88.9,
+    "pFS": "L76.2*76.2*12.7",
+    "pNS": "L76.2*76.2*12.7",
+    "pitch": 76.2,
+    "posV": 101.6,
+    "refV": "Top",
+    "rows": 3,
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 2 (zrVMzn37N9M, Gani sk, Tekla 21 (old version), inch): a W beam into a W column flange (profiles not readable: HEA300 / IPE450 stand in, NOT from the video); Clip angle (141): Parts Profile NS / FS L3X3X1/2 (L76.2*76.2*12.7), bolt spacing across the angles 3\" -> 3 1/2\" (88.9); Bolts 3/4\" (M20), tolerance 1/16\", vertical Top 4\" (101.6), 3 rows at 3\" (76.2). Values read by Gemini 3.6 Flash (static) without frames.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE450"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t141_v2",
+ "pageErrors": []
+}

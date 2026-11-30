@@ -1,0 +1,12 @@
+T141 · Clip angle (141) · VIDEO 2
+URL: https://www.youtube.com/watch?v=zrVMzn37N9M  (Gani sk, "Tekla Old version Tutorial 12 | How to Create Clip Angle Connection", Tekla 21, 9:59, inch)
+Reads: gemini-3.6-flash, static, time-range clipped, pass 1 + 4 pieces (read_v2_zrVMzn37N9M.json); frame: the YouTube thumbnail
+(frames/zrVMzn37N9M_maxres.jpg: the finished joint on the column flange). Values "read without frames".
+01:44-01:50: column then beam picked (W shapes, not named), 141 created (green).
+02:37-02:46: Picture: angle edge to the beam top 3/4" -> 1/2" (not built: the angle follows the bolts here).
+03:20-03:34: Parts Profile NS / FS L3X3X1/2.
+04:32-05:22: Bolts 3/4", Default, tolerance 1/16; vertical Top, 4" from the beam top to the first bolt.
+05:34-07:33: secondary bolts edges 2" (not used: v69's edge distance kept), primary bolts 2 at 3" -> 1; Parts "bolt spacing" across the
+angles 3" -> 3 1/2"; 3 rows at 3" (07:33). 07:43: "Bolt edge distance of the bolt ... is too small" (symbol green).
+Profiles not readable (HEA300 column turned / IPE450 beam stand in, NOT from the video).
+Result (t141_v2): two L76.2*76.2*12.7, 3 x M20 at 76.2, Top 101.6, across 88.9; rule B 0; rule check green; app = web.

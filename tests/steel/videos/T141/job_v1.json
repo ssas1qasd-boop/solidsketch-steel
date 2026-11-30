@@ -1,0 +1,7 @@
+{"url": "https://www.youtube.com/watch?v=OqDUxVPyBg0", "component": "Clip angle (141)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "The How's of Tekla Structures, 'How to Change Clip Angle Orientation on System Component 141?': a beam to column (or beam) joint with Tekla's Clip angle (141): two (or one) bolted angles; the video changes the angle orientation (legs) in the dialog and applies it with Modify.",
+ "pieces": [
+  {"start": "00:00", "end": "01:30", "ask": "the members (profile names), which face the beam frames into; the Clip angle (141) dialog tabs opened and every field label and value visible (Picture, Parts: angle profile, Parameters, Bolts)."},
+  {"start": "01:30", "end": "03:00", "ask": "every dialog field label and value, especially the angle orientation / leg options (Parts or Parameters tab), bolt rows, spacing, edge distances; the 3D after Modify: how many angles, which leg on the column, bolts on which legs."},
+  {"start": "03:00", "end": "04:30", "ask": "every dialog field label and value changed; the angle orientation before and after; the 3D: number of angles, long / short leg positions, bolts in each leg; status bar text and the component symbol colour."},
+  {"start": "04:30", "end": "05:14", "ask": "the final 3D: angles, legs, bolts; the dialog values left; status bar and symbol colour."}]}
