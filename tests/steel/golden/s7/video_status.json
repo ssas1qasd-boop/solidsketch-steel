@@ -1299,6 +1299,72 @@
     "noWarning": "No warning readable in the frames"
    }
   },
+  "t147_v1": {
+   "k": "T147",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI598.2-9.9-178-12.8",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI403.4-7-140.3-11.2",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "gap": 25.4,
+    "t": 12.7,
+    "bolt": 22,
+    "tol": 1.5875,
+    "rows": 4,
+    "pitch": 76.2,
+    "e": 38.1
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6749.6
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "12:12",
+      "where": "status bar (Gemini pass-1 read, read_v1_KYdjYuRgjAs.json)",
+      "text": "Component 147 created"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (12:12 .. 28:39)",
+    "noWarning": "No warning read"
+   }
+  },
   "t184_v1": {
    "k": "T184",
    "members": [
