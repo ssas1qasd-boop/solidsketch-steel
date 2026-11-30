@@ -400,6 +400,7 @@ goldens, the report). Never sit idle waiting for CI.
   `sn` (v69's 15 when blank: T186 / R13 unchanged). `web/v70/t187.js` (defaults, TKD.T187 = 186's + the notch).
 - **Cases** (`tools/golden/cases/t187.js`): standard, given stiffeners, notch 25 (rule B 0); t187_v1 (video-faithful; IPE330 stand-in:
   the inferred IPE300 is 1.4 mm short of the video's 3 rows, rule B 0).
+- **Status: ✓ (2026-11-30 12:20)** PR #19: CI 46413791537 (T187V1 to the end, model saved), docs/steel/parity/t187_v1.png; app = web (0.0 mm); R13 unchanged.
 
 ## T184 · Full depth (184) (main session, 2026-11-30)
 - **Video:** 1 `cOJ7ymAG2q0` (1:01, Tekla 2024: W150X18 girder, a C150X12 skewed in; the thumbnail is a frame of the 184 dialog, Plates tab
