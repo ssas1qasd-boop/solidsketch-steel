@@ -408,6 +408,7 @@ goldens, the report). Never sit idle waiting for CI.
   plates, the beam end / flange / web cut options (square only), the bottom variant (5 / 6).
 - **Cases** (`tools/golden/cases/t129.js`): standard, deep secondary, stiffener + 2 columns, Top, skew 30 (rule B 0); t129_v1 /
   t129_v2 (video-faithful, rule B 0). S9 T129 goldens: only the beam-web skewed case changes (column cases keep v69).
+- **Status: ✓ (2026-11-30 11:25)** PR #17: CI 46404778437 (T129V1 / T129V2 to the end, models saved), docs/steel/parity/t129_v1.png / t129_v2.png; app = web (0.0 mm).
 
 ## T143 · Two sided clip angle (143) (main session, 2026-11-30)
 - **Video:** 1 `Mpgzpn4P0GE` (1:01, inch: W16X40 girder and beams, four L4X4X3/8; the thumbnail IS a frame of the 143 Bolts tab: 4 at
