@@ -1,0 +1,75 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T143",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "gm": 100,
+    "pNS": "L100*80*8"
+   }
+  ]
+ ],
+ "description": "HEA300 column (web), two IPE360 rafters at 6 deg from both sides, four L100*80*8 flat on the column web, bolt spacing across 100.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7631
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     -6000,
+     0,
+     7631
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t143_sloped_hea300_ipe360_6deg",
+ "pageErrors": []
+}

@@ -34,8 +34,9 @@
     const ca141 = FAM.CA, blank = v => v === '' || v === undefined || v === null;
     const angle = (s, leg, t) => { const m = /^L\s*([\d.]+)\s*\*\s*([\d.]+)\s*\*\s*([\d.]+)$/i.exec(String(s || '').trim()); return m ? { a: +m[1], b: +m[2], t: +m[3] } : { a: +leg, b: +leg, t: +t }; };
     const gen141 = X => {
-      const { U, q, A, cut, plate, bolts } = X;
-      const one = (Bm, shared) => {
+      const { U, q, A, cut, plate, bolts } = X; let primHoles = [];   // the primary bolts' holes: shared through the second side's angles (v69 left them unholed)
+      const one = (Bm, shared, second) => {
+        const pN = second && !blank(q.pNS2) ? q.pNS2 : q.pNS, pF = second && !blank(q.pFS2) ? q.pFS2 : second && !blank(q.pNS2) ? q.pNS2 : q.pFS;   // T143: Profile 2 NS / FS for the second secondary (blank = the first's)
         const J = stJoint(A, Bm), Bp = J.B, e = q.e * U; let n = q.rows ? q.rows | 0 : Math.max(2, tkRows(Bp.h)); const room = J.yHi - J.yLo - 2 * (Bp.tf + (Bp.r || 10) + 5) * U; while (n > 1 && ((n - 1) * q.pitch + 2 * q.e) * U > room) n--;
         const hp = ((n - 1) * q.pitch + 2 * q.e) * U, w = Bp.tw / 2 * U, x0 = J.xFace; let yc = (J.yHi + J.yLo) / 2;
         { const pv = blank(q.posV) ? NaN : +q.posV, sp = (n - 1) * q.pitch * U, hb = Bp.h / 2 * U; let top = NaN;   // Tekla's vertical position, on the secondary's own section
@@ -49,7 +50,7 @@
         const Pf = J.Pc.clone().addScaledVector(nf, J.fOff), Q = J.P(0, yc + hp / 2, 0), O = Q.clone().addScaledVector(sv, Pf.clone().sub(Q).dot(nf) / (sv.dot(nf) || 1));
         const F = stFrame3(O, sv, J.Zb), Pz = (x, y, z) => F.P(x, y, z);   // z: down the heel line from the angle top
         // per side: the profile, the leg on the secondary (along s) and the leg on the main part (along Zb)
-        const S = sides.map(sg => { const ns = sg > 0, pr = angle(ns ? q.pNS : (blank(q.pFS) ? q.pNS : q.pFS), q.leg, q.t), lo = Math.max(pr.a, pr.b), sh = Math.min(pr.a, pr.b), sw = (ns ? q.oNS : q.oFS) === 'sw';
+        const S = sides.map(sg => { const ns = sg > 0, pr = angle(ns ? pN : (blank(pF) ? pN : pF), q.leg, q.t), lo = Math.max(pr.a, pr.b), sh = Math.min(pr.a, pr.b), sw = (ns ? q.oNS : q.oFS) === 'sw';
           return { sg, pr, t: pr.t * U, Ls: (sw ? sh : lo) * U, Lm: (sw ? lo : sh) * U, prof: `L${pr.a}*${pr.b}*${pr.t}` }; });
         let angs = S.map(s => F.poly([[0, w], [s.Ls, w], [s.Ls, w + s.t], [s.t, w + s.t], [s.t, w + s.Lm], [0, w + s.Lm]].map(p => [p[0], s.sg * p[1]]), 0, hp));
         const Lsec = Math.min(...S.map(s => s.Ls)), tS = S.reduce((a, s) => a + s.t, 0), zr = i => hp - e - i * q.pitch * U;
@@ -58,12 +59,21 @@
         if (!q.weldMain && !shared) { const bp = [];
           for (const s of S) { const gz = !blank(q.gm) ? +q.gm / 2 * U : blank(q.e2) ? w + s.t + (s.Lm - s.t) * 0.55 : w + s.Lm - +q.e2 * U; for (let i = 0; i < n; i++) bp.push(Pz(s.t + 0.1 * U, s.sg * gz, zr(i))); }
           const tm = Math.max(...S.map(s => s.t)), grip = tm + J.tPrim * U + (X.B2 && q.shared ? tm : 0) + 2 * U;
-          const B2 = stBolts(bp, sv.clone().negate().toArray(), q.bolt, grip, U); for (const hc of B2.holes) { angs = angs.map(a => a.subtract(hc)); cut(A.id, hc); } bolts(B2, bp.length, grip / U + 2 * q.bolt); }
+          const B2 = stBolts(bp, sv.clone().negate().toArray(), q.bolt, grip, U); primHoles = B2.holes; for (const hc of B2.holes) { angs = angs.map(a => a.subtract(hc)); cut(A.id, hc); } bolts(B2, bp.length, grip / U + 2 * q.bolt); }
+        else if (shared) for (const hc of primHoles) angs = angs.map(a => a.subtract(hc));
         { const xn = J.X.dot(nf) || 1, yn = J.Y.dot(nf), hb = Bp.h / 2 * U;   // the square cut: the nearest section corner keeps the gap to the face (sloped secondary; level: v69's xFace + gap)
           J.cutEnd(J.xFace + Math.max(hb * yn / xn, -hb * yn / xn, 0) + q.gap * U / xn, cut, Bm.id); } angs.forEach((a, i) => plate('CLIP ANGLE', a, S[i].pr.t, S[i].prof)); bolts(B1, bw.length, tS / U + Bp.tw + 2 * q.bolt);
       };
-      one(X.B, false); if (X.B2) one(X.B2, !!q.shared);
+      one(X.B, false, false); if (X.B2) one(X.B2, !!q.shared, true);
       return X.out;
     };
-    FAM.CA = X => X.c && X.c.type === 'T141' && +X.q.t141 === 1 && X.B ? gen141(X) : ca141(X);
+    FAM.CA = X => X.c && ((X.c.type === 'T141' && +X.q.t141 === 1) || (X.c.type === 'T143' && +X.q.t143 === 1)) && X.B ? gen141(X) : ca141(X);
   }
+  // == T143 == Two sided clip angle (143) (docs/steel/PARITY.md "T143"; help conn_143_help; video Mpgzpn4P0GE): Tekla's 141 for two secondary
+  // parts (main, secondary 1, secondary 2; the primary bolts shared through the main part's web, as v69): built by the T141 generator above,
+  // with Parts Profile 2 NS / FS for the second secondary (video: four L4X4X3/8). Only for components saved after v70 ('t143: 1').
+  Object.assign(CONN.T143.def, { t143: 1, pNS: '', pFS: '', pNS2: '', pFS2: '', cpos: 'both', oNS: '', oFS: '', e2: '', gm: '', refV: '', posV: '' });
+  Object.assign(ST_LBL, { t143: 'Two sided clip angle (143) as Tekla (the 141 options, two secondaries)', pNS2: 'Profile 2 NS (second secondary)', pFS2: 'Profile 2 FS (second secondary)' });
+  { const T = JSON.parse(JSON.stringify({ help: 'conn_143_help' })); T.tabs = TKD.T141.tabs.map(t => Object.assign({}, t, { groups: (t.groups || []).map(g => [g[0], g[1].slice()]) }));
+    const pt = T.tabs.find(t => t.name === 'Parts'); pt.groups[0][1].splice(2, 0, TKF('pNS2', 'Profile 2 NS (second secondary)', { type: 'list', ph: 'as Profile NS' }), TKF('pFS2', 'Profile 2 FS (second secondary)', { type: 'list', ph: 'as Profile 2 NS' }));
+    TKD.T143 = T; }
