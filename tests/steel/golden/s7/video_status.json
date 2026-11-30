@@ -295,6 +295,148 @@
     "noWarning": "Tekla shows only the information line (and a passing \"Beam too short\" while the presenter deletes bolts); no warning at the end"
    }
   },
+  "t129_v1": {
+   "k": "T129",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI247.1-7.37-202.2-11.05",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "g1": 25.4,
+    "t": 12.7,
+    "tc": 12.7,
+    "bolt": 20,
+    "tol": 1.5875,
+    "rows": 3,
+    "pitch": 63.5,
+    "e": 31.75,
+    "cols": 1,
+    "refV": "Top",
+    "posV": 76.2,
+    "stt": 6.35
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6836.63
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "02:06",
+      "where": "status bar (Gemini read, read_v1_KdLpbvZPCx8.json)",
+      "text": "Information polygon depth value put as zero"
+     }
+    ],
+    "expect": [],
+    "symbol": "green (02:05 / 09:23)",
+    "noWarning": "Tekla shows only the information line, no warning"
+   }
+  },
+  "t129_v2": {
+   "k": "T129",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI398-6.4-141.8-8.6",
+      "p1": [
+       0,
+       -3000,
+       7000
+      ],
+      "p2": [
+       0,
+       3000,
+       7000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI260.4-6.3-102.2-10",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       6000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "g1": 50,
+    "d3": 30,
+    "t": 10,
+    "stt": 10,
+    "bolt": 12,
+    "tol": 3,
+    "refV": "Top",
+    "posV": 50,
+    "rows": 2,
+    "pitch": 50,
+    "cols": 2,
+    "pitchH": 50
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6835.4
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "01:10",
+      "where": "status bar (Gemini read, read_v2_5D3UFfJ1fLA.json)",
+      "text": "... is too small - Pick main part"
+     }
+    ],
+    "expect": [],
+    "symbol": "yellow (01:10 / 01:18: before the values were set); final not read",
+    "noWarning": "Tekla shows a \"... is too small\" line at 01:10 (before the values were set)"
+   }
+  },
   "t14_v1": {
    "k": "T14",
    "members": [

@@ -1,0 +1,8 @@
+T129 · Beam with stiffener (129) · VIDEO 2
+URL: https://www.youtube.com/watch?v=5D3UFfJ1fLA  (Tritio Darma, "Tekla Structures 2021 - Component Beam With Stiffeners (129)", 9:30, mm)
+Reads: gemini-3-flash-preview, static, time-range clipped (read_v2_5D3UFfJ1fLA.json), WITHOUT frames (the thumbnail shows the presenter).
+Members: UB406*140*39 main beam, UB254*102*28 secondary (built as BI398-6.4-141.8-8.6 / BI260.4-6.3-102.2-10).
+Picture (01:18-02:46): plate offsets 30 / 30, gap 50, bottom gap 30 (mapped: 1 gap 50, 3 corner 30; uncertain).
+Plates (02:46-03:46): t 10, notch 100. Stiffeners (03:46-05:25): t 10. Bolts (05:30-06:46): 12, tolerance 3 -> 5 -> 3, Top, 2 x 2 at 50.
+Status bar 01:10: "... is too small" (yellow, before the values); final symbol not read.
+Result (t129_v2): tab 10, 2 x 2 M12 at 50, stiffener 10; rule B 0; rule check green; app = web.

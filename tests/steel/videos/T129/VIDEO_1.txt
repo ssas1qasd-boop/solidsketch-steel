@@ -1,0 +1,11 @@
+T129 · Beam with stiffener (129) · VIDEO 1
+URL: https://www.youtube.com/watch?v=KdLpbvZPCx8  (Gani sk, "Tekla Structures Tutorial 30 | How to Create Beam with Stiffener 129 Connection", 10:11, inch)
+Reads: gemini-3.6-flash / gemini-3-flash-preview, static, time-range clipped (read_v1_KdLpbvZPCx8.json), WITHOUT frames; the thumbnail
+(frames/KdLpbvZPCx8_maxres.jpg) IS a frame of the finished joint (3D and an elevation).
+Members: W16X40 main beam, W10X33 secondary (built as BI406.4-7.75-177.8-12.83 / BI247.1-7.37-202.2-11.05).
+Picture (02:26-04:18): flange clearance 1/2", cut 1", bevel 1 1/2". Plates (04:19-05:26): tab t 1/2", chamfers 1/2", notch 1" r 1".
+Bolts (05:27-08:16): 3/4", 1/16, Site; 3 at 2 1/2" -> (07:26-07:58) Top 3", 1 column (the thumbnail: 3 bolts in one column).
+Stiffeners (08:18-09:10): web stiffener 3/4" -> 1/4", chamfers 1/2". Symbol green (02:05, 09:23).
+Thumbnail: the full depth tab from the main web, under the secondary, 3 bolts; the diagonal lower edge to the main bottom flange near its
+edge; the secondary just beyond the main flange edge, its bottom flange cut back.
+Result (t129_v1): tab 12.7, 3 x M20 at 63.5 (Top 76.2, edge 31.75 NOT read), stiffener 6.35; rule B 0; rule check green; app = web.

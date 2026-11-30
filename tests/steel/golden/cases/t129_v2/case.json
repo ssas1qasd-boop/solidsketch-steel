@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T129",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 12,
+    "cols": 2,
+    "d3": 30,
+    "g1": 50,
+    "pitch": 50,
+    "pitchH": 50,
+    "posV": 50,
+    "refV": "Top",
+    "rows": 2,
+    "stt": 10,
+    "t": 10,
+    "tol": 3
+   }
+  ]
+ ],
+ "description": "Video 2 (5D3UFfJ1fLA, Tritio Darma, \"Tekla Structures 2021 - Component Beam With Stiffeners (129)\", mm): UB406*140*39 main beam, UB254*102*28 secondary into its web, tops flush (built-up equivalents BI398-6.4-141.8-8.6 / BI260.4-6.3-102.2-10, NOT catalog sections); Beam with stiffener (129): Picture gap 50, corner offset 30; Plates t 10; Stiffeners t 10; Bolts M12, tolerance 3, Top, 2 x 2 at 50. Values read by Gemini (3 Flash preview, static) WITHOUT frames (the thumbnail shows no joint); the Picture offsets uncertain.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "BI398-6.4-141.8-8.6"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "BI260.4-6.3-102.2-10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t129_v2",
+ "pageErrors": []
+}

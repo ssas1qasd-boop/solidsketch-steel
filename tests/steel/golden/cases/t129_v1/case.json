@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T129",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "cols": 1,
+    "e": 31.75,
+    "g1": 25.4,
+    "pitch": 63.5,
+    "posV": 76.2,
+    "refV": "Top",
+    "rows": 3,
+    "stt": 6.35,
+    "t": 12.7,
+    "tc": 12.7,
+    "tol": 1.5875
+   }
+  ]
+ ],
+ "description": "Video 1 (KdLpbvZPCx8, Gani sk, \"Tekla Structures Tutorial 30 | Beam with Stiffener 129\", inch): W16X40 main beam, W10X33 secondary into its web, tops flush (built-up equivalents BI406.4-7.75-177.8-12.83 / BI247.1-7.37-202.2-11.05, NOT catalog sections); Beam with stiffener (129): Picture cut 1\" (25.4); Plates tab t 1/2\" (12.7), chamfers 1/2\" (12.7); Bolts 3/4\" (M20), tolerance 1/16\", 3 rows at 2 1/2\" (63.5), 1 column, Top 3\" (76.2) (the thumbnail, a frame of the finished joint: 3 bolts in one column; edge 1 1/4\" (31.75), the usual edge for 3/4\" bolts, NOT read); Stiffeners: web stiffener 1/4\" (6.35). Values read by Gemini (3.6 Flash / 3 Flash preview, static) without frames, the bolt layout from the thumbnail.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "BI406.4-7.75-177.8-12.83"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "BI247.1-7.37-202.2-11.05"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t129_v1",
+ "pageErrors": []
+}

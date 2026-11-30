@@ -323,6 +323,7 @@ object Fam {
 
     /** ST · shear tabs (v40 L14939, the live definition): a tab on the main part, bolted through the secondary's web. */
     fun st(x: FamCtx) {
+        if (FamT129.applies(x) && FamT129.gen(x)) return   // v70 T129: Tekla's full depth shear tab (web web/v70/t129.js)
         if (FamT32.applies(x) && FamT32.gen(x)) return   // v70 T32t: Tekla's welded tee (32), the same generator as T32 (web web/v70/t32t.js)
         val v186 = x.conn?.type == "T186" && x.s("scr").isNotEmpty()   // v70 C20 (web FAM.ST wrapper): Tekla's 186
         fun one(bm: JsonObject, bmId: String) {
