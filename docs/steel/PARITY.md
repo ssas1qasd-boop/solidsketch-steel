@@ -402,6 +402,7 @@ goldens, the report). Never sit idle waiting for CI.
   had no holes for them (rule B BOLTS on v69's own T143 cases). Now those holes are cut.
 - **Cases** (`tools/golden/cases/t143.js`): standard (v69 defaults + the holes), beam web L100*75*8, two profiles (2 NS), sloped 6 deg + gm
   (rule B 0); t143_v1 (video-faithful, rule B 0). S9 T143 goldens change (the holes; sloped / skewed: the face frame).
+- **Status: ✓ (2026-11-30 09:30)** PR #16: CI 46387558060 (T143V1 to the end, model saved), docs/steel/parity/t143_v1.png; app = web (0.0 mm).
 
 ## T141 · Clip angle (141) (main session, 2026-11-30)
 - **Videos:** 1 `OqDUxVPyBg0` (The How's of Tekla Structures, mm: profiles L100*80*8 -> L100*75*8, the orientation option, primary
