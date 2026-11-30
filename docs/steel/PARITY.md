@@ -407,6 +407,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Cases** (`tools/golden/cases/t141.js`): standard (= v69), beam web L100*75*8, switched L120*80*10 + e2, near side + Top, sloped 8 deg
   + gm (rule B 0); t141_v1 / t141_v2 (video-faithful, rule B 0). S9 goldens: the sloped / skewed T141 cases change (the face frame).
 - **Not built:** stiffeners, haunch plates, seat angle, staggering, plate washers, welded attachment types, bevel end cut.
+- **Status: ✓ (2026-11-30 09:20)** PR #15: CI 46383968754 (T141V1 / T141V2 to the end, models saved), docs/steel/parity/t141_v1.png / t141_v2.png; app = web (0.0 mm).
 
 ## T32t · Welded tee (32) in the Shear tabs catalog (main session, 2026-11-29)
 - **Catalog:** v69 lists Tekla's Welded tee (32) twice: T32 (End plates; ✓ in v70, `web/v70/t32.js`) and T32t (Shear tabs: the ST
