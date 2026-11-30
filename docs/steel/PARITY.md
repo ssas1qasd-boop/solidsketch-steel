@@ -401,7 +401,7 @@ goldens, the report). Never sit idle waiting for CI.
   on a main beam's web (top set). `web/v70/t147.js` (defaults, TKD.T147 = 146's + the chamfer).
 - **Cases** (`tools/golden/cases/t147.js`): standard, deep, chamfer 30 on HEA400 (r 27; a chamfer under r overlaps, as in Tekla) (rule B
   0); t147_v1 (video-faithful, built-up equivalents, rule B 0).
-- **Status:** in progress (PR pending).
+- **Status: ✓ (2026-11-30 12:55)** PR #20: CI 46417730658 (T147V1 to the end, model saved), docs/steel/parity/t147_v1.png; app = web (0.0 mm); R13 unchanged.
 
 ## T187 · Column with stiffeners S (187) (main session, 2026-11-30)
 - **Video:** 1 `Ve2g3MATVwE` (GEAR Channel, 7:00, mm; values read by Gemini 3 Flash preview without frames: gap 10, tab 10, notches
