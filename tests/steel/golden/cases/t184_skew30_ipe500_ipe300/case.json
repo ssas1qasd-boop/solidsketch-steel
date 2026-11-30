@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T184",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE500 main beam, IPE300 secondary skewed 30 deg: the tab clipped on the web face, the secondary cut and coped parallel to the web.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     5196.152422706632,
+     2999.9999999999995,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t184_skew30_ipe500_ipe300",
+ "pageErrors": []
+}

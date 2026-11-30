@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T184",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE500 main beam, IPE300 secondary into its web, tops flush, Full depth (184) with the defaults: the tab between the main flanges, the secondary cut 20 from the web and coped.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t184_std_ipe500_ipe300",
+ "pageErrors": []
+}

@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T184",
+   [
+    0,
+    1
+   ],
+   {
+    "cols": 1,
+    "e": 25,
+    "eh": 45,
+    "g1": 13,
+    "g2": 12.9,
+    "g3": 15.9,
+    "pitch": 60,
+    "posV": 25,
+    "refV": "Top",
+    "rows": 2,
+    "t": 10,
+    "tol": 1.59
+   }
+  ]
+ ],
+ "description": "Video 1 (cOJ7ymAG2q0, \"Tekla Beam to Beam Shear Plate Bolt Connection Full depth (184)\", 1:01, Tekla 2024): W150X18 girder (built-up equivalent BI152-5.8-102-7.1), a C150X12 secondary skewed into its web (an I stand-in IPE160 skewed 30 deg, NOT from the video: a channel); Full depth (184): Picture 1 13, 2 12.9, 3 15.9; Plates tab 10 (S.S., the thumbnail: a frame of the dialog); Bolts tolerance 1.59, Top 25, 2 rows at 60, bottom edge 25, horizontal edge 45. Values read by Gemini 3 Flash preview (static) without frames.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "BI152-5.8-102-7.1"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     5196.152422706632,
+     2999.9999999999995,
+     7000
+    ],
+    "prof": "IPE160"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t184_v1",
+ "pageErrors": []
+}

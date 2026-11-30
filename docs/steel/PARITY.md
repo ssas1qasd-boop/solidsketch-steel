@@ -391,6 +391,18 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T184 · Full depth (184) (main session, 2026-11-30)
+- **Video:** 1 `cOJ7ymAG2q0` (1:01, Tekla 2024: W150X18 girder, a C150X12 skewed in; the thumbnail is a frame of the 184 dialog, Plates tab
+  t 10) + help `conn_184_help` (2025, pictures); values read by Gemini 3 Flash preview (static) without frames. VIDEO_1.txt.
+- **v69:** the ST tab with `full` and an always-on stiffener. Tekla's 184 ("a full depth shear tab welded to the main beam web and
+  flanges, bolted to the secondary web; a stiffener on the other side optional"): the T129 generator's 184 mode (`web/v70/t129.js`
+  "T184", app `FamT129`): the secondary cut 1 from the main web (default 20) and coped into the main part (skew: parallel, as T35); the
+  tab a rectangle between the main flanges, 2 / 3 the gaps to the top / bottom flange, web corners chamfered (root radius + 5); bottom
+  flange strip 4; no stiffener unless given. Only `t184 = 1` on a main beam's web.
+- **Cases** (`tools/golden/cases/t184.js`): standard, deep, stiffener + 2 columns, skew 30 (rule B 0); t184_v1 (video-faithful, the
+  channel as an IPE160 stand-in, rule B 0).
+- **Status: ✓ (2026-11-30 11:55)** PR #18: CI 46409939328 (T184V1 to the end, model saved), docs/steel/parity/t184_v1.png; app = web (0.0 mm).
+
 ## T129 · Beam with stiffener (129) (main session, 2026-11-30)
 - **Videos:** 1 `KdLpbvZPCx8` (Gani sk, inch: W16X40 / W10X33, cut 1", tab 1/2" chamfers 1/2", 3/4" bolts Top 3", 3 at 2 1/2" one
   column (the thumbnail IS a frame of the finished joint), web stiffener 1/4"), 2 `5D3UFfJ1fLA` (Tritio Darma, mm: UB406 / UB254,
