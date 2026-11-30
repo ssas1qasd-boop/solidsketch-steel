@@ -391,6 +391,17 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T187 · Column with stiffeners S (187) (main session, 2026-11-30)
+- **Video:** 1 `Ve2g3MATVwE` (GEAR Channel, 7:00, mm; values read by Gemini 3 Flash preview without frames: gap 10, tab 10, notches
+  20 x 20, four stiffeners 10 x 95 x 95, M20 tolerance 2, 3 at 80, 2 at 60, edges 40) + help `conn_187_help` (2025): "connects a column
+  to a beam with a SHAPED shear tab, welded to the main part web and stiffeners" (186 = the square tab). VIDEO_1.txt.
+- **Change:** T187 = Tekla's 186 (v70 C20: Stiffener creation, Top / Bottom NS / FS, strip, web clip) with v69's shaped tab: the C20
+  FAM.ST wrapper and the app's `v186` path also take T187 (`scr` set; T187's default 'auto'); the shaped corner notch is the Plates key
+  `sn` (v69's 15 when blank: T186 / R13 unchanged). `web/v70/t187.js` (defaults, TKD.T187 = 186's + the notch).
+- **Cases** (`tools/golden/cases/t187.js`): standard, given stiffeners, notch 25 (rule B 0); t187_v1 (video-faithful; IPE330 stand-in:
+  the inferred IPE300 is 1.4 mm short of the video's 3 rows, rule B 0).
+- **Status: ✓ (2026-11-30 12:20)** PR #19: CI 46413791537 (T187V1 to the end, model saved), docs/steel/parity/t187_v1.png; app = web (0.0 mm); R13 unchanged.
+
 ## T184 · Full depth (184) (main session, 2026-11-30)
 - **Video:** 1 `cOJ7ymAG2q0` (1:01, Tekla 2024: W150X18 girder, a C150X12 skewed in; the thumbnail is a frame of the 184 dialog, Plates tab
   t 10) + help `conn_184_help` (2025, pictures); values read by Gemini 3 Flash preview (static) without frames. VIDEO_1.txt.

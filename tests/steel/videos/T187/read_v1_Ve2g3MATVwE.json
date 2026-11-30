@@ -1,0 +1,1670 @@
+{
+ "url": "https://www.youtube.com/watch?v=Ve2g3MATVwE",
+ "component": "Column with stiffeners S (187)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 24707,
+   "candidatesTokenCount": 2575,
+   "totalTokenCount": 33594,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 24335
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 372
+    }
+   ],
+   "thoughtsTokenCount": 6312,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "main part",
+      "profile": "not visible",
+      "t": "00:11",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "not visible",
+      "t": "00:12",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "main part",
+      "profile": "not visible",
+      "t": "00:22",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "not visible",
+      "t": "00:23",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "main part",
+      "profile": "not visible",
+      "t": "05:51",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "not visible",
+      "t": "05:53",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "main part",
+      "profile": "not visible",
+      "t": "06:02",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "not visible",
+      "t": "06:04",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "main part",
+      "profile": "not visible",
+      "t": "06:11",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "secondary part",
+      "profile": "not visible",
+      "t": "06:13",
+      "how": "picked",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "00:38",
+      "end": "01:04",
+      "values": "stiffener offsets: 10, 10, 10, 10"
+     },
+     {
+      "tab": "Plates",
+      "start": "01:04",
+      "end": "01:42",
+      "values": "shear tab thickness: 10, stiffener thickness: 10"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "01:42",
+      "end": "02:47",
+      "values": "top stiffener thickness: 10, bottom stiffener thickness: 10"
+     },
+     {
+      "tab": "General",
+      "start": "02:47",
+      "end": "02:59",
+      "values": "none"
+     },
+     {
+      "tab": "Haunch",
+      "start": "02:59",
+      "end": "03:05",
+      "values": "none"
+     },
+     {
+      "tab": "Notch",
+      "start": "03:05",
+      "end": "03:11",
+      "values": "none"
+     },
+     {
+      "tab": "Bolts",
+      "start": "03:11",
+      "end": "04:53",
+      "values": "bolt size: 20, tolerance: 7.5, number of bolts: 3, bolt spacing: 70"
+     },
+     {
+      "tab": "Doubler plate",
+      "start": "04:53",
+      "end": "05:47",
+      "values": "none"
+     },
+     {
+      "tab": "Design",
+      "start": "05:47",
+      "end": "05:50",
+      "values": "none"
+     },
+     {
+      "tab": "Analysis",
+      "start": "05:50",
+      "end": "05:51",
+      "values": "none"
+     },
+     {
+      "tab": "Picture",
+      "start": "06:19",
+      "end": "06:29",
+      "values": "none"
+     },
+     {
+      "tab": "Plates",
+      "start": "06:29",
+      "end": "06:33",
+      "values": "none"
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "06:33",
+      "end": "06:36",
+      "values": "none"
+     },
+     {
+      "tab": "Bolts",
+      "start": "06:36",
+      "end": "06:53",
+      "values": "none"
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:42",
+      "button": "Apply"
+     },
+     {
+      "t": "00:43",
+      "button": "OK"
+     },
+     {
+      "t": "00:52",
+      "button": "Modify"
+     },
+     {
+      "t": "01:21",
+      "button": "Modify"
+     },
+     {
+      "t": "01:31",
+      "button": "Modify"
+     },
+     {
+      "t": "02:06",
+      "button": "Modify"
+     },
+     {
+      "t": "02:24",
+      "button": "Modify"
+     },
+     {
+      "t": "02:38",
+      "button": "Modify"
+     },
+     {
+      "t": "02:55",
+      "button": "Modify"
+     },
+     {
+      "t": "03:04",
+      "button": "Modify"
+     },
+     {
+      "t": "03:10",
+      "button": "Modify"
+     },
+     {
+      "t": "03:39",
+      "button": "Modify"
+     },
+     {
+      "t": "03:54",
+      "button": "Modify"
+     },
+     {
+      "t": "04:24",
+      "button": "Modify"
+     },
+     {
+      "t": "04:44",
+      "button": "Modify"
+     },
+     {
+      "t": "05:21",
+      "button": "Modify"
+     },
+     {
+      "t": "05:43",
+      "button": "Modify"
+     },
+     {
+      "t": "06:25",
+      "button": "Modify"
+     },
+     {
+      "t": "06:31",
+      "button": "Modify"
+     },
+     {
+      "t": "06:38",
+      "button": "Modify"
+     },
+     {
+      "t": "06:44",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:11",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:12",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "00:21",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "00:22",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "00:24",
+      "text": "Information: polygon depth value not zero - poly point",
+      "sure": true
+     },
+     {
+      "t": "01:15",
+      "text": "Information: polygon depth value not zero - poly point",
+      "sure": true
+     },
+     {
+      "t": "01:16",
+      "text": "Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "02:07",
+      "text": "Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "05:51",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "05:53",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "06:02",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "06:04",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "06:11",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "06:13",
+      "text": "Pick secondary part",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:13",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "00:23",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "05:54",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "06:05",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "06:14",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "mm",
+    "notes": "The user searches for component '187' at 00:18. The component is applied multiple times to different beam-column joints."
+   }
+  ]
+ },
+ "pass2": [
+  {
+   "seconds": [
+    30,
+    150
+   ],
+   "span": [
+    "00:30",
+    "02:30"
+   ],
+   "ask": "the members (profiles), pick order, the 187 dialog tabs and every field label and value.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35051,
+    "candidatesTokenCount": 2198,
+    "totalTokenCount": 42048,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 371
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34680
+     }
+    ],
+    "thoughtsTokenCount": 4799,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "HEB300",
+      "t": "00:30",
+      "how": "inferred from context",
+      "sure": false
+     },
+     {
+      "role": "beam",
+      "profile": "IPE300",
+      "t": "00:30",
+      "how": "inferred from context",
+      "sure": false
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "gap between beam and column",
+      "value": "10.00",
+      "t": "00:42",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "top offset",
+      "value": "-95",
+      "t": "00:52",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Tab plate t",
+      "value": "10.00",
+      "t": "01:08",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Tab plate Pos_No",
+      "value": "CP",
+      "t": "01:12",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Tab plate Material",
+      "value": "1",
+      "t": "01:13",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "top notch width",
+      "value": "20.00",
+      "t": "01:16",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "top notch height",
+      "value": "20.00",
+      "t": "01:17",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "bottom notch width",
+      "value": "20.00",
+      "t": "01:18",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "bottom notch height",
+      "value": "20.00",
+      "t": "01:19",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "gap between tab plate and beam flange",
+      "value": "10.00",
+      "t": "01:21",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS t",
+      "value": "10.00",
+      "t": "01:49",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top FS t",
+      "value": "10.00",
+      "t": "01:50",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom NS t",
+      "value": "10.00",
+      "t": "01:51",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom FS t",
+      "value": "10.00",
+      "t": "01:52",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS h",
+      "value": "95.00",
+      "t": "01:53",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top FS h",
+      "value": "95.00",
+      "t": "01:54",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom NS h",
+      "value": "95.00",
+      "t": "01:57",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom FS h",
+      "value": "95.00",
+      "t": "01:58",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS Pos_No",
+      "value": "S",
+      "t": "02:01",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS Pos_No (start)",
+      "value": "1",
+      "t": "02:03",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS notch width",
+      "value": "10.00",
+      "t": "02:12",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top FS notch width",
+      "value": "10.00",
+      "t": "02:15",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom NS notch width",
+      "value": "-10.00",
+      "t": "02:17",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom FS notch width",
+      "value": "-10.00",
+      "t": "02:19",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom offset",
+      "value": "0.00",
+      "t": "02:21",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "00:31",
+      "button": "Select component symbol"
+     },
+     {
+      "t": "00:37",
+      "button": "Double-click component symbol"
+     },
+     {
+      "t": "00:43",
+      "button": "Modify"
+     },
+     {
+      "t": "00:53",
+      "button": "Modify"
+     },
+     {
+      "t": "01:05",
+      "button": "Plates tab"
+     },
+     {
+      "t": "01:22",
+      "button": "Modify"
+     },
+     {
+      "t": "01:42",
+      "button": "Stiffeners tab"
+     },
+     {
+      "t": "02:07",
+      "button": "Modify"
+     },
+     {
+      "t": "02:24",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "00:30",
+      "text": "1 + 0 objects selected",
+      "sure": true
+     },
+     {
+      "t": "00:49",
+      "text": "Distance: 95.00 (0.00, 95.00, 0.00) -- Pick side of dimension line",
+      "sure": true
+     },
+     {
+      "t": "00:58",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "01:15",
+      "text": "Information: polygon depth value put as zero -- Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "02:25",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "00:30",
+      "colour": "green",
+      "selected": false,
+      "how": "visible in model",
+      "sure": true
+     },
+     {
+      "t": "00:31",
+      "colour": "yellow",
+      "selected": true,
+      "how": "clicked by user",
+      "sure": true
+     }
+    ],
+    "geometry": "A beam connected to a column flange using a shear tab plate with 6 bolts (2 columns of 3). Stiffeners are added to the column web, aligned with the beam flanges.",
+    "notes": "The user adjusts the gap, top offset, tab plate dimensions, notches, and stiffener properties using the Column with stiffeners S (187) dialog."
+   }
+  },
+  {
+   "seconds": [
+    150,
+    270
+   ],
+   "span": [
+    "02:30",
+    "04:30"
+   ],
+   "ask": "every dialog field label and value (Picture, Plates, Stiffeners, Bolts), Modify presses, the 3D.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 35054,
+    "candidatesTokenCount": 3067,
+    "totalTokenCount": 39821,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 374
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 34680
+     }
+    ],
+    "thoughtsTokenCount": 1700,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "HEB300",
+      "t": "02:30",
+      "how": "selected",
+      "sure": true
+     },
+     {
+      "role": "beam",
+      "profile": "IPE300",
+      "t": "02:30",
+      "how": "selected",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Picture",
+      "label": "Top NS t",
+      "value": "10.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top NS b",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top NS h",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top NS Pos_No",
+      "value": "S 1",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top NS Material",
+      "value": "S235JR",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top NS Name",
+      "value": "STIFFENER",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS t",
+      "value": "10.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS b",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS h",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS Pos_No",
+      "value": "S 1",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS Material",
+      "value": "S235JR",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Top FS Name",
+      "value": "STIFFENER",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS t",
+      "value": "10.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS b",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS h",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS Pos_No",
+      "value": "S 1",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS Material",
+      "value": "S235JR",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom NS Name",
+      "value": "STIFFENER",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS t",
+      "value": "10.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS b",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS h",
+      "value": "95.00",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS Pos_No",
+      "value": "S 1",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS Material",
+      "value": "S235JR",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "Picture",
+      "label": "Bottom FS Name",
+      "value": "STIFFENER",
+      "t": "02:30",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "99",
+      "t": "02:47",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "9",
+      "t": "02:52",
+      "sure": true
+     },
+     {
+      "tab": "General",
+      "label": "Class",
+      "value": "1",
+      "t": "02:55",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "20",
+      "t": "03:15",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "03:15",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Number of bolts (horizontal)",
+      "value": "3",
+      "t": "03:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (horizontal)",
+      "value": "60.00",
+      "t": "03:24",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Edge distance (horizontal)",
+      "value": "40.00",
+      "t": "03:26",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Number of bolts (vertical)",
+      "value": "2",
+      "t": "03:29",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "50.00",
+      "t": "03:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Edge distance (vertical)",
+      "value": "50.00",
+      "t": "03:35",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (horizontal)",
+      "value": "70.00",
+      "t": "03:45",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (horizontal)",
+      "value": "80.00",
+      "t": "03:49",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "60.00",
+      "t": "03:52",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "100.00",
+      "t": "03:54",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Edge distance (horizontal)",
+      "value": "50.00",
+      "t": "04:01",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "80.00",
+      "t": "04:03",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "65.00",
+      "t": "04:08",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt spacing (vertical)",
+      "value": "60.00",
+      "t": "04:10",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "02:38",
+      "button": "Modify"
+     },
+     {
+      "t": "02:44",
+      "button": "Modify"
+     },
+     {
+      "t": "02:53",
+      "button": "Modify"
+     },
+     {
+      "t": "02:57",
+      "button": "Modify"
+     },
+     {
+      "t": "03:04",
+      "button": "Modify"
+     },
+     {
+      "t": "03:10",
+      "button": "Modify"
+     },
+     {
+      "t": "03:18",
+      "button": "Modify"
+     },
+     {
+      "t": "03:38",
+      "button": "Modify"
+     },
+     {
+      "t": "03:46",
+      "button": "Modify"
+     },
+     {
+      "t": "03:50",
+      "button": "Modify"
+     },
+     {
+      "t": "03:54",
+      "button": "Modify"
+     },
+     {
+      "t": "04:04",
+      "button": "Modify"
+     },
+     {
+      "t": "04:11",
+      "button": "Modify"
+     },
+     {
+      "t": "04:19",
+      "button": "Modify"
+     },
+     {
+      "t": "04:24",
+      "button": "Modify"
+     },
+     {
+      "t": "04:28",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:30",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:30",
+      "colour": "green",
+      "selected": true,
+      "how": "highlighted",
+      "sure": true
+     }
+    ],
+    "geometry": "The connection consists of a shear tab welded to the column flange and bolted to the beam web. Stiffeners are added to the column web at the levels of the beam flanges. The bolt group configuration is modified throughout the clip.",
+    "notes": "The user navigates through several tabs of the 'Column with stiffeners S (187)' component dialog, modifying parameters and observing the changes in the 3D model."
+   }
+  },
+  {
+   "seconds": [
+    270,
+    420
+   ],
+   "span": [
+    "04:30",
+    "07:00"
+   ],
+   "ask": "every dialog field label and value changed; the final 3D: tab, stiffeners, bolts; status bar and symbol colour.",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 43438,
+    "candidatesTokenCount": 3772,
+    "totalTokenCount": 52521,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 376
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 43062
+     }
+    ],
+    "thoughtsTokenCount": 5311,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "HEB300",
+      "t": "04:30",
+      "how": "visual",
+      "sure": false
+     },
+     {
+      "role": "beam",
+      "profile": "IPE300",
+      "t": "04:30",
+      "how": "visual",
+      "sure": false
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "20",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "7990",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Default",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Hole type",
+      "value": "Default",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Rotate Slots",
+      "value": "Default",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Slots in",
+      "value": "Default",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "1",
+      "value": "50.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "2",
+      "value": "2, 60.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "3",
+      "value": "3, 80.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "4",
+      "value": "40.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "5",
+      "value": "40.00",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Delete",
+      "value": "3",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Delete",
+      "value": "1 2 3",
+      "t": "04:35",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Delete",
+      "value": "",
+      "t": "04:41",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "6",
+      "value": "2nd from top",
+      "t": "04:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "6",
+      "value": "1st from top",
+      "t": "04:43",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "t",
+      "value": "10.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "b",
+      "value": "",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "b",
+      "value": "10.00",
+      "t": "06:21",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "h",
+      "value": "",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "h",
+      "value": "10.00",
+      "t": "06:21",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "Pos_No",
+      "value": "CP, 1",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "6",
+      "value": "20.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "7",
+      "value": "20.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "8",
+      "value": "20.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "9",
+      "value": "20.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "10",
+      "value": "10.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "11",
+      "value": "10.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "12",
+      "value": "1st option",
+      "t": "05:34",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "12",
+      "value": "2nd option",
+      "t": "06:24",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "13",
+      "value": "1st option",
+      "t": "05:34",
+      "sure": true
+     },
+     {
+      "tab": "Plates",
+      "label": "13",
+      "value": "2nd option",
+      "t": "06:25",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top NS",
+      "value": "10.00, 95.00, 95.00, S, 1",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Top FS",
+      "value": "10.00, 95.00, 95.00, S, 1",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom NS",
+      "value": "10.00, 95.00, 95.00, S, 1",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "Bottom FS",
+      "value": "10.00, 95.00, 95.00, S, 1",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "14",
+      "value": "10.00",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "15",
+      "value": "10.00",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "16",
+      "value": "10.00",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "17",
+      "value": "10.00",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "18",
+      "value": "0.00",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "19",
+      "value": "1st option",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "19",
+      "value": "2nd option",
+      "t": "05:36",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "20",
+      "value": "1st option",
+      "t": "05:35",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "20",
+      "value": "2nd option",
+      "t": "05:37",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "21",
+      "value": "20.00",
+      "t": "05:38",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "22",
+      "value": "20.00",
+      "t": "05:39",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "23",
+      "value": "1st option",
+      "t": "06:30",
+      "sure": true
+     },
+     {
+      "tab": "Stiffeners",
+      "label": "23",
+      "value": "2nd option",
+      "t": "06:31",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "04:31",
+      "button": "Modify"
+     },
+     {
+      "t": "04:41",
+      "button": "Modify"
+     },
+     {
+      "t": "04:44",
+      "button": "Modify"
+     },
+     {
+      "t": "05:22",
+      "button": "Modify"
+     },
+     {
+      "t": "05:40",
+      "button": "Modify"
+     },
+     {
+      "t": "05:49",
+      "button": "Apply"
+     },
+     {
+      "t": "05:50",
+      "button": "OK"
+     },
+     {
+      "t": "05:55",
+      "button": "Apply"
+     },
+     {
+      "t": "06:27",
+      "button": "Modify"
+     },
+     {
+      "t": "06:32",
+      "button": "Modify"
+     },
+     {
+      "t": "06:33",
+      "button": "Apply"
+     },
+     {
+      "t": "06:39",
+      "button": "Modify"
+     },
+     {
+      "t": "06:40",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "04:30",
+      "text": "1 + 0 objects selected",
+      "sure": true
+     },
+     {
+      "t": "05:51",
+      "text": "95.00 (0.00, 95.00, 0.00)",
+      "sure": true
+     },
+     {
+      "t": "06:01",
+      "text": "Pick first position",
+      "sure": true
+     },
+     {
+      "t": "06:03",
+      "text": "Pick second position",
+      "sure": true
+     },
+     {
+      "t": "06:06",
+      "text": "Pick the destination point",
+      "sure": true
+     },
+     {
+      "t": "06:12",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "06:13",
+      "text": "Pick secondary part",
+      "sure": true
+     },
+     {
+      "t": "06:14",
+      "text": "Use shift+scroll wheel to view different component hierarchy levels",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "04:30",
+      "colour": "green",
+      "selected": true,
+      "how": "dashed circle",
+      "sure": true
+     },
+     {
+      "t": "04:45",
+      "colour": "green",
+      "selected": false,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "05:51",
+      "colour": "green",
+      "selected": false,
+      "how": "visual",
+      "sure": true
+     },
+     {
+      "t": "06:15",
+      "colour": "green",
+      "selected": false,
+      "how": "visual",
+      "sure": true
+     }
+    ],
+    "geometry": "Shear tab connection with stiffeners on the column web. The shear tab is bolted to the beam web and welded to the column flange. Stiffeners are aligned with the beam flanges.",
+    "notes": "The video demonstrates adjusting bolt patterns, plate notches, and stiffener details for a column-beam connection."
+   }
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

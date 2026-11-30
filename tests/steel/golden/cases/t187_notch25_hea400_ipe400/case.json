@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T187",
+   [
+    0,
+    1
+   ],
+   {
+    "cols": 2,
+    "pitchH": 60,
+    "sn": 25
+   }
+  ]
+ ],
+ "description": "HEA400 column, IPE400 beam, corner notch 25, 2 columns at 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t187_notch25_hea400_ipe400",
+ "pageErrors": []
+}

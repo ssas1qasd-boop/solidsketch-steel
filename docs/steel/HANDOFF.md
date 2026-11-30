@@ -38,7 +38,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T143 ✓** (PR #16): built by the T141 generator (+ Profile 2 NS / FS); shared primary bolt holes in the second side's angles.
 - **T129 ✓** (PR #17): Beam with stiffener (129): Tekla's full depth shear tab (web/v70/t129.js, app FamT129).
 - **T184 ✓** (PR #18): Full depth (184): the T129 generator's 184 mode.
-- **Next:** T187 / T103 (Gemini read chain running), T147 (41-min video: pass 1 first), T3; Clip angles left: BLOCKED (T31, T82, T116, T25, T33, T117, T44).
+- **T187 ✓** (PR #19): Column with stiffeners S (187) = Tekla's 186 with the shaped tab.
+- **T103: owner decision** (one video HOsDhP9gHtg, read; no help page: conn_103_help is Squeezed tube). **Next:** T147 (41-min video, pass 1 running), T3; Clip angles left: BLOCKED (T31, T82, T116, T25, T33, T117, T44).
 - **(was) T143 next:** one video (Mpgzpn4P0GE: W16X40, 4 x L4X4X3/8, 4 at 3" both sides) + help conn_143_help; v60v5c8beZs models the joint by hand (not 143). Plan: route T143 through the T141 generator (second secondary, shared primary bolts).
 - **Earlier plan (from 08:00 UTC):** Gemini static reads (time-range clipped) of T141 (OqDUxVPyBg0 whole 5:14, zrVMzn37N9M), T143, T129 (KdLpbvZPCx8, 5D3UFfJ1fLA), then T147 / T184 / T187 / T103; thumbnails as the parity frames where no frame can be taken.
 - **Budgets:** Scrape.do 83 credits left this month (2 frame calls max); Apify stopped (account 2 at 3.83); Gemini Flash quotas reset 08:00 UTC.

@@ -1,0 +1,82 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T187",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "cols": 2,
+    "e": 40,
+    "eh": 40,
+    "gap": 10,
+    "pitch": 80,
+    "pitchH": 60,
+    "posV": 50,
+    "refV": "Top",
+    "rows": 3,
+    "scr": "both",
+    "sn": 20,
+    "stb1": 95,
+    "stb2": 95,
+    "stb3": 95,
+    "stb4": 95,
+    "sth1": 95,
+    "sth2": 95,
+    "sth3": 95,
+    "sth4": 95,
+    "stt1": 10,
+    "stt2": 10,
+    "stt3": 10,
+    "stt4": 10,
+    "t": 10,
+    "tol": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (Ve2g3MATVwE, GEAR Channel, \"Use Column with stiffeners S -187 in Tekla Structures\", 7:00, mm): a beam into a column web (profiles inferred as HEB300 / IPE300, not sure: HEB300 / IPE330 stand in, NOT from the video: an IPE300's clear web is 1.4 mm short of the video's 3 rows at 80 with edges 40); Column with stiffeners S (187): Picture gap 10; Plates tab t 10, notches 20 x 20; Stiffeners Top / Bottom NS / FS t 10, b 95, h 95 (created); Bolts M20, tolerance 2, 3 rows at 80, 2 columns at 60, edges 40 / 40, the first row 50 from the top. Values read by Gemini 3 Flash preview (static) WITHOUT frames.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE330"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t187_v1",
+ "pageErrors": []
+}
