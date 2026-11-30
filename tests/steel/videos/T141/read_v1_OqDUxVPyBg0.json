@@ -178,5 +178,510 @@
    "notes": "Demonstrates changing clip angle orientation on Tekla Structures Clip angle (141) connection via profile leg order and orientation dropdown settings."
   }
  },
- "pass2": []
+ "pass2": [
+  {
+   "seconds": [
+    0,
+    90
+   ],
+   "span": [
+    "00:00",
+    "01:30"
+   ],
+   "ask": "the members (profile names), which face the beam frames into; the Clip angle (141) dialog tabs opened and every field label and value visible (Picture, Parts: angle profile, Parameters, Bolts).",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26420,
+    "candidatesTokenCount": 661,
+    "totalTokenCount": 28374,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 409
+     }
+    ],
+    "thoughtsTokenCount": 1293,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Main part (Column)",
+       "profile": "I-profile",
+       "t": "00:29",
+       "how": "Picked in 3D view",
+       "sure": true
+      },
+      {
+       "role": "Secondary part (Beam)",
+       "profile": "I-profile",
+       "t": "00:30",
+       "how": "Picked in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L100*80*8",
+       "t": "01:20",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile FS",
+       "value": "L100*80*8",
+       "t": "01:26",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Secondary bolts spacing",
+       "value": "4 70.00",
+       "t": "00:48",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "00:24",
+       "button": "Clip angle (141) icon"
+      },
+      {
+       "t": "00:41",
+       "button": "Parts tab"
+      },
+      {
+       "t": "00:43",
+       "button": "Bolts tab"
+      },
+      {
+       "t": "00:52",
+       "button": "Modify"
+      },
+      {
+       "t": "01:04",
+       "button": "Parts tab"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "00:28",
+       "text": "Pick main part",
+       "sure": true
+      },
+      {
+       "t": "00:30",
+       "text": "Pick secondary part (at the maximum 1)",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "00:31",
+       "colour": "green",
+       "selected": true,
+       "how": "Green cone component symbol formed after creation",
+       "sure": true
+      }
+     ],
+     "geometry": "Two clip angle profiles connecting the beam web to the column flange using bolts.",
+     "notes": "Demonstrates applying connection 141 and modifying bolt layout and clip angle profile dimensions in Tekla Structures."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    90,
+    180
+   ],
+   "span": [
+    "01:30",
+    "03:00"
+   ],
+   "ask": "every dialog field label and value, especially the angle orientation / leg options (Parts or Parameters tab), bolt rows, spacing, edge distances; the 3D after Modify: how many angles, which leg on the column, bolts on which legs.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26427,
+    "candidatesTokenCount": 900,
+    "totalTokenCount": 28325,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 416
+     }
+    ],
+    "thoughtsTokenCount": 998,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "main part",
+       "profile": "I-section column",
+       "t": "01:30",
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "role": "secondary part",
+       "profile": "I-section beam",
+       "t": "01:30",
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L100*80*8",
+       "t": "01:30",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile PS",
+       "value": "L100*80*8",
+       "t": "01:30",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L100*70*8",
+       "t": "02:01",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile PS",
+       "value": "L100*70*8",
+       "t": "02:01",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L70*100*8",
+       "t": "02:45",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile PS",
+       "value": "L70*100*8",
+       "t": "02:51",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "01:31",
+       "button": "Modify"
+      },
+      {
+       "t": "02:01",
+       "button": "Modify"
+      },
+      {
+       "t": "02:53",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "01:36",
+       "text": "Bolt edge distance of the bolt with id 6a218f07-3a0a-42c4-936b-ab63fa4de45f is too small",
+       "sure": true
+      },
+      {
+       "t": "02:54",
+       "text": "Bolt edge distance of the bolt with id 163e7451-ab87-49e8-b66a-fc5868c842c is too small",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "01:35",
+       "colour": "yellow",
+       "selected": true,
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "t": "02:54",
+       "colour": "yellow",
+       "selected": true,
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "geometry": "Double clip angle connection with bolted legs to beam web and column flange/web.",
+     "notes": "Demonstrates changing clip angle profile orientation (leg lengths swap in L profile string) on Tekla component 141."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    180,
+    270
+   ],
+   "span": [
+    "03:00",
+    "04:30"
+   ],
+   "ask": "every dialog field label and value changed; the angle orientation before and after; the 3D: number of angles, long / short leg positions, bolts in each leg; status bar text and the component symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 26421,
+    "candidatesTokenCount": 988,
+    "totalTokenCount": 27981,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 410
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 26011
+     }
+    ],
+    "thoughtsTokenCount": 572,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "Column",
+       "profile": "I-profile",
+       "t": "03:00",
+       "how": "primary member in connection",
+       "sure": true
+      },
+      {
+       "role": "Beam",
+       "profile": "I-profile",
+       "t": "03:00",
+       "how": "secondary member connected to column web/flange",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L100*70*8",
+       "t": "03:25",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile FS",
+       "value": "L100*70*8",
+       "t": "03:29",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Primary bolts edge distance",
+       "value": "40.00",
+       "t": "03:51",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Angle orientation option",
+       "value": "Long leg to beam / flipped orientation",
+       "t": "04:14",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:30",
+       "button": "Modify"
+      },
+      {
+       "t": "03:52",
+       "button": "Modify"
+      },
+      {
+       "t": "04:15",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "03:00",
+       "text": "Bolt edge distance of the bolt with id 163e7451-ab87-49e8-b66a-fc5868dc842c is too small",
+       "sure": true
+      },
+      {
+       "t": "03:31",
+       "text": "Bolt edge distance of the bolt with id 6a2f8f07-3a0a-42c4-936b-ab63f4ade45f is too small",
+       "sure": true
+      },
+      {
+       "t": "03:53",
+       "text": "Polygon depth value put as zero",
+       "sure": true
+      },
+      {
+       "t": "04:16",
+       "text": "Bolt edge distance of the bolt with id c6dff0e5-c7f9-4787-95a7-cbae1e333115 is too small",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "03:00",
+       "colour": "yellow",
+       "selected": true,
+       "how": "connection macro symbol selected in 3D view",
+       "sure": true
+      },
+      {
+       "t": "03:53",
+       "colour": "green",
+       "selected": true,
+       "how": "macro symbol turns green after modifying bolt spacing",
+       "sure": true
+      },
+      {
+       "t": "04:16",
+       "colour": "yellow",
+       "selected": true,
+       "how": "macro symbol turns yellow due to edge distance warning",
+       "sure": true
+      }
+     ],
+     "geometry": "Clip angle (141) joint connecting a secondary beam web to a column web using double angle profiles with 2 bolts per leg. Changing the angle orientation flips the long and short legs relative to the beam and column webs without modifying the section profile text.",
+     "notes": "Demonstrates changing clip angle orientation using component 141 settings dialog box instead of altering the profile dimension text directly."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    270,
+    314
+   ],
+   "span": [
+    "04:30",
+    "05:14"
+   ],
+   "ask": "the final 3D: angles, legs, bolts; the dialog values left; status bar and symbol colour.",
+   "model_asked": "gemini-3.6-flash",
+   "model_served": "gemini-3.6-flash",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 13105,
+    "candidatesTokenCount": 533,
+    "totalTokenCount": 15052,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 389
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 12716
+     }
+    ],
+    "thoughtsTokenCount": 1414,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [],
+     "fields": [
+      {
+       "tab": "Parts",
+       "label": "Profile NS",
+       "value": "L100*75*8",
+       "t": "04:30",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Profile PS",
+       "value": "L100*75*8",
+       "t": "04:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Edge distance / Gauge",
+       "value": "45.00",
+       "t": "04:45",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "04:38",
+       "button": "Bolts tab"
+      },
+      {
+       "t": "04:52",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "04:30",
+       "text": "Bolt edge distance of the bolt with id c6dff0e5-c7f3-4787-95a7-cbae1e333115 is too small",
+       "sure": true
+      },
+      {
+       "t": "04:53",
+       "text": "Polygon depth value put as zero",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "04:30",
+       "colour": "yellow",
+       "selected": true,
+       "how": "wireframe cone/circle",
+       "sure": true
+      },
+      {
+       "t": "04:53",
+       "colour": "green",
+       "selected": true,
+       "how": "wireframe cone/circle",
+       "sure": true
+      }
+     ],
+     "geometry": "Two clip angle profiles bolted to beam web and supporting member.",
+     "notes": "Modifying angle orientation and edge distance resolves the warning and turns the connection symbol green."
+    }
+   ]
+  }
+ ],
+ "rotations": []
 }
