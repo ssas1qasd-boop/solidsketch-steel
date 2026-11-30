@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T129",
+   [
+    0,
+    1
+   ],
+   {
+    "d3": 20,
+    "gap": 15,
+    "pitch": 70,
+    "posV": 60,
+    "refV": "Top",
+    "rows": 2
+   }
+  ]
+ ],
+ "description": "HEA400 main beam, IPE270 secondary, Top 60, 2 rows at 70, gap 15, corner distance 20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     7000
+    ],
+    "p2": [
+     0,
+     3000,
+     7000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     6000,
+     0,
+     7000
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t129_top_hea400_ipe270",
+ "pageErrors": []
+}
