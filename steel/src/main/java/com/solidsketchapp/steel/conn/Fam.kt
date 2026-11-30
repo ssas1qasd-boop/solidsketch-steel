@@ -428,7 +428,7 @@ object Fam {
             val s = ((p - m.c1) dot n) / (m.a dot n).let { if (it == 0.0) 1.0 else it }; val oz = m.c1.add(m.a, s)
             val z0 = if (lv == "top") -gap - t else gap; val z1 = z0 + t
             if (near) edges[lv] = ((oz - j.e) dot j.x) + sg * w1 * (m.es dot j.x) + half * abs(de dot j.x)
-            if (dry) continue
+            if (dry || !(t > 0)) continue   // t 0 = this stiffener is not created (Tekla; web 'v70 T186 video')
             fun corner(x0: Double, xs: Double): List<DoubleArray> {
                 if (!(ch1 > 0 && ch2 > 0)) return listOf(doubleArrayOf(x0, w0))
                 if (ct == "convex" || ct == "concave") return (0..8).map { i -> val f = i / 8.0 * Math.PI / 2
