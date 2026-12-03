@@ -79,6 +79,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T41 | Haunch and moment (WF), Group 3 | main session | 2026-12-03 15:50 | 2026-12-03 17:25 | 1.2 | 0.4 | 2 (no help page read) | 1 (rule B: a middle bolt through the webs in a dialog case, re-placed) | new generator web/v70/t41.js + FamT41; 3 dialog-only cases |
 | T51 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 16:30 | 2026-12-03 16:33 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch 3 queries: nothing naming Fit haunch (51)) |
 | T102 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 16:33 | (open) | | | 2 (no help page read) | 2 (a frames run saved nothing; a JS string apostrophe) | T40's generator + plated haunch; 3 dialog-only cases |
+| T130 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 17:25 | 2026-12-03 18:00 | 0.6 | 0 | 0 | - | BLOCKED: no video (vsearch 14 named; 3 candidates framed, none is 130) |
 | T40 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 15:05 | 2026-12-03 16:33 | 1.5 | 0.5 | 2 (no help page read) | 2 (rule B: the cap plate / stiffeners / fillets, the column orientation from the section) | new generator web/v70/t40.js + FamT40; 4 dialog-only cases |
 | T60 | Seated connections (SE), Group 2 | main session | 2026-12-03 14:35 | 2026-12-03 15:45 | 1.2 | 0.4 | 1 (help page 404) | 1 (rule B: bolts on the main web / the secondary web line in two dialog cases, re-placed; weld size vs the rule check) | new generator web/v70/t60.js + FamT60; 6 dialog-only cases |
 | T37 | Seated connections (CP), Group 2 | main session | 2026-12-03 13:15 | 2026-12-03 14:10 | 0.6 | 0.3 | 1 (+ conn_37_help) | 3 (COLUMN set's rot Front: the cases use rot Top; cap overrides kept the outer edge; washers clear of the root radius) | new generator web/v70/t37.js + FamT37; 8 help-page-only cases |
@@ -213,3 +214,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 17:31 | T130 | HMGdFGEr_I8 | 3:00 6:00 9:00 12:00 15:00 | hd720 | 5 | 3.9 | 0.032 | 396.3 |
 | 2026-12-03 17:47 | T130 | HMGdFGEr_I8 | 10:30 11:00 11:20 11:40 12:30 | hd720 | 5 | 14.8 | 0.121 | 407.2 |
 | 2026-12-03 17:57 | T130 | oxE8X925l9A | 1:00 2:30 4:00 5:30 7:00 | hd720 | 5 | 11.1 | 0.091 | 436.6 |
+| 2026-12-03 17:58 | T130 | lH9ObJAzCLk | 0:40 1:30 3:00 4:30 6:00 | hd720 | 5 | 9.9 | 0.081 | 446.5 |
