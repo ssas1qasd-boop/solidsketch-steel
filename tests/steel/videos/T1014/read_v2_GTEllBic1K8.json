@@ -1,0 +1,255 @@
+{
+ "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+ "component": "Stiffened base plate (1014)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 44151,
+   "candidatesTokenCount": 1623,
+   "totalTokenCount": 47932,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 395
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 43756
+    }
+   ],
+   "thoughtsTokenCount": 2158,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "column",
+      "profile": "W12X53",
+      "t": "02:04",
+      "how": "picked",
+      "sure": true
+     },
+     {
+      "role": "position",
+      "profile": "grid intersection",
+      "t": "02:07",
+      "how": "picked",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Anchor rods",
+      "start": "02:36",
+      "end": "04:03",
+      "values": "Rod profile: 1\"; Nut profile: 1\"; Washer profile: 1\"; Grout: 0\""
+     },
+     {
+      "tab": "Bolts",
+      "start": "04:03",
+      "end": "05:40",
+      "values": "Bolt size: 1\"; Tolerance: 5/16\"; Number of bolts (lengthwise): 4; Distance: 7\"; Number of bolts (widthwise): 2; Distance: 7\"; Edge distances: 2\""
+     },
+     {
+      "tab": "Parts",
+      "start": "06:06",
+      "end": "06:38",
+      "values": "Plate thickness: 1/2\""
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "06:39",
+      "end": "08:21",
+      "values": "Web stiffeners type selected; Length: 6\"; Width: 4\"; Chamfer: 2\""
+     },
+     {
+      "tab": "Parts",
+      "start": "08:22",
+      "end": "08:47",
+      "values": "Horizontal plates thickness: 1/4\""
+     },
+     {
+      "tab": "Stiffeners",
+      "start": "08:48",
+      "end": "10:42",
+      "values": "Flange stiffeners type selected; Width: 11\"; Height: 6\"; Other stiffener Height: 6\"; Width: 4\"; Chamfer: 2\""
+     },
+     {
+      "tab": "Parts",
+      "start": "10:48",
+      "end": "11:34",
+      "values": "Horizontal plates thickness: 1/4\"; Web plates thickness: 1/4\""
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:01",
+      "button": "Modify"
+     },
+     {
+      "t": "03:24",
+      "button": "Modify"
+     },
+     {
+      "t": "04:46",
+      "button": "Modify"
+     },
+     {
+      "t": "06:19",
+      "button": "Modify"
+     },
+     {
+      "t": "06:54",
+      "button": "Modify"
+     },
+     {
+      "t": "07:12",
+      "button": "Modify"
+     },
+     {
+      "t": "07:34",
+      "button": "Modify"
+     },
+     {
+      "t": "07:43",
+      "button": "Modify"
+     },
+     {
+      "t": "07:52",
+      "button": "Modify"
+     },
+     {
+      "t": "08:00",
+      "button": "Modify"
+     },
+     {
+      "t": "08:37",
+      "button": "Modify"
+     },
+     {
+      "t": "08:56",
+      "button": "Modify"
+     },
+     {
+      "t": "09:32",
+      "button": "Modify"
+     },
+     {
+      "t": "09:52",
+      "button": "Modify"
+     },
+     {
+      "t": "10:11",
+      "button": "Modify"
+     },
+     {
+      "t": "10:23",
+      "button": "Modify"
+     },
+     {
+      "t": "10:30",
+      "button": "Modify"
+     },
+     {
+      "t": "10:37",
+      "button": "Modify"
+     },
+     {
+      "t": "10:58",
+      "button": "Modify"
+     },
+     {
+      "t": "11:11",
+      "button": "Modify"
+     },
+     {
+      "t": "11:28",
+      "button": "Modify"
+     },
+     {
+      "t": "11:42",
+      "button": "Modify"
+     },
+     {
+      "t": "11:43",
+      "button": "Apply"
+     },
+     {
+      "t": "11:43",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:04",
+      "text": "Pick part (multiple parts with area pick)",
+      "sure": true
+     },
+     {
+      "t": "02:07",
+      "text": "Pick position",
+      "sure": true
+     },
+     {
+      "t": "02:10",
+      "text": "Information polygon depth value put as zero - Pick part (multiple parts with area pick)",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:09",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "02:20",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "05:00",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "06:58",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "11:40",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "The column profile W12X53 is visible in the property pane at 01:18."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ],
+  [
+   "gemini-3.8-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}
