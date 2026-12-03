@@ -45,10 +45,9 @@
       { name: 'Web bolts', pic: 'bolts', dims: [TKF('wposV', '1', { at: [10, 20], dv: 0, tip: 'Dimension for vertical bolt group position (from the web centre line)' }), TKF('wev', '2', { at: [85, 20], dv: 50, tip: 'Bolt edge distance (vertical)' }),
         TKF('wnr', '3', { at: [80, 30], dv: 3, tip: 'Number of bolts (vertical)' }), TKF('wpr', '4', { type: 'list', at: [92, 30], ph: '85', tip: 'Bolt spacing (vertical)' })].concat(along('w')),
         groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')], offG('Not built', ['Staggering of bolts', 'Bolting direction'])] },
-      { name: 'Flange bolts', pic: 'bolts', dims: [TKF('fbolt', 'Bolt size', { ph: 'as the web bolts', tip: 'Flange bolt size (blank: the web bolt size)' }),
-        TKF('fg', '1', { at: [10, 45], dv: 75, tip: 'Gauge between the bolt lines either side of the web' }), TKF('fe', '2', { at: [85, 15], dv: 45, tip: 'Bolt edge distance to the flange plate edge' }),
+      { name: 'Flange bolts', pic: 'bolts', dims: [TKF('fg', '1', { at: [10, 45], dv: 75, tip: 'Gauge between the bolt lines either side of the web' }), TKF('fe', '2', { at: [85, 15], dv: 45, tip: 'Bolt edge distance to the flange plate edge' }),
         TKF('fn', '3', { at: [80, 25], dv: 1, tip: 'Number of bolts across on each side of the web' }), TKF('fpa', '4', { type: 'list', at: [92, 25], ph: '60', tip: 'Bolt spacing across on each side of the web' })].concat(along('f')),
-        groups: [offG('Not built', ['Staggering of bolts', 'Bolt offset'])] },
+        groups: [['Flange bolt size', [TKF('fbolt', 'Bolt size', { ph: 'as the web bolts', tip: 'Flange bolt size (blank: the web bolt size)' })]], offG('Not built', ['Staggering of bolts', 'Bolt offset'])] },
       { name: 'Deck plates', groups: [offG('Not built', ['Deck plates'])] }, { name: 'Weld prep', groups: [offG('Not built', ['Weld backing bars', 'Weld access holes'])] },
       T4.find(t => t.name === 'Design'), (TKD.T144.tabs.find(t => t.name === 'Welds') || null)].filter(Boolean) };
   }

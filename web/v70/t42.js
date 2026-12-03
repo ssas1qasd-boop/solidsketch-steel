@@ -39,9 +39,8 @@
       T4.find(t => t.name === 'General'),
       { name: 'Web bolts', pic: 'bolts', dims: [TKF('wnc', '1', { at: [30, 10], dv: 2, tip: 'Number of bolts across the web' }), TKF('wph', '2', { type: 'list', at: [45, 10], ph: 'by the plate', tip: 'Bolt spacing across the web' })].concat(along('w', 'web plate')),
         groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')], offG('Not built', ['Staggering of bolts'])] },
-      { name: 'Flange bolts', pic: 'bolts', dims: [TKF('fbolt', 'Bolt size', { ph: 'as the web bolts', tip: 'Flange bolt size (blank: the web bolt size)' }),
-        TKF('fnc', '1', { at: [30, 10], dv: 2, tip: 'Number of bolts across the flange' }), TKF('fph', '2', { type: 'list', at: [45, 10], ph: 'by the plate', tip: 'Bolt spacing across the flange' })].concat(along('f', 'flange plate')),
-        groups: [offG('Not built', ['Staggering of bolts'])] },
+      { name: 'Flange bolts', pic: 'bolts', dims: [TKF('fnc', '1', { at: [30, 10], dv: 2, tip: 'Number of bolts across the flange' }), TKF('fph', '2', { type: 'list', at: [45, 10], ph: 'by the plate', tip: 'Bolt spacing across the flange' })].concat(along('f', 'flange plate')),
+        groups: [['Flange bolt size', [TKF('fbolt', 'Bolt size', { ph: 'as the web bolts', tip: 'Flange bolt size (blank: the web bolt size)' })]], offG('Not built', ['Staggering of bolts'])] },
       T4.find(t => t.name === 'Design')].filter(Boolean) };
   }
   {
