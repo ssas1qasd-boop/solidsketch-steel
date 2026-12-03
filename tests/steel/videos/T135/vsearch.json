@@ -4,76 +4,87 @@
   "Beam to beam stub connection"
  ],
  "queries": [
-  "tekla Beam to beam stub connection 135",
-  "tekla 135 Beam to beam stub connection"
+  "tekla beam to beam stub (135)",
+  "tekla stub connection 135",
+  "tekla beam stub splice"
  ],
  "scrapedo_credits": 0,
  "log": [
   {
    "source": "youtube",
-   "query": "tekla Beam to beam stub connection 135",
+   "query": "tekla beam to beam stub (135)",
    "status": 200,
-   "hits": 20
+   "hits": 15
   },
   {
    "source": "bilibili",
-   "query": "tekla Beam to beam stub connection 135",
+   "query": "tekla beam to beam stub (135)",
    "status": 200,
    "hits": 20
   },
   {
    "source": "vimeo",
-   "query": "tekla Beam to beam stub connection 135",
+   "query": "tekla beam to beam stub (135)",
    "status": 0,
    "hits": 0
   },
   {
    "source": "tekla",
-   "query": "tekla Beam to beam stub connection 135",
+   "query": "tekla beam to beam stub (135)",
    "status": 200,
    "hits": 1
   },
   {
    "source": "youtube",
-   "query": "tekla 135 Beam to beam stub connection",
+   "query": "tekla stub connection 135",
    "status": 200,
-   "hits": 20
+   "hits": 14
   },
   {
    "source": "bilibili",
-   "query": "tekla 135 Beam to beam stub connection",
+   "query": "tekla stub connection 135",
    "status": 200,
    "hits": 20
   },
   {
    "source": "vimeo",
-   "query": "tekla 135 Beam to beam stub connection",
+   "query": "tekla stub connection 135",
    "status": 0,
    "hits": 0
   },
   {
    "source": "tekla",
-   "query": "tekla 135 Beam to beam stub connection",
+   "query": "tekla stub connection 135",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla beam stub splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla beam stub splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla beam stub splice",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla beam stub splice",
    "status": 200,
    "hits": 1
   }
  ],
  "named": [],
  "all": [
-  {
-   "src": "youtube",
-   "id": "NE8AvquNW-4",
-   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
-   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
-   "by": "Make Me Engineer",
-   "len": "9:27",
-   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
   {
    "src": "youtube",
    "id": "Yc3b0T5UqwM",
@@ -84,8 +95,8 @@
    "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
    "names_component": false,
    "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla beam stub splice"
    ]
   },
   {
@@ -98,8 +109,23 @@
    "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
    "names_component": false,
    "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "... #TeklaStructures #Steel #TeklaConnection Beam to Column flange connection COLUMN PLACING VIDEO ( Column in tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
    ]
   },
   {
@@ -112,64 +138,21 @@
    "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
    "names_component": false,
    "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
    ]
   },
   {
    "src": "youtube",
-   "id": "jMWwwuNLZ0I",
-   "url": "https://www.youtube.com/watch?v=jMWwwuNLZ0I",
-   "title": "Tekla Structures - Chapter 5, Video 1 - Rectangular Beams",
-   "by": "BuildingPoint Australia",
-   "len": "34:53",
-   "desc": "Reinforcement of continuous rectangular beams using rebar sets.",
+   "id": "e-cXZgMK24c",
+   "url": "https://www.youtube.com/watch?v=e-cXZgMK24c",
+   "title": "Custom Components  - Adding Bindings in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:21",
+   "desc": "This month we take our custom components and start to add bindings to the different model objects. In this video, we will cover ...",
    "names_component": false,
    "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "rd1cMOJ_jkE",
-   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
-   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
-   "by": "Make Me Engineer",
-   "len": "7:59",
-   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "-GHuBeqzgaI",
-   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
-   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
-   "by": "Gani sk",
-   "len": "11:48",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "ZQ6jpTripV8",
-   "url": "https://www.youtube.com/watch?v=ZQ6jpTripV8",
-   "title": "Structural Steel Detailing Basic Demo",
-   "by": "The How's of Tekla Structures",
-   "len": "22:56",
-   "desc": "Showing how we can easily model and create shop drawing of a steel structure.",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)"
    ]
   },
   {
@@ -182,444 +165,9 @@
    "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
    "names_component": false,
    "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "BKybFRBQOXY",
-   "url": "https://www.youtube.com/watch?v=BKybFRBQOXY",
-   "title": "STEEL STRUCTURE WORK BY USING TEKLA SOFTWARE",
-   "by": "Kruten Kini",
-   "len": "2:22",
-   "desc": "STEEL STRUCTURE - BASE PLATE, COLUMN, BEAM, BRACE, BOLTED GUSSET, SHEAR PLATE.",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "R8bIMXA3I5M",
-   "url": "https://www.youtube.com/watch?v=R8bIMXA3I5M",
-   "title": "Shear Plate Detail for Drawings",
-   "by": "Tekla Software",
-   "len": "2:01",
-   "desc": "Download from Tekla Warehouse this template to generate engineering drawings based on tables and parametric variables.",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Jp5LKPvpeoM",
-   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
-   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
-   "by": "Gani sk",
-   "len": "11:16",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "yZXJN_DtExo",
-   "url": "https://www.youtube.com/watch?v=yZXJN_DtExo",
-   "title": "Tekla Structures Tutorial 85 | How to Create Bent Plate in Tekla",
-   "by": "Gani sk",
-   "len": "9:12",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 85 | How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "7N-P85rT85w",
-   "url": "https://www.youtube.com/watch?v=7N-P85rT85w",
-   "title": "Circular Column Reinforcement in Tekla Structures  || RCC Structures || Tekla Structures Tutorial",
-   "by": "Civil Center",
-   "len": "9:09",
-   "desc": "INDIA'S MOST HONEST WEBINAR Visit: https://civilcenter.co.in/ Registration link for live classes: ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "MPrE2b4A3Dg",
-   "url": "https://www.youtube.com/watch?v=MPrE2b4A3Dg",
-   "title": "Pinned & Fixed Connection in RCC",
-   "by": "EZ ENGINEERS PVT LTD",
-   "len": "13:08",
-   "desc": "Our Course Brochure : https://drive.google.com/file/d/1HRzMdPT5N3Qcpd_LLXCSJ9gJVbrCQFyQ/view?usp=sharing • About Our ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "VIhJ1dR2RIw",
-   "url": "https://www.youtube.com/watch?v=VIhJ1dR2RIw",
-   "title": "Tekla Structures Tutorial 27 How to Create Concrete Circular Column with Reinforcement",
-   "by": "Gani sk",
-   "len": "15:37",
-   "desc": "For more Tekla structures Tutorials go to my channel: www.youtube.com/ganisk Tekla Structures Tutorial 27, How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "93nZRsKQymA",
-   "url": "https://www.youtube.com/watch?v=93nZRsKQymA",
-   "title": "I-girder bridge series - how to perform: WELDS",
-   "by": "Kalisode Network",
-   "len": "9:55",
-   "desc": "In this series of BiM specialist video, Kalisode Network will show you how to perform WELDS on a metal deck. This assembly will ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "L0SexA8UKvc",
-   "url": "https://www.youtube.com/watch?v=L0SexA8UKvc",
-   "title": "Basic Knowledge for RCC Column",
-   "by": "Amazing Engineering | ACES",
-   "len": "3:38",
-   "desc": "In this video, we are going to know about the RCC columns. Thanks for watching Connect with us Subscribe the channel Youtube ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "m3MsmBXrrpc",
-   "url": "https://www.youtube.com/watch?v=m3MsmBXrrpc",
-   "title": "เทคนิคการออกแบบโครงสร้างเหล็ก Unified Method (ช่วง 1 / 14)",
-   "by": "Tumcivil / Tumjob",
-   "len": "56:26",
-   "desc": "เทคนิคการออกแบบโครงสร้างเหล็กและจุดต่อโดยวิธี Unified Method (วิธีสมัยใหม่ การรวม CODE) โดย รศ.ดร.สุทัศน์ ลีลาทวีวัฒน์ และ ผศ.ดร.",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Svoi1v_o5yI",
-   "url": "https://www.youtube.com/watch?v=Svoi1v_o5yI",
-   "title": "How to Read Welding Symbols: Part 1",
-   "by": "Weld.com",
-   "len": "20:27",
-   "desc": "Employers look for specific skills in potential candidates. One of the main is \"being able to read welding symbols\". Download the ...",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1hF411D7TE",
-   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
-   "title": "Tekla节点插件视频教程-ST306A梁支撑",
-   "by": "Tekla石头哥",
-   "len": "3:9",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1W54y1q7R5",
-   "url": "https://www.bilibili.com/video/BV1W54y1q7R5",
-   "title": "8分钟教你用bitbucket，新技能快速get！",
-   "by": "彼岸教育",
-   "len": "8:59",
-   "desc": "8分钟教你用bitbucket，新技能快速get！\nanaconda/github/bitbucket/jupyter...\n彼岸教育教辅小视频，持续更新中",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1me4WzhE1j",
-   "url": "https://www.bilibili.com/video/BV1me4WzhE1j",
-   "title": "Tekla节点插件视频教程-ST909 牛腿",
-   "by": "Tekla石头哥",
-   "len": "2:2",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1QL411E7mv",
-   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
-   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
-   "by": "Tekla石头哥",
-   "len": "2:29",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV15M4y1K7J5",
-   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
-   "title": "Tekla节点插件视频教程-ST613女儿墙",
-   "by": "Tekla石头哥",
-   "len": "3:25",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1jw411z7bh",
-   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
-   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
-   "by": "Tekla石头哥",
-   "len": "5:27",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1mu4y1t7uU",
-   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
-   "title": "Tekla节点插件视频教程-ST008预埋件",
-   "by": "Tekla石头哥",
-   "len": "3:6",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1fm4y1Q7ou",
-   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
-   "title": "tekla插件_j11创建坡口",
-   "by": "张志远钢结构技术服务",
-   "len": "2:14",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1rw411T7rg",
-   "url": "https://www.bilibili.com/video/BV1rw411T7rg",
-   "title": "Tekla节点插件视频教程-ST007电渣焊加劲",
-   "by": "Tekla石头哥",
-   "len": "3:26",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV16q4y1n7CL",
-   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
-   "title": "Tekla节点插件视频教程-ST605抗风柱",
-   "by": "Tekla石头哥",
-   "len": "9:1",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1BH7SzAEZV",
-   "url": "https://www.bilibili.com/video/BV1BH7SzAEZV",
-   "title": "梁单元的创建方法（BEAM）",
-   "by": "漫威斯小卡",
-   "len": "2:19",
-   "desc": "主要演示梁单元BEAM的创建方法；",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1kK4y1V7LP",
-   "url": "https://www.bilibili.com/video/BV1kK4y1V7LP",
-   "title": "PEMA Automated Fabrication and Welding -TEKLA Integration",
-   "by": "miaoqq123",
-   "len": "2:4",
-   "desc": "油管搬运，方便参看",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Hq4y1A78a",
-   "url": "https://www.bilibili.com/video/BV1Hq4y1A78a",
-   "title": "B i M-t e k l a钢结构十字柱,学员5点答疑",
-   "by": "知牧科技学院学习中心",
-   "len": "14:14",
-   "desc": "学习q q群：51734100\n 老师微信：Z M K J-L x p",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Sa411E765",
-   "url": "https://www.bilibili.com/video/BV1Sa411E765",
-   "title": "21天实现Kyuubi-Connection,Statement,ResultSet,ResultSetMetadata",
-   "by": "大厂二线程序员",
-   "len": "29:26",
-   "desc": "21天实现ApacheKyuubi，带你走进Kyuubi的内部世界",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1i94y137bJ",
-   "url": "https://www.bilibili.com/video/BV1i94y137bJ",
-   "title": "Tekla节点插件视频教程-ST003特殊形式底板",
-   "by": "Tekla石头哥",
-   "len": "3:26",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1ot4y1x7WN",
-   "url": "https://www.bilibili.com/video/BV1ot4y1x7WN",
-   "title": "【泰歌搬运】Live｜泰日语版 ｜用笔圈出来 & LAST TRAIN & 有关系吗 - INK WARUNTORN & BELL WARISARA",
-   "by": "ELMO呢",
-   "len": "10:14",
-   "desc": "https://youtu.be/7b8Mta2Ijyc\n油管搬运\n\nเอาปากกามาวง & LAST TRAIN & เกี่ยวกันไหม - INK WARUNTORN & BELL WARISARA | Thai Festival in Japan 2022\n\n频道 T-POP STAGE",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1u7XLYwEfr",
-   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
-   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
-   "by": "Tekla石头哥",
-   "len": "3:5",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1vA411P7ny",
-   "url": "https://www.bilibili.com/video/BV1vA411P7ny",
-   "title": "Tekla节点插件视频-ST709系杆组件",
-   "by": "Tekla石头哥",
-   "len": "2:41",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV12p4y1d793",
-   "url": "https://www.bilibili.com/video/BV12p4y1d793",
-   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
-   "by": "Tekla石头哥",
-   "len": "1:31",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1XL411g7VE",
-   "url": "https://www.bilibili.com/video/BV1XL411g7VE",
-   "title": "如何使用tekla创建波浪板",
-   "by": "黄老师钢结构tekla教学",
-   "len": "1:22",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "tekla.com",
-   "id": "https://videos.trimble.com/library/categories/tekla",
-   "url": "https://videos.trimble.com/library/categories/tekla",
-   "title": "Webinars",
-   "by": "Tekla",
-   "len": "",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Beam to beam stub connection 135",
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135",
+    "tekla beam stub splice"
    ]
   },
   {
@@ -632,20 +180,199 @@
    "desc": "\"Hey everyone, and welcome back to the channel! In this Tekla Structures 2024 tutorial, we're diving deep into creating fabrication ...",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla beam stub splice"
    ]
   },
   {
    "src": "youtube",
-   "id": "kDbXXSoMyDY",
-   "url": "https://www.youtube.com/watch?v=kDbXXSoMyDY",
-   "title": "How to Slope Beam Systems, Joist, Columns and Beams in Revit!!!",
-   "by": "BIM & CAD SolutionDrafting",
-   "len": "9:36",
-   "desc": "This video is going to show you have to slope beam systems, beams and columns in Revit!!!",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "yZXJN_DtExo",
+   "url": "https://www.youtube.com/watch?v=yZXJN_DtExo",
+   "title": "Tekla Structures Tutorial 85 | How to Create Bent Plate in Tekla",
+   "by": "Gani sk",
+   "len": "9:12",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 85 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "R8bIMXA3I5M",
+   "url": "https://www.youtube.com/watch?v=R8bIMXA3I5M",
+   "title": "Shear Plate Detail for Drawings",
+   "by": "Tekla Software",
+   "len": "2:01",
+   "desc": "Download from Tekla Warehouse this template to generate engineering drawings based on tables and parametric variables.",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "93nZRsKQymA",
+   "url": "https://www.youtube.com/watch?v=93nZRsKQymA",
+   "title": "I-girder bridge series - how to perform: WELDS",
+   "by": "Kalisode Network",
+   "len": "9:55",
+   "desc": "In this series of BiM specialist video, Kalisode Network will show you how to perform WELDS on a metal deck. This assembly will ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Svoi1v_o5yI",
+   "url": "https://www.youtube.com/watch?v=Svoi1v_o5yI",
+   "title": "How to Read Welding Symbols: Part 1",
+   "by": "Weld.com",
+   "len": "20:27",
+   "desc": "Employers look for specific skills in potential candidates. One of the main is \"being able to read welding symbols\". Download the ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bIuQwt3auUk",
+   "url": "https://www.youtube.com/watch?v=bIuQwt3auUk",
+   "title": "AutoCAD 2022 Overview",
+   "by": "Graitec UK",
+   "len": "2:44",
+   "desc": "Find out more about AutoCAD on our website ▻ https://www.graitec.co.uk/cad-software/autocad-software Alternatively, follow ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hF411D7TE",
+   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
+   "title": "Tekla节点插件视频教程-ST306A梁支撑",
+   "by": "Tekla石头哥",
+   "len": "3:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XL411g7VE",
+   "url": "https://www.bilibili.com/video/BV1XL411g7VE",
+   "title": "如何使用tekla创建波浪板",
+   "by": "黄老师钢结构tekla教学",
+   "len": "1:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sq3K6hEgT",
+   "url": "https://www.bilibili.com/video/BV1Sq3K6hEgT",
+   "title": "《Class Crush Crisis》完结- bewnara（cut）",
+   "by": "逆子重达九克",
+   "len": "39:4",
+   "desc": "bew和nara是剧里副cp中的一对，bew演summer，nara演proud，目前剧已完结。",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hq4y1A78a",
+   "url": "https://www.bilibili.com/video/BV1Hq4y1A78a",
+   "title": "B i M-t e k l a钢结构十字柱,学员5点答疑",
+   "by": "知牧科技学院学习中心",
+   "len": "14:14",
+   "desc": "学习q q群：51734100\n 老师微信：Z M K J-L x p",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1f24y1975t",
+   "url": "https://www.bilibili.com/video/BV1f24y1975t",
+   "title": "嘴上特技！有了这张嘴，也可以不用架子鼓了！Fibonacci Tala - B C Manjunath 动态鼓谱",
+   "by": "鼓谱工厂",
+   "len": "2:54",
+   "desc": "完整鼓谱，关注微信公众号“听见音乐”回复“Fibo”可免费获取下载。\n嘴上特技！有了这张嘴，也可以不用架子鼓了！Fibonacci Tala - B C Manjunath 动态鼓谱\n鼓谱下载链接：https://www.drumv.com/3557.html",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
    ]
   },
   {
@@ -658,72 +385,21 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV12h411q7xs",
-   "url": "https://www.bilibili.com/video/BV12h411q7xs",
-   "title": "Tekla节点插件视频教程-ST704人字梁",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
    "by": "Tekla石头哥",
-   "len": "10:35",
+   "len": "3:25",
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1UN4y1V7pX",
-   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
-   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
-   "by": "一帆公子",
-   "len": "2:8",
-   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
-   "names_component": false,
-   "queries": [
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1wL411H71q",
-   "url": "https://www.bilibili.com/video/BV1wL411H71q",
-   "title": "TEKLA节点插件视频教程-ST811圆管柱撑",
-   "by": "Tekla石头哥",
-   "len": "5:42",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV16Z421g7zu",
-   "url": "https://www.bilibili.com/video/BV16Z421g7zu",
-   "title": "Tekla节点插件视频教程-ST05G511&515梯形屋架",
-   "by": "Tekla石头哥",
-   "len": "2:51",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 135 Beam to beam stub connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1eg411L7dF",
-   "url": "https://www.bilibili.com/video/BV1eg411L7dF",
-   "title": "Tekla节点插件视频教程-ST705中间大梁",
-   "by": "Tekla石头哥",
-   "len": "7:20",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
    ]
   },
   {
@@ -736,7 +412,75 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16Z421g7zu",
+   "url": "https://www.bilibili.com/video/BV16Z421g7zu",
+   "title": "Tekla节点插件视频教程-ST05G511&515梯形屋架",
+   "by": "Tekla石头哥",
+   "len": "2:51",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gw411i7bf",
+   "url": "https://www.bilibili.com/video/BV1Gw411i7bf",
+   "title": "Tekla节点插件视频教程-ST013腹板开洞",
+   "by": "Tekla石头哥",
+   "len": "3:2",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kr4y1E7Su",
+   "url": "https://www.bilibili.com/video/BV1kr4y1E7Su",
+   "title": "tama starclassic bubinga 试音",
+   "by": "鼓之浪人2小君君打鼓",
+   "len": "2:48",
+   "desc": "tama starclassic bubinga 试音",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wL411H71q",
+   "url": "https://www.bilibili.com/video/BV1wL411H71q",
+   "title": "TEKLA节点插件视频教程-ST811圆管柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:42",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
    ]
   },
   {
@@ -749,20 +493,61 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1nwsHeEECn",
-   "url": "https://www.bilibili.com/video/BV1nwsHeEECn",
-   "title": "Tekla Bądarzewska-Baranowska - A Maiden's Prayer, Op. 4",
-   "by": "醉揖清风洗我狂",
-   "len": "5:58",
-   "desc": "YouTube",
+   "id": "BV1mu4y1t7uU",
+   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
+   "title": "Tekla节点插件视频教程-ST008预埋件",
+   "by": "Tekla石头哥",
+   "len": "3:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12p4y1d793",
+   "url": "https://www.bilibili.com/video/BV12p4y1d793",
+   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
+   "by": "Tekla石头哥",
+   "len": "1:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rw411T7rg",
+   "url": "https://www.bilibili.com/video/BV1rw411T7rg",
+   "title": "Tekla节点插件视频教程-ST007电渣焊加劲",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eg411L7dF",
+   "url": "https://www.bilibili.com/video/BV1eg411L7dF",
+   "title": "Tekla节点插件视频教程-ST705中间大梁",
+   "by": "Tekla石头哥",
+   "len": "7:20",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)"
    ]
   },
   {
@@ -775,7 +560,661 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla 135 Beam to beam stub connection"
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla beam to beam stub (135)",
+    "tekla stub connection 135",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jch-bVzRPDI",
+   "url": "https://www.youtube.com/watch?v=jch-bVzRPDI",
+   "title": "Tekla-Bolted Gusset [11] Component/ Connection Part-1",
+   "by": "TCBIN",
+   "len": "16:48",
+   "desc": "Connects Braces to a Column Flange using a Gusset plate, which is bolted or welded to the beam or column.",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UUL3zeXX5OE",
+   "url": "https://www.youtube.com/watch?v=UUL3zeXX5OE",
+   "title": "How to create Eaves Haunch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "19:30",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "saL-WjFpGtk",
+   "url": "https://www.youtube.com/watch?v=saL-WjFpGtk",
+   "title": "IZUDINA AND HAMDIJA - All the Scams Part 21",
+   "by": "Wiissttaa",
+   "len": "11:48:55",
+   "desc": "In this 21st compilation, the latest phase of the story surrounding Izudina and Hamdija continues, where more than 11 hours of ...",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1U64y1i7K6",
+   "url": "https://www.bilibili.com/video/BV1U64y1i7K6",
+   "title": "Tekla节点插件视频教程-ST804&804A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "10:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQ4y127aF",
+   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
+   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
+   "by": "Tekla石头哥",
+   "len": "4:14",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16h411q7pB",
+   "url": "https://www.bilibili.com/video/BV16h411q7pB",
+   "title": "Tekla节点插件视频-ST710吊车梁与柱连接",
+   "by": "Tekla石头哥",
+   "len": "3:15",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QL411E7mv",
+   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
+   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
+   "by": "Tekla石头哥",
+   "len": "2:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135",
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hE4m1R72t",
+   "url": "https://www.bilibili.com/video/BV1hE4m1R72t",
+   "title": "Tekla节点插件视频教程-ST408C 弧形衍架",
+   "by": "Tekla石头哥",
+   "len": "4:23",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1b7XLYwEQ6",
+   "url": "https://www.bilibili.com/video/BV1b7XLYwEQ6",
+   "title": "Tekla节点插件视频教程-ST908屋面梁端板对接",
+   "by": "Tekla石头哥",
+   "len": "1:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12P4y1x789",
+   "url": "https://www.bilibili.com/video/BV12P4y1x789",
+   "title": "Tekla节点插件视频教程-ST816圆管组合支撑",
+   "by": "Tekla石头哥",
+   "len": "5:16",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务 \nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书  \n欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV168411W7NE",
+   "url": "https://www.bilibili.com/video/BV168411W7NE",
+   "title": "Tekla节点插件视频教程-ST106B箱形柱与钢梁连接",
+   "by": "Tekla石头哥",
+   "len": "7:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla stub connection 135"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mSadxBSb5kM",
+   "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+   "title": "Tekla Structures Tutorial 59 | How to Create Stub Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:35",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 59 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UxjL9vIRb58",
+   "url": "https://www.youtube.com/watch?v=UxjL9vIRb58",
+   "title": "How to create stub(119) connection in PEB  in Tekla Bangla",
+   "by": "Engr Maidul",
+   "len": "12:19",
+   "desc": "You can hire me as a part time detailer-for cantact- 01646926963 For tekla training Online call or whatsApp- 01646926963 For ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YOBZsbTfUj8",
+   "url": "https://www.youtube.com/watch?v=YOBZsbTfUj8",
+   "title": "How to create Splice connection in Tekla Structures 2019",
+   "by": "Gani sk",
+   "len": "12:41",
+   "desc": "For more Tekla structure videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Splice ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Youz8HAytlc",
+   "url": "https://www.youtube.com/watch?v=Youz8HAytlc",
+   "title": "Splice Connection   Section Tekla Model",
+   "by": "Amr Khalifa - Civil Department",
+   "len": "29:12",
+   "desc": "The Fastest Video https://youtu.be/asPW75C3ets ................................................................ Estimate 3 Views ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KdLpbvZPCx8",
+   "url": "https://www.youtube.com/watch?v=KdLpbvZPCx8",
+   "title": "Tekla Structures Tutorial 30 How to Create Beam with Stiffener 129 Connection",
+   "by": "Gani sk",
+   "len": "10:11",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 30, How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0sJWxzgqeiA",
+   "url": "https://www.youtube.com/watch?v=0sJWxzgqeiA",
+   "title": "KTS - Skewed Shear Tab in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "13:33",
+   "desc": "This video shows how to use Shear Pl Simple (35) instead of Shear plate simple (146) to more accurately control how detailing ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8ZxAScSxS5U",
+   "url": "https://www.youtube.com/watch?v=8ZxAScSxS5U",
+   "title": "How to create Column Splice connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:23",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UrfftPqGG0g",
+   "url": "https://www.youtube.com/watch?v=UrfftPqGG0g",
+   "title": "create  steel column splice joints in Tekla Structure with this step-by-step tutorial",
+   "by": "Dimensions",
+   "len": "6:24",
+   "desc": "Learn how to create strong and efficient steel column splice joints in Tekla Structure with this step-by-step tutorial. Perfect for ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BcY3r6l74d0",
+   "url": "https://www.youtube.com/watch?v=BcY3r6l74d0",
+   "title": "Constructible Rebar Detailing Executed Quickly   Tekla",
+   "by": "Hóa Tekla",
+   "len": "58:01",
+   "desc": "Source: https://www.tekla.com/us/about/webinars/video/constructible-rebar-detailing-executed-quickly.",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AKEsGHn1eR0",
+   "url": "https://www.youtube.com/watch?v=AKEsGHn1eR0",
+   "title": "Tekla2021/How To Create RHS Column With Splice(137) Connection in Telugu Tutorial-15",
+   "by": "MJQ Machinery",
+   "len": "7:15",
+   "desc": "website link please click below link       http://mjqmachinery.unaux.com/tekla-2021/ Screen controller     ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Dtpt2FbxrfE",
+   "url": "https://www.youtube.com/watch?v=Dtpt2FbxrfE",
+   "title": "KTS - Bolted Gusset (11) in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "19:44",
+   "desc": "This video shows how to use Bolted Gusset (11) system component in Tekla Structures to connect HSS bracing to a column and ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyfufaaEzxc",
+   "url": "https://www.youtube.com/watch?v=NyfufaaEzxc",
+   "title": "Elearning Course : Seamless Steel Connection in Tekla : From Basics to Complex",
+   "by": "Sriram Santhanam",
+   "len": "3:13",
+   "desc": "Exciting News! Are you ready to take your steel detailing skills to the next level? 🏗️ Join our Tekla Connection Course today ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cVnJFyawXFM",
+   "url": "https://www.youtube.com/watch?v=cVnJFyawXFM",
+   "title": "Tekla Structure `How to create PEB Building in Tekla structure (all connection with Macro)",
+   "by": "Abdullah Ali",
+   "len": "50:18",
+   "desc": "How to create PEB Building in Tekla structure-(all connection with Macro) Tekla Structures tekla software, tekla detailing ,tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "E9c9EXRc-bo",
+   "url": "https://www.youtube.com/watch?v=E9c9EXRc-bo",
+   "title": "Tekla Structures Tutorial 98 | How to Flip a Part in Tekla with Swap Handles",
+   "by": "Gani sk",
+   "len": "5:17",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 98 | How to Flip a ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "I8wTVoEgth0",
+   "url": "https://www.youtube.com/watch?v=I8wTVoEgth0",
+   "title": "Tekla 2021 Tutorial 25 | Connection with Example",
+   "by": "Gani sk",
+   "len": "14:49",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UA411L71T",
+   "url": "https://www.bilibili.com/video/BV1UA411L71T",
+   "title": "Tayla Parx - Residue (Official Lyric Video)",
+   "by": "优美城市",
+   "len": "2:27",
+   "desc": "油管",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12h411q7xs",
+   "url": "https://www.bilibili.com/video/BV12h411q7xs",
+   "title": "Tekla节点插件视频教程-ST704人字梁",
+   "by": "Tekla石头哥",
+   "len": "10:35",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18a4y1i7Yi",
+   "url": "https://www.bilibili.com/video/BV18a4y1i7Yi",
+   "title": "鼓手Clemons Poindexter 演奏TAMA Starclassic Walnut Birch",
+   "by": "长城乐器",
+   "len": "2:37",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bCNjzdEcm",
+   "url": "https://www.bilibili.com/video/BV1bCNjzdEcm",
+   "title": "Tangled Up (Reimagined)–Jesse Barrera/Nieman/Melissa Polinar",
+   "by": "Eufemismo",
+   "len": "4:2",
+   "desc": "作词: Jesse Paul Barrera，作曲: Jesse Paul Barrera，于2021-2-19发行至专辑《What We Found》",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FE411d7qy",
+   "url": "https://www.bilibili.com/video/BV1FE411d7qy",
+   "title": "【西语歌曲】贝壳姬Becky G新单《MALA SANTA》性感MV",
+   "by": "天天西语",
+   "len": "2:58",
+   "desc": "youtube",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1us411r735",
+   "url": "https://www.bilibili.com/video/BV1us411r735",
+   "title": "Miranda Kerr for Bonds SWIM",
+   "by": "SheriGamal",
+   "len": "0:44",
+   "desc": "https://www.youtube.com/watch?v=jUdFk2K3Lcc Miranda Kerr for Bonds SWIM",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iv41167DT",
+   "url": "https://www.bilibili.com/video/BV1iv41167DT",
+   "title": "《鼓捣什么》TAMA Starclassic Walnut/Birch 2020限量版套鼓视听",
+   "by": "复苏之境",
+   "len": "5:4",
+   "desc": "又是一人完成的评测，录制结束之后发现脸上过曝了。。。。。\n技术呢确实有限，把重点放到产品上",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19aaS6jEf4",
+   "url": "https://www.bilibili.com/video/BV19aaS6jEf4",
+   "title": "Tracie Spencer - Tender Kisses (Official Video)【中英字幕】",
+   "by": "欧美怀旧金曲",
+   "len": "4:28",
+   "desc": "Tender Kisses是由美國女歌手Tracie Spencer(特蕾西·斯賓塞)演唱的一首歌曲，歌曲發行時間：1991年7月16日，收錄於第二張錄音室專輯 《Make the Difference》。歌曲由 Matt Sherrod、Paul Sherrod、Sir Spence 和 Tracie Spencer 四人共同創作。製作人為 Matt Sherrod 和 Paul Sherrod。歌曲的主題是 分手後的心碎與不捨。歌詞描繪了失去愛情後的迷茫與痛苦，懇求愛人不要離去，反覆呼喚着“温柔的吻”",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zE411e7Ub",
+   "url": "https://www.bilibili.com/video/BV1zE411e7Ub",
+   "title": "【经典MV】Tynisha Keli - Shatter'd",
+   "by": "节奏布鲁斯沉迷者",
+   "len": "4:29",
+   "desc": "油管",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1My4y1r7w5",
+   "url": "https://www.bilibili.com/video/BV1My4y1r7w5",
+   "title": "Play Date for Dasha Taran and Natalie  (FMV)",
+   "by": "s续红尘",
+   "len": "2:53",
+   "desc": "https://www.youtube.com/watch?v=BemgtiVtB_E",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H17X6AEVh",
+   "url": "https://www.bilibili.com/video/BV1H17X6AEVh",
+   "title": "GH联动TEKLA全参化19号节点三角板绘制旋转楼梯曲梁(第九集)",
+   "by": "-707-707",
+   "len": "8:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HpsJ6xEVm",
+   "url": "https://www.bilibili.com/video/BV1HpsJ6xEVm",
+   "title": "Ravina ji ki Khubsurti Par Sidhu Ji hove Fida | The Kapil Sharma show",
+   "by": "Entertainmen_t",
+   "len": "39:39",
+   "desc": "#bilibili #comedy #viral #trending",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UQxA6sEns",
+   "url": "https://www.bilibili.com/video/BV1UQxA6sEns",
+   "title": "Cantika burned the tree giant…",
+   "by": "TheClipsLab",
+   "len": "1:17",
+   "desc": "Cantika burned the tree giant… but its tiny fairy was hiding inside a giant flower. One cloud of poison gas, and Cantika and Ember are wrapped in vines and sealed inside a giant flytrap: “Sleep well… my little flowers.”\nCinematic AI video generated with A",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hq8A6zEV3",
+   "url": "https://www.bilibili.com/video/BV1hq8A6zEV3",
+   "title": "Tekla模型，非涂装表面处理",
+   "by": "钢构围护深化笔记",
+   "len": "0:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ps411V7fj",
+   "url": "https://www.bilibili.com/video/BV1Ps411V7fj",
+   "title": "【中英字幕】Kali Uchis - After The Storm ft. Tyler, The Creator, Bootsy Collins",
+   "by": "柚子木字幕组",
+   "len": "3:30",
+   "desc": "Kali Uchis - After The Storm ft. Tyler, The Creator, Bootsy Collins\n翻译:咆哮的小清新\n视频:wHimmy\n\n这是一首在心中耿耿于怀已久 属于必须推的歌\n但无奈诸多事情 一直纠结拖到现在 才终于能推荐到它\n心中庆幸她是在18年1月发行的 便可以愉快地划入个人年榜Top10\n\n日出终会来临 好景皆须甘来苦尽\nThe sun'll come out, nothing good ever comes easy \n我知道时间难熬 但成功者都不会轻",
+   "names_component": false,
+   "queries": [
+    "tekla beam stub splice"
    ]
   }
  ]
