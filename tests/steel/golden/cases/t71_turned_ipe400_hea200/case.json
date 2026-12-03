@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T71",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE400 beam along x, HEA200 column with its depth across the beam: plate column flange width + 2 x 75 long, beam stiffeners at the column centre line +- half its width.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     4000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA200"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t71_turned_ipe400_hea200",
+ "pageErrors": []
+}

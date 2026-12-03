@@ -1,0 +1,13 @@
+T71 · U.S. Base plate connection (71) · video 2
+URL: https://www.youtube.com/watch?v=SbHbYS1mvSA ("Tekla Structures Tutorial 29 How to Create U S Base Plate Connection 71", Gani sk, 8:01, inch)
+Read: Gemini pass 1 (read_v2_SbHbYS1mvSA.json) + Bright Data 720p frames 2:58 4:04 4:56 6:31 7:18 (frames/bd_SbHbYS1mvSA_*.png), read by Claude.
+Members: W16X40 beam ("Pick main part", 1:38), W16X50 column ("Pick secondary part (at the maximum 1)", 1:40). Built-up
+BI406.4-7.75-177.8-12.83 / BI413-9.65-179.6-16.
+Parts (2:58, 6:31): Plate t 1/2" b 1'-10" h 8"; Stiffeners 3,6,7,8 t 1/4" b 2 3/4" (3" before 6:18) h 4"; Beam Stiff t 1/2" b 3 1/4"
+(4" before) h 1'-3" (1' before).
+Bolts (4:04): 5/8", Default, tolerance 1/16", thread in material Yes, Site; oversized holes; across 2 at 4"; along 4 at 6" 7" 6"; Middle / Middle.
+Beam Stiff: chamfers 1/2" x 1/2". Stiffeners: positions 3 6. Picture: stiffener 3 & 6 chamfer 1" / 1".
+3D (2:58, 6:31, 7:18): beam stiffeners on both sides of the beam web at the column flanges; stiffeners 3 / 6 on the column web line
+outside the flanges, chamfered at the flange-plate corner. Symbol green. No warning.
+Result (t71_v2): plate 12.7 x 558.8 x 203.2; 8 x M16 (2 across at 101.6, 4 along at 152.4 177.8 152.4); 4 beam stiffeners 12.7 x 82.55 x 381;
+2 column stiffeners 6.35 x 69.85 x 101.6; rule B 0.

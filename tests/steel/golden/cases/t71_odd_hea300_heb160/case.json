@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T71",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "bp": 360,
+    "hcs": 120,
+    "hp": 300,
+    "rows": 3,
+    "spos": "3 6",
+    "t": 20,
+    "tcs": 8
+   }
+  ]
+ ],
+ "description": "HEA300 beam, HEB160 column, plate 20 x 360 x 300, 3 x 2 bolts M16, column stiffeners 3 and 6 (8 thick, 120 high).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     4000
+    ],
+    "p2": [
+     0,
+     3000,
+     4000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB160"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t71_odd_hea300_heb160",
+ "pageErrors": []
+}
