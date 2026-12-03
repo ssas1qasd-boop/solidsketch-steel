@@ -447,6 +447,31 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T37 · Seating cap (37): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
+- **Video:** 1 `nvHJyAEayok` (Basecamp, "Seating cap (37)", 0:53, inch): W16X50 column, W10X30 beam on its head (the beam end flush with the
+  column's outer face, the column web along the beam); Picture sec end plate -1/2" / -1'-1", the cap -4" past the column's inner edge;
+  Parts sec stiffeners 3/8", sec end plate 1/2"; Bolts 5 at 3*3" 7" along the beam (Middle), the end plate rows from Below 3" at 3".
+  Gemini pass 1 (values not in the frames) + 10 Bright Data 720p frames (two runs; pass 2 hit the free-tier daily limit). VIDEO_1.txt.
+  The only video naming 37.
+- **Help page:** conn_37_help (2025, read 2026-12-03; notes in docs/steel/help/seating_30_37_39.md): the prim end plate (cap) welded to the
+  column head and bolted to the beam's lower flange, sec stiffeners, the sec end plate, optional washer plates, plate rounding, stiffener
+  offset / angle / chamfers, Bolts and Holes tabs.
+- **Built** (`web/v70/t37.js`, app `FamT37.kt`): v69 built a cap plate on the column top (the column + 25 each side) with 2 x 2 bolts and
+  stiffeners at the flange lines. T37 now: the cap on the column head (Picture 1 / 3 from the column's outer / inner edge, width across
+  the beam, t blank = d / 2), the column cut under it; the cap bolt group along the beam (count, spacings with Tekla's n*s shorthand,
+  position, Left / Middle / Right) x the gauge across, through the beam's bottom flange (and washer plates); the sec end plate on the beam
+  end at the column's outer face (Picture 2 above the beam top, 5 below its bottom; blank = under the last row + the edge distance), bolted
+  to the column flange (rows from Below); sec stiffeners each side of the beam web over the column's inner flange (offset, chamfer None /
+  Line / Convex / Concave, size). New components get `t37: 1`; a T37 saved before v70 keeps v69's cap. R13 has no T37.
+- **Cases:** t37_std_hea300_ipe300, t37_odd_heb240_ipe360_m16, t37_skew_hea300_ipe300_30deg, t37_v1; help page only, not in the video:
+  t37_help_washers, t37_help_no_end_plate, t37_help_plate_size, t37_help_rounding, t37_help_stiff_offset, t37_help_chamfer_concave,
+  t37_help_chamfer_none, t37_help_bolt_refs. Rule B 0 on all 11 gated cases (t37_v1 is video-faithful: rule B 0 for information; one
+  expected warning, the video's 1" edge under the lowest end-plate row < the checker's 1.5 d). App = web (S7T144Test);
+  `comp/s8_cp_cl_sr_tg.json`: only t37_standard / t37_odd_profile / t37_skewed change (every other case: body ids only).
+- **Not built (recorded):** the Holes tab, bolt staggering, the stiffener angle (square to the beam flange on a sloped beam), the gap limit
+  for fitting the beam end, slotted holes (the video: 0" = round), Pos_No / material fields (as the other components).
+- **Status:** (see the PR)
+
 ## T30 · Seating (30): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** 1 `5UnVVz5owo0` (Basecamp, "Tekla Beam Hangs on Beam - Seating Connection (30)", 1:00, mm): W250X49 main beam, S310X60.7 on it
   at 90 deg, no gap; sec stiffeners 10 (tolerance 1.5, chamfers 32), no prim stiffeners, 2 bolts at 70 along the main part x 2 at 130 along

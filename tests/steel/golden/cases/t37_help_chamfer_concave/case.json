@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "chs": 25,
+    "chty": "concave"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: concave chamfers 25 on the stiffeners.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -145,
+     0,
+     7310
+    ],
+    "p2": [
+     6000,
+     0,
+     7310
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_help_chamfer_concave",
+ "pageErrors": []
+}

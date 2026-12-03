@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bdv": 60,
+    "bnh": 3,
+    "bnv": 3,
+    "bolt": 16,
+    "bsh": "70",
+    "bsv": "60",
+    "c4": -50,
+    "ts": 10
+   }
+  ]
+ ],
+ "description": "HEB240 column, IPE360 beam, M16 bolts 3 along at 70 x 2 (at 80 the inner shank lands on the HEB240 flange under the cap), the cap 50 past the inner edge (Picture 3 -50), 3 rows in the sec end plate at 60, stiffeners 10.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -120,
+     0,
+     7368
+    ],
+    "p2": [
+     6000,
+     0,
+     7368
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_odd_heb240_ipe360_m16",
+ "pageErrors": []
+}

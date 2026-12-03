@@ -63,6 +63,15 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T37, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) The beam: W10X30 from Gemini pass 1 (the frames do not show its
+  profile: uncertain; BI266-7.6-148-13 here). (2) The sec end plate's bolts: the frames show one line of 4 edge-on; built as 2 lines at the
+  cap's gauge (a single line would sit on the column web). (3) Stiffeners: the help page says "in the column flange planes"; the video shows
+  one pair, over the column's inner flange (the outer flange plane is the sec end plate's), so one pair is built there. (4) A given cap length
+  or the rounding keeps the cap's outer edge against the sec end plate and moves the inner edge. (5) Washer plates (no size in the help
+  page): 3 d along the beam, across 3 d limited to the gap between the bolt and the beam's web + root radius (at least 2 d). (6) The video
+  case shows a yellow symbol here (the 1" edge under the lowest end-plate row is less than the checker's 1.5 d) where Tekla is green: the
+  checker's rule, not the geometry; recorded, not changed (shared code). (7) The cases use the COLUMN set with rot Top (the web along the
+  beam, as in the video); the set's default Front turns the web across the beam, and then the end plate bolts would meet the flange tips.
 - **T30, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) Which beam is which in the video: the Picture tab draws part 1
   (main) under part 2 and the frames show the stiffener in the upper beam (Parts: Sec stiffeners 10), so the main part is the LOWER beam;
   the profiles W250X49 (main) / S310X60.7 come from the Gemini pass 2 properties-pane read (not legible in the frames). (2) Bolt groups: the

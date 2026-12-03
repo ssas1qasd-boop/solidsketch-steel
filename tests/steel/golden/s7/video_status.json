@@ -3144,6 +3144,86 @@
     "noWarning": "Tekla shows a \"... is too small\" message line (a GUID, not readable in full)"
    }
   },
+  "t37_v1": {
+   "k": "T37",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI413-9.7-180-16",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI266-7.6-148-13",
+      "p1": [
+       -206.5,
+       0,
+       7276
+      ],
+      "p2": [
+       6000,
+       0,
+       7276
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "c4": -101.6,
+    "e2": -12.7,
+    "e5": -330.2,
+    "te": 12.7,
+    "ts": 9.525,
+    "bnh": 5,
+    "bsh": "3*76.2 177.8",
+    "brh": "middle",
+    "bng": 2,
+    "bnv": 4,
+    "bsv": "76.2",
+    "bdv": 76.2
+   },
+   "ok": true,
+   "status": 2,
+   "msgs": [
+    "Seating cap (37) #1: Bolt edge distance of the bolts 7, 8 (M20) in END PLATE is too small: 25 mm < 30 mm (1.5·d)"
+   ],
+   "symPos": [
+    -103.25,
+    0,
+    7071.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:52",
+      "where": "frame bd_nvHJyAEayok_0-52.png",
+      "text": ""
+     }
+    ],
+    "expect": [
+     {
+      "check": "edge",
+      "plate": "END PLATE"
+     }
+    ],
+    "symbol": "green (0:45)",
+    "noWarning": "No warning in the frames; the video's own values leave 1\" (25.4) under the lowest row (rows from 3\" at 3\", the plate to 1'-1\"): AISC's 1\" minimum for 3/4\" bolts, under the checker's 1.5 d"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [
