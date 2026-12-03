@@ -1,0 +1,1735 @@
+{
+ "component": "T6",
+ "names": [
+  "Tube splice",
+  "tube splice (6)"
+ ],
+ "queries": [
+  "Tekla tube splice",
+  "Tekla Structures tube splice",
+  "Tekla pipe splice connection",
+  "Tekla tube splice (6)"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "Tekla tube splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "Tekla tube splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "tekla",
+   "query": "Tekla tube splice",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla Structures tube splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "Tekla Structures tube splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "tekla",
+   "query": "Tekla Structures tube splice",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla pipe splice connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "Tekla pipe splice connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "tekla",
+   "query": "Tekla pipe splice connection",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla tube splice (6)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "Tekla tube splice (6)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "tekla",
+   "query": "Tekla tube splice (6)",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "_nhfBUY5IPw",
+   "url": "https://www.youtube.com/watch?v=_nhfBUY5IPw",
+   "title": "How to Create a Tube Splice in Tekla Structures | Step-by-Step Tutorial",
+   "by": "Structural Arena",
+   "len": "15:26",
+   "desc": "Learn how to create a Tube Splice Connection in Tekla Structures step by step! In this tutorial, I'll show you how to model the tube ...",
+   "names_component": true,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "yPVzHB_yl94",
+   "url": "https://www.youtube.com/watch?v=yPVzHB_yl94",
+   "title": "Tekla2021/How to create tube splice(6) connection in Telugu Tutorials-16",
+   "by": "MJQ Machinery",
+   "len": "9:03",
+   "desc": "ఈ ఛానల్ లో AUTO CAD 2021 , TEKLA STRUCTURES 2021 , CNC మెషిన్స్ పార్ట్స్ మరియు ...",
+   "names_component": true,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "_nhfBUY5IPw",
+   "url": "https://www.youtube.com/watch?v=_nhfBUY5IPw",
+   "title": "How to Create a Tube Splice in Tekla Structures | Step-by-Step Tutorial",
+   "by": "Structural Arena",
+   "len": "15:26",
+   "desc": "Learn how to create a Tube Splice Connection in Tekla Structures step by step! In this tutorial, I'll show you how to model the tube ...",
+   "names_component": true,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bSBFbVhoTNk",
+   "url": "https://www.youtube.com/watch?v=bSBFbVhoTNk",
+   "title": "How to Create a Web Splice Connection in Tekla Structures | Easy Tutorial",
+   "by": "Structural Arena",
+   "len": "17:51",
+   "desc": "Learn how to create a Web Splice Connection in Tekla Structures with this easy step-by-step tutorial! In this video, you'll learn ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YOBZsbTfUj8",
+   "url": "https://www.youtube.com/watch?v=YOBZsbTfUj8",
+   "title": "How to create Splice connection in Tekla Structures 2019",
+   "by": "Gani sk",
+   "len": "12:41",
+   "desc": "For more Tekla structure videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Splice ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2ey5PfdveNI",
+   "url": "https://www.youtube.com/watch?v=2ey5PfdveNI",
+   "title": "Splice Packages with Tekla EPM",
+   "by": "Tekla Software",
+   "len": "15:19",
+   "desc": "Splicing can be very useful if you need to build longer beams and columns out of shorter purchasable lengths. Splicing enables ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla pipe splice connection",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "i89A3J3c9YE",
+   "url": "https://www.youtube.com/watch?v=i89A3J3c9YE",
+   "title": "TEKLA STRUCTURE में SPLICE JOINT  कैसे बनाये !",
+   "by": "Dimensions",
+   "len": "6:30",
+   "desc": "Tekla Steel Column Splice Joint Creation: Your Easy Step-by-Step Guide (Hindi & English) Master the art of creating strong and ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "1J6MfbZm8nQ",
+   "url": "https://www.youtube.com/watch?v=1J6MfbZm8nQ",
+   "title": "Tekla splice Custom Component",
+   "by": "Mariam Ahmad",
+   "len": "5:37",
+   "desc": "Tekla #Splice #Connection.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LNC56wbLEUk",
+   "url": "https://www.youtube.com/watch?v=LNC56wbLEUk",
+   "title": "How to create Circular Pipe Splice Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "8:37",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla pipe splice connection",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8ZxAScSxS5U",
+   "url": "https://www.youtube.com/watch?v=8ZxAScSxS5U",
+   "title": "How to create Column Splice connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:23",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "J38sNEFq8rM",
+   "url": "https://www.youtube.com/watch?v=J38sNEFq8rM",
+   "title": "TEKLA - BEAM SPLICE PLATE SINGLE PART DRAWING",
+   "by": "Revit with RJ",
+   "len": "10:49",
+   "desc": "LEARN HOW TO CREATE A SINGLE PART DRAWING AND CLUB IN A SINGLE SHEET.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wnNZV1WMqD4",
+   "url": "https://www.youtube.com/watch?v=wnNZV1WMqD4",
+   "title": "Tekla Structures Course For Beginners   39 Apex SPlice",
+   "by": "sikhry",
+   "len": "10:41",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "1wEAlMeQU6M",
+   "url": "https://www.youtube.com/watch?v=1wEAlMeQU6M",
+   "title": "Tekla Structures Tutorial 107 | Pipe Fitting in Tekla",
+   "by": "Gani sk",
+   "len": "9:01",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IJLULtv2rhM",
+   "url": "https://www.youtube.com/watch?v=IJLULtv2rhM",
+   "title": "How to Model a Column Splice in Tekla Structures | Complete Tutorial",
+   "by": "Structural Arena",
+   "len": "22:36",
+   "desc": "Column Splice Connection in Tekla Structures In this tutorial, you'll learn how to create and model a column splice connection in ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mwcgpcLaU_s",
+   "url": "https://www.youtube.com/watch?v=mwcgpcLaU_s",
+   "title": "Splice connection in Tekla",
+   "by": "allinengineering",
+   "len": "2:03",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mtCa1jqvVuc",
+   "url": "https://www.youtube.com/watch?v=mtCa1jqvVuc",
+   "title": "New Bolting Method in Tekla Structures v2024",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "1:48",
+   "desc": "This video demonstrates the new process to model bolts in Tekla Structures Version 2024.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "A1lZ6-JzJ5Q",
+   "url": "https://www.youtube.com/watch?v=A1lZ6-JzJ5Q",
+   "title": "How to Create Double Angle Splice in Tekla Structures | Step-by-Step",
+   "by": "Structural Arena",
+   "len": "21:55",
+   "desc": "Learn how to create a Beam-to-Beam Double Angle Splice Connection in Tekla Structures step by step! 🏗️ In this tutorial, you'll ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "xi7EqP6p-YQ",
+   "url": "https://www.youtube.com/watch?v=xi7EqP6p-YQ",
+   "title": "Create Custom Component in tekla structure । Tapered Column Splice connection.",
+   "by": "Tekla Learning House",
+   "len": "7:36",
+   "desc": "Create custom component in tekla structure । Tapered Column Splice connection\n\nCreating custom components \nDefine custom ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "S1a8kWRfi_0",
+   "url": "https://www.youtube.com/watch?v=S1a8kWRfi_0",
+   "title": "Beam Splice Connection in Tekla Structures",
+   "by": "TechSolveHub",
+   "len": "4:31",
+   "desc": "Beam Splice Connection in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5nOPF_lFWzg",
+   "url": "https://www.youtube.com/watch?v=5nOPF_lFWzg",
+   "title": "TEKLA MODELING OF SPLICE PLATE IN COLUMN AND CREATING SINGLE PART DRAWINGS",
+   "by": "Revit with RJ",
+   "len": "16:49",
+   "desc": "splice plate.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "f2fDA2QacmU",
+   "url": "https://www.youtube.com/watch?v=f2fDA2QacmU",
+   "title": "How To Create Angle Splice In Tekla Structures | Step By Step ",
+   "by": "Structural Arena",
+   "len": "16:48",
+   "desc": "Learn how to create an Angle Splice connection in Tekla Structures step by step. In this tutorial, we'll model and detail a practical ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ab421e7ne",
+   "url": "https://www.bilibili.com/video/BV1ab421e7ne",
+   "title": "tekla模型通过模袋云在线预览",
+   "by": "养不熟但煮的熟",
+   "len": "5:49",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Qx4y1x7tM",
+   "url": "https://www.bilibili.com/video/BV1Qx4y1x7tM",
+   "title": "手机如何打开tekla模型，速速围观",
+   "by": "tekla钢蛋儿",
+   "len": "4:31",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "",
+   "url": "https://www.bilibili.com/video/",
+   "title": "Tekla软件-入门教学",
+   "by": "草还丹_SH",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQY566Etu",
+   "url": "https://www.bilibili.com/video/BV1tQY566Etu",
+   "title": "网页端查看Tekla模型",
+   "by": "极简工具",
+   "len": "1:9",
+   "desc": "网页端查看Tekla模型",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hq8A6zEV3",
+   "url": "https://www.bilibili.com/video/BV1hq8A6zEV3",
+   "title": "Tekla模型，非涂装表面处理",
+   "by": "钢构围护深化笔记",
+   "len": "0:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rdsEeyEfi",
+   "url": "https://www.bilibili.com/video/BV1rdsEeyEfi",
+   "title": "手机秒看tekla模型教程",
+   "by": "Aaron8118",
+   "len": "4:45",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SY4y167Ga",
+   "url": "https://www.bilibili.com/video/BV1SY4y167Ga",
+   "title": "深化技巧之【如何用tekla输出网页模型】",
+   "by": "果芯数创",
+   "len": "2:16",
+   "desc": "微信扫描视频最后的二维码，添加果芯引擎官方微信，享出图产品优先试用哦！",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kd4y1w7CM",
+   "url": "https://www.bilibili.com/video/BV1Kd4y1w7CM",
+   "title": "Tekla二次开发自学分享——自学计划",
+   "by": "夜流年ゆ",
+   "len": "24:39",
+   "desc": "专为零基础编程新手设计的视频作者：Bob Tabor，BV号：BV1Hs411C7hu\r\nC#语言入门详解的作者：刘铁锰，BV号：BV1wx411K7rb",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fV4y1q7mA",
+   "url": "https://www.bilibili.com/video/BV1fV4y1q7mA",
+   "title": "tekla基础操作：隐藏零件",
+   "by": "tekla文远",
+   "len": "1:0",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J5oXYYEE6",
+   "url": "https://www.bilibili.com/video/BV1J5oXYYEE6",
+   "title": "Tekla模型巡视",
+   "by": "魏小鱼2021",
+   "len": "1:7",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ab411i7tT",
+   "url": "https://www.bilibili.com/video/BV1Ab411i7tT",
+   "title": "Tekla Gogrichiani-女子探戈技巧",
+   "by": "CallBelle",
+   "len": "3:14",
+   "desc": "https://youtu.be/p2nut8Jo2Sw\n女子探戈技巧，腿上动作简直是眼花缭乱，独舞都这么好看，双人应该会很惊艳",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ub411Y7K9",
+   "url": "https://www.bilibili.com/video/BV1Ub411Y7K9",
+   "title": "That Pedal Show – Four Tube Screamers Compared, plus Klon Centaur & Boss BD-2",
+   "by": "MidnightBlue_WR",
+   "len": "33:12",
+   "desc": "https://youtu.be/F3nukGyEv1M\n《That Pedal Show – Four Tube Screamers Compared, plus Klon Centaur & Boss BD-2》\nIn this video Daniel and Mick take an overview of the fabled Ibanez Tube Screamer, comparing a handful of classic models. \n\nTube Screamers have be",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VL4y1e73j",
+   "url": "https://www.bilibili.com/video/BV1VL4y1e73j",
+   "title": "tekla（xsteel）BIM模型矿煤槽",
+   "by": "xsteel玩家",
+   "len": "1:57",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wEh162E2Z",
+   "url": "https://www.bilibili.com/video/BV1wEh162E2Z",
+   "title": "〖行业首发！tekla多开转换器〗我终于解决了tekla多开 插件只连接第一个打开的模型的问题",
+   "by": "哒令Bear",
+   "len": "4:55",
+   "desc": "tekla多开插件，解决深化时多开，tekla使用插件需要来回切模型的问题，并可以一举两得，整合散落的插件，当插件启动器",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xo4y1y7pV",
+   "url": "https://www.bilibili.com/video/BV1xo4y1y7pV",
+   "title": "Tekla海洋工程工作流展示",
+   "by": "Tekla软件",
+   "len": "3:3",
+   "desc": "关注“天宝Tekla”微信公众号，了解更多相关内容。",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CDoMBzEpX",
+   "url": "https://www.bilibili.com/video/BV1CDoMBzEpX",
+   "title": "tekla海工海洋平台梁，柱，板材，手动快速编号",
+   "by": "天津市大橙子",
+   "len": "0:58",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pse36sEVx",
+   "url": "https://www.bilibili.com/video/BV1pse36sEVx",
+   "title": "Tekla 手动创建截面文件太痛苦？三款电池一键生成截面库文件，从此告别繁琐劳动",
+   "by": "随风的模型空间",
+   "len": "2:13",
+   "desc": "视频核心：用三款 GH 电池，把图纸中的截面自动转换成 Tekla 可直接导入的截面库文件，彻底告别手动输入截面参数。\n本期视频为大家带来一套自研的Grasshopper电池组，专为以下环境与人群打造：\n适用环境：Rhino 7、Tekla 18.1 / 19.1\n适用人群：钢结构深化员、钢结构工程造价人员、幕墙工程师、参数化设计师\n\n它能为你解决什么问题？\n强化设计：扩展GH参数化能力，轻松应对复杂结构逻辑。\n打通流程：作为中间件，将Rhino几何实体直接转化为Tekla钢构件，告别重复描图。\n回归核心",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice",
+    "Tekla Structures tube splice",
+    "Tekla pipe splice connection",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "E3ss_ChxA2M",
+   "url": "https://www.youtube.com/watch?v=E3ss_ChxA2M",
+   "title": "Steel hollow section tension only splice design (EN1993) v1.0.00",
+   "by": "Tekla Software",
+   "len": "2:13",
+   "desc": "This video shows the Steel hollow section tension only splice calculation to the Eurocode. The calculation checks the design of a ...",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice",
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Kk1x3YWslwA",
+   "url": "https://www.youtube.com/watch?v=Kk1x3YWslwA",
+   "title": "Steel column splice design (EN1993) v1.0.00",
+   "by": "Tekla Software",
+   "len": "2:13",
+   "desc": "This video shows the Tekla Tedds Steel column splice design calculation to the Eurocode. The calculation checks bearing and ...",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Y1I97WgnAKA",
+   "url": "https://www.youtube.com/watch?v=Y1I97WgnAKA",
+   "title": "Tekla #column #splice #connection #San Sar Engineering",
+   "by": "San Sar Engineering",
+   "len": "16:35",
+   "desc": "Tekla #column #splice connection #San Sar Engineering Subscribe to my channel and like and share.",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cuPkxN1v8S8",
+   "url": "https://www.youtube.com/watch?v=cuPkxN1v8S8",
+   "title": "How To Create PEB SPLICE - Using Peb Tool",
+   "by": "PHÁT TÀI NÚI",
+   "len": "10:11",
+   "desc": "Tekla.",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WKzeCh4qJBA",
+   "url": "https://www.youtube.com/watch?v=WKzeCh4qJBA",
+   "title": "Designing Beam Splice Connections using Tekla and CET.SteelConnDesign v1.7",
+   "by": "CivilEngrTools",
+   "len": "5:15",
+   "desc": "New Features: Added support for beam splice connections. Bug Fixes: Fixed UI bugs like not being able to change design codes ...",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dcURN1GbE50",
+   "url": "https://www.youtube.com/watch?v=dcURN1GbE50",
+   "title": "Tekla Open API splice connection.",
+   "by": "minh lưu",
+   "len": "2:39",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice",
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3_QV7LPu04I",
+   "url": "https://www.youtube.com/watch?v=3_QV7LPu04I",
+   "title": "PEB SPLICE CONNECTION (REST PLATE)",
+   "by": "Tekla Detailing Academy",
+   "len": "7:33",
+   "desc": "Tekla doesn't come with a default component for this, but after needing it on several recent projects, I decided to build one.",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1K4411e7oP",
+   "url": "https://www.bilibili.com/video/BV1K4411e7oP",
+   "title": "有限元网格划分工具Trelis的使用说明",
+   "by": "剪云者゜",
+   "len": "72:37",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ls4y1g7pd",
+   "url": "https://www.bilibili.com/video/BV1Ls4y1g7pd",
+   "title": "在Tekla Structures中从DWG创建轮廓",
+   "by": "Big_Dipper2",
+   "len": "6:47",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1g84WzNEN1",
+   "url": "https://www.bilibili.com/video/BV1g84WzNEN1",
+   "title": "Tekla节点插件视频教程-ST014单轨吊支座",
+   "by": "Tekla石头哥",
+   "len": "2:8",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zt411M7QT",
+   "url": "https://www.bilibili.com/video/BV1Zt411M7QT",
+   "title": "Tekla Structures教学视频",
+   "by": "陆立轩",
+   "len": "249:14",
+   "desc": "Tekla是芬兰Tekla公司开发的钢结构详图设计软件，它是通过先创建三维模型以后自动生成钢结构详图和各种报表来达到方便视图的功能。",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yQkKBcEis",
+   "url": "https://www.bilibili.com/video/BV1yQkKBcEis",
+   "title": "Tekla structures 2023 安装教程",
+   "by": "wq主月",
+   "len": "3:15",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ur4y1p7Jy",
+   "url": "https://www.bilibili.com/video/BV1ur4y1p7Jy",
+   "title": "(QAC、Klocwork、Coverity、Polyspace、VectorCAST、TestBED、Tessy、C++Test）静态单元测试软件下载安装试用",
+   "by": "测试小陈",
+   "len": "1:2",
+   "desc": "静态测试（QAC、Klocwork、Coverity、Polyspace等）单元集成测试（VectorCAST、TestBED、Tessy、C++Test等）\nVX：wanglequshuijiao",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13s4y1g7sf",
+   "url": "https://www.bilibili.com/video/BV13s4y1g7sf",
+   "title": "Benefits of Modeling Rebar - Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "5:42",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mo4y1H7Lz",
+   "url": "https://www.bilibili.com/video/BV1mo4y1H7Lz",
+   "title": "真正轻松的Tekla Structures安装，Tekla Structures免费下载安装(亲测可用)",
+   "by": "bili_31278261864",
+   "len": "3:26",
+   "desc": "自取链接：\nhttps://pan.baidu.com/s/15nm8PJAbxHuHF9e5P_gjbQ?pwd=rpyd",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19R4y157qP",
+   "url": "https://www.bilibili.com/video/BV19R4y157qP",
+   "title": "Tekla Structures基于模型的数量计算 (QTO)",
+   "by": "Tekla软件",
+   "len": "2:50",
+   "desc": "使用可建造的模型更快、更精确地生成数据。帮您实现：准确的投标、盈利的项目以及更多的时间来投标新项目。\n\n更多内容请登录：https://www.tekla.com/ch/%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/%E5%9F%BA%E4%BA%8E%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%BC%B0%E7%AE%97",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pV411T7UF",
+   "url": "https://www.bilibili.com/video/BV1pV411T7UF",
+   "title": "作曲家的秘密宝藏｜探索 Strezov Sampling 的作曲工具套装",
+   "by": "Native中国",
+   "len": "30:13",
+   "desc": "产品专家 Reuben Cornell 带我们了解 Strezov Sampling 史诗般的合唱、弦乐和打击乐库。\n详细了解每个库，并观看工具的实际操作。\n\n截至7月24日，购买Strezov Sampling的两个捆绑包和两个单独的库可节省高达80%的费用：\nhttps://www.native-instruments.com/zh/specials/komplete/strezov-sampling-offer-2023/",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1EN411A7Jk",
+   "url": "https://www.bilibili.com/video/BV1EN411A7Jk",
+   "title": "掌握Tekla Structures安装，怎样下载Tekla Structures软件安装包(附安装包)",
+   "by": "bili_65847272086",
+   "len": "3:22",
+   "desc": "自取链接：\nhttps://pan.baidu.com/s/15nm8PJAbxHuHF9e5P_gjbQ?pwd=rpyd",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DX4y1K7ie",
+   "url": "https://www.bilibili.com/video/BV1DX4y1K7ie",
+   "title": "使用Tekla Structural Designer进行钢筋混凝土RC建筑物设计视频教程",
+   "by": "Jeanson-道士哥哥",
+   "len": "93:51",
+   "desc": "课程项目笔记代码下载地址：  http://dwz.date/dSpT \r\n主要内容简介：\r\n本课程将使用Tekla Structural Designer分析和设计钢筋混凝土建筑，出于学习原因，将选择三种类型的平板，梁板和肋板，该课程是针对初学者的，它将涵盖建模，分析和设计，从工程图网格到生成报告和工程图。\r\n\r\n放在最后：  \r\n  这套教程是由我自己翻译的，有个别单词可能理解有误！ 还请大家多多担待，多多理解！希望能帮助到大家更好的学习；",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HcBQYUEfc",
+   "url": "https://www.bilibili.com/video/BV1HcBQYUEfc",
+   "title": "Tekla Structures 2023-2025下载及安装教程",
+   "by": "bili_45964766115",
+   "len": "0:23",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zF411F76z",
+   "url": "https://www.bilibili.com/video/BV1zF411F76z",
+   "title": "Ultimaker Cura 5.0- Fine details, thin walls, and faster prints!",
+   "by": "南极熊3D打印网",
+   "len": "2:11",
+   "desc": "https://www.youtube.com/watch?v=VPtV9ffgqrM\nUltimaker Cura 5.0：精细的细节、薄壁和更快的打印速度！\n新版软件更新介绍",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1da411N7mc",
+   "url": "https://www.bilibili.com/video/BV1da411N7mc",
+   "title": "Tekla参数化节点展示-水平隅撑（普通版）",
+   "by": "夜流年ゆ",
+   "len": "2:27",
+   "desc": "重新剪辑发布了B站的第一个视频哦。必剪BUG导致这个不到3分钟的视频减了3遍，花了4个多小时。囧",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ug411F7Mu",
+   "url": "https://www.bilibili.com/video/BV1Ug411F7Mu",
+   "title": "Tekla Structures 2020-点云模型操作",
+   "by": "SUTPC",
+   "len": "5:58",
+   "desc": "www.youtube.com\nBIM相关软件教程在群文件里有分享\nRevit 资源分享群:248764585\nArchicad 资源分享群:740267687\nVectorworks 资源分享群:964880367\n广东地区BIM交流群:256529877",
+   "names_component": false,
+   "queries": [
+    "Tekla Structures tube splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7YYFEGhZ6zU",
+   "url": "https://www.youtube.com/watch?v=7YYFEGhZ6zU",
+   "title": "How to create Circular Pipe Splice Connection in Tekla Structures",
+   "by": "Engr Maidul",
+   "len": "4:17",
+   "desc": "For tekla training Online call or whatsApp- 01646926963 For more video go to our channel https://www.youtube.com/c/EngrMaidul ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zR6iGlycflk",
+   "url": "https://www.youtube.com/watch?v=zR6iGlycflk",
+   "title": "ParaMatic Piping Add-On for Tekla",
+   "by": "ParaMatic",
+   "len": "2:31",
+   "desc": "ParaMatic's Piping Software Add-on is paving the way to automating plant layout and design. Continuous updating of libraries and ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YfaZH5PCJdU",
+   "url": "https://www.youtube.com/watch?v=YfaZH5PCJdU",
+   "title": "DS Component Lesson 2-1 (Splice connection)",
+   "by": "DSTECH",
+   "len": "1:46",
+   "desc": "DS Component - Tekla Structures Auto Connections Lesson 2-1 Splice connection.",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ca9WfR_FTCI",
+   "url": "https://www.youtube.com/watch?v=Ca9WfR_FTCI",
+   "title": "Tekla structures - piping and steel support",
+   "by": "Luco L",
+   "len": "0:50",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "pdgyKJ4ORhg",
+   "url": "https://www.youtube.com/watch?v=pdgyKJ4ORhg",
+   "title": "Tekla Structures Auto Connections - Lesson 1-3 (Splice Database)",
+   "by": "DSTECH",
+   "len": "2:09",
+   "desc": "Tekla Structures Auto Connections Lesson 1-3 (Splice Database) DS Component - Fast & Accurate Modeling - Automative ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DKd4h-g-p88",
+   "url": "https://www.youtube.com/watch?v=DKd4h-g-p88",
+   "title": "Tekla Structures (xsteel): HOW TO DRAW 72M LATTICE PIPE PROFILE TRIANGLE TOWER (2022)",
+   "by": "Only Lattice Tower",
+   "len": "1:44",
+   "desc": "3 Legged Lattice Tower (Telecommunication Tower) #SteelLattice #TransmissionTowers #SilentEngineer ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2KCjmtY63Vw",
+   "url": "https://www.youtube.com/watch?v=2KCjmtY63Vw",
+   "title": "Tekla USA Webinars   Custom Components 101  Connections part 11 of 11   YouTube",
+   "by": "İnşaat Forum",
+   "len": "5:10",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BjtGrWG_8LI",
+   "url": "https://www.youtube.com/watch?v=BjtGrWG_8LI",
+   "title": "VTO Brickwork Support System - a Tekla Custom Component",
+   "by": "Construsoft Nordics",
+   "len": "2:50",
+   "desc": "READ MORE HERE and link to DOWNLOAD: ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XQK80mdxKY4",
+   "url": "https://www.youtube.com/watch?v=XQK80mdxKY4",
+   "title": "How to Create PEB Connections manually in Tekla Structures (Part - 1)",
+   "by": "Civil Engineering with ARAS",
+   "len": "19:07",
+   "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AKEsGHn1eR0",
+   "url": "https://www.youtube.com/watch?v=AKEsGHn1eR0",
+   "title": "Tekla2021/How To Create RHS Column With Splice(137) Connection in Telugu Tutorial-15",
+   "by": "MJQ Machinery",
+   "len": "7:15",
+   "desc": "website link please click below link       http://mjqmachinery.unaux.com/tekla-2021/ Screen controller     ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dNI0VYQV5Wo",
+   "url": "https://www.youtube.com/watch?v=dNI0VYQV5Wo",
+   "title": "Wrap around for pipes in Tekla Structures",
+   "by": "Sweet life",
+   "len": "9:15",
+   "desc": "Hello everyone In this lesson we will learn how to make Wrap around for pipes in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bEe_0MoXW4k",
+   "url": "https://www.youtube.com/watch?v=bEe_0MoXW4k",
+   "title": "Tekla Structures Tutorial 112 | Pipe Doubler Plate in Tekla",
+   "by": "Gani sk",
+   "len": "8:12",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Nt4y1W7ET",
+   "url": "https://www.bilibili.com/video/BV1Nt4y1W7ET",
+   "title": "KORG TRITON SCSI接口扩展设备应用及维修测试～2022/06/05",
+   "by": "hdchina88",
+   "len": "5:17",
+   "desc": "KORG EXB-SCSI 应用教程之一",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1L6421f7ni",
+   "url": "https://www.bilibili.com/video/BV1L6421f7ni",
+   "title": "KiloHearts音序器讲解:Khs Trance Gate，在圆盘上玩转你的节奏吧",
+   "by": "在下ATOM",
+   "len": "14:32",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Qtw5z7EMW",
+   "url": "https://www.bilibili.com/video/BV1Qtw5z7EMW",
+   "title": "栓钉在tekla里面的创建",
+   "by": "钢结构tekla教学黄老师",
+   "len": "0:47",
+   "desc": "系统性学习，少走一年弯路，黄老师专业tekla钢结构教学",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1R94y1Y7sw",
+   "url": "https://www.bilibili.com/video/BV1R94y1Y7sw",
+   "title": "Tekla节点插件视频教程-ST614通风气楼",
+   "by": "Tekla石头哥",
+   "len": "2:46",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection",
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hk4y1q7YX",
+   "url": "https://www.bilibili.com/video/BV1hk4y1q7YX",
+   "title": "Krimsonn - Steps (Official Audio)",
+   "by": "Kirito桐人w",
+   "len": "2:38",
+   "desc": "https://www.youtube.com/watch?v=b2U8zwBdod8",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z94y137m2",
+   "url": "https://www.bilibili.com/video/BV1z94y137m2",
+   "title": "Tekla节点插件视频教程-ST004栓钉节点",
+   "by": "Tekla石头哥",
+   "len": "3:11",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wL411H71q",
+   "url": "https://www.bilibili.com/video/BV1wL411H71q",
+   "title": "TEKLA节点插件视频教程-ST811圆管柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:42",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15y4y1t75d",
+   "url": "https://www.bilibili.com/video/BV15y4y1t75d",
+   "title": "Tekla Grasshopper Connection Application",
+   "by": "Softy9035693",
+   "len": "3:26",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ny4y1L7QG",
+   "url": "https://www.bilibili.com/video/BV1ny4y1L7QG",
+   "title": "Tekla节点插件视频-ST708A系杆节点",
+   "by": "Tekla石头哥",
+   "len": "3:53",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UW4y1C7iP",
+   "url": "https://www.bilibili.com/video/BV1UW4y1C7iP",
+   "title": "Tekla二次开发插件---焊接剖口",
+   "by": "Tekla石头哥",
+   "len": "1:15",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1N14y1S7N9",
+   "url": "https://www.bilibili.com/video/BV1N14y1S7N9",
+   "title": "111-极简工具（Tekla调图插件）-栓钉标注",
+   "by": "极简工具",
+   "len": "0:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WQ4y187p3",
+   "url": "https://www.bilibili.com/video/BV1WQ4y187p3",
+   "title": "Tekla节点插件视频教程-ST006A&B 沉降托板",
+   "by": "Tekla石头哥",
+   "len": "5:47",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z7411s7T6",
+   "url": "https://www.bilibili.com/video/BV1z7411s7T6",
+   "title": "Tekla管桁架参数化自动建模和相关线切割",
+   "by": "建结网",
+   "len": "0:15",
+   "desc": "Tekla管桁架参数化自动建模和相关线切割",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jo4y1V7ik",
+   "url": "https://www.bilibili.com/video/BV1jo4y1V7ik",
+   "title": "Create Tube NC Files Used For Pipe Profiling Machines",
+   "by": "Big_Dipper2",
+   "len": "7:15",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YXybzvEte",
+   "url": "https://www.bilibili.com/video/BV1YXybzvEte",
+   "title": "Practical pipe Installation . . .",
+   "by": "Swatinfo",
+   "len": "3:1",
+   "desc": "Practical pipe Installation . . . \n#Bilibili #Trending #Viral #FYP #ShortVideo #FollowMe #ForYou",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1f54y1a7qk",
+   "url": "https://www.bilibili.com/video/BV1f54y1a7qk",
+   "title": "SAP2000网架导入Tekla",
+   "by": "钢构之芯",
+   "len": "0:20",
+   "desc": "SAP2000网架3d3s网架导入Tekla",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1b7XLYwEQ6",
+   "url": "https://www.bilibili.com/video/BV1b7XLYwEQ6",
+   "title": "Tekla节点插件视频教程-ST908屋面梁端板对接",
+   "by": "Tekla石头哥",
+   "len": "1:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H17X6AEVh",
+   "url": "https://www.bilibili.com/video/BV1H17X6AEVh",
+   "title": "GH联动TEKLA全参化19号节点三角板绘制旋转楼梯曲梁(第九集)",
+   "by": "-707-707",
+   "len": "8:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla pipe splice connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Youz8HAytlc",
+   "url": "https://www.youtube.com/watch?v=Youz8HAytlc",
+   "title": "Splice Connection   Section Tekla Model",
+   "by": "Amr Khalifa - Civil Department",
+   "len": "29:12",
+   "desc": "The Fastest Video https://youtu.be/asPW75C3ets ................................................................ Estimate 3 Views ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SmfyU9X2MTk",
+   "url": "https://www.youtube.com/watch?v=SmfyU9X2MTk",
+   "title": "TEKLA - BEAM SPLICE USA ENV.",
+   "by": "Revit with RJ",
+   "len": "6:36",
+   "desc": "TEKLA - LEARN HOW TO PROVIDE A SPLICE IN A BEAM\n\nPLEASE SUBSCRIBE TO MY CHANNEL FOR MORE VIDEOS LIKE THIS",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "asPW75C3ets",
+   "url": "https://www.youtube.com/watch?v=asPW75C3ets",
+   "title": "Splice Connection   Section Tekla Model   fast",
+   "by": "Amr Khalifa - Civil Department",
+   "len": "9:49",
+   "desc": "The original Video https://youtu.be/Youz8HAytlc ................................................................ Estimate 3 Views ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Zcc6ZzJPft0",
+   "url": "https://www.youtube.com/watch?v=Zcc6ZzJPft0",
+   "title": "Tekla Concrete Rebar Splice",
+   "by": "Mariam Ahmad",
+   "len": "3:17",
+   "desc": "Tekla #Rebar #Concrete.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "arxVUxVArCQ",
+   "url": "https://www.youtube.com/watch?v=arxVUxVArCQ",
+   "title": "Using CET.SteelConnDesign V1.10 & Tekla for Moment Beam Splice Connection and Open-Source Plugins",
+   "by": "CivilEngrTools",
+   "len": "6:33",
+   "desc": "Download Link (no source files included): https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.10 User Manual: ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZYYdJeXh8Cc",
+   "url": "https://www.youtube.com/watch?v=ZYYdJeXh8Cc",
+   "title": "ColumnSpliceSample",
+   "by": "yuan jiang",
+   "len": "24:38",
+   "desc": "Connection Builder, Tekla Structure, Open API.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UxjL9vIRb58",
+   "url": "https://www.youtube.com/watch?v=UxjL9vIRb58",
+   "title": "How to create stub(119) connection in PEB  in Tekla Bangla",
+   "by": "Engr Maidul",
+   "len": "12:19",
+   "desc": "You can hire me as a part time detailer-for cantact- 01646926963 For tekla training Online call or whatsApp- 01646926963 For ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "yPVzHB_yl94",
+   "url": "https://www.youtube.com/watch?v=yPVzHB_yl94",
+   "title": "Tekla2021/How to create tube splice(6) connection in Telugu Tutorials-16",
+   "by": "MJQ Machinery",
+   "len": "9:03",
+   "desc": "ఈ ఛానల్ లో AUTO CAD 2021 , TEKLA STRUCTURES 2021 , CNC మెషిన్స్ పార్ట్స్ మరియు ...",
+   "names_component": true,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "13zPy5lNUmU",
+   "url": "https://www.youtube.com/watch?v=13zPy5lNUmU",
+   "title": "Tekla structure - Splice connection for curved beam",
+   "by": "Engineer pshtewan",
+   "len": "10:19",
+   "desc": "Step by step tutorial My patreon page down load files there :- https://www.patreon.com/engineer_pshtewan If you don't want to ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dr4ZlnB-T60",
+   "url": "https://www.youtube.com/watch?v=dr4ZlnB-T60",
+   "title": "How to Add a Tekla Environment(Codes) in Tekla Structures",
+   "by": "Civil Software Academy",
+   "len": "3:47",
+   "desc": "This is also the part of Tekla Structures series videos. Please don't forget to subscribe to my channel for the next Tekla tutorials ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_KY9YsaCPYQ",
+   "url": "https://www.youtube.com/watch?v=_KY9YsaCPYQ",
+   "title": "Split members in Tekla | Join members in Tekla | Delete members in Tekla | Split Beam in Tekla",
+   "by": "Civil Center",
+   "len": "4:11",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA In this video tutorial on Tekla Structural Designer (TSD) we have shown ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyfufaaEzxc",
+   "url": "https://www.youtube.com/watch?v=NyfufaaEzxc",
+   "title": "Elearning Course : Seamless Steel Connection in Tekla : From Basics to Complex",
+   "by": "Sriram Santhanam",
+   "len": "3:13",
+   "desc": "Exciting News! Are you ready to take your steel detailing skills to the next level? 🏗️ Join our Tekla Connection Course today ...",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KC6j34Ln4CQ",
+   "url": "https://www.youtube.com/watch?v=KC6j34Ln4CQ",
+   "title": "Tekla Structures interoperability with Dlubal RFEM",
+   "by": "Parametric Solutions Sdn Bhd",
+   "len": "19:23",
+   "desc": "Interface RFEM to TEKLA Structures.",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16m4y1b7uA",
+   "url": "https://www.bilibili.com/video/BV16m4y1b7uA",
+   "title": "【中字】Cristale x Teezandos - Plugged In w/ Fumez The Engineer | @MixtapeMadness",
+   "by": "DFella",
+   "len": "2:47",
+   "desc": "-\n\n由伦敦西部音乐工程师\nFumez The Engineer\n所创办的 Plugged In\n\n自以流媒体形式开办以来 一直备受UK说唱歌手青睐\n许多名不见经传的艺人也在这一平台收获关注和机会\n\n4月14号 这档栏目 迎来两位实力派女性\n\n来自伦敦南部00年出生的Cristale\n&\n来自伦敦东部02年出生的Teezandos\n\n按照出道的时间算 其实她们俩都并不算是新人\n早在19年12月份 Teezandos就发布自己的首支单曲«Need Focus»\n而Cristale的首次出镜 应该是20年3月",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1k34y1H7p8",
+   "url": "https://www.bilibili.com/video/BV1k34y1H7p8",
+   "title": "泰克拉Tekla如何导出NC1数控文件",
+   "by": "百特BeterCAM",
+   "len": "2:13",
+   "desc": "泰克拉Tekla如何导出NC1数控文件",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vf4y1o7Kg",
+   "url": "https://www.bilibili.com/video/BV1vf4y1o7Kg",
+   "title": "2022.07.13  如何用TEKLA出锚栓图",
+   "by": "钢刀VIP虫",
+   "len": "15:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv411w7Yw",
+   "url": "https://www.bilibili.com/video/BV1kv411w7Yw",
+   "title": "20、Tekla添加腹板加劲肋",
+   "by": "Tekla软件",
+   "len": "2:45",
+   "desc": "在本课程中，您将学习如何在梁上添加腹板加劲肋。\n腹板加劲肋是用来增加梁腹板的抗剪承载力。\n您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oo4y1K7ka",
+   "url": "https://www.bilibili.com/video/BV1oo4y1K7ka",
+   "title": "限时免费｜全新 KONTAKT 乐器 Irish Harp 实战演练",
+   "by": "Native中国",
+   "len": "17:18",
+   "desc": "观看并学习产品专家 Brian Kullas 带领你了解 IRISH HARP 的主要功能，演示你如何毫不费力地使用乐句和音阶，同时使用一系列音频效果、衰减控制和其他强大的工具来塑造完美的音色。\n\n7 月 3 日前免费下载：\nhttps://www.native-instruments.com/specials/komplete/irish-harp/",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cr1DzjE6f",
+   "url": "https://www.bilibili.com/video/BV1Cr1DzjE6f",
+   "title": "TEKLA多次出图构件、零件数量核动态核查表",
+   "by": "路人大卫同志",
+   "len": "3:46",
+   "desc": "本EXCEL表格模板功能：\n一，主要是校核TEKLA多次出图后，构件、零件下发数量是否有多发，少发，漏发的现场象，进行动态管理；\n二，可按加工单位、时间等分类汇总；\n有需要的可留言联系，版本最好理EXCEL365",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Tq4y1X7YS",
+   "url": "https://www.bilibili.com/video/BV1Tq4y1X7YS",
+   "title": "原 TUBE SCREAMER 设计师推出 TAMURA-MOD TS808，复制“有史以来最好听的 TS”",
+   "by": "deaddogeye",
+   "len": "10:2",
+   "desc": "ytb\n原 TUBE SCREAMER 设计师推出 TAMURA-MOD TS808，复制“有史以来最好听的 TS”\nSusumu Tamura 与 Godlyke 合作释放踏板。\n\n田村花了三年时间分析“数百个 TS808 变体”，以确定“最佳声音”单元。Godlyke 声称，他发现这些踏板都使用了来自特定品牌和生产时期的芯片。Tamura-Mod TS808s 中使用的就是这些芯片。\n\n据说所挑选的芯片对踏板的音调特性做出了重大贡献，提供“透明度、清晰度和音符间的分离如此不可思议，以至于其他驱动器听起",
+   "names_component": false,
+   "queries": [
+    "Tekla tube splice (6)"
+   ]
+  }
+ ]
+}

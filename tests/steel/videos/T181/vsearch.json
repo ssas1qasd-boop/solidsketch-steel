@@ -1,870 +1,697 @@
 {
  "component": "T181",
  "names": [
-  "Moment connection (181)",
-  "moment connection 181"
+  "Moment connection",
+  "moment connection (181)"
  ],
  "queries": [
-  "tekla moment connection 181",
-  "tekla 181 connection",
-  "tekla moment connection flange plate welded",
-  "moment connection (181) tekla"
+  "Tekla moment connection (181)",
+  "Tekla Structures moment connection 181",
+  "Tekla 181 component",
+  "Tekla moment connection component column flange"
  ],
  "scrapedo_credits": 0,
  "log": [
   {
    "source": "youtube",
-   "query": "tekla moment connection 181",
+   "query": "Tekla moment connection (181)",
    "status": 200,
-   "hits": 0
-  },
-  {
-   "source": "bilibili",
-   "query": "tekla moment connection 181",
-   "status": 200,
-   "hits": 20
-  },
-  {
-   "source": "vimeo",
-   "query": "tekla moment connection 181",
-   "status": 0,
-   "hits": 0
-  },
-  {
-   "source": "tekla",
-   "query": "tekla moment connection 181",
-   "status": 200,
-   "hits": 1
+   "hits": 5
   },
   {
    "source": "youtube",
-   "query": "tekla 181 connection",
+   "query": "Tekla Structures moment connection 181",
    "status": 200,
-   "hits": 0
-  },
-  {
-   "source": "bilibili",
-   "query": "tekla 181 connection",
-   "status": 200,
-   "hits": 20
-  },
-  {
-   "source": "vimeo",
-   "query": "tekla 181 connection",
-   "status": 0,
-   "hits": 0
-  },
-  {
-   "source": "tekla",
-   "query": "tekla 181 connection",
-   "status": 200,
-   "hits": 1
+   "hits": 4
   },
   {
    "source": "youtube",
-   "query": "tekla moment connection flange plate welded",
-   "status": 200,
-   "hits": 0
-  },
-  {
-   "source": "bilibili",
-   "query": "tekla moment connection flange plate welded",
+   "query": "Tekla 181 component",
    "status": 200,
    "hits": 20
-  },
-  {
-   "source": "vimeo",
-   "query": "tekla moment connection flange plate welded",
-   "status": 0,
-   "hits": 0
-  },
-  {
-   "source": "tekla",
-   "query": "tekla moment connection flange plate welded",
-   "status": 200,
-   "hits": 1
   },
   {
    "source": "youtube",
-   "query": "moment connection (181) tekla",
-   "status": 200,
-   "hits": 0
-  },
-  {
-   "source": "bilibili",
-   "query": "moment connection (181) tekla",
+   "query": "Tekla moment connection component column flange",
    "status": 200,
    "hits": 20
-  },
-  {
-   "source": "vimeo",
-   "query": "moment connection (181) tekla",
-   "status": 0,
-   "hits": 0
-  },
-  {
-   "source": "tekla",
-   "query": "moment connection (181) tekla",
-   "status": 200,
-   "hits": 1
   }
  ],
- "named": [],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lH9ObJAzCLk",
+   "url": "https://www.youtube.com/watch?v=lH9ObJAzCLk",
+   "title": "TEKLA 25 Practice 4 Moment Connection",
+   "by": "Tawatchai Pinpiti",
+   "len": "38:48",
+   "desc": "Create Weld access hole for moment connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e7HeY6zEUOA",
+   "url": "https://www.youtube.com/watch?v=e7HeY6zEUOA",
+   "title": "MOMENT CONNECTION REV 1",
+   "by": "Kannan Nagarajan",
+   "len": "2:35",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6CfwovnAYUs",
+   "url": "https://www.youtube.com/watch?v=6CfwovnAYUs",
+   "title": "Short Information on Shear and Moment Connection",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "0:31",
+   "desc": "Shorts For further training: https://www.tek1.com.au/category/tekla-tutorials/ https://www.tek1.com.au/category/steel-detailing/ ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aJEXbLeZVKI",
+   "url": "https://www.youtube.com/watch?v=aJEXbLeZVKI",
+   "title": "Use CET.SteelConnDesign V1.1 and Tekla to Design a Beam to Column Flange Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:31",
+   "desc": "Download link: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.1 CET.SteelConnDesign is a free, cutting-edge ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tueicHv6FTM",
+   "url": "https://www.youtube.com/watch?v=tueicHv6FTM",
+   "title": "Moment Connection - Tekla Custom Component",
+   "by": "BIMstudio",
+   "len": "8:13",
+   "desc": "Fully intelligent custom component for US moment connection. Visit our websites for more information. Website: ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KpOJx9yZanY",
+   "url": "https://www.youtube.com/watch?v=KpOJx9yZanY",
+   "title": "Use CET.SteelConnDesign V1.2 and Tekla to Design Column Transverse Stiffener in  Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:27",
+   "desc": "Download: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.2 Limitations: Only supports full length transfer ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_OUtDL7TMyY",
+   "url": "https://www.youtube.com/watch?v=_OUtDL7TMyY",
+   "title": "Moment Connection",
+   "by": "3DSteelLtd",
+   "len": "0:21",
+   "desc": "Portal Frame Moment Connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "oxE8X925l9A",
+   "url": "https://www.youtube.com/watch?v=oxE8X925l9A",
+   "title": "Tekla Structures Tutorial 94 | How to create 1 Sided Moment Connection in Tekla",
+   "by": "Gani sk",
+   "len": "15:05",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 94 | How to create ...Okay that's it about how to create one sided beam to column flange moment connection in tecla structures if you like this video ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  }
+ ],
  "all": [
   {
-   "src": "bilibili",
-   "id": "BV1b7XLYwEQ6",
-   "url": "https://www.bilibili.com/video/BV1b7XLYwEQ6",
-   "title": "Tekla节点插件视频教程-ST908屋面梁端板对接",
-   "by": "Tekla石头哥",
-   "len": "1:49",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": true,
    "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
    ]
   },
   {
-   "src": "bilibili",
-   "id": "BV1R94y1Y7sw",
-   "url": "https://www.bilibili.com/video/BV1R94y1Y7sw",
-   "title": "Tekla节点插件视频教程-ST614通风气楼",
-   "by": "Tekla石头哥",
-   "len": "2:46",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
+   "src": "youtube",
+   "id": "lH9ObJAzCLk",
+   "url": "https://www.youtube.com/watch?v=lH9ObJAzCLk",
+   "title": "TEKLA 25 Practice 4 Moment Connection",
+   "by": "Tawatchai Pinpiti",
+   "len": "38:48",
+   "desc": "Create Weld access hole for moment connection.",
+   "names_component": true,
    "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection"
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
    ]
   },
   {
-   "src": "bilibili",
-   "id": "BV1jw411z7bh",
-   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
-   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
-   "by": "Tekla石头哥",
+   "src": "youtube",
+   "id": "e7HeY6zEUOA",
+   "url": "https://www.youtube.com/watch?v=e7HeY6zEUOA",
+   "title": "MOMENT CONNECTION REV 1",
+   "by": "Kannan Nagarajan",
+   "len": "2:35",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vpC15H46HVE",
+   "url": "https://www.youtube.com/watch?v=vpC15H46HVE",
+   "title": "LUSAS Webinar recording: \"Connecting AI agents to LUSAS\"",
+   "by": "LUSAS",
+   "len": "1:01:34",
+   "desc": "Watch the first in our series of webinar recordings about \"Using AI with LUSAS\" to see how the LUSAS MCP Server brings AI ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LFCFnVuzbok",
+   "url": "https://www.youtube.com/watch?v=LFCFnVuzbok",
+   "title": "BAWAL! JUDGMENTAL KA BA? | EAT BULAGA | Sep. 11, 2024",
+   "by": "Eat Bulaga TVJ",
+   "len": "32:23",
+   "desc": "Dabarkads, make sure to follow us on our OFFICIAL Social Media Accounts para connected ka sa Eat Bulaga, 24/7! FACEBOOK: ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection (181)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5qBj-iJra7c",
+   "url": "https://www.youtube.com/watch?v=5qBj-iJra7c",
+   "title": "Tekla Structures explained",
+   "by": "Tekla Software",
+   "len": "14:46",
+   "desc": "Tekla Structures is a Building Information Modeling (BIM) software used in the construction and infrastructure industries. It allows ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lj6I0DY9IOU",
+   "url": "https://www.youtube.com/watch?v=lj6I0DY9IOU",
+   "title": "Tekla Open API (Tekla Structures) — Build Model Object Viewer App V2 | C# Showcase",
+   "by": "M Alvin Maulana",
+   "len": "1:07",
+   "desc": "Experience the upgraded Model Object Viewer App V2 for Tekla Structures — a faster, smarter, and more powerful way to inspect ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AW6vJ3hw7J8",
+   "url": "https://www.youtube.com/watch?v=AW6vJ3hw7J8",
+   "title": "ARE11: Tekla Custom Component Connection",
+   "by": "ARE11 Steel Detailing",
+   "len": "44:21",
+   "desc": "Learn how to create a parametric custom component connection between a Beam and a Column.",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e-cXZgMK24c",
+   "url": "https://www.youtube.com/watch?v=e-cXZgMK24c",
+   "title": "Custom Components  - Adding Bindings in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:21",
+   "desc": "This month we take our custom components and start to add bindings to the different model objects. In this video, we will cover ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p-4rEEUQQcA",
+   "url": "https://www.youtube.com/watch?v=p-4rEEUQQcA",
+   "title": "Custom Components in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:57",
+   "desc": "In this video we take a beginning look at creating your own custom components in Tekla Structures. There are four \"types\" ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IeJvrAiJEq8",
+   "url": "https://www.youtube.com/watch?v=IeJvrAiJEq8",
+   "title": "Tekla Structures for Steel and Miscellaneous Detailing",
+   "by": "Tekla Software",
+   "len": "48:36",
+   "desc": "Tekla Structures, the most advanced building information modeling (BIM) software on the market, enables highly effective ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GimNc1SLuu0",
+   "url": "https://www.youtube.com/watch?v=GimNc1SLuu0",
+   "title": "Getting Started: The User Interface - Tekla Structures",
+   "by": "Tekla Software",
+   "len": "7:38",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "n_D4oUbPM6A",
+   "url": "https://www.youtube.com/watch?v=n_D4oUbPM6A",
+   "title": "Getting Started: Starting Tekla for the First Time - Tekla Structures",
+   "by": "Tekla Software",
+   "len": "6:32",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AMG6-7VMmIk",
+   "url": "https://www.youtube.com/watch?v=AMG6-7VMmIk",
+   "title": "Custom Components  - Getting Started with Formulas in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "17:28",
+   "desc": "In this month's tips and tricks we continue with discussing ways to make your custom components more intelligent. We look at ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YOkMbBQCRnQ",
+   "url": "https://www.youtube.com/watch?v=YOkMbBQCRnQ",
+   "title": "Get Your Beam to the Right Height in Tekla Structures - Column Levels, End Offsets, Inquiry",
+   "by": "Tekla Instructor",
+   "len": "6:48",
+   "desc": "Your beam is in the wrong place, and you can already see it: it is lying on the ground between the columns instead of spanning ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tOyY3dZA9po",
+   "url": "https://www.youtube.com/watch?v=tOyY3dZA9po",
+   "title": "Tekla Structures Basic Training (Day 1 AM)",
+   "by": "The How's of Tekla Structures",
+   "len": "1:49:51",
+   "desc": "This video shows how to start using Tekla Structures. This is an actual training session (unedited). 1 of 8 Videos It can be applied ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cAT26xkrpK0",
+   "url": "https://www.youtube.com/watch?v=cAT26xkrpK0",
+   "title": "Tekla Structures US Complete Project 3 with Design drawings",
+   "by": "Gani sk",
+   "len": "3:20:48",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures US ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jOCT5iaps9E",
+   "url": "https://www.youtube.com/watch?v=jOCT5iaps9E",
+   "title": "BIM Publisher для выгрузки модели для работы со смежными отделами или заказчиками",
+   "by": "Tekla Software",
+   "len": "5:08",
+   "desc": "Как организовать регулярную (например, ночью) выгрузку всей модели, чтобы сотрудники оперативно нашли информацию ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SYlE6LREAI4",
+   "url": "https://www.youtube.com/watch?v=SYlE6LREAI4",
+   "title": "Boobay at tekla nag ka pikon nga ba,  bakit nag mura si tekla??  The boobay and tekla show",
+   "by": "#REGGAE",
+   "len": "1:13",
+   "desc": "Totoong nang yari sa taping,! #GMA#theboobayNteklashow!",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5W17SXMERxA",
+   "url": "https://www.youtube.com/watch?v=5W17SXMERxA",
+   "title": "THE LEGEND OF ZELDA BREATH OF THE WILD Part 181: Riju - The young, hot queen of the Gerudo",
+   "by": "Domtendo",
+   "len": "31:20",
+   "desc": "THE LEGEND OF ZELDA BREATH OF THE WILD [German ♦ Blind ♦ 100% ♦ Switch Version ♦ 1440p@60FPS] Part 181: Riju - The Young, Hot ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "usL8zy6dUeM",
+   "url": "https://www.youtube.com/watch?v=usL8zy6dUeM",
+   "title": "SOLIDWORKS 2018 Part : M10 WINGNUT | WINGNUT SOLIDWORKS 2018",
+   "by": "Harikrushna Dodiya",
+   "len": "3:13",
+   "desc": "What's New in SOLIDWORKS 2018 Part : M10 WINGNUT | SOLIDWORKS 2018 WINGNUT SOLIDWORKS , WINGNUT in ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FkHft-QRHD0",
+   "url": "https://www.youtube.com/watch?v=FkHft-QRHD0",
+   "title": "How to create grids and elevations in Revit | Beginner level | Part 1 | Steel detailing in Revit BIM",
+   "by": "The Alpha tamil",
+   "len": "4:53",
+   "desc": "Watch our other videos:- How to find the deleted objects between IFA and IFF in tekla structures? | IFC change management ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6CfwovnAYUs",
+   "url": "https://www.youtube.com/watch?v=6CfwovnAYUs",
+   "title": "Short Information on Shear and Moment Connection",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "0:31",
+   "desc": "Shorts For further training: https://www.tek1.com.au/category/tekla-tutorials/ https://www.tek1.com.au/category/steel-detailing/ ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aJEXbLeZVKI",
+   "url": "https://www.youtube.com/watch?v=aJEXbLeZVKI",
+   "title": "Use CET.SteelConnDesign V1.1 and Tekla to Design a Beam to Column Flange Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:31",
+   "desc": "Download link: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.1 CET.SteelConnDesign is a free, cutting-edge ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zq57tVq8WfA",
+   "url": "https://www.youtube.com/watch?v=zq57tVq8WfA",
+   "title": "create welded column or peb column in Tekla",
+   "by": "RRSM NATURE",
+   "len": "10:16",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7HTtC26SPtM",
+   "url": "https://www.youtube.com/watch?v=7HTtC26SPtM",
+   "title": "Tekla modelling series 3  Clip angles manual",
+   "by": "mohammad madu",
+   "len": "20:01",
+   "desc": "Clip angles beam to column manual design connection.",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mSadxBSb5kM",
+   "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+   "title": "Tekla Structures Tutorial 59 | How to Create Stub Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:35",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 59 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KjVq15XQcsA",
+   "url": "https://www.youtube.com/watch?v=KjVq15XQcsA",
+   "title": "Tekla Structure Tutorial-3 How to Create Column, Beam, Circle plate & Bent Plate in Tekla",
+   "by": "#FACE EDUCATION",
+   "len": "13:16",
+   "desc": "How to Create Column, Beam, Circle plate & Bent Plate in Tekla A column is a vertical structural member intended to transfer a ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "P1KZ-OdbZ_w",
+   "url": "https://www.youtube.com/watch?v=P1KZ-OdbZ_w",
+   "title": "02 Baseplate with Anchor Rod (Tekla V.20)",
+   "by": "Designer Ndeso",
+   "len": "11:06",
+   "desc": "Panduan Baseplate with Anchor Rod.",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tueicHv6FTM",
+   "url": "https://www.youtube.com/watch?v=tueicHv6FTM",
+   "title": "Moment Connection - Tekla Custom Component",
+   "by": "BIMstudio",
+   "len": "8:13",
+   "desc": "Fully intelligent custom component for US moment connection. Visit our websites for more information. Website: ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MrhM4X9opLo",
+   "url": "https://www.youtube.com/watch?v=MrhM4X9opLo",
+   "title": "Shear plate (146) connection part 1| column flange to beam connection | fin plate connection |",
+   "by": "#FACE EDUCATION",
+   "len": "20:09",
+   "desc": "My video is about tekla 3d modeling and drawing.Tekla Structures is a building information modeling software able to model ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KpOJx9yZanY",
+   "url": "https://www.youtube.com/watch?v=KpOJx9yZanY",
+   "title": "Use CET.SteelConnDesign V1.2 and Tekla to Design Column Transverse Stiffener in  Moment Connection",
+   "by": "CivilEngrTools",
    "len": "5:27",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
+   "desc": "Download: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.2 Limitations: Only supports full length transfer ...",
+   "names_component": true,
    "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "moment connection (181) tekla"
+    "Tekla moment connection component column flange"
    ]
   },
   {
-   "src": "bilibili",
-   "id": "BV1u7XLYwEfr",
-   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
-   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
-   "by": "Tekla石头哥",
-   "len": "3:5",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
+   "src": "youtube",
+   "id": "_OUtDL7TMyY",
+   "url": "https://www.youtube.com/watch?v=_OUtDL7TMyY",
+   "title": "Moment Connection",
+   "by": "3DSteelLtd",
+   "len": "0:21",
+   "desc": "Portal Frame Moment Connection.",
+   "names_component": true,
    "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "moment connection (181) tekla"
+    "Tekla moment connection component column flange"
    ]
   },
   {
-   "src": "bilibili",
-   "id": "BV15M4y1K7J5",
-   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
-   "title": "Tekla节点插件视频教程-ST613女儿墙",
-   "by": "Tekla石头哥",
-   "len": "3:25",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
+   "src": "youtube",
+   "id": "oxE8X925l9A",
+   "url": "https://www.youtube.com/watch?v=oxE8X925l9A",
+   "title": "Tekla Structures Tutorial 94 | How to create 1 Sided Moment Connection in Tekla",
+   "by": "Gani sk",
+   "len": "15:05",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 94 | How to create ...Okay that's it about how to create one sided beam to column flange moment connection in tecla structures if you like this video ...",
+   "names_component": true,
    "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection"
+    "Tekla moment connection component column flange"
    ]
   },
   {
-   "src": "bilibili",
-   "id": "BV1bA411e7Hi",
-   "url": "https://www.bilibili.com/video/BV1bA411e7Hi",
-   "title": "kokia-moment（瞬间）-K姐现场演奏（录音）",
-   "by": "婀娜de多姿",
-   "len": "6:37",
-   "desc": "西子喇叭花凯明功放乐明解码",
+   "src": "youtube",
+   "id": "MYq5aC7giHw",
+   "url": "https://www.youtube.com/watch?v=MYq5aC7giHw",
+   "title": "How to create Beam to Beam #steel Connection in #tekla Structure Two side clip angle #civil #shorts",
+   "by": "Civil Cube",
+   "len": "1:15",
+   "desc": "How to create two side clip angle connection in Tekla structure | Tekla tutorials for beginners | Tekla steel modelling and detailing ...",
    "names_component": false,
    "queries": [
-    "tekla moment connection 181",
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1E64y1s79h",
-   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
-   "title": "Tekla节点插件视频教程-ST611A柱端板",
-   "by": "Tekla石头哥",
-   "len": "4:43",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1QL411E7mv",
-   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
-   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
-   "by": "Tekla石头哥",
-   "len": "2:29",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1C3411r7uk",
-   "url": "https://www.bilibili.com/video/BV1C3411r7uk",
-   "title": "Tekla节点插件视频教程-ST701吊车梁",
-   "by": "Tekla石头哥",
-   "len": "7:2",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1ZU4y1J799",
-   "url": "https://www.bilibili.com/video/BV1ZU4y1J799",
-   "title": "Tekla节点插件视频教程-ST611梁柱端板连接",
-   "by": "Tekla石头哥",
-   "len": "2:26",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1up4y1A7aE",
-   "url": "https://www.bilibili.com/video/BV1up4y1A7aE",
-   "title": "Tekla节点插件视频教程-ST209箱形主次梁节点",
-   "by": "Tekla石头哥",
-   "len": "6:0",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Pm4y1x7wv",
-   "url": "https://www.bilibili.com/video/BV1Pm4y1x7wv",
-   "title": "Tekla节点插件视频教程-ST012安全挂钩",
-   "by": "Tekla石头哥",
-   "len": "2:36",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1hw41197n4",
-   "url": "https://www.bilibili.com/video/BV1hw41197n4",
-   "title": "Takamine CTP-3 CoolTube™ Preamplifier",
-   "by": "北京天音琴行skymusic",
-   "len": "10:22",
-   "desc": "https://www.youtube.com/watch?v=aHDlNBObAUA\r\nTakamine 日产 CTP-3 CoolTube™ Preamplifier 拾音器使用说明",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1mu4y1t7uU",
-   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
-   "title": "Tekla节点插件视频教程-ST008预埋件",
-   "by": "Tekla石头哥",
-   "len": "3:6",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1N14y1S7N9",
-   "url": "https://www.bilibili.com/video/BV1N14y1S7N9",
-   "title": "111-极简工具（Tekla调图插件）-栓钉标注",
-   "by": "极简工具",
-   "len": "0:17",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1g84WzNEN1",
-   "url": "https://www.bilibili.com/video/BV1g84WzNEN1",
-   "title": "Tekla节点插件视频教程-ST014单轨吊支座",
-   "by": "Tekla石头哥",
-   "len": "2:8",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1UN4y1V7pX",
-   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
-   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
-   "by": "一帆公子",
-   "len": "2:8",
-   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV15y4y1t75d",
-   "url": "https://www.bilibili.com/video/BV15y4y1t75d",
-   "title": "Tekla Grasshopper Connection Application",
-   "by": "Softy9035693",
-   "len": "3:26",
-   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1R44y1P7iE",
-   "url": "https://www.bilibili.com/video/BV1R44y1P7iE",
-   "title": "深化技巧之【自动连接设置】",
-   "by": "果芯数创",
-   "len": "4:15",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1yzmeYcE6e",
-   "url": "https://www.bilibili.com/video/BV1yzmeYcE6e",
-   "title": "MST 导入 GRida 和Tekla",
-   "by": "攻城狮是枪迷",
-   "len": "10:27",
-   "desc": "本视频介绍MST模型文件，导入GRida和Tekla的一些方法和注意事项，以供各位工程师参考，欢迎大家交流。",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "tekla.com",
-   "id": "https://videos.trimble.com/library/categories/tekla",
-   "url": "https://videos.trimble.com/library/categories/tekla",
-   "title": "Webinars",
-   "by": "Tekla",
-   "len": "",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection 181",
-    "tekla 181 connection",
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1zM4y157S6",
-   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
-   "title": "Tekla节点插件视频教程-ST708系杆节点",
-   "by": "Tekla石头哥",
-   "len": "10:12",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV12D4y1h7M9",
-   "url": "https://www.bilibili.com/video/BV12D4y1h7M9",
-   "title": "梁梁铰接184号节点",
-   "by": "tekla文远",
-   "len": "12:34",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1tQ4y127aF",
-   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
-   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
-   "by": "Tekla石头哥",
-   "len": "4:14",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Ddk7Y2E6m",
-   "url": "https://www.bilibili.com/video/BV1Ddk7Y2E6m",
-   "title": "Tekla节点插件视频教程-ST819&820 天沟托架节点套件",
-   "by": "Tekla石头哥",
-   "len": "5:22",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1fq4y1D7W3",
-   "url": "https://www.bilibili.com/video/BV1fq4y1D7W3",
-   "title": "Tekla节点插件视频-ST802墙面檩条",
-   "by": "Tekla石头哥",
-   "len": "10:0",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Co4y1B7AG",
-   "url": "https://www.bilibili.com/video/BV1Co4y1B7AG",
-   "title": "Tekla2022 最新版本讲解片段",
-   "by": "Tekla插件商店",
-   "len": "32:36",
-   "desc": "联系我们 小鱼老师：18920129397   小V老师：18920159397",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1h5411Q75S",
-   "url": "https://www.bilibili.com/video/BV1h5411Q75S",
-   "title": "Tekla二次开发插件---自动连接",
-   "by": "Tekla石头哥",
-   "len": "15:41",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Pg411j7qY",
-   "url": "https://www.bilibili.com/video/BV1Pg411j7qY",
-   "title": "Tekla节点插件视频教程-ST506栏杆与梁连接",
-   "by": "Tekla石头哥",
-   "len": "2:52",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1vf4y1o7Kg",
-   "url": "https://www.bilibili.com/video/BV1vf4y1o7Kg",
-   "title": "2022.07.13  如何用TEKLA出锚栓图",
-   "by": "钢刀VIP虫",
-   "len": "15:34",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1ny4y1L7QG",
-   "url": "https://www.bilibili.com/video/BV1ny4y1L7QG",
-   "title": "Tekla节点插件视频-ST708A系杆节点",
-   "by": "Tekla石头哥",
-   "len": "3:53",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1iy4y1L7sW",
-   "url": "https://www.bilibili.com/video/BV1iy4y1L7sW",
-   "title": "TEKLA插件视频教程-ST814门柱",
-   "by": "Tekla石头哥",
-   "len": "3:3",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务 \nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书  \n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1eL4y1e7wa",
-   "url": "https://www.bilibili.com/video/BV1eL4y1e7wa",
-   "title": "Tekla节点插件视频教程-ST502&503楼梯节点",
-   "by": "Tekla石头哥",
-   "len": "18:5",
-   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
-   "names_component": false,
-   "queries": [
-    "tekla 181 connection"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1AQ4y1J7vq",
-   "url": "https://www.bilibili.com/video/BV1AQ4y1J7vq",
-   "title": "请介绍一下teleport组件及其使用场景",
-   "by": "AI人工智能来了",
-   "len": "3:36",
-   "desc": "领取代码笔记资料：关注威❤ 公众号：【学习路线】- 点击【领取资料】即可！",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Sx4y1k7Vn",
-   "url": "https://www.bilibili.com/video/BV1Sx4y1k7Vn",
-   "title": "「黑胶唱片」Death《A Moment Of Clarity》Hi-Res无损录音",
-   "by": "唱片旋转一小时",
-   "len": "7:24",
-   "desc": "欢迎聆听！音频文件、封面等图片请前往置顶评论获取、查看‍(=・ω・=)\nUP本人比较喜欢密纹唱片带来的“实体感”，喜欢盯着唱片悠悠旋转的过程(≖ ◡ ≖✿)\n但因为播放流程太麻烦，遂决定把唱片播放的过程数字化记录下来（￣▽￣）\nUP偏好金属乐和游戏、影视配乐，如果恰好有你喜欢的音乐，那我们真的太有缘份了捏✿ヽ(°▽°)ノ✿",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1YjMw6UEYB",
-   "url": "https://www.bilibili.com/video/BV1YjMw6UEYB",
-   "title": "A Moment They Couldn't Resist [AMV] Medaka x Mona",
-   "by": "Mastah_ID",
-   "len": "1:32",
-   "desc": "动漫: Medaka Kuroiwa is Impervious to My Charms\n\n\n\nAMV: Mastah_ID\n歌曲: silent confession \n\n\n#Mastah_ID #AishWaveCH",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1xXT76jEsv",
-   "url": "https://www.bilibili.com/video/BV1xXT76jEsv",
-   "title": "One moment Changed Everything [AMV] Erika X Nagi",
-   "by": "Mastah_ID",
-   "len": "1:42",
-   "desc": "动漫: A Couple of Cuckoos\n\n\n\nAMV: Mastah_ID\n歌曲: Almost Yours (Alternate Version)\n\n\n#Mastah_ID #AishWaveCH",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded",
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV161421d7gx",
-   "url": "https://www.bilibili.com/video/BV161421d7gx",
-   "title": "【Uplifting Trance】Illitheas - Moments With You (Intro Mix)",
-   "by": "zb3018128",
-   "len": "5:45",
-   "desc": "标注的曲风不一定对，欢迎各位歌友在评论区留言指正或讨论 :-)\n曲名：Moments With You (Intro Mix)\n制作人：Illitheas\n发行日期：2016.10.21\n曲风：Uplifting Trance\n插画：行間 - 「帰離」（pixiv ID：104933454）\n封面随后上传到动态\n喜欢的话希望能点一个免费的赞，也欢迎观众老爷们点歌(*╹▽╹*)\n不过最近点歌密度较大，可能需要等较长时间o(╥﹏╥)o",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV12K411S7YN",
-   "url": "https://www.bilibili.com/video/BV12K411S7YN",
-   "title": "Catalinbread ECHOREC - Touch sensitive playing dynamics",
-   "by": "bili_20720269406",
-   "len": "14:57",
-   "desc": "https://www.youtube.com/watch?v=Lpsw_9pk5hc\nA demonstration of the Catalinbread ECHOREC in conjunction with the Catalinbread Dirty Little Secret showing the amazing touch-sensitive guitar-volume-sensitive qualities of them.\n\nGuitarist - Howard Gee\n\nFollow",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1GC4y1s7R2",
-   "url": "https://www.bilibili.com/video/BV1GC4y1s7R2",
-   "title": "TOKiMONSTA - Liva at ReConnect | Beatport Live",
-   "by": "JuneChoi",
-   "len": "61:9",
-   "desc": "www.youtube.com\nTOKiMONSTA - Liva at ReConnect | Beatport Live",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1LD421L7ay",
-   "url": "https://www.bilibili.com/video/BV1LD421L7ay",
-   "title": "Ollama wsarecv: An existing connection was forcibly closed by the remote host.",
-   "by": "nichengshiyong",
-   "len": "2:40",
-   "desc": "运行Ollama报错\nError: Post \"http://127.0.0.1:11434/api/chat\": read tcp 127.0.0.1:4292->127.0.0.1:11434: wsarecv: An existing connection was forcibly closed by the remote host.\n\n查看log文件\nserver.log\nCUDA error: out of memory\n\n退出守护进程和命令行窗口\n\n修改或者增加系统环境变量\nCUDA_VISI",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1oW421F7p8",
-   "url": "https://www.bilibili.com/video/BV1oW421F7p8",
-   "title": "很小众但是很强大的顶级延迟效果器 Source Audio Nemesis",
-   "by": "Choi5678",
-   "len": "1:1",
-   "desc": "Nemesis延迟是Source Audio三年来大量研究，持续试听以及工程上的成就。在巨大热情的驱动下，Source Audio的目标是创造一个强大，结构严谨，便于使用的延迟效果器，并且拥有无与伦比的音色，高灵活性以及独特的风格。Source Audio感到他们已经完成了这一目标——Nemesis涅墨西斯提供24种独特的效果，涵盖vintage磁带录音，模拟延迟高超的移调，倒置，滤波调制及节奏延迟。它还有128个预置特效，通过Neuro移动设备App深度编辑功能性等等等等。",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV13u41137JP",
-   "url": "https://www.bilibili.com/video/BV13u41137JP",
-   "title": "使用 Trimble Connect 与任何人共享您的Tekla Structures 模型",
-   "by": "Tekla软件",
-   "len": "8:57",
-   "desc": "通过将Tekla Structures模型链接到 Trimble Connect 项目，您可以通过公共链接共享数据，轻松与任何人共享您的模型和参考模型。使用此选项可与不属于您的项目且没有 Trimble Connect 帐户的用户共享模型或文件。电子邮件通知将发送给指定用户，以便他们可以访问模型和/或文件，并且知道链接的任何人都可以访问该信息，而无需登录 Trimble 帐户。",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV15V411c7tx",
-   "url": "https://www.bilibili.com/video/BV15V411c7tx",
-   "title": "MitiS - Moments ft. Adara -VastSky Remix- Melodic Dubstep",
-   "by": "丶dubstep",
-   "len": "4:17",
-   "desc": "https://www.youtube.com/watch?v=DTECpGB8tuc",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV17dE46sEM8",
-   "url": "https://www.bilibili.com/video/BV17dE46sEM8",
-   "title": "ContextForge 的信号，不是“又多一个 MCP server”。",
-   "by": "Tinker和你一起学AI",
-   "len": "0:36",
-   "desc": "ContextForge 的信号，不是“又多一个 MCP server”。\n\n更准确地说，它在给 MCP 工具生态补控制面：gateway、registry、proxy、discovery、governance、observability。\n\nREADME 写明它可以 federate MCP、A2A、REST/gRPC APIs，把 tools、agents、APIs 暴露成一个 unified endpoint。它还包含 Tools Gateway、Agent Gateway、API Gateway，",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1dgpP6hEJH",
-   "url": "https://www.bilibili.com/video/BV1dgpP6hEJH",
-   "title": "【ニコカラ】Crystal moment--KOTOKO",
-   "by": "ネコヤシキ",
-   "len": "4:58",
-   "desc": "自用",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1jr4y1W7DJ",
-   "url": "https://www.bilibili.com/video/BV1jr4y1W7DJ",
-   "title": "【第一键盘】Native Instruments推出KONTAKT的PLAYBOX乐器",
-   "by": "电子琴信息网",
-   "len": "12:0",
-   "desc": "Native Instruments\n详细介绍：https://www.cndzq.com/bbs/thread-415463-1-1.html",
-   "names_component": false,
-   "queries": [
-    "tekla moment connection flange plate welded"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1yU5bzVEiT",
-   "url": "https://www.bilibili.com/video/BV1yU5bzVEiT",
-   "title": "【钢琴】《Summer Pockets 夏日口袋》ED「Lasting Moment」/ 鈴木このみ",
-   "by": "HalcyonMusic官方",
-   "len": "5:54",
-   "desc": "谱子（限时免费）：https://mymusic.st/HalcyonMusic/277827\n网易云音频: https://music.163.com/song?id=2751494233\nApple Music / Spotify: https://lnkfi.re/halcyonLastingMoment\n---\n十分温柔的曲子。我弹第一段主歌和副歌的时候稍为放慢了一点。\n\n夏日口袋 OP: https://www.bilibili.com/video/BV1HKXWYrEWA/\n---\nTV An",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1tZ4y197ij",
-   "url": "https://www.bilibili.com/video/BV1tZ4y197ij",
-   "title": "(字幕)TK from 凛として時雨　film A moment live from egomaniac feedback tour 2021",
-   "by": "祭祀泪痕",
-   "len": "8:15",
-   "desc": "zaiko",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV16FhY6gEiP",
-   "url": "https://www.bilibili.com/video/BV16FhY6gEiP",
-   "title": "双排键原创作品《高光时刻Moment！》编曲/作曲：田抒可",
-   "by": "萧齐Hannah",
-   "len": "4:22",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1dwk2z1Egu",
-   "url": "https://www.bilibili.com/video/BV1dwk2z1Egu",
-   "title": "【搬运】CASIOPEA / 预告短片《FANTASTIC MOMENT》12月2日 新专辑《SUNSHINE & MOONLIGHT》发行",
-   "by": "CYuu_z",
-   "len": "2:42",
-   "desc": "原作者：HATSCHANNEL\n \nCASIOPEA / 预告短片《FANTASTIC MOMENT》\n选自 12 月 2 日发行新专辑《SUNSHINE & MOONLIGHT》\n \n四位乐手各自鲜明的个性与压倒性演奏技巧融为一体，合奏光彩熠熠、层次深邃！\n第 5 期新生 CASIOPEA，万众期待的第二张专辑\n《SUNSHINE & MOONLIGHT》，2026 年 12 月 2 日正式发售！\n \n如同骄阳一般耀眼充沛的能量音色，与如月色般凝练共情的旋律交织相融！CASIOPEA，在融合乐版图镌刻崭",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1B3yGzbEE6",
-   "url": "https://www.bilibili.com/video/BV1B3yGzbEE6",
-   "title": "记忆倒行（with Jer ）-SupperMoment/2026/11/21/澳门",
-   "by": "国际知名可爱多",
-   "len": "5:24",
-   "desc": "suppermoment/20261121/谢谢你啊！世界/澳门站",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV14a411A7wd",
-   "url": "https://www.bilibili.com/video/BV14a411A7wd",
-   "title": "そこに鳴る  Lament moment【Official Music Video】Sokoninaru",
-   "by": "Tim_Juan",
-   "len": "3:26",
-   "desc": "https://www.youtube.com/watch?v=42_iKLtRNGE\ndirector : 木村和亮（this is the end）\n__________________________________\n2020.10.7 release!!\nそこに鳴る「超越」\n初回限定盤（CD＋DVD） KOGS-222 / 全9曲 / ￥3,200（税抜価格）+ tax\n通常盤（CD） KOGA-222 / ￥2,400（税抜価格）+ tax\n\nそこに鳴るの記念すべき1stフルアルバム！",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1YA8n6dEa7",
-   "url": "https://www.bilibili.com/video/BV1YA8n6dEa7",
-   "title": "Hausdorff 矩问题 (Hausdorff moment problem)",
-   "by": "我真的不会代数",
-   "len": "15:14",
-   "desc": "参考文献：Hausdorff, F. Summationsmethoden und Momentfolgen. I, II [Summability methods and moment sequences. I, II]. Mathematische Zeitschrift, 1921, 9: 74–109 (I), 280–299 (II).",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1gVUgBNEuF",
-   "url": "https://www.bilibili.com/video/BV1gVUgBNEuF",
-   "title": "昶旻 - Moment（继承者们）OST",
-   "by": "Benlong龍",
-   "len": "4:4",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1tv4y1W7p4",
-   "url": "https://www.bilibili.com/video/BV1tv4y1W7p4",
-   "title": "John Coltrane - Moment's Notice - Head And Solo Transcription w_Chord Changes",
-   "by": "架子鼓战神",
-   "len": "9:15",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "moment connection (181) tekla"
+    "Tekla moment connection component column flange"
    ]
   }
  ]
