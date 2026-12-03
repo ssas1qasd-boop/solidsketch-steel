@@ -1,0 +1,47 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "anchors": 4,
+    "ext": 120,
+    "s14": "web",
+    "side": 60,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "HEA200 column, Tekla web stiffeners with the v69 anchor layout (4 anchors, ext 120, side 60: the Bolts 1014 counts left blank).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_v69layout_hea200_web",
+ "pageErrors": []
+}

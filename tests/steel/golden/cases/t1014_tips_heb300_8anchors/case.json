@@ -1,0 +1,53 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "bdel": "5",
+    "bnx": 3,
+    "bny": 3,
+    "bolt": 20,
+    "bpx": 250,
+    "bpy": 200,
+    "fsh": 200,
+    "fst": 12,
+    "s14": "tips",
+    "t": 25,
+    "wsh": 200
+   }
+  ]
+ ],
+ "description": "HEB300 column, flange plates 4 pcs at the flange tips (12 thick, 200 high) and web plates closing the H (10 thick, 200 high), 3 x 3 anchors M20 at 250 / 200 with the centre one deleted.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB300",
+    "rAng": 0
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_tips_heb300_8anchors",
+ "pageErrors": []
+}

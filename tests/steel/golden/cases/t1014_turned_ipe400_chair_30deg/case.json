@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "bex": 60,
+    "bey": 45,
+    "bnx": 3,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": "220 220",
+    "bpy": 150,
+    "s14": "chair",
+    "t": 25,
+    "wc1": 30,
+    "wc2": 40,
+    "wst": 12,
+    "wsw": 100
+   }
+  ]
+ ],
+ "description": "IPE400 column turned 30 deg in plan, chair plates, 3 x 2 anchors M24 at 3*170 / 150 (uneven spacing list), web stiffeners 12.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rAng": 30
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_turned_ipe400_chair_30deg",
+ "pageErrors": []
+}

@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "bex": 40,
+    "bey": 40,
+    "bnx": 4,
+    "bny": 2,
+    "bolt": 16,
+    "bpx": 90,
+    "bpy": 120,
+    "fsc": 30,
+    "fsh": 140,
+    "fst": 12,
+    "s14": "chair",
+    "t": 16,
+    "wsh": 140,
+    "wsw": 80
+   }
+  ]
+ ],
+ "description": "HEB160 column, chair plates (12 thick, 140 high, chamfer 30) at the end of 80 wide web stiffeners, 4 x 2 anchors M16 at 90 / 120, edges 40.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB160",
+    "rAng": 0
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_odd_heb160_chair",
+ "pageErrors": []
+}

@@ -15,6 +15,7 @@ import kotlin.math.abs
 import kotlin.math.cos
 import kotlin.math.floor
 import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.sin
 import kotlin.math.sqrt
 
@@ -28,6 +29,7 @@ object FamBP {
     /** v54 L15798: the live definition. */
     fun gen(x: FamCtx) {
         if (FamT71.applies(x) && FamT71.gen(x)) return   // v70 T71: column on a beam (web/v70/t71.js)
+        if (x.conn?.type == "T1014" && (x.s("s14") == "web" || x.s("s14") == "chair" || x.s("s14") == "tips") && bp1014(x)) return   // v70 T1014 (web/v70/t1014.js)
         val m = Joints.mf(x.a, x.profiles); val vert = abs(m.a.z) > 0.8; val round = x.s("shape") == "round" || m.kind == "O"
         if ((x.s("awith") == "rods" || x.s("gorder") == "tekla") && vert && !round && !x.t("bearing")) return bp70(x, m)   // v70 C01 / C16
         if (!vert || round || x.t("bearing") || !(x.n("gx") > 0 || x.n("gy") > 0 || x.n("gt") > 0 || x.n("cast") > 0 || x.n("pw") > 0)) return bp22(x)
@@ -168,6 +170,68 @@ object FamBP {
     }
 
     /** v69 `X.out.parts.push({name: 'ANCHOR BOLTS', bolts: {pts, ax, d: q.bolt, n, grade, L: round(anch + t + 2.6·bolt)}})`. */
+    // ---------- v70 T1014 (web/v70/t1014.js, docs/steel/PARITY.md "T1014"): Tekla's Stiffeners and Bolts tabs ----------
+    private fun raw14(x: FamCtx, k: String): String? { val e = x.q[k] as? JsonPrimitive ?: return null; return e.contentOrNull?.takeIf { it.isNotEmpty() } }
+    private fun num14(x: FamCtx, k: String, d: Double): Double { val s = raw14(x, k) ?: return d; val e = x.q[k] as JsonPrimitive
+        val v = if (e.isString) com.solidsketchapp.steel.model.StGrid.jsNumber(s) else (s.toDoubleOrNull() ?: Double.NaN); return if (v.isFinite()) v else d }
+    /** The web's list14: "177.8 177.8" or "3*60"; n - 1 spacings, padded with the last one, or all = dflt. */
+    private fun list14(s: String?, n: Int, dflt: Double): List<Double> {
+        val out = ArrayList<Double>()
+        for (tok in (s ?: "").trim().split(Regex("[\\s,]+"))) { if (tok.isEmpty()) continue
+            val m = Regex("^(\\d+)\\*(-?\\d+(?:\\.\\d+)?)$").find(tok)
+            if (m != null) repeat(m.groupValues[1].toInt()) { out += m.groupValues[2].toDouble() } else tok.toDoubleOrNull()?.takeIf { it.isFinite() }?.let { out += it } }
+        if (out.isEmpty()) repeat(max(0, n - 1)) { out += dflt }
+        while (out.size < n - 1) out += out.last()
+        return out.take(max(0, n - 1))
+    }
+    private fun at14(sp: List<Double>): List<Double> { val r = arrayListOf(-sp.sum() / 2); for (s in sp) r += r.last() + s; return r }
+
+    /** Web gen14: false (v69 runs) when the column is not vertical, round or a bearing plate. */
+    private fun bp1014(x: FamCtx): Boolean {
+        val m = Joints.mf(x.a, x.profiles); if (abs(m.a.z) <= 0.8 || x.s("shape") == "round" || m.kind == "O" || x.t("bearing")) return false
+        val low = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
+        val o = low; val f = Joints.Frame3(o, xd, yd); val t = num14(x, "t", 20.0); val d = x.n("bolt").takeIf { it != 0.0 && !it.isNaN() } ?: 20.0
+        val l: Double; val w: Double; val pts = ArrayList<DoubleArray>()
+        if (num14(x, "bnx", 0.0) >= 1) { val nx = num14(x, "bnx", 2.0).toInt(); val ny = max(1, num14(x, "bny", 2.0).toInt())
+            val xs = at14(list14(raw14(x, "bpx"), nx, 100.0)); val ys = at14(list14(raw14(x, "bpy"), ny, 100.0))
+            for (xx in xs) for (yy in ys) pts += doubleArrayOf(xx, yy)
+            l = max(xs.last() + num14(x, "bex", 50.0), m.h / 2 + 10); w = max(ys.last() + num14(x, "bey", 50.0), m.b / 2 + 10) }
+        else { l = m.h / 2 + num14(x, "ext", 0.0); w = m.b / 2 + num14(x, "side", 0.0); val na = max(2, jsInt(x.n("anchors"))); val ax = m.h / 2 + num14(x, "ext", 0.0) * 0.55; val ay = max(m.b / 2 - 40, 50.0)
+            if (na == 2) { pts += doubleArrayOf(0.0, -ay); pts += doubleArrayOf(0.0, ay) } else {
+                for (sx in listOf(-1, 1)) for (sy in listOf(-1, 1)) pts += doubleArrayOf(sx * ax, sy * ay)
+                if (na >= 6) { pts += doubleArrayOf(0.0, -w + 45); pts += doubleArrayOf(0.0, w - 45) }; if (na >= 8) { pts += doubleArrayOf(-ax, 0.0); pts += doubleArrayOf(ax, 0.0) } } }
+        x.cut(x.aId, Joints.box3(o, xd, yd, -l * 4, l * 4, -w * 4, w * 4, -1000.0, t))
+        val anch = num14(x, "anch", 300.0); val bl = pts.map { f.p(it[0], it[1], t + 1.2 * d) }; val bb = x.group(bl, D3(0.0, 0.0, -1.0), d, t + anch)
+        x.plate("BASE PLATE", Joints.box3(o, xd, yd, -l, l, -w, w, 0.0, t), t, minus = bb.holes)
+        val info = linkedMapOf<String, JsonElement>("pts" to JsonArray(bb.pts.map { jsArr(it.x, it.y, it.z) }), "ax" to jsArr(bb.ax.x, bb.ax.y, bb.ax.z),
+            "d" to jsNum(d), "n" to jsNum(bl.size.toDouble()), "grade" to JsonPrimitive(x.s("grade")), "L" to jsNum(floor(anch + t + 2.6 * d + 0.5)))
+        x.parts += ConnPart("ANCHOR BOLTS", bb.pieces, JsonObject(info), group = bb)
+        val aw = x.n("a").takeIf { it != 0.0 && !it.isNaN() } ?: 6.0; x.weld("Column to base plate", aw, perim(x) * 1000)
+        // web stiffeners: on the web line, out from each flange's outer face; the top outer corner chamfered wc1 x wc2
+        val chair = x.s("s14") == "chair"; val ws = if (num14(x, "wsw", 0.0) > 0) num14(x, "wsw", 0.0) else l - m.h / 2
+        val wt = num14(x, "wst", 10.0); val wh = num14(x, "wsh", 150.0); val ft = num14(x, "fst", 10.0); val len = if (chair) ws - ft else ws
+        if (x.s("s14") != "tips" && len > 1 && wt > 0) for (sx in listOf(-1.0, 1.0)) { val fs = Joints.Frame3(f.p(sx * m.h / 2, 0.0, t), xd * sx, n)
+            val c1 = min(num14(x, "wc1", 20.0), len / 2); val c2 = min(num14(x, "wc2", 20.0), wh / 2)
+            x.plate("WEB STIFFENER", fs.poly(listOf(doubleArrayOf(0.0, 0.0), doubleArrayOf(len, 0.0), doubleArrayOf(len, wh - c2), doubleArrayOf(len - c1, wh), doubleArrayOf(0.0, wh)), -wt / 2, wt / 2), wt)
+            x.weld("Web stiffener to column and plate", min(aw, floor(0.7 * wt * 10) / 10), 2 * (len + wh)) }
+        // chair plates: parallel to the flanges, their outer face at the web stiffeners' end; both top corners chamfered
+        if (chair && ft > 0) { val fb = if (num14(x, "fsb", 0.0) > 0) num14(x, "fsb", 0.0) else 2 * w; val fh = num14(x, "fsh", 150.0); val c = minOf(num14(x, "fsc", 25.0), fb / 4, fh / 2)
+            for (sx in listOf(-1.0, 1.0)) { val fc = Joints.Frame3(f.p(sx * (m.h / 2 + ws - ft / 2), 0.0, t), yd, n)
+                x.plate("CHAIR PLATE", fc.poly(listOf(doubleArrayOf(-fb / 2, 0.0), doubleArrayOf(fb / 2, 0.0), doubleArrayOf(fb / 2, fh - c), doubleArrayOf(fb / 2 - c, fh), doubleArrayOf(-fb / 2 + c, fh), doubleArrayOf(-fb / 2, fh - c)), -ft / 2, ft / 2), ft)
+                x.weld("Chair plate to stiffener and plate", min(aw, floor(0.7 * ft * 10) / 10), 2 * (fb + fh)) } }
+        // flange plates 4 pcs: at the flange tips, out from each flange's outer face to the plate end; the top outer corner chamfered
+        // with the flange plates 4 pcs, the web plates close the H between the flange tips (parallel to the web; both top corners chamfered)
+        if (x.s("s14") == "tips" && wt > 0) { val xl = m.h / 2 - m.tf; val c1 = min(num14(x, "wc1", 20.0), xl / 2); val c2 = min(num14(x, "wc2", 20.0), wh / 2)
+            for (sy in listOf(-1.0, 1.0)) { val fw = Joints.Frame3(f.p(0.0, sy * (m.b / 2 - wt / 2), t), xd, n)
+                x.plate("WEB STIFFENER", fw.poly(listOf(doubleArrayOf(-xl, 0.0), doubleArrayOf(xl, 0.0), doubleArrayOf(xl, wh - c2), doubleArrayOf(xl - c1, wh), doubleArrayOf(-xl + c1, wh), doubleArrayOf(-xl, wh - c2)), -wt / 2, wt / 2), wt)
+                x.weld("Web plate to column and plate", min(aw, floor(0.7 * wt * 10) / 10), 2 * (2 * xl + wh)) } }
+        if (x.s("s14") == "tips" && ft > 0) { val fh = num14(x, "fsh", 150.0); val fl = l - m.h / 2; val c = minOf(num14(x, "fsc", 25.0), fl / 2, fh / 2)
+            if (fl > 1) for (sx in listOf(-1.0, 1.0)) for (sy in listOf(-1.0, 1.0)) { val ftf = Joints.Frame3(f.p(sx * m.h / 2, sy * (m.b / 2 - ft / 2), t), xd * sx, n)
+                x.plate("FLANGE PLATE", ftf.poly(listOf(doubleArrayOf(0.0, 0.0), doubleArrayOf(fl, 0.0), doubleArrayOf(fl, fh - c), doubleArrayOf(fl - c, fh), doubleArrayOf(0.0, fh)), -ft / 2, ft / 2), ft)
+                x.weld("Flange plate to column and plate", min(aw, floor(0.7 * ft * 10) / 10), 2 * (fl + fh)) } }
+        return true
+    }
+
     private fun anchors(x: FamCtx, b: BoltGroup, nb: Int) {
         val info = linkedMapOf<String, JsonElement>("pts" to JsonArray(b.pts.map { jsArr(it.x, it.y, it.z) }), "ax" to jsArr(b.ax.x, b.ax.y, b.ax.z),
             "d" to jsNum(x.n("bolt")), "n" to jsNum(nb.toDouble()), "grade" to JsonPrimitive(x.s("grade")), "L" to jsNum(floor(x.n("anch") + x.n("t") + 2.6 * x.n("bolt") + 0.5)))

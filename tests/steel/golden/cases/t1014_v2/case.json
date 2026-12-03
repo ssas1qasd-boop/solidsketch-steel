@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "bex": 50.8,
+    "bey": 50.8,
+    "bnx": 4,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 177.8,
+    "bpy": 177.8,
+    "fsb": 279.4,
+    "fsc": 50.8,
+    "fsh": 152.4,
+    "fst": 6.35,
+    "s14": "chair",
+    "t": 12.7,
+    "tol": 7.9375,
+    "wc1": 50.8,
+    "wc2": 50.8,
+    "wsh": 152.4,
+    "wst": 6.35,
+    "wsw": 101.6
+   }
+  ]
+ ],
+ "description": "Video 2 (GTEllBic1K8, Gani sk, \"Stiffened base plate (1014)\", inch): W12X53 column (built-up BI306.3-8.76-253.9-14.6); Bolts 1\" (M24 here; tolerance 5/16\"), 4 lengthwise at 7\" (177.8), 2 widthwise at 7\", edges 2\" (50.8): plate 1/2\" (12.7) x 25\" x 11\"; web stiffeners (Web plates 1/4\") 6\" high (152.4), 4\" out (101.6), chamfer 2\" x 2\"; flange (chair) plates 1/4\", 11\" wide (279.4), 6\" high, chamfer 2\" (Gemini read + Bright Data 720p frames 5:40-11:40).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "BI306.3-8.76-253.9-14.6",
+    "rAng": 0
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_v2",
+ "pageErrors": []
+}

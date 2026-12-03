@@ -1,0 +1,15 @@
+T1014 · Stiffened base plate (1014) · video 2
+URL: https://www.youtube.com/watch?v=GTEllBic1K8 (Gani sk, inch)
+Read: Gemini pass 1 (read_v2_GTEllBic1K8.json) + Bright Data 720p frames 5:40 6:58 7:45 8:05 8:21 8:40 9:35 10:15 10:32 10:42 11:15 11:30 11:40
+(frames/bd_GTEllBic1K8_*.png: the ones kept), read by Claude.
+Member: W12X53 column ("Pick part", 2:04), then "Pick position" (2:07). Built-up BI306.3-8.76-253.9-14.6.
+Anchor rods (2:36-4:03): rod 1", nut 1", washer 1", grout 0. Hooked rods (the app's 1014 keeps v69's anchor bolts; rods are 1042's: see PARITY.md).
+Bolts (5:40): 1", Default, tolerance 5/16", thread in material Yes, Site, slotted holes; lengthwise 4 at 7", widthwise 2 at 7"; edges 2" all round.
+Parts (6:06, 11:40): Plate 1/2"; Web plates 1/4"; Horizontal plates 1/4" (Flange plates 4 pcs blank).
+Stiffeners (8:21): web stiffeners (row 2) 6" high, 4" out from the flange; chamfer 2" x 2" (the top outer corner).
+Stiffeners (10:42): + flange stiffeners (row 3) 11" wide, 6" high; the chamfers 2".
+3D (7:45-11:40): a web-line plate out from each flange (chamfered at the top outer corner), and from 8:40 a wide plate parallel to the
+flange at its end (both top corners chamfered): an anchor chair. Symbol green (2:09, 5:00, 6:58, 11:40). No warning.
+Result (t1014_v2): plate 12.7 x 635 x 279.4; 8 anchors M24 (1" -> M24) at x +-88.9 +-266.7, y +-88.9; web stiffeners 6.35 x 95.25 x 152.4
+(ending at the chair plate); chair plates 6.35 x 279.4 x 152.4; rule B 0.
+Not modelled: the "horizontal plates" (the small rectangle under the chair plate in the row 3 picture; its size fields are blank in the video).
