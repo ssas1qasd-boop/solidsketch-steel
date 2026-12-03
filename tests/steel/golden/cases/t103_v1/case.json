@@ -1,0 +1,71 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T103",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "bxc": 170.5,
+    "cb": 20,
+    "cols": 2,
+    "ct": 20,
+    "eh": 40,
+    "gap": 10,
+    "pitch": 60,
+    "pitchH": 60,
+    "posV": 0,
+    "refV": "Middle",
+    "rows": 3,
+    "side": -1,
+    "t": 12,
+    "tol": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (HOsDhP9gHtg, mm, values read from Apify HD frames 12:55-14:07 and a Gemini read): H-250X250X9X14 column flange and beam (built-up BI250-9-250-14, NOT catalog sections); Picture: gap 10, clearances 20 to the beam top and bottom flanges, the plate on the other side (side -1, 05:38); Parts: plate 12; Bolts (14:07): M20 8.8XOX, tolerance 2.00, site, Middle 0.00, 3 rows at 60, first bolt 170.50 from the column centre line, then 2 at 60, edge 40.00. Tekla warns \"Bolt edge distance of the bolt with id ... is too small\" without naming the part; our rule check (plates only, 1.5 d = 30) measures 31 / 40 / 45.5 in the plate and stays green: a recorded difference (HANDOFF.md, decisions taken without the owner).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "BI250-9-250-14"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     0,
+     6000,
+     7000
+    ],
+    "prof": "BI250-9-250-14"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t103_v1",
+ "pageErrors": []
+}

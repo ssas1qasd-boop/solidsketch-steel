@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T103",
+   [
+    0,
+    1
+   ],
+   {
+    "cb": 20,
+    "cols": 2,
+    "ct": 20,
+    "pitch": 70,
+    "pitchH": 60,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column flange, IPE300 beam skewed 10 deg in plan, clearances 20 / 20, 3 rows at 70, 2 columns at 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     1041.9,
+     5908.8,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t103_skew_hea300_ipe300_10deg",
+ "pageErrors": []
+}

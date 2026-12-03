@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T103",
+   [
+    0,
+    1
+   ],
+   {
+    "bxc": 190,
+    "cb": 20,
+    "ct": 20,
+    "pitch": 60,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column flange, IPE270 rafter at 10 deg, clearances 20 / 20, 3 rows at 60, first bolt 190 from the centre line.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     0,
+     6000,
+     8058
+    ],
+    "prof": "IPE270"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t103_sloped_hea300_ipe270_10deg",
+ "pageErrors": []
+}

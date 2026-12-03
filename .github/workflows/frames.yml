@@ -33,6 +33,7 @@ jobs:
         env:
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
         run: |
+          set -o pipefail
           mkdir -p out
           R=tools/video/frames_request.json
           comp=$(node -p "require('./$R').comp"); video=$(node -p "require('./$R').video"); q=$(node -p "require('./$R').q || 'hd720'")

@@ -90,7 +90,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.83 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 0.65 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -101,6 +101,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 12:10 | T2 | JIeF2Tmq_r4 | 4:10-6:10 / 10 s / 13 | hd | 0.70 | 0.6520 | 2.5722 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:38 | T27 | sgBzqi2n2Yg | 4:00-6:10 / 10 s / 14 | hd | 0.70 | 0.6560 | 3.2283 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:44 | T27 | osCPGIaVb_Y | 6:20-8:40 / 10 s / 15 | hd | 0.70 | 0.6000 | 3.8284 | 2026-11-28 - 2026-12-27 |
+| 2026-12-03 00:54 | T103 | HOsDhP9gHtg | 12:55-14:07 / 6 s / 13 | hd | 0.75 | 0.6520 | 0.6520 | 2026-12-03 - 2027-01-02 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
