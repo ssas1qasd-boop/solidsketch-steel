@@ -1,12 +1,12 @@
-# Emulator UI run 47143218803 (3ef390a)
+# Emulator UI run 47148372084 (e0adb3c)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
-- unit tests incl. UI golden (gate before the APK): failure
+- unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: success
-- connectedDebugAndroidTest exit code: 0 (200 s)
-- job time until this step: 829 s = 13.8 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (198 s)
+- job time until this step: 945 s = 15.8 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -20,27 +20,27 @@ Night mode: yes
 [ ] com.android.internal.systemui.navbar.gestural
 ```
 
-JUnit (unit + instrumented): 2 tests, 0 failed
+JUnit (unit + instrumented): 64 tests, 0 failed
 
 | step | ok | ms | message |
 |---|---|---|---|
-| start | ✓ | 2017 |  |
-| steel | ✓ | 5686 |  |
-| grid | ✓ | 6276 |  |
-| orbit | ✓ | 1201 |  |
-| pan | ✓ | 1105 |  |
-| zoom | ✓ | 1223 |  |
-| column | ✓ | 2590 |  |
-| properties_apply | ✓ | 5683 |  |
-| beam | ✓ | 2508 |  |
-| properties_modify | ✓ | 4095 |  |
-| catalog | ✓ | 3750 |  |
-| endplate_dialog | ✓ | 2238 |  |
-| endplate_pick | ✓ | 3308 |  |
-| cleat_dialog | ✓ | 5487 |  |
-| save_open | ✓ | 1333 |  |
-| portal_create | ✓ | 19146 |  |
-| portal_modify | ✓ | 25845 |  |
+| start | ✓ | 1737 |  |
+| steel | ✓ | 5699 |  |
+| grid | ✓ | 6123 |  |
+| orbit | ✓ | 1202 |  |
+| pan | ✓ | 1067 |  |
+| zoom | ✓ | 1248 |  |
+| column | ✓ | 2257 |  |
+| properties_apply | ✓ | 5028 |  |
+| beam | ✓ | 2346 |  |
+| properties_modify | ✓ | 3825 |  |
+| catalog | ✓ | 3285 |  |
+| endplate_dialog | ✓ | 2103 |  |
+| endplate_pick | ✓ | 3324 |  |
+| cleat_dialog | ✓ | 5824 |  |
+| save_open | ✓ | 1286 |  |
+| portal_create | ✓ | 19458 |  |
+| portal_modify | ✓ | 27120 |  |
 
 connected.log (end):
 ```
@@ -80,9 +80,9 @@ emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796313310910.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796314908433.json
 
-BUILD SUCCESSFUL in 3m 19s
+BUILD SUCCESSFUL in 3m 17s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
