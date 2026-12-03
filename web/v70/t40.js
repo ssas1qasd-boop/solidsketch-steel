@@ -24,7 +24,7 @@
     const bt = tab('Bolts'), grp = n => (bt.groups.find(g => g[0] === n) || [n, []])[1];
     const offG = (h, l) => [h, l.map(x => TKF('_' + x, x, { off: 'Not used by this component in SolidSketch' }))];
     TKD.T40 = { help: 'conn_40_help', tabs: [
-      { name: 'Picture', pic: 'knee', dims: [
+      { name: 'Picture', pic: 'apex', dims: [
         TKF('ext1', 'Top', { at: [80, 18], ph: '10', tip: 'End plate above the rafter top (at the column face)' }),
         TKF('ext2', 'Bottom', { at: [80, 82], ph: '15', tip: 'End plate under the haunch' }),
         TKF('epb', 'Width', { at: [50, 95], ph: 'auto', tip: 'End plate width (blank: the rafter flange + 20)' })] },
