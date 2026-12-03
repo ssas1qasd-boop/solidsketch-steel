@@ -470,7 +470,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** the Picture's -50 corner boxes (blank = 10 beyond the corners), Haunch prof 2 (the first profile is used for
   both), slotted holes (round holes are cut), haunch types other than Default, the Chamfers / Holes / Analysis tabs, members whose webs are
   not in the knee's plane (fall back to v69's mitre).
-- **Status:** pending the full suite and CI.
+- **Status:** full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4 off-baseline
+  lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; golden files changed 0); pending the emulator CI.
 
 ## T40 · Haunch (40): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `NIm2RdvRTJ0` (Mohamed Magdi, "07I Haunch 40 in Tekla Structures", 30:10, Tekla 2026, mm): IPE600 frame, haunch IPE200,
