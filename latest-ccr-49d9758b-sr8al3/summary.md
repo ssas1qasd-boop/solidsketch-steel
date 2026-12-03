@@ -1,12 +1,12 @@
-# Emulator UI run 47191259198 (5c41dfa)
+# Emulator UI run 47199647101 (c357e81)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: success
-- connectedDebugAndroidTest exit code: 0 (184 s)
-- job time until this step: 841 s = 14.0 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (157 s)
+- job time until this step: 1091 s = 18.2 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -24,23 +24,23 @@ JUnit (unit + instrumented): 64 tests, 0 failed
 
 | step | ok | ms | message |
 |---|---|---|---|
-| start | ✓ | 1691 |  |
-| steel | ✓ | 3646 |  |
-| grid | ✓ | 6678 |  |
-| orbit | ✓ | 1097 |  |
-| pan | ✓ | 1213 |  |
-| zoom | ✓ | 1257 |  |
-| column | ✓ | 2259 |  |
-| properties_apply | ✓ | 5505 |  |
-| beam | ✓ | 2265 |  |
-| properties_modify | ✓ | 4129 |  |
-| catalog | ✓ | 3503 |  |
-| endplate_dialog | ✓ | 2199 |  |
-| endplate_pick | ✓ | 3375 |  |
-| cleat_dialog | ✓ | 6444 |  |
-| save_open | ✓ | 1538 |  |
-| portal_create | ✓ | 17710 |  |
-| portal_modify | ✓ | 21812 |  |
+| start | ✓ | 1360 |  |
+| steel | ✓ | 3098 |  |
+| grid | ✓ | 4901 |  |
+| orbit | ✓ | 1292 |  |
+| pan | ✓ | 1049 |  |
+| zoom | ✓ | 1251 |  |
+| column | ✓ | 2264 |  |
+| properties_apply | ✓ | 4857 |  |
+| beam | ✓ | 2348 |  |
+| properties_modify | ✓ | 3879 |  |
+| catalog | ✓ | 3745 |  |
+| endplate_dialog | ✓ | 2090 |  |
+| endplate_pick | ✓ | 2833 |  |
+| cleat_dialog | ✓ | 5661 |  |
+| save_open | ✓ | 1349 |  |
+| portal_create | ✓ | 14487 |  |
+| portal_modify | ✓ | 18932 |  |
 
 connected.log (end):
 ```
@@ -80,9 +80,9 @@ emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796328413841.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796331171560.json
 
-BUILD SUCCESSFUL in 3m 3s
+BUILD SUCCESSFUL in 2m 35s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
