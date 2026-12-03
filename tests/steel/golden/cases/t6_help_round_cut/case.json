@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {
+    "ccr": 25,
+    "ccut": "round",
+    "cd": 120
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: \"Connection plate creates a round cut\" (radius 25 at the slot end), cut depth 120.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t6_help_round_cut",
+ "pageErrors": []
+}

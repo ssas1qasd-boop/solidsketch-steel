@@ -41,6 +41,7 @@ object FamSP {
 
     fun gen(x: FamCtx) {
         val b = x.b ?: throw IllegalStateException("not built")
+        if (FamT6.applies(x)) { FamT6.gen(x); return }
         when (x.s("kind")) { "stub" -> stub(x, b, x.bId!!); "angles" -> angles(x); else -> base(x) }
     }
 

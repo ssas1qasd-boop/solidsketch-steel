@@ -1,0 +1,11 @@
+T6 · Tube splice (6) · video 1
+URL: https://www.youtube.com/watch?v=_nhfBUY5IPw (Structural Arena, "How to Create a Tube Splice in Tekla Structures | Step-by-Step Tutorial", 15:26, mm, Tekla 2025 educational)
+Read: Bright Data 720p frames 1:30 4:00 6:30 9:30 12:30 and 4:40 5:20 14:40 (TIMES ledger 18:45 / 19:0x). No Gemini.
+Members (1:30 / 4:00): two hollow sections end to end on grid 1 (B - C), catalog search "TUBE" -> Tube splice (6), pick main then secondary.
+Target drawing (6:30 / 9:30 / 12:30, section B-B; 4:40 section A): connection plates 150 into each tube, 10 apart at the joint; 10 THK splice
+plates over / under them; per side 2 bolts along at 100, the first 60 from the joint, 55 to the plate end (233 from the joint to the end plate);
+4 across at 100 with 55 edges (205 + 205); "16 - 22 DIA HOLES FOR M 20 DIA BOLTS".
+Dialog (14:40): Tube splice (6) tabs Picture, Parts, General, Bolts, End plates, Design, Analysis; Bolts tab: across 55 / 4 x 100 / 55,
+along 55 / 2 x 100; the 3D: square end plates larger than the tube, the connection plate through the end plate into the tube, bolts on top.
+Tube size not legible (an SHS about 400 wide): SHS400x400x12.5 in the case.
+Second candidate yPVzHB_yl94 (MJQ Machinery, Telugu, 9:03) names "tube splice(6)": not framed (one video + Tekla's help page help_6_2025.txt).

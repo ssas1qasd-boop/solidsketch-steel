@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Two SHS200x200x10 beams end to end, Tube splice (6) with the v70 defaults: end plates 20 (15 beyond the tube), connection plates 10, 150 into the tubes, 20 apart; splice plates 10, 10 clear of the end plates; 2 x 2 M20 each side (50 from the joint, 70 along, 100 across, 40 edges).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t6_std_shs200",
+ "pageErrors": []
+}

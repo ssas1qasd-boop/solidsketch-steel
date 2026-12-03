@@ -171,12 +171,21 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T130 BLOCKED** (2026-12-03): Moment connection (130): no video names it. vsearch 14 named / 99 hits; frames checked: HMGdFGEr_I8 (Shear & Moment Part 4, the dialog title cut off: a 134 / 181 lead), oxE8X925l9A (US "1 Sided Beam to Column Flg MC" macro), lH9ObJAzCLk (hand-modelled AISC drawing exercise). Moved to the end of the HA list; next T134.
 - **T106 ✓** (PR #36, 2026-12-03): Apex haunch (106), two videos; emulator CI 47169751618 green (rerun after the corrupt system image), t106_v1.png. Next: T134, then the Splices (T6 first).
 - **T134 ✓** (PR #37, 2026-12-03): Bolted moment connection (134), one video + help page; emulator CI 47178017954 green, t134_v1.png. Next: the Splices (T6, T14j built in a worktree).
+- **T6 ✓** (PR #38, 2026-12-03): Tube splice (6), one video + help page; emulator CI 47191259198 green (third run, after the End plates dialog fix), t6_v1.png. Next: T14j / T33t / T42 / T77 in one PR, then T124.
+- **T6, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T6s (`t6: 1`). (2) Connection plate cut (rectangular) and
+  end plate cut on by default: Tekla's help lists "does not create a cut" / "not cut" as the AutoDefaults defaults, which would leave the plate
+  inside the tube walls and the end plate. (3) Splice / connection plates 10, end plate 20 (v69). (4) Bolt defaults 2 x 2 M20 (50 from the
+  joint, 70 along, 100 across, 40 edges). (5) Plates as wide as the bolts across plus their edges, at least the tube. (6) Tube not legible:
+  SHS400x400x12.5. (7) One video + the help page. Not built: end plate chamfers, staggering, slotted holes, the Analysis tab.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").
   (5) Beam into a column web: only the far side stiffeners (the near ones would sit in the flange plates). (6) The video's profiles are not
   legible: IPE400 into HEB300, imperial values converted, 3/4" bolts as M20. (7) One video + Tekla's help page (XhFD6rrTP5k is Structure3D).
   Not built: doubler plate, loose fills, chamfers, staggering, slotted holes, the Analysis tab.
+- **T26 / T45 / T53 BLOCKED** (2026-12-03): Muffe (26), Box girder splice (45), Diagonal splice (53): vsearch (YouTube, bilibili, Tekla) finds no video that opens them (T26: one MEP pipe-sleeve hit). Moved to the end of the Splices; the next splices are T33t, T42, T77 (built in the worktree).
+- **Picture-less dialog tabs (2026-12-03):** a tab without `pic` renders no `dims` (the same in v69 and the app), so the T6 End plates fields and the T14j / T42 / T77 dims on such tabs moved into `groups`. Found by the T6 recording (no node tk_epx).
+- **One PR for T14j + T33t + T42 + T77 (2026-12-03):** built in the worktree in turn, delivered through one full suite and one emulator run (REC_CLASSES with the four recording tests); each component still gets its own files, PNG and report row.
 - **T181 BLOCKED** (2026-12-03): Moment connection (181): no video names it. vsearch 9 generic "moment connection" hits (Jp5LKPvpeoM = 134, oxE8X925l9A macro, custom components, CET design tools), none 181; HMGdFGEr_I8 lists "Moment connection (181)" in its catalog search (15:00) but the dialog it opens (12:00) is Clip angle (141). Moved to the end of the HA list; next the Splices (T6 first) after T106 / T134.
 - **T102 ✓** (PR #35, 2026-12-03) (Group 3): Eaves haunch (102), two videos (wBX6BCwW9bo, yIbbC1_Eiuc), no help page read (`web/v70/t102.js` on T40's generator,
   `FamT40.applies102`). Decisions made here (owner may change): (1) the same generator as T40 (the same joint), only new T102s (`t102: 1`).

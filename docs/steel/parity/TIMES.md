@@ -83,6 +83,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T130 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 17:25 | 2026-12-03 18:00 | 0.6 | 0 | 0 | - | BLOCKED: no video (vsearch 14 named; 3 candidates framed, none is 130) |
 | T134 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 18:00 | 2026-12-03 19:30 | 1.5 | 0.5 | 1 + help page | 6 (rule B: web-side stiffeners, sloped plates, stiffener sliver, root radius, 3-across bolts, odd shear row) | new generator via FAM.ST + colStiff70; 3 dialog-only cases |
 | T181 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 18:20 | 2026-12-03 18:35 | 0.25 | 0 | 0 | - | BLOCKED: no video (vsearch 9 generic hits, none 181; HMGdFGEr_I8 opens 141) |
+| T6 | Splices (SP) | main session | 2026-12-03 18:35 | (open) | | | 1 + help page | 2 (YouTube search returned 0 hits when run as a script: run through the module; a Kotlin syntax slip) | new generator; 3 dialog-only cases |
 | T40 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 15:05 | 2026-12-03 16:33 | 1.5 | 0.5 | 2 (no help page read) | 2 (rule B: the cap plate / stiffeners / fillets, the column orientation from the section) | new generator web/v70/t40.js + FamT40; 4 dialog-only cases |
 | T60 | Seated connections (SE), Group 2 | main session | 2026-12-03 14:35 | 2026-12-03 15:45 | 1.2 | 0.4 | 1 (help page 404) | 1 (rule B: bolts on the main web / the secondary web line in two dialog cases, re-placed; weld size vs the rule check) | new generator web/v70/t60.js + FamT60; 6 dialog-only cases |
 | T37 | Seated connections (CP), Group 2 | main session | 2026-12-03 13:15 | 2026-12-03 14:10 | 0.6 | 0.3 | 1 (+ conn_37_help) | 3 (COLUMN set's rot Front: the cases use rot Top; cap overrides kept the outer edge; washers clear of the root radius) | new generator web/v70/t37.js + FamT37; 8 help-page-only cases |
@@ -225,3 +226,10 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 18:45 | T6 | _nhfBUY5IPw | 1:30 4:00 6:30 9:30 12:30 | hd720 | 5 | 33.9 | 0.278 | 512.4 |
 | 2026-12-03 18:54 | T6 | _nhfBUY5IPw | 4:40 5:20 5:50 13:30 14:40 | hd720 | 3 | 33.4 | 0.274 | 545.8 |
 | 2026-12-03 19:06 | T14j | QHVImAx8X1k | 3:00 6:00 9:00 11:30 14:00 | hd720 | 5 | 7.1 | 0.058 | 519.5 |
+| 2026-12-03 19:19 | T33t | l-pXMyTGMOc | 1:30 3:00 4:30 6:00 7:50 | hd720 | 5 | 12.7 | 0.104 | 532.2 |
+| 2026-12-03 19:22 | T33t | l-pXMyTGMOc | 3:45 5:00 5:20 5:40 6:40 | hd720 | 5 | 5.4 | 0.044 | 537.6 |
+| 2026-12-03 19:30 | T42 | ew1yPX1F9M4 | 3:00 5:30 8:00 10:30 13:00 | hd720 | 5 | 11.1 | 0.091 | 548.7 |
+| 2026-12-03 19:37 | T42 | ew1yPX1F9M4 | 1:00 2:15 4:15 6:45 11:45 | hd720 | 5 | 3.8 | 0.031 | 552.5 |
+| 2026-12-03 19:46 | T77 | QSZ4cPNItjM | 2:00 4:00 6:00 8:00 10:00 | hd720 | 5 | 7.1 | 0.058 | 559.6 |
+| 2026-12-03 19:49 | T77 | QSZ4cPNItjM | 1:15 2:45 3:20 5:00 9:00 | hd720 | 5 | 6.9 | 0.057 | 566.5 |
+| 2026-12-03 20:13 | T124 | n7EGX8RSNlo | 1:30 3:30 5:30 7:30 9:15 | hd720 | 5 | 11.2 | 0.092 | 577.7 |

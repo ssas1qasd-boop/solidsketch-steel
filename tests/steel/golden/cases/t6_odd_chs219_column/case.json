@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {
+    "bnx": 3,
+    "bolt": 16,
+    "bsx": "60",
+    "bsz": "120",
+    "cd": 200,
+    "epr": 20,
+    "tcp": 12,
+    "tsp": 12
+   }
+  ]
+ ],
+ "description": "A CHS219.1x8 column spliced at +4000: round end plates (20 beyond the tube), splice plates 12, 3 x 2 M16 each side at 60, 120 across, connection plates 12, 200 into the tubes.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t6_odd_chs219_column",
+ "pageErrors": []
+}

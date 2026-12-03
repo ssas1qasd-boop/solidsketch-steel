@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {
+    "bex": 55,
+    "bez": 55,
+    "bnx": 2,
+    "bnz": 4,
+    "bolt": 20,
+    "bsx": "100",
+    "bsz": "100",
+    "bx": 60,
+    "cd": 150,
+    "cg": 10,
+    "sd": 10,
+    "tsp": 10
+   }
+  ]
+ ],
+ "description": "Video 1 (_nhfBUY5IPw, Structural Arena, \"How to Create a Tube Splice in Tekla Structures\", mm): two tubes end to end (4:00), the target drawing (6:30 / 9:30 / 4:40 section A): splice plates 10, 4 across at 100 with 55 edges (410 wide), 2 along at 100 from 60 off the joint, 55 end edges, connection plates 10 apart and 150 into the tubes, 16 M20; the Tube splice (6) dialog Bolts tab (14:40): 55 / 4 x 100 / 55 across, 55 / 2 x 100 along. The tube size is not legible: SHS400x400x12.5 here.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "SHS400x400x12.5"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "SHS400x400x12.5"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t6_v1",
+ "pageErrors": []
+}
