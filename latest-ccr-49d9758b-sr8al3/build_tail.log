@@ -1,9 +1,9 @@
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :app:generateDebugBuildConfig UP-TO-DATE
 > Task :core-view:writeDebugAarMetadata UP-TO-DATE
 > Task :core-io:writeDebugAarMetadata UP-TO-DATE
 > Task :steel:preBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
 > Task :steel:preDebugBuild UP-TO-DATE
 > Task :app:generateDebugResValues UP-TO-DATE
 > Task :core-io:generateDebugResValues UP-TO-DATE
@@ -19,56 +19,56 @@
 > Task :core-io:processDebugManifest UP-TO-DATE
 > Task :core-view:extractDeepLinksDebug UP-TO-DATE
 > Task :steel:packageDebugResources UP-TO-DATE
-> Task :steel:extractDeepLinksDebug UP-TO-DATE
 > Task :core-view:processDebugManifest UP-TO-DATE
+> Task :steel:extractDeepLinksDebug UP-TO-DATE
 > Task :core-io:compileDebugLibraryResources UP-TO-DATE
-> Task :core-api:compileKotlin UP-TO-DATE
 > Task :steel:processDebugManifest UP-TO-DATE
 > Task :core-view:compileDebugLibraryResources UP-TO-DATE
-> Task :core-api:compileJava NO-SOURCE
-> Task :core-io:parseDebugLocalResources UP-TO-DATE
-> Task :core-api:processResources NO-SOURCE
-> Task :core-api:classes UP-TO-DATE
 > Task :core-view:parseDebugLocalResources UP-TO-DATE
-> Task :core-io:generateDebugRFile UP-TO-DATE
-> Task :core-api:jar UP-TO-DATE
-> Task :steel:compileDebugLibraryResources UP-TO-DATE
+> Task :core-io:parseDebugLocalResources UP-TO-DATE
 > Task :core-view:generateDebugRFile UP-TO-DATE
+> Task :core-io:generateDebugRFile UP-TO-DATE
 > Task :core-io:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :steel:parseDebugLocalResources UP-TO-DATE
-> Task :steel:generateDebugRFile UP-TO-DATE
-> Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :core-io:compileDebugKotlin UP-TO-DATE
-> Task :app:checkDebugAarMetadata UP-TO-DATE
-> Task :core-view:compileDebugKotlin UP-TO-DATE
-> Task :core-view:javaPreCompileDebug UP-TO-DATE
+> Task :steel:compileDebugLibraryResources UP-TO-DATE
+> Task :core-api:compileKotlin UP-TO-DATE
 > Task :core-io:javaPreCompileDebug UP-TO-DATE
-> Task :core-view:compileDebugJavaWithJavac NO-SOURCE
-> Task :core-io:compileDebugJavaWithJavac NO-SOURCE
-> Task :core-view:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :core-io:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :core-view:mergeDebugShaders UP-TO-DATE
+> Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-api:compileJava NO-SOURCE
+> Task :core-view:javaPreCompileDebug UP-TO-DATE
+> Task :core-api:processResources NO-SOURCE
+> Task :steel:parseDebugLocalResources UP-TO-DATE
+> Task :core-api:classes UP-TO-DATE
 > Task :core-io:mergeDebugShaders UP-TO-DATE
 > Task :core-io:compileDebugShaders NO-SOURCE
 > Task :core-io:generateDebugAssets UP-TO-DATE
+> Task :steel:generateDebugRFile UP-TO-DATE
+> Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :steel:javaPreCompileDebug UP-TO-DATE
+> Task :core-io:packageDebugAssets UP-TO-DATE
+> Task :steel:mergeDebugShaders UP-TO-DATE
+> Task :core-view:mergeDebugShaders UP-TO-DATE
+> Task :core-api:jar UP-TO-DATE
+> Task :core-io:compileDebugKotlin UP-TO-DATE
+> Task :core-io:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-io:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-io:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-view:compileDebugKotlin UP-TO-DATE
+> Task :core-view:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-view:bundleLibCompileToJarDebug UP-TO-DATE
 > Task :core-view:compileDebugShaders NO-SOURCE
 > Task :core-view:generateDebugAssets UP-TO-DATE
-> Task :app:mapDebugSourceSetPaths UP-TO-DATE
 > Task :core-view:packageDebugAssets UP-TO-DATE
-> Task :app:generateDebugResources UP-TO-DATE
-> Task :core-io:packageDebugAssets UP-TO-DATE
 > Task :core-view:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :core-io:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
 > Task :steel:compileDebugKotlin UP-TO-DATE
-> Task :steel:javaPreCompileDebug UP-TO-DATE
-> Task :app:mergeDebugResources UP-TO-DATE
 > Task :steel:compileDebugJavaWithJavac NO-SOURCE
 > Task :steel:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :app:packageDebugResources UP-TO-DATE
-> Task :steel:mergeDebugShaders UP-TO-DATE
 > Task :steel:compileDebugShaders NO-SOURCE
 > Task :steel:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
 > Task :app:parseDebugLocalResources UP-TO-DATE
 > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
 > Task :app:extractDeepLinksDebug UP-TO-DATE
@@ -94,8 +94,8 @@
 > Task :core-io:bundleLibRuntimeToDirDebug
 > Task :app:dexBuilderDebug
 > Task :app:processDebugJavaRes UP-TO-DATE
-> Task :app:checkDebugDuplicateClasses
 > Task :steel:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugDuplicateClasses
 > Task :app:mergeDebugJavaResource
 > Task :app:mergeProjectDexDebug
 > Task :app:mergeDebugJniLibFolders
@@ -104,27 +104,25 @@
 > Task :core-io:copyDebugJniLibsProjectOnly
 > Task :fetchManifold
 > Task :app:mergeExtDexDebug
-> Task :core-view:configureCMakeDebug[x86_64]
-> Task :steel:configureCMakeDebug[x86_64]
 > Task :app:mergeDebugGlobalSynthetics
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
 > Task :core-io:stripDebugDebugSymbols NO-SOURCE
 > Task :core-io:copyDebugJniLibsProjectAndLocalJars
+> Task :app:writeDebugSigningConfigVersions
 > Task :core-io:extractDebugAnnotations
 > Task :core-io:extractDeepLinksForAarDebug
 > Task :core-io:mergeDebugGeneratedProguardFiles
 > Task :core-io:mergeDebugConsumerProguardFiles
+> Task :app:mergeLibDexDebug
 > Task :core-io:prepareDebugArtProfile
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
 > Task :core-io:prepareLintJarForPublish
 > Task :core-io:mergeDebugJavaResource
 > Task :core-io:syncDebugLibJars
 > Task :core-io:bundleDebugAar
 > Task :core-io:assembleDebug
-> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
-> Task :app:preDebugAndroidTestBuild SKIPPED
-> Task :app:mergeLibDexDebug
 > Task :core-io:preDebugAndroidTestBuild UP-TO-DATE
 > Task :core-io:checkDebugAndroidTestAarMetadata
 > Task :core-io:generateDebugAndroidTestResValues
@@ -133,8 +131,8 @@
 > Task :app:processDebugAndroidTestManifest
 > Task :core-io:mergeDebugAndroidTestResources
 > Task :app:generateDebugAndroidTestBuildConfig
-> Task :core-io:processDebugAndroidTestManifest
 > Task :app:checkDebugAndroidTestAarMetadata
+> Task :core-io:processDebugAndroidTestManifest
 > Task :app:generateDebugAndroidTestResValues
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources
@@ -152,53 +150,68 @@
 > Task :core-io:mergeDebugAndroidTestGlobalSynthetics
 > Task :core-io:processDebugAndroidTestJavaRes NO-SOURCE
 > Task :core-io:mergeDebugAndroidTestJavaResource
-> Task :core-io:checkDebugAndroidTestDuplicateClasses
-> Task :steel:buildCMakeDebug[x86_64]
-> Task :steel:mergeDebugJniLibFolders
-> Task :core-io:mergeExtDexDebugAndroidTest
-> Task :steel:mergeDebugNativeLibs
 > Task :app:javaPreCompileDebugAndroidTest
 > Task :app:mergeDebugAndroidTestShaders
 > Task :app:compileDebugAndroidTestShaders NO-SOURCE
 > Task :app:generateDebugAndroidTestAssets UP-TO-DATE
 > Task :app:mergeDebugAndroidTestResources
+> Task :core-io:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeDebugAndroidTestAssets
+> Task :steel:configureCMakeDebug[x86_64]
+> Task :core-view:configureCMakeDebug[x86_64]
+> Task :app:processDebugAndroidTestResources
+> Task :core-io:mergeExtDexDebugAndroidTest
 > Task :core-io:mergeLibDexDebugAndroidTest
 > Task :core-io:mergeProjectDexDebugAndroidTest
-> Task :core-view:buildCMakeDebug[x86_64]
 > Task :core-io:mergeDebugAndroidTestJniLibFolders
-> Task :core-view:mergeDebugJniLibFolders
 > Task :core-io:mergeDebugAndroidTestNativeLibs NO-SOURCE
 > Task :core-io:stripDebugAndroidTestDebugSymbols NO-SOURCE
-> Task :core-view:extractDebugAnnotations
-> Task :steel:extractDebugAnnotations
-> Task :core-view:mergeDebugNativeLibs
-> Task :core-view:extractDeepLinksForAarDebug
 > Task :core-io:validateSigningDebugAndroidTest
-> Task :steel:copyDebugJniLibsProjectOnly
+> Task :core-io:writeDebugAndroidTestSigningConfigVersions
+> Task :core-io:packageDebugAndroidTest
+> Task :core-io:createDebugAndroidTestApkListingFileRedirect
+> Task :core-io:assembleDebugAndroidTest
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :steel:buildCMakeDebug[x86_64]
+> Task :core-view:buildCMakeDebug[x86_64]
+> Task :steel:mergeDebugJniLibFolders
+> Task :core-view:mergeDebugJniLibFolders
+> Task :core-view:extractDebugAnnotations
+> Task :core-view:extractDeepLinksForAarDebug
 > Task :core-view:mergeDebugGeneratedProguardFiles
 > Task :core-view:mergeDebugConsumerProguardFiles
+> Task :steel:mergeDebugNativeLibs
 > Task :core-view:prepareDebugArtProfile
+> Task :core-view:mergeDebugNativeLibs
 > Task :core-view:prepareLintJarForPublish
-> Task :app:mergeDebugAndroidTestAssets
-> Task :core-view:mergeDebugJavaResource
+> Task :steel:copyDebugJniLibsProjectOnly
 > Task :core-view:copyDebugJniLibsProjectOnly
+> Task :core-view:stripDebugDebugSymbols
+> Task :steel:stripDebugDebugSymbols
+> Task :core-view:mergeDebugJavaResource
+> Task :steel:copyDebugJniLibsProjectAndLocalJars
+> Task :core-view:copyDebugJniLibsProjectAndLocalJars
 > Task :core-view:syncDebugLibJars
+> Task :app:mergeDebugNativeLibs
+> Task :steel:extractDebugAnnotations
 > Task :steel:extractDeepLinksForAarDebug
 > Task :steel:mergeDebugGeneratedProguardFiles
 > Task :steel:mergeDebugConsumerProguardFiles
 > Task :steel:prepareDebugArtProfile
 > Task :steel:prepareLintJarForPublish
-> Task :core-view:stripDebugDebugSymbols
-> Task :steel:stripDebugDebugSymbols
-> Task :core-view:copyDebugJniLibsProjectAndLocalJars
-> Task :steel:copyDebugJniLibsProjectAndLocalJars
+> Task :app:stripDebugDebugSymbols
 > Task :steel:mergeDebugJavaResource
-> Task :app:processDebugAndroidTestResources
-> Task :app:mergeDebugNativeLibs
-> Task :core-io:writeDebugAndroidTestSigningConfigVersions
-> Task :steel:syncDebugLibJars
 > Task :core-view:bundleDebugAar
 > Task :core-view:assembleDebug
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
 > Task :core-view:preDebugAndroidTestBuild UP-TO-DATE
 > Task :core-view:checkDebugAndroidTestAarMetadata
 > Task :core-view:generateDebugAndroidTestResValues
@@ -206,12 +219,10 @@
 > Task :core-view:generateDebugAndroidTestResources
 > Task :core-view:mergeDebugAndroidTestResources
 > Task :core-view:processDebugAndroidTestManifest
-> Task :core-io:packageDebugAndroidTest
-> Task :core-io:createDebugAndroidTestApkListingFileRedirect
-> Task :core-io:assembleDebugAndroidTest
+> Task :steel:syncDebugLibJars
 > Task :core-view:processDebugAndroidTestResources
-> Task :core-view:javaPreCompileDebugAndroidTest
 > Task :core-view:compileDebugAndroidTestKotlin NO-SOURCE
+> Task :core-view:javaPreCompileDebugAndroidTest
 > Task :core-view:compileDebugAndroidTestJavaWithJavac NO-SOURCE
 > Task :core-view:mergeDebugAndroidTestShaders
 > Task :core-view:compileDebugAndroidTestShaders NO-SOURCE
@@ -222,37 +233,26 @@
 > Task :core-view:dexBuilderDebugAndroidTest
 > Task :core-view:mergeDebugAndroidTestGlobalSynthetics
 > Task :core-view:processDebugAndroidTestJavaRes NO-SOURCE
-> Task :core-view:checkDebugAndroidTestDuplicateClasses
 > Task :steel:bundleDebugAar
 > Task :steel:assembleDebug
+> Task :core-view:checkDebugAndroidTestDuplicateClasses
 > Task :core-view:mergeDebugAndroidTestJavaResource
-> Task :steel:preDebugAndroidTestBuild UP-TO-DATE
-> Task :core-view:mergeLibDexDebugAndroidTest
-> Task :steel:checkDebugAndroidTestAarMetadata
-> Task :core-view:mergeProjectDexDebugAndroidTest
-> Task :app:stripDebugDebugSymbols
-> Task :core-view:mergeExtDexDebugAndroidTest
-> Task :app:desugarDebugAndroidTestFileDependencies
-> Task :app:checkDebugAndroidTestDuplicateClasses
-> Task :app:compressDebugAndroidTestAssets
-> Task :core-view:mergeDebugAndroidTestJniLibFolders
 > Task :app:packageDebug
-> Task :core-view:mergeDebugAndroidTestNativeLibs
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-> Task :app:mergeLibDexDebugAndroidTest
-> Task :core-view:stripDebugAndroidTestDebugSymbols
+> Task :core-view:mergeLibDexDebugAndroidTest
+> Task :steel:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-view:mergeProjectDexDebugAndroidTest
+> Task :core-view:mergeDebugAndroidTestJniLibFolders
+> Task :steel:checkDebugAndroidTestAarMetadata
 > Task :core-view:validateSigningDebugAndroidTest
 > Task :core-view:writeDebugAndroidTestSigningConfigVersions
-> Task :app:mergeDebugAndroidTestJniLibFolders
-> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
-> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
-> Task :app:validateSigningDebugAndroidTest
-> Task :app:writeDebugAndroidTestSigningConfigVersions
 > Task :steel:generateDebugAndroidTestResValues
+> Task :core-view:mergeDebugAndroidTestNativeLibs
 > Task :steel:mapDebugAndroidTestSourceSetPaths
-> Task :app:mergeExtDexDebugAndroidTest
 > Task :steel:generateDebugAndroidTestResources
+> Task :core-view:stripDebugAndroidTestDebugSymbols
+> Task :core-view:mergeExtDexDebugAndroidTest
 > Task :core-view:packageDebugAndroidTest
 > Task :core-view:createDebugAndroidTestApkListingFileRedirect
 > Task :core-view:assembleDebugAndroidTest
@@ -270,21 +270,21 @@
 > Task :steel:compileDebugAndroidTestKotlin NO-SOURCE
 > Task :steel:compileDebugAndroidTestJavaWithJavac NO-SOURCE
 > Task :steel:dexBuilderDebugAndroidTest
+> Task :steel:mergeLibDexDebugAndroidTest
 > Task :steel:processDebugAndroidTestJavaRes NO-SOURCE
 > Task :steel:mergeDebugAndroidTestGlobalSynthetics
-> Task :steel:mergeDebugAndroidTestJavaResource
 > Task :steel:mergeProjectDexDebugAndroidTest
-> Task :steel:mergeLibDexDebugAndroidTest
+> Task :steel:mergeDebugAndroidTestJavaResource
 > Task :steel:mergeDebugAndroidTestJniLibFolders
 > Task :steel:validateSigningDebugAndroidTest
 > Task :steel:writeDebugAndroidTestSigningConfigVersions
 > Task :steel:mergeDebugAndroidTestNativeLibs
 > Task :steel:stripDebugAndroidTestDebugSymbols
+> Task :app:compileDebugAndroidTestKotlin
 > Task :steel:mergeExtDexDebugAndroidTest
 > Task :steel:packageDebugAndroidTest
 > Task :steel:createDebugAndroidTestApkListingFileRedirect
 > Task :steel:assembleDebugAndroidTest
-> Task :app:compileDebugAndroidTestKotlin
 > Task :app:compileDebugAndroidTestJavaWithJavac
 > Task :app:dexBuilderDebugAndroidTest
 > Task :app:mergeDebugAndroidTestGlobalSynthetics
@@ -294,7 +294,7 @@
 > Task :app:packageDebugAndroidTest
 > Task :app:createDebugAndroidTestApkListingFileRedirect
 > Task :app:assembleDebugAndroidTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796333841027.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796337723081.json
 
-BUILD SUCCESSFUL in 1m 9s
+BUILD SUCCESSFUL in 1m 6s
 240 actionable tasks: 169 executed, 71 up-to-date
