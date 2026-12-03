@@ -1,0 +1,657 @@
+{
+ "component": "T132",
+ "names": [
+  "Column splice"
+ ],
+ "queries": [
+  "tekla Column splice 132",
+  "tekla 132 Column splice"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Column splice 132",
+   "status": 200,
+   "hits": 16
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Column splice 132",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Column splice 132",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Column splice 132",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 132 Column splice",
+   "status": 200,
+   "hits": 16
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 132 Column splice",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 132 Column splice",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 132 Column splice",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "8ZxAScSxS5U",
+   "url": "https://www.youtube.com/watch?v=8ZxAScSxS5U",
+   "title": "How to create Column Splice connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:23",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": true,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "8ZxAScSxS5U",
+   "url": "https://www.youtube.com/watch?v=8ZxAScSxS5U",
+   "title": "How to create Column Splice connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:23",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": true,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YOBZsbTfUj8",
+   "url": "https://www.youtube.com/watch?v=YOBZsbTfUj8",
+   "title": "How to create Splice connection in Tekla Structures 2019",
+   "by": "Gani sk",
+   "len": "12:41",
+   "desc": "For more Tekla structure videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Splice ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XC2vcpaoGf4",
+   "url": "https://www.youtube.com/watch?v=XC2vcpaoGf4",
+   "title": "How To Create Bolts In Tekla Structures || Easy Tutorial ",
+   "by": "Structural Arena",
+   "len": "11:12",
+   "desc": "Learn How to Create Bolts in Tekla Structures – Step by Step! In this Tekla Structures tutorial, I'll show you how to create and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UsZ7kyjnC8w",
+   "url": "https://www.youtube.com/watch?v=UsZ7kyjnC8w",
+   "title": "Tekla Tip - Using Contextual Toolbar to switch dimension styles",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "0:14",
+   "desc": "Using Contextual toolbar you can quickly switch from relative to absolute dimensions. For more Tekla Tips subscribe to our Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LuQyTpLq-O4",
+   "url": "https://www.youtube.com/watch?v=LuQyTpLq-O4",
+   "title": "Fit Part End in Tekla structure.",
+   "by": "Abhinav Kumar Sinha",
+   "len": "2:00",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sP683XxV2nA",
+   "url": "https://www.youtube.com/watch?v=sP683XxV2nA",
+   "title": "Automate Tekla Without Learning C# | Tekla Open API Course",
+   "by": "Constructive Greg",
+   "len": "3:52",
+   "desc": "\"I could automate this — if only I could code.\" Every Tekla user has had that thought. Renaming 500 parts by hand. Quantities ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Gda8VIenmCE",
+   "url": "https://www.youtube.com/watch?v=Gda8VIenmCE",
+   "title": "AI Chat with Tekla Structures — TeklaAIBridge Assistant",
+   "by": "Tekla Automagication",
+   "len": "6:51",
+   "desc": "Chat with your Tekla Structures model in plain language — and watch the changes happen. TeklaAIBridge Assistant turns a text ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "d0nS00vPuqQ",
+   "url": "https://www.youtube.com/watch?v=d0nS00vPuqQ",
+   "title": "Astuce Tekla Structures : Recouvrement de repères",
+   "by": "Tekla Software",
+   "len": "2:30",
+   "desc": "Une erreur de recouvrement dans les repères! Apprenez à identifier et corriger cette erreur à partir de 3 méthodes. En savoir plus ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6Hnr6Xg2QpY",
+   "url": "https://www.youtube.com/watch?v=6Hnr6Xg2QpY",
+   "title": "Tekla API - Ghi lại Macro",
+   "by": "Cozybim Chanel",
+   "len": "5:03",
+   "desc": "Hướng dẫn cách tạo macro trong Tekla Structures 2017. Website: http://www.cozybim.com.",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XgN8ISyoqUQ",
+   "url": "https://www.youtube.com/watch?v=XgN8ISyoqUQ",
+   "title": "Tekla Basic - Learning how to use Macro and create Connections in Tekla",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "2:49",
+   "desc": "This tutorial will help to understand how to use Macro and create Connections in Tekla.",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q8K-c2-4158",
+   "url": "https://www.youtube.com/watch?v=Q8K-c2-4158",
+   "title": "How to Create Apex Haunch in Tekla Structures | Step-by-Step Tutorial",
+   "by": "Structural Arena",
+   "len": "12:44",
+   "desc": "Learn How to Create an Apex Haunch in Tekla Structures – Step by Step! In this tutorial, we'll explore how to create an Apex ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ULsUJN6L5LM",
+   "url": "https://www.youtube.com/watch?v=ULsUJN6L5LM",
+   "title": "HOW TO USE PART CUT AND LINE CUT IN TEKLA",
+   "by": "SBIC LTD",
+   "len": "22:22",
+   "desc": "HOW TO USE PART CUT AND LINE CUT IN TEKLA.",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "le3QhaG9V2g",
+   "url": "https://www.youtube.com/watch?v=le3QhaG9V2g",
+   "title": "Tekla intelligent 3D modelling software for steel detailing, fabrication and erection",
+   "by": "Tekla Software",
+   "len": "4:14",
+   "desc": "Tekla intelligent 3D modelling software helps steel fabricators work more efficiently. Tekla Structures helps at every stage of the ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "xkT9sRiS8iM",
+   "url": "https://www.youtube.com/watch?v=xkT9sRiS8iM",
+   "title": "TEKLA COURSE FOR BEGINNERS - Compression beam macro details",
+   "by": "RDM CM",
+   "len": "8:31",
+   "desc": "TEKLA COURSE FOR BEGINNERS\n#combined_bending\n#bilateral_bending\n#simple_bending\n#pure_bending\n#TEKLA_structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_In8p41aIPY",
+   "url": "https://www.youtube.com/watch?v=_In8p41aIPY",
+   "title": "TSBECM : Création de Lierne et Bretelle sur Toiture  « TEKLA STRUCTURE »  { Partie 12 }",
+   "by": "TEKLA FOR ALL",
+   "len": "16:33",
+   "desc": "Voici les plans de charpente : https://drive.google.com/drive/folders/1S88uZQ2Is1xDmfkBIeSghNpw2QvsojmP?usp=sharing ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8dkANOkDgYU",
+   "url": "https://www.youtube.com/watch?v=8dkANOkDgYU",
+   "title": "TUTORIAL - TEKLA STRUCTURAL DESIGNER: STEEL FRAMEWORK STUDY 01",
+   "by": "Celestin Kabasele Tshisekedi",
+   "len": "17:18",
+   "desc": "#TUTORIAL #ROBOT #STRUCTURAL #ANALYSIS #STEEL #CONSTRUCTIONS #TEKLA_STRUCTURAL_DESIGNER #FRAMEWORK #HANGAR #AUTODESK #TRIMBLE ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gw411i7bf",
+   "url": "https://www.bilibili.com/video/BV1Gw411i7bf",
+   "title": "Tekla节点插件视频教程-ST013腹板开洞",
+   "by": "Tekla石头哥",
+   "len": "3:2",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RQ5t6GEaA",
+   "url": "https://www.bilibili.com/video/BV1RQ5t6GEaA",
+   "title": "【Tubes&Tone】Komet 60值不值6000刀？",
+   "by": "TubesAndTone",
+   "len": "16:6",
+   "desc": "本期设备：\nKomet 60\n\n其他设备：\nFender JV Telecaster\nEpiphone SG61 Maestro Vibrola （T&T 脱壳大师Mod）\n\nFryette Power Load PL-1\nIR: Ownhammer 412 V30\n\nTubes&Tone Natcha\nTubes&Tone IceCreamer\nTubes&Tone BeerHead\n\n\n\nT&T粉丝群：361316932",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mx4y1y7Rn",
+   "url": "https://www.bilibili.com/video/BV1Mx4y1y7Rn",
+   "title": "【转载】Caline Music CP-47 Pressure tank Compressor 测评",
+   "by": "淏天Guitar",
+   "len": "7:41",
+   "desc": "https://www.youtube.com/watch?v=QvSz7sq4tOo\nhttps://www.youtube.com/watch?v=QvSz7sq4tOo",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1so4y147ps",
+   "url": "https://www.bilibili.com/video/BV1so4y147ps",
+   "title": "Tekla联动GH画胎架",
+   "by": "明天你好11111111",
+   "len": "1:5",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z94y137m2",
+   "url": "https://www.bilibili.com/video/BV1z94y137m2",
+   "title": "Tekla节点插件视频教程-ST004栓钉节点",
+   "by": "Tekla石头哥",
+   "len": "3:11",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1i94y137bJ",
+   "url": "https://www.bilibili.com/video/BV1i94y137bJ",
+   "title": "Tekla节点插件视频教程-ST003特殊形式底板",
+   "by": "Tekla石头哥",
+   "len": "3:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H17X6AEVh",
+   "url": "https://www.bilibili.com/video/BV1H17X6AEVh",
+   "title": "GH联动TEKLA全参化19号节点三角板绘制旋转楼梯曲梁(第九集)",
+   "by": "-707-707",
+   "len": "8:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jb411U7Yn",
+   "url": "https://www.bilibili.com/video/BV1jb411U7Yn",
+   "title": "赞！Cordoba 吉他 C10 《Cavatina》卡伐蒂娜 - Stanley Myers by Tavi Jinariu",
+   "by": "Pirafu",
+   "len": "3:52",
+   "desc": "https://www.youtube.com/watch?v=-MQ0U7GP4nQ",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KkmABMEZF",
+   "url": "https://www.bilibili.com/video/BV1KkmABMEZF",
+   "title": "Tekla 曲板展开  SSTekla",
+   "by": "SST钢构人",
+   "len": "6:12",
+   "desc": "Tekla曲板展开节点应用   SSTekla",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12p4y1d793",
+   "url": "https://www.bilibili.com/video/BV12p4y1d793",
+   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
+   "by": "Tekla石头哥",
+   "len": "1:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J24y1T7Ys",
+   "url": "https://www.bilibili.com/video/BV1J24y1T7Ys",
+   "title": "RCC+Column+Rebar+with+Splice+joint+in+Tekla+Structure+_+Column+Reinforcement+in+",
+   "by": "Big_Dipper2",
+   "len": "12:19",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gg411h7yo",
+   "url": "https://www.bilibili.com/video/BV1gg411h7yo",
+   "title": "Tekla Structures 创建异形零件的几种方式",
+   "by": "Tekla软件",
+   "len": "54:42",
+   "desc": "利用草图编辑器创建参数化截面\n\n利用clb文件创建参数化截面\n\n利用项创建异形零件\n\n使用API创建自定义的项\n\n放样板命令\n\n螺旋梁命令",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kq4y1W7eE",
+   "url": "https://www.bilibili.com/video/BV1Kq4y1W7eE",
+   "title": "tekla关于编号说明",
+   "by": "知牧科技学院学习中心",
+   "len": "10:56",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pt4y1t7QJ",
+   "url": "https://www.bilibili.com/video/BV1pt4y1t7QJ",
+   "title": "Tekla-GH之一键做钢梁吊耳",
+   "by": "钢构小九锅",
+   "len": "7:5",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1C7411V7Cq",
+   "url": "https://www.bilibili.com/video/BV1C7411V7Cq",
+   "title": "【Djent/前卫】KADINJA - Til The Ground Disappears  Guitar cover",
+   "by": "Issues_Fan",
+   "len": "3:27",
+   "desc": "原曲：KADINJA - Til The Ground Disappears \n乐器：Ibanez RGR752\n可惜今年Kadinja看不了了，只能躲在家里练琴。\n用的是去吉他伴奏 伴奏开头和中间几秒有原曲的采样 录了Double Track 自己垃圾混音 建议耳机食用\n结尾的BKD没录hhh 懒得录了\n\n\n\n需要伴奏可以私",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT4y1279H",
+   "url": "https://www.bilibili.com/video/BV1iT4y1279H",
+   "title": "tekla插件_j10创建拉条",
+   "by": "张志远钢结构技术服务",
+   "len": "7:6",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QB4y1n7Ha",
+   "url": "https://www.bilibili.com/video/BV1QB4y1n7Ha",
+   "title": "珍珠橡木小军鼓 PEARL STAVE CRAFT SCD1450TO",
+   "by": "春雷乐器",
+   "len": "2:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column splice 132",
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1M1MG6zEFW",
+   "url": "https://www.bilibili.com/video/BV1M1MG6zEFW",
+   "title": "GH联动TEKLA圆管栓钉放置及1052号节点(第十集)",
+   "by": "-707-707",
+   "len": "19:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1V44y1a7c7",
+   "url": "https://www.bilibili.com/video/BV1V44y1a7c7",
+   "title": "BIM-tekla建模编号特技-学员的心声，，",
+   "by": "知牧科技学院学习中心",
+   "len": "16:13",
+   "desc": "全套学习资料Q Q群：517341003\n                 老师微信：Z M K J-L x p",
+   "names_component": false,
+   "queries": [
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gr4y1Z779",
+   "url": "https://www.bilibili.com/video/BV1Gr4y1Z779",
+   "title": "tekla2020自定义截面---天沟（檐沟）",
+   "by": "时程分析小菜鸡",
+   "len": "13:57",
+   "desc": "对于tekla我也是初学者，很不熟练，会遇到很多问题，能解决的问题会与大家分享一下。",
+   "names_component": false,
+   "queries": [
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eh4y1k7KE",
+   "url": "https://www.bilibili.com/video/BV1eh4y1k7KE",
+   "title": "Tekla对象指定面上开圆孔",
+   "by": "往丶释",
+   "len": "0:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 132 Column splice"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yK411F7zT",
+   "url": "https://www.bilibili.com/video/BV1yK411F7zT",
+   "title": "一筋被动散热STREACOM出品的开放式机箱-bc1-open-benchtable",
+   "by": "静机学人",
+   "len": "9:41",
+   "desc": "https://www.youtube.com/watch?v=OnanRdU4zjA&t=62s\n满溢的铝感\nSTREACOM的机箱的代表性特征就是铝合金的代言\n跟长尾制作所的开放式机箱相比\n价格要贵得多\n长尾制作所的机箱用材是钢，跟铝相比，重量，强度，耐用性，毋庸质疑\n对于喜欢铝合金的人，STREACOM是一个好的选择",
+   "names_component": false,
+   "queries": [
+    "tekla 132 Column splice"
+   ]
+  }
+ ]
+}
