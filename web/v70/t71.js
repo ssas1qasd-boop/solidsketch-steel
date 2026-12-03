@@ -22,11 +22,11 @@
       { name: 'Parts', parts: [['Plate', 'BASE PLATE', { t: 't', b: 'bp', h: 'hp' }], ['Stiffeners 3,6,7,8', 'STIFFENER', { t: 'tcs', b: 'bcs', h: 'hcs' }],
         ['Beam Stiff', 'BEAM STIFFENER', { t: 'bst', b: 'bsb', h: 'bsh' }]] },
       { name: 'Parameters', pic: 'base', dims: [TKF('pext', 'Plate beyond the column', { at: [20, 30], dv: 75 })] },
-      { name: 'Stiffeners', pic: 'base', dims: [TKF('spos', 'Stiffener positions (1-8)', { at: [20, 30], ph: 'e.g. 3 6' })] },
+      { name: 'Stiffeners', pic: 'base', dims: [TKF('spos', 'Stiffener positions (1-8)', { type: 'list', at: [20, 30], ph: 'e.g. 3 6' })] },
       { name: 'Beam Stiff', pic: 'base', dims: [TKF('bsc', 'Chamfer', { at: [20, 30], dv: 15 })] },
       { name: 'Bolts', pic: 'bolts', dims: [
         TKF('cols', 'Across the beam', { at: [64, 40], tip: 'Number of bolts across the beam' }), TKF('gauge', 'spacing', { at: [83, 40], ph: 'auto', tip: 'Bolt spacing across (blank = the plate width less 2 x max(35, 1.5 d))' }),
-        TKF('rows', 'Along the beam', { at: [8, 90], tip: 'Number of bolts along the beam' }), TKF('pitch', 'spacings', { at: [30, 90], ph: 'auto', tip: 'Bolt spacings along the beam, e.g. 152.4 177.8 152.4 (blank = the plate length less 2 x the edge distance)' }),
+        TKF('rows', 'Along the beam', { at: [8, 90], tip: 'Number of bolts along the beam' }), TKF('pitch', 'spacings', { type: 'list', at: [30, 90], ph: 'auto', tip: 'Bolt spacings along the beam, e.g. 152.4 177.8 152.4 (blank = the plate length less 2 x the edge distance)' }),
         TKF('e', 'Edge distance', { at: [8, 66], dv: 40 })],
         groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
       tab('Design')].filter(Boolean) };
