@@ -1,0 +1,106 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  },
+  {
+   "id": 2,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {
+    "epr": 30,
+    "eps": "round"
+   }
+  ],
+  [
+   "T6",
+   [
+    2,
+    3
+   ],
+   {
+    "eps": "square",
+    "epx": 40,
+    "epy": 10
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: End plates tab: a round end plate on a square tube (30 beyond its corners), then square plates 40 x 10 beyond the tube on an RHS.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "SHS200x200x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     3000,
+     5000
+    ],
+    "p2": [
+     3000,
+     3000,
+     5000
+    ],
+    "prof": "RHS250x150x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     3000,
+     5000
+    ],
+    "p2": [
+     6000,
+     3000,
+     5000
+    ],
+    "prof": "RHS250x150x10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t6_help_end_plate_round_sizes",
+ "pageErrors": []
+}

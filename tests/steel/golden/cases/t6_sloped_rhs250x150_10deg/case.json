@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T6",
+   [
+    0,
+    1
+   ],
+   {
+    "bnz": 3,
+    "bsx": "80",
+    "bsz": "50"
+   }
+  ]
+ ],
+ "description": "An RHS250x150x10 rafter rising 10 deg, spliced mid-span: the plates follow the rafter; 2 x 3 M20 each side at 80 along, 50 across.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "prof": "RHS250x150x10"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "prof": "RHS250x150x10"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t6_sloped_rhs250x150_10deg",
+ "pageErrors": []
+}
