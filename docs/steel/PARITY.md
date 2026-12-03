@@ -466,7 +466,7 @@ goldens, the report). Never sit idle waiting for CI.
   t60_help_gap, t60_help_cut_length, t60_help_no_bolts, t60_help_eliminate, t60_help_edge_tolerance, t60_help_offset. Rule B 0 on all 9
   gated cases + the video case (green, no warning, as at 4:40). App = web (S7T144Test). `comp/s9_st_se_jo.json` unchanged.
 - **Not built (recorded):** the Parameters tab (never opened in the video), slotted holes (round holes are cut), Pos_No / material fields.
-- **Status:** (see the PR)
+- **Status:** ✓ (PR #32): full suite on 215eaf0 (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; goldens changed vs main: only the t60 cases and video_status t60_v1; s9 t60_* (v69 seats on a column face) unchanged), CI 47134441466 on 215eaf0 (T60V1 to the end, model saved, rule B 0; seat L127*100*4.8, 2 M22 at 114.3 across), docs/steel/parity/t60_v1.png; app = web on 10 cases.
 
 ## T39 · Seating (39): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** `9GSUvvBIFp0` (Tritio Darma, "Tekla Structures 2021 - Component Seating (39)", 9:02, mm): UC254*254*73 column, top 5000, a
