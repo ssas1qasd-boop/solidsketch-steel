@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "be1": 30,
+    "beb": 40,
+    "bet": 40,
+    "bnh": 2,
+    "bolt": 16,
+    "bsh": "40",
+    "bsv": "80",
+    "pb": 80,
+    "ph": 120,
+    "pt": 8
+   }
+  ]
+ ],
+ "description": "HEA300 main beam, IPE300 secondary (top 100 higher), M16 bolts 2 along at 40 x 2 across at 80, seat L120*80*8.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5100
+    ],
+    "p2": [
+     4000,
+     0,
+     5100
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_odd_hea300_ipe300_m16",
+ "pageErrors": []
+}
