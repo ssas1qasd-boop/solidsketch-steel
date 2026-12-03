@@ -467,7 +467,8 @@ goldens, the report). Never sit idle waiting for CI.
   `t1047_help_leveling_plate`; shim plates (`shn sht shb shh`, blank = the base plate) with rod holes `t1047_help_shims_holes` and finger
   slots (`shs fingerh / fingerv`) `t1047_help_shims_finger`; slotted holes (`hty slot`, `slx sly hrot`) `t1047_help_slotted_holes`;
   oversized holes (`hty over`, `hov`) `t1047_help_oversized_holes`; corner chamfers `cc1..cc4` ('w' or 'w*h') and the grout hole
-  (`ghd ghx ghy`) `t1047_help_chamfers_grout_hole`.
+  (`ghd ghx ghy`) `t1047_help_chamfers_grout_hole`. Checked 2026-12-03 (PR #27): CI 47097690237 on 90314c0, full suite baseline only,
+  R13 unchanged (839 / 3701 + 6 NEAR, 64,014.62 kg), 0 golden files changed by the suite, `comp/s8_bp.json` unchanged.
 - **Still not built (recorded, help page unclear without a picture):** mounting grooves, two separate finger plates, tapped / no-hole types,
   bolt group rotation, plate offsets, eliminate external bolts, extra plates 1 / 2, the levelling nut moved under the shims.
 - **Status: ✓ (2026-12-03 10:45)** CI 47080977463 on 48ce53f (T1047V1 / T1047V2 to the end, models saved, rule B 0 on both),
