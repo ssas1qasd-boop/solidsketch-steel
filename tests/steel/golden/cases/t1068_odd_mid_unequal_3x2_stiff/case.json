@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1068",
+   [
+    0
+   ],
+   {
+    "bex": 40,
+    "bey": 45,
+    "bnx": 3,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 150,
+    "bpy": 160,
+    "gslope": "",
+    "gt": 40,
+    "pb": 300,
+    "t": 30,
+    "wsd": 160,
+    "wsh": 150,
+    "wst": 10
+   }
+  ]
+ ],
+ "description": "Tapered column with unequal flanges PHI450-700-10-250-15-200-12 tapering both ways ('Middle'), 3 rods M24 along at 150 x 2 across at 160, edges 40 / 45, plate b 300, web stiffeners 10 thick 160 apart 150 high, grout 40 without slopes.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "plane": "Middle",
+    "prof": "PHI450-700-10-250-15-200-12",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1068_odd_mid_unequal_3x2_stiff",
+ "pageErrors": []
+}

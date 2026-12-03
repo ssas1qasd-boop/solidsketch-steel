@@ -75,6 +75,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T1042 | Base plates (BP), Group 2 | main session | 2026-12-03 06:45 | 2026-12-03 08:30 | 1.75 | 0.7 | 2 | 3 (a 7-frame run hit the 20 min limit: 3 timestamps next; two grid cases badly placed: rods under the column, bolts through undrilled grout; video 2 grid measured 400 x 250 at 720p, then READ at 1080p: 250 x 160 and the column W8X18, not HEB300) | Bolt grid in the C01 / C16 path; Bright Data frames 41.3 MB + the failed run |
 | T1047 | Base plates (BP), Group 2 | main session | 2026-12-03 08:40 | 2026-12-03 10:45 | 2.1 | 0.8 | 2 | 2 (video 2 Gemini pass 1 hit the 30 min background limit: restarted; video 2 hooks along X crossed the next rods: across the column as the video) | v70 1042 / 1004 path + levelling nut + stiffeners 3 6 7 8; Bright Data frames 24.7 MB (USD 0.20) |
 | T1047 (help options) | Base plates (BP), Group 2 | main session | 2026-12-03 10:55 | 2026-12-03 12:05 | 1.2 | 0.4 | 0 (help page) | 3 (the shims' grout cut: web kept grout in the shim holes, app did not -> both stop at the outline; a brace swallowed by a comment broke the page: every case timed out until fixed) | help page only, not in the videos: 9 options, 9 golden cases, rule B 0, app = web; the ✓ stays on the video cases |
+| T1068 | Base plates (BP), Group 2 | main session | 2026-12-03 11:25 | (see the PR) | | | 2 (no help page: 404) | | v70 1042 / 1004 path under the bottom section of the tapered column + web stiffeners |
 | T1020 | Cap plates / SD | main session | 2026-11-29 13:15 | 2026-11-29 13:20 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py 6 queries on YouTube / Bilibili: none naming LProf base detail / 1020); moved to the end of SD |
 | T1026 | SD | main session | 2026-11-29 13:20 | 2026-11-29 13:45 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py on YouTube / Bilibili, YouTube Data API 2 queries: nothing naming Connection plate (1026)); moved to the end of SD |
 
@@ -177,3 +178,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 07:48 | T1042 | mF6ESX_rJ-A | 9:58 (dialog grid fields, cropped) | hd1080 (1920x1080) | 1 | 11.7 | 0.096 | 169.7 |
 | 2026-12-03 09:17 | T1047 | hFtiwdb3eVs | 3:47 5:58 8:43 12:15 | hd720 | 4 | 8.6 | 0.070 | 178.3 |
 | 2026-12-03 09:51 | T1047 | evPQnGWCmUc | 5:05 6:05 7:55 9:16 9:20 | hd720 | 5 | 16.1 | 0.132 | 194.4 |
+| 2026-12-03 12:33 | T1068 | 5snS7pxrrEM | 2:03 4:36 5:30 5:46 7:30 | hd720 | 5 | 9.7 | 0.079 | 204.1 |

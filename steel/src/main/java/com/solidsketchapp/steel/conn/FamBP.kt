@@ -3,6 +3,7 @@ package com.solidsketchapp.steel.conn
 import com.solidsketchapp.core.api.JsNumber
 import com.solidsketchapp.core.api.Mesh
 import com.solidsketchapp.steel.geom.D3
+import com.solidsketchapp.steel.geom.StBuild.Companion.vec
 import com.solidsketchapp.steel.model.jsArr
 import com.solidsketchapp.steel.model.jsNum
 import kotlinx.serialization.json.JsonArray
@@ -30,6 +31,7 @@ object FamBP {
     /** v54 L15798: the live definition. */
     fun gen(x: FamCtx) {
         val k0 = x.parts.size
+        if (x.conn?.type == "T1068" && jsInt(x.n("t1068")) == 1) { gen68(x); return }   // v70 T1068 (web/v70/t1068.js)
         gen0(x)
         if (x.conn?.type == "T1047" && jsInt(x.n("t1047")) == 1 && x.s("awith") == "rods") { stiff47(x); opt47(x, k0) }   // v70 T1047 Stiffeners tab + help-page options (web/v70/t1047.js)
     }
@@ -129,7 +131,7 @@ object FamBP {
         if (FamT71.applies(x) && FamT71.gen(x)) return   // v70 T71: column on a beam (web/v70/t71.js)
         if (x.conn?.type == "T1014" && (x.s("s14") == "web" || x.s("s14") == "chair" || x.s("s14") == "tips") && bp1014(x)) return   // v70 T1014 (web/v70/t1014.js)
         val m = Joints.mf(x.a, x.profiles); val vert = abs(m.a.z) > 0.8; val round = x.s("shape") == "round" || m.kind == "O"
-        val pre47 = x.conn?.type == "T1047" && jsInt(x.n("t1047")) != 1   // v70 T1047 (web/v70/t1047.js): saved before v70 -> v69's anchor bolts
+        val pre47 = (x.conn?.type == "T1047" && jsInt(x.n("t1047")) != 1) || (x.conn?.type == "T1068" && jsInt(x.n("t1068")) != 1)   // v70 T1047 / T1068 (web/v70/t1047.js, t1068.js): saved before v70 -> v69's plate
         if (!pre47 && (x.s("awith") == "rods" || x.s("gorder") == "tekla") && vert && !round && !x.t("bearing")) return bp70(x, m)   // v70 C01 / C16
         if (!vert || round || x.t("bearing") || !(x.n("gx") > 0 || x.n("gy") > 0 || x.n("gt") > 0 || x.n("cast") > 0 || x.n("pw") > 0)) return bp22(x)
         val low = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
@@ -196,6 +198,45 @@ object FamBP {
         if (round && st != "none") for (i in 0 until na) { val a = i * 2 * PI / na; stf(cos(a) * m.h / 2, sin(a) * m.h / 2, cos(a), sin(a), l - m.h / 2) }
     }
 
+    // ---------- v70 T1068 (web/v70/t1068.js): Tapered column base plate, the plate under the column's bottom section ----------
+    private fun f6(v: Double) = JsNumber.format(Math.round(v * 1e6) / 1e6)
+    /** Web tap68: the tapered column's bottom section as a straight welded I (BI), centred on that section, with the column's own frame. */
+    private fun tap68(x: FamCtx): JsonObject? {
+        val st = x.a; val p = x.profiles.lookup((st["prof"] as? JsonPrimitive)?.contentOrNull ?: "") ?: return null; if (p.taper == null || p.taper == 0.0) return null
+        val m0 = Joints.mf(st, x.profiles); val p1 = st.vec("p1"); val p2 = st.vec("p2"); val len = p1.distanceTo(p2)
+        fun num(k: String) = (st[k] as? JsonPrimitive)?.let { if (it.isString && it.content.isEmpty()) 0.0 else com.solidsketchapp.steel.geom.StBuild.jsNum(it) }?.takeIf { !it.isNaN() } ?: 0.0
+        fun str(k: String) = (st[k] as? JsonPrimitive)?.contentOrNull ?: ""
+        val dx1 = num("dx1"); val dx2 = num("dx2"); val lt = len + dx1 + dx2; val h1 = p.h1 ?: 0.0; val h2 = p.h2 ?: 0.0
+        fun hAt(xx: Double) = h1 + (h2 - h1) * (xx + dx1) / lt
+        val ref = when (str("depth")) { "Behind" -> "top"; "Front" -> "bot"; else -> "mid" }
+        fun yTop(xx: Double) = when (ref) { "top" -> 0.0; "bot" -> hAt(xx); else -> hAt(xx) / 2 }
+        val xb = if (p1.z <= p2.z) 0.0 else len; val hb = hAt(xb); val yc = yTop(xb) - hb / 2; val pb = p.b ?: 0.0
+        val sh = (when (str("plane")) { "Left" -> pb / 2; "Right" -> -pb / 2; else -> 0.0 }) + num("pOff")
+        val c = p1.add(m0.a, xb).add(m0.eh, num("dOff") + yc).add(m0.es, sh); val c2 = c.add(m0.a, len - 2 * xb)
+        val tw = p.tw ?: 0.0; val tf = p.tf ?: 0.0; val bt = p.bt?.takeIf { it != 0.0 } ?: pb; val bb = p.bb?.takeIf { it != 0.0 } ?: pb; val tf2 = p.tf2?.takeIf { it != 0.0 } ?: tf
+        val prof = "BI" + f6(hb) + "-" + f6(tw) + "-" + f6(bt) + "-" + f6(tf) + (if (bb != bt || tf2 != tf) "-" + f6(bb) + "-" + f6(tf2) else "")
+        val mm = LinkedHashMap(st); mm["prof"] = JsonPrimitive(prof); mm["p1"] = jsArr(c.x, c.y, c.z); mm["p2"] = jsArr(c2.x, c2.y, c2.z)
+        mm["plane"] = JsonPrimitive("Middle"); mm["depth"] = JsonPrimitive("Middle"); for (k in listOf("pOff", "dOff", "dx1", "dx2")) mm[k] = jsNum(0.0)
+        return JsonObject(mm)
+    }
+    private fun gen68(x: FamCtx) {
+        val aa = tap68(x) ?: x.a; val m = Joints.mf(aa, x.profiles); val vert = abs(m.a.z) > 0.8; val round = x.s("shape") == "round" || m.kind == "O"
+        if (!((x.s("awith") == "rods" || x.s("gorder") == "tekla") && vert && !round && !x.t("bearing"))) return gen0(x)
+        var bey: Double? = null
+        if (!blank47(x, "pb") && x.n("pb") > 0) grid70(x, m)?.let { g -> bey = x.n("pb") / 2 - g.first.maxOf { it[1] } }
+        bp70(x, m, aa, bey); stiff68(x, m)
+    }
+    /** Web stiff68: the web stiffeners, a pair wsd apart along the column depth, both sides of the web out to the flange tips (or wsb), wsh high. */
+    private fun stiff68(x: FamCtx, m: MemberFrame) {
+        val ts = x.n("wst").takeIf { !it.isNaN() } ?: 0.0; if (!(ts > 0) || abs(m.a.z) < 0.8 || m.kind != "I") return
+        val o = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
+        val t = x.n("t").takeIf { !it.isNaN() } ?: 0.0; val h = tk(x, "wsh", 140.0); val dd = tk(x, "wsd", 140.0); val b = tk(x, "wsb", m.b / 2 - m.tw / 2)
+        val a0 = x.n("a").let { if (it.isNaN() || it == 0.0) 5.0 else it }; val aw = minOf(a0, kotlin.math.floor(0.7 * ts * 10) / 10)
+        val y0 = m.tw / 2; val y1 = minOf(m.tw / 2 + b, m.b / 2); if (!(h > 0 && y1 - y0 > 1)) return
+        for (xs in listOf(-dd / 2, dd / 2)) for (sg in listOf(-1.0, 1.0)) {
+            x.plate("STIFFENER", Joints.box3(o, xd, yd, xs - ts / 2, xs + ts / 2, minOf(sg * y0, sg * y1), maxOf(sg * y0, sg * y1), t, t + h), ts); x.weld("Web stiffener to column and base plate", aw, 2 * (y1 - y0 + h)) }
+    }
+
     // ---------- v70 C01 / C16 (web v70 section "C01 / C16"): Base plate 1042 / 1004 as Tekla ----------
     private fun tk(x: FamCtx, k: String, d: Double) = StBolts.tkNum(x.q[k], d)
     private fun poly(nv: Int, r: Double) = List(nv) { k -> doubleArrayOf(r * cos(k * 2 * PI / nv), r * sin(k * 2 * PI / nv)) }
@@ -231,17 +272,17 @@ object FamBP {
         return com.solidsketchapp.steel.geom.Prism.extrude(com.solidsketchapp.steel.geom.Region(poly(24, r)), 4000.0, com.solidsketchapp.steel.geom.Prism.Frame(p.add(n, -2000.0), u, v, n)) }
 
     /** Web bpGrid70: lengthwise bnx at bpx x widthwise bny at bpy (spacing lists); the plate half sizes = the grid + edge (at least the column + 10). */
-    private fun grid70(x: FamCtx, m: MemberFrame): Pair<List<DoubleArray>, DoubleArray>? {
+    private fun grid70(x: FamCtx, m: MemberFrame, bey: Double? = null): Pair<List<DoubleArray>, DoubleArray>? {
         if (!(num14(x, "bnx", 0.0) >= 1)) return null
         val xs = at14(list14(raw14(x, "bpx"), num14(x, "bnx", 2.0).toInt(), 100.0)); val ys = at14(list14(raw14(x, "bpy"), max(1, num14(x, "bny", 2.0).toInt()), 100.0))
         val pts = ArrayList<DoubleArray>(); for (xx in xs) for (yy in ys) pts += doubleArrayOf(xx, yy)
-        return pts to doubleArrayOf(max(xs.last() + num14(x, "bex", 50.0), m.h / 2 + 10), max(ys.last() + num14(x, "bey", 50.0), m.b / 2 + 10))
+        return pts to doubleArrayOf(max(xs.last() + num14(x, "bex", 50.0), m.h / 2 + 10), max(ys.last() + (bey ?: num14(x, "bey", 50.0)), m.b / 2 + 10))
     }
 
-    private fun bp70(x: FamCtx, m: MemberFrame) {
+    private fun bp70(x: FamCtx, m: MemberFrame, aa: JsonObject = x.a, bey: Double? = null) {
         val low = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
         val t = x.n("t"); var l = m.h / 2 + x.n("ext"); var w = m.b / 2 + x.n("side"); val o = low
-        val grid = grid70(x, m); if (grid != null) { l = grid.second[0]; w = grid.second[1] }   // v70 T1042 videos: Tekla's Bolts tab grid
+        val grid = grid70(x, m, bey); if (grid != null) { l = grid.second[0]; w = grid.second[1] }   // v70 T1042 videos: Tekla's Bolts tab grid
         x.cut(x.aId, Joints.box3(o, xd, yd, -l * 4, l * 4, -w * 4, w * 4, -1000.0, t))
         val na = max(2, jsInt(x.n("anchors"))); val ax = if (x.n("gx") > 0) x.n("gx") / 2 else m.h / 2 + x.n("ext") * 0.55; val ay = if (x.n("gy") > 0) x.n("gy") / 2 else max(m.b / 2 - 40, 50.0)
         var pts = ArrayList<DoubleArray>()
@@ -258,7 +299,7 @@ object FamBP {
             val bl = pts.map { at(it).add(n, t + tw + 1.2 * d) }; bb = x.group(bl, D3(0.0, 0.0, -1.0), d, t + tw + x.n("anch")); bb!!.holes }
         x.plate("BASE PLATE", Joints.box3(o, xd, yd, -l, l, -w, w, 0.0, t), x.n("t"), minus = holes)
         if (!rods) anchors(x, bb!!, pts.size)
-        x.weld("Column to base plate", x.n("a"), perim(x) * 1000)
+        x.weld("Column to base plate", x.n("a"), perim(x, aa) * 1000)
         val lev = rods && jsInt(x.n("alev")) == 1; val lvN = tk(x, "nutL", d); val lvT = tk(x, "washT", lvN / 2)   // v70 T1047: levelling nut and washer under the plate
         val pdL = "PD" + JsNumber.format(2 * d) + "*" + JsNumber.format(d / 2)
         val levM = if (lev) pts.map { listOf(ringPart("WASHER", at(it).add(n, -lvT), n, d, d / 2, lvT, pdL), ringPart("NUT", at(it).add(n, -(lvT + lvN)), n, d, d / 2, lvN, pdL)) } else emptyList()
@@ -352,7 +393,7 @@ object FamBP {
         x.parts += ConnPart("ANCHOR BOLTS", b.pieces, JsonObject(info), group = b)
     }
     /** `M.p.P || 1.5` (paint surface m²/m of the column profile). */
-    private fun perim(x: FamCtx): Double = x.profiles.lookup((x.a["prof"] as? JsonPrimitive)?.contentOrNull ?: "")?.P?.takeIf { it != 0.0 && !it.isNaN() } ?: 1.5
+    private fun perim(x: FamCtx, aa: JsonObject = x.a): Double = x.profiles.lookup((aa["prof"] as? JsonPrimitive)?.contentOrNull ?: "")?.P?.takeIf { it != 0.0 && !it.isNaN() } ?: 1.5
     /** v54ring: a washer (cylinder ro, length L, along +Z) with its bore (ri) still to subtract. */
     private fun ring(name: String, p: D3, ro: Double, ri: Double, len: Double): ConnPart {
         val ax = D3.Z; val outer: Mesh = stCyl(p, ax, ro, len, 16)

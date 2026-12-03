@@ -63,6 +63,14 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T1068, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1068 runs on the v70 1042 / 1004 path with the tapered
+  column replaced by its bottom section (BI of the bottom depth, centred there); only T1068 changes (R13 has none). (2) Bolts tab
+  "horizontal" = along the column depth, "vertical" = across (video 2: 42.5 + 100 + 42.5 = the plate b 185; 120 + 100 + 120 = 340 = the
+  column + 10 each side). (3) Neither video shows the column size: PHI520-900-8-300-16 (video 1) and PHI320-600-6-165-10 (video 2), one flange
+  straight ('Behind'), sized so the plate = the column + 10 each side. (4) Web stiffeners: a pair 140 apart along the depth, both sides of the
+  web, out to the flange tips (video 1 5:30 / 5:46). (5) The rods are straight (no hook in either video); video 2's rods take the 1042
+  defaults (500, 50 above) since its Anchor rods tab is never opened; grout 50 with slope likewise. (6) Slotted holes with no slot size are
+  round. (7) M36 / M20 from the bolt list. (8) Help page 404: no help-page-only cases.
 - **T1047, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1047 reuses the v70 1042 / 1004 path; the new levelling
   nut and washer (`alev`) and stiffeners (`spos`) run only for T1047, so R13 / C01 / C16 / T1042 / T1014 / T71 stay byte-identical (checked
   before the merge, owner request). (2) New components get Tekla's defaults (rods, levelling nut, grout 1 1/2" with slope, 12" grid); the

@@ -1,0 +1,51 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1068",
+   [
+    0
+   ],
+   {
+    "ahdir": "x",
+    "ahw": 100,
+    "bnx": 2,
+    "bny": 2,
+    "bolt": 20,
+    "bpx": 200,
+    "bpy": 120,
+    "t": 25
+   }
+  ]
+ ],
+ "description": "Tapered column PHI500-900-8-220-14 turned 25 deg in plan, the sloped flange on the other side ('Front'), 2 x 2 rods M20 at 200 / 120, hooks along X outward.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Front",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "plane": "Middle",
+    "prof": "PHI500-900-8-220-14",
+    "rAng": 25,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1068_turned_phi500_25deg",
+ "pageErrors": []
+}
