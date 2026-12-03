@@ -2553,6 +2553,78 @@
     "symbol": "green (06:44, 06:55)"
    }
   },
+  "t30_v1": {
+   "k": "T30",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI247-7.4-202-11",
+      "p1": [
+       -3000,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI305-11.7-133-16.7",
+      "p1": [
+       -1.8369701987210297e-13,
+       -3000,
+       5305
+      ],
+      "p2": [
+       1.8369701987210297e-13,
+       3000,
+       5305
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tol": 1.59,
+    "st1": 0,
+    "st2": 10,
+    "tol2": 1.5,
+    "ch2": 32,
+    "cv2": 32,
+    "ch1": 32,
+    "cv1": 32,
+    "bnh": 2,
+    "bsh": 70,
+    "bnv": 2,
+    "bsv": 130
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    -3000,
+    5152.5
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:52",
+      "where": "frame bd_5UnVVz5owo0_0-52.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (0:20, 0:44)",
+    "noWarning": "No warning in the frames (status bar: \"1 objects and 0 handles selected\")"
+   }
+  },
   "t32_v1": {
    "k": "T32",
    "members": [

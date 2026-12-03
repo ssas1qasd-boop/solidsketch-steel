@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: HEA300 / IPE300 with a 20 gap: the connection plate 20 thick (= the gap) in it, the secondary flange + 20 along the main part, the main flange + 20 across; bolts through both flanges and the plate.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5320
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5320
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_help_gap_plate",
+ "pageErrors": []
+}

@@ -447,6 +447,27 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T30 · Seating (30): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
+- **Video:** 1 `5UnVVz5owo0` (Basecamp, "Tekla Beam Hangs on Beam - Seating Connection (30)", 1:00, mm): W250X49 main beam, S310X60.7 on it
+  at 90 deg, no gap; sec stiffeners 10 (tolerance 1.5, chamfers 32), no prim stiffeners, 2 bolts at 70 along the main part x 2 at 130 along
+  the secondary (3/4" A325N). Gemini pass 1 (wrong: "angle seat") + pass 2 + 10 Bright Data 720p frames. VIDEO_1.txt. The only video naming 30.
+- **Help page:** conn_30_help (2025, read 2026-12-03; notes in docs/steel/help/seating_30_37_39.md): plate in a gap up to 50 (thickness =
+  the gap), over 50 a vertical plate with internal stiffeners, prim / sec / int stiffeners, plate type Square / Round / Beam profile,
+  chamfer types, stiffener tolerances, the bolt groups' references.
+- **Built** (`web/v70/t30.js`, app `FamT30.kt`): v69 built the crossing kind (a seating plate both flanges + 10 when there is a gap, 4 bolts
+  at 0.55 x the half flanges). T30 now: the Bolts tab grid through both flanges (horizontal group along the main part, vertical along the
+  secondary, counts / spacings / position / Left-Middle-Right, Top-Middle-Below; a parallelogram on a skew), sec stiffeners in the secondary
+  and prim stiffeners in the main part at the crossing (each side of the web, between the flanges less the tolerance, out to the flange tip,
+  chamfered at the web corners: None / Line / Convex / Concave), the connection plate in a gap up to 50 (square or round), over 50 the
+  connection plate on the lower beam + a vertical plate under the upper beam + internal stiffeners. New components get `t30: 1`; a T30 saved
+  before v70 and the WF crossing kind (a T30 built with q `{cross: 1}`) keep v69's plate. R13 has no T30.
+- **Cases:** t30_std_hea300_ipe300, t30_odd_heb240_hea200_m16, t30_skew_ipe400_ipe270_60deg, t30_v1; help page only, not in the video:
+  t30_help_gap_plate, t30_help_gap_round, t30_help_gap_over50, t30_help_prim_stiff_d1, t30_help_chamfer_convex, t30_help_chamfer_concave,
+  t30_help_chamfer_none, t30_help_bolt_refs. Rule B 0 on all 12; app = web (S7T144Test: volumes, boxes, bolt points, welds); `comp/s8_cp_cl_sr_tg.json`:
+  only t30_standard / t30_odd_profile / t30_skewed change (every other case: body ids only).
+- **Not built (recorded):** the 'Beam profile' connection plate, the secondary beam end cut / fitting (crossing beams run on), slotted holes
+  (the video: 0 / 0 = round), Pos_No / material fields (as the other components).
+- **Status:** ✓ (PR #29): full suite on b53f336 (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; golden files changed: only video_status t30_v1), CI 47114402682 on b53f336 (T30V1 to the end, model saved, rule B 0), docs/steel/parity/t30_v1.png; app = web on 12 cases.
 ## T1068 · Tapered column base plate (1068): the two-video test (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `5snS7pxrrEM` (Tekla Learning House, mm: built-up tapered column, plate 40 x 325, M36 rods 3 along at 140 (edges 130) x 2
   across at 150, grout 40 with slope, web stiffeners 8 / 140 / 140 apart), 2 `4FP8oDzLAKw` (DW, PEB, mm: plate 16 x 185, M20 2 x 2 at

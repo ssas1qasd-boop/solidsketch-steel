@@ -1,0 +1,69 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bnh": 2,
+    "bnv": 2,
+    "bolt": 20,
+    "bsh": 70,
+    "bsv": 130,
+    "ch1": 32,
+    "ch2": 32,
+    "cv1": 32,
+    "cv2": 32,
+    "st1": 0,
+    "st2": 10,
+    "tol": 1.59,
+    "tol2": 1.5
+   }
+  ]
+ ],
+ "description": "Video 1 (5UnVVz5owo0, \"Tekla Beam Hangs on Beam - Seating Connection (30)\", mm): W250X49 main beam (built-up BI247-7.4-202-11) under an S310X60.7 beam (BI305-11.7-133-16.7) at 90 deg, no gap; Picture 3 (sec stiffener tolerance) 1.5 (0:31); Parts Prim stiffeners 0, Sec stiffeners 10 (0:33); Parameters chamfers 32 / 32 (0:36); Bolts 19.05 (M20 here) A325N tol 1.59, 2 at 70 Middle along the main part, 2 at 130 Middle along the secondary (0:39) (Bright Data 720p frames 0:08 0:21 0:31 0:32 0:35 0:36 0:37 0:39 0:46 0:52).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "BI247-7.4-202-11"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5305
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5305
+    ],
+    "prof": "BI305-11.7-133-16.7"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_v1",
+ "pageErrors": []
+}

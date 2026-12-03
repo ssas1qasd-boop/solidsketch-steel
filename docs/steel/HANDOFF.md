@@ -63,6 +63,15 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T30, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) Which beam is which in the video: the Picture tab draws part 1
+  (main) under part 2 and the frames show the stiffener in the upper beam (Parts: Sec stiffeners 10), so the main part is the LOWER beam;
+  the profiles W250X49 (main) / S310X60.7 come from the Gemini pass 2 properties-pane read (not legible in the frames). (2) Bolt groups: the
+  horizontal group (Left / Middle / Right) runs along the main part, the vertical (Top / Middle / Below) along the secondary: the only way
+  the video's 70 / 130 fit both flanges (130 across the 133 S310 flange would miss it). (3) Picture 1 ("distance of the secondary stiffener
+  from the secondary beam edge"): read as two pairs that far in from the other part's flange edges; blank = one pair at the crossing.
+  (4) Over-50 gap: the help page's "vertical plate with stiffeners" built as a vertical plate under the upper beam's web on a connection
+  plate bolted to the lower beam, internal stiffeners each side at the crossing (no picture of it in the video). (5) New T30s default to the
+  video's 'standard' values (sec stiffeners 10, tolerance 1.5, chamfers 32, bolts 2 at 70 x 2 at 130).
 - **T1068, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1068 runs on the v70 1042 / 1004 path with the tapered
   column replaced by its bottom section (BI of the bottom depth, centred there); only T1068 changes (R13 has none). (2) Bolts tab
   "horizontal" = along the column depth, "vertical" = across (video 2: 42.5 + 100 + 42.5 = the plate b 185; 120 + 100 + 120 = 340 = the
@@ -130,6 +139,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T30 ✓** (PR #29, Group 2 Seated connections): Seating (30), one video + conn_30_help; the bolt grid through both flanges, stiffeners in the beams, gap plates (`web/v70/t30.js`, `FamT30.kt`); 8 help-page-only options. Next: T37, T39, T60.
 - **T1068 ✓** (PR #28, Group 2 Base plates): Tapered column base plate (1068), two videos, no help page (404); the plate under the bottom section on the 1042 / 1004 path, web stiffeners (`web/v70/t1068.js`, `FamBP.gen68`). Next: T30 (one video + conn_30_help), T37, T39, T60.
 - **T1047 help-page options** (PR #27): 9 options built from detail_1047_help ("help page only, not in the videos"), 9 goldens, rule B 0, app = web; R13 unchanged. T1068 help page: detail_1068_help is 404 (9 URLs tried): its extra options come from v69 and the two videos. Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1047 ✓** (Group 2 Base plates): U.S. Base plate (1047), two videos; levelling nut, stiffeners 3 6 7 8 on the 1042 / 1004 path (`web/v70/t1047.js`, `FamBP.stiff47`). Next: T1068, T151, T190, T30, T37, T39, T60.

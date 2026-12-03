@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "chty": "none"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: no chamfer (rectangular sec stiffeners); the secondary a built-up I without root radii (the help page: no chamfer clashes with an I profile's rounding).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5300
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5300
+    ],
+    "prof": "BI300-7.1-150-10.7"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_help_chamfer_none",
+ "pageErrors": []
+}
