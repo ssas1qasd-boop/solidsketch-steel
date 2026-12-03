@@ -362,13 +362,12 @@
     "cpt": 10,
     "du": 75,
     "nu": 5,
-    "su": "175"
+    "su": "175",
+    "hH2": 500
    },
    "ok": true,
-   "status": 2,
-   "msgs": [
-    "Eaves haunch (102) #1: Bolt spacing is too small: 27 mm < 40 mm (2.2·d0, M16)"
-   ],
+   "status": 1,
+   "msgs": [],
    "symPos": [
     9.95,
     0,
