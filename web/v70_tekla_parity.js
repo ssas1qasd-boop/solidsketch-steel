@@ -838,10 +838,12 @@
       weld('Column to base plate', q.a, (M.p.P || 1.5) * 1000);
       const gt = +q.gt || 0, tek = q.gorder === 'tekla', cz = tek ? -(tkNum(q.castd, gt) || 0) * U : 0;   // the cast plate's top: Tekla 6 below the base plate (default: under the grout); v69 directly under the plate
       if (q.cast > 0) { let cp = stBox3(O, Xd, Yd, -L, L, -W, W, cz - q.cast * U, cz); if (holes) cp = cp.subtract(holes); plate('CAST PLATE', cp, q.cast); }
+      const lev = rods && +q.alev === 1, lvT = tkNum(q.washT, tkNum(q.nutL, d) / 2), lvN = tkNum(q.nutL, d);   // v70 T1047: Tekla's levelling nut and washer under the base plate (the grout is cast round them)
+      const levM = lev ? pts.map(p => [bpRing70(at(p).addScaledVector(n, -lvT * U), n, d, d / 2, lvT, U), bpRing70(at(p).addScaledVector(n, -(lvT + lvN) * U), n, d, d / 2, lvN, U)]) : [];
       if (gt > 0) { const z1 = tek ? 0 : -(q.cast || 0) * U, gm = q.gm * U; let gp = stBox3(O, Xd, Yd, -L - gm, L + gm, -W - gm, W + gm, z1 - gt * U, z1); if (!tek && holes) gp = gp.subtract(holes);
         if (q.gslope === 'slope' && gm > 0) { const big = 100 * (L + W + gt * U);   // Tekla's grouting with slopes: each side from the plate's edge at the top to the margin at the bottom
           for (const [e, h] of [[Xd, L], [Xd.clone().negate(), L], [Yd, W], [Yd.clone().negate(), W]]) { const nrm = e.clone().multiplyScalar(gt * U).addScaledVector(n, gm).normalize(), o = O.clone().addScaledVector(e, h).addScaledVector(n, z1);
-            const x = new THREE.Vector3().crossVectors(n, e).normalize(), y = new THREE.Vector3().crossVectors(nrm, x); gp = gp.subtract(stBox3(o, x, y, -big, big, -big, big, 0, big)); } } X.out.parts.push({ name: 'GROUT', man: gp, prof: 'PL' + q.gt, mat: 'GROUT' }); }
+            const x = new THREE.Vector3().crossVectors(n, e).normalize(), y = new THREE.Vector3().crossVectors(nrm, x); gp = gp.subtract(stBox3(o, x, y, -big, big, -big, big, 0, big)); } } if (lev && tek) for (const [wm, nm] of levM) gp = gp.subtract(wm).subtract(nm); X.out.parts.push({ name: 'GROUT', man: gp, prof: 'PL' + q.gt, mat: 'GROUT' }); }
       if (!rods) { if (q.pw) for (const p of pts) { const P = at(p); const r0 = d / 2 + 1; X.out.parts.push({ name: 'PLATE WASHER', man: v54ring(P.clone().addScaledVector(n, t), [0, 0, 1], 20, r0, 10, U), prof: 'PD40*10' });
           const zf = t + 10 * U + 1.2 * d * U - (t + 10 * U + q.anch * U); X.out.parts.push({ name: 'ANCHOR WASHER', man: v54ring(P.clone().addScaledVector(n, zf), [0, 0, 1], 20, r0, 20, U), prof: 'PD40*10' }); }
         return; }
@@ -851,7 +853,8 @@
         X.out.parts.push({ name: 'ANCHOR ROD', man: bpRod70(top, hd, n, d, Lr, a, b, U), prof: 'ROD' + d, hole: { pts: [top.clone().divideScalar(U).toArray()], ax: [0, 0, -1], d, d0: d + tol, L: Lr, poly: 24 } });
         const pd = 'PD' + 2 * d + '*' + d / 2;   // R12: PD40*10 on ROD20 (outside 2 d, wall d / 2)
         let z = t + 0; if (+q.awash) { X.out.parts.push({ name: 'WASHER', man: bpRing70(P.clone().addScaledVector(n, z), n, d, d / 2, wT, U), prof: pd }); z += wT * U; }
-        for (let k = 0; k < Math.min(2, nn); k++) { X.out.parts.push({ name: 'NUT', man: bpRing70(P.clone().addScaledVector(n, z), n, d, d / 2, nutL, U), prof: pd }); z += nutL * U; } }
+        for (let k = 0; k < Math.min(2, nn); k++) { X.out.parts.push({ name: 'NUT', man: bpRing70(P.clone().addScaledVector(n, z), n, d, d / 2, nutL, U), prof: pd }); z += nutL * U; }
+        if (lev) { const [wm, nm] = levM[pts.indexOf(p)]; X.out.parts.push({ name: 'WASHER', man: wm, prof: pd }); X.out.parts.push({ name: 'NUT', man: nm, prof: pd }); } }
     }; }
   { const kid69 = tkKidSt; tkKidSt = function (c, p, asm) { const st = kid69(c, p, asm); if (p.hole && st && st.kind === 'conn') st.hole = p.hole; return st; }; }
   // ---------- C18 · Stairs as Tekla (R12): grating treads on L60*6 brackets bolted to the stringer webs; stringer end plates FLT12*150 ----------

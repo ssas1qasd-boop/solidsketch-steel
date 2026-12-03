@@ -73,6 +73,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T71 | Base plates (BP), Group 2 | main session | 2026-12-03 03:40 | 2026-12-03 04:45 | 1.1 | 0.4 | 2 | 3 (stiffener chamfer into IPE400's root radius: chamfer >= r + 0.5; catalog pick prompts test; '3 6' / spacing list dropped by numeric fields: list fields) | new generator web/v70/t71.js + FamT71; Bright Data frames 17.2 MB (USD 0.14) |
 | T1014 | Base plates (BP), Group 2 | main session | 2026-12-03 05:00 | 2026-12-03 06:40 | 1.7 | 0.6 | 2 | 2 (the frames request with [skip ci] skipped the frames workflow too: dispatched by hand; video 1 bolts on the web line under the web-line stiffener: the 4-pcs layout closes the H instead) | web/v70/t1014.js + FamBP.bp1014; Bright Data frames 33.9 MB (USD 0.28) |
 | T1042 | Base plates (BP), Group 2 | main session | 2026-12-03 06:45 | 2026-12-03 08:30 | 1.75 | 0.7 | 2 | 3 (a 7-frame run hit the 20 min limit: 3 timestamps next; two grid cases badly placed: rods under the column, bolts through undrilled grout; video 2 grid measured 400 x 250 at 720p, then READ at 1080p: 250 x 160 and the column W8X18, not HEB300) | Bolt grid in the C01 / C16 path; Bright Data frames 41.3 MB + the failed run |
+| T1047 | Base plates (BP), Group 2 | main session | 2026-12-03 08:40 | (open) | | | 2 | 1 (video 2 Gemini pass 1 hit the 30 min background limit: restarted) | on the v70 1042 / 1004 path + levelling nut; Bright Data frames 8.6 MB |
 | T1020 | Cap plates / SD | main session | 2026-11-29 13:15 | 2026-11-29 13:20 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py 6 queries on YouTube / Bilibili: none naming LProf base detail / 1020); moved to the end of SD |
 | T1026 | SD | main session | 2026-11-29 13:20 | 2026-11-29 13:45 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py on YouTube / Bilibili, YouTube Data API 2 queries: nothing naming Connection plate (1026)); moved to the end of SD |
 
@@ -173,3 +174,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 07:34 | T1042 | mF6ESX_rJ-A | 6:01 6:50 8:57 9:24 10:01 11:18 11:49 | hd720 | 0 (the 20 min workflow limit) | ? (not reported) | ? | 145.1 + ? |
 | 2026-12-03 07:36 | T1042 | mF6ESX_rJ-A | 6:01 9:24 11:49 | hd720 | 3 | 12.9 | 0.106 | 158.0 + the failed run (the run's own counter: 141.3, lagging) |
 | 2026-12-03 07:48 | T1042 | mF6ESX_rJ-A | 9:58 (dialog grid fields, cropped) | hd1080 (1920x1080) | 1 | 11.7 | 0.096 | 169.7 |
+| 2026-12-03 09:17 | T1047 | hFtiwdb3eVs | 3:47 5:58 8:43 12:15 | hd720 | 4 | 8.6 | 0.070 | 178.3 |

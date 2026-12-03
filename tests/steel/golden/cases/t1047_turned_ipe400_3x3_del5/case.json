@@ -1,0 +1,51 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "ahdir": "-x",
+    "bdel": "5",
+    "bnx": 3,
+    "bny": 3,
+    "bolt": 20,
+    "bpx": 280,
+    "bpy": 150,
+    "t": 25
+   }
+  ]
+ ],
+ "description": "IPE400 column turned 30 deg in plan, 3 x 3 rods M20 at 280 / 150 with rod 5 (the centre, inside the column) deleted, hooks inward along X, levelling nuts.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rAng": 30,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_turned_ipe400_3x3_del5",
+ "pageErrors": []
+}
