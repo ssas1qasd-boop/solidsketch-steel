@@ -469,7 +469,7 @@ goldens, the report). Never sit idle waiting for CI.
   change (the t39_lp* and t39_cross cases and every other case: body ids only).
 - **Not built (recorded):** the Holes tab, staggering, the Bevel end cut, the stiffener angle (square to a sloped beam's flange), the gap
   limit, the end plate orientation, slotted holes (0 = round), Pos_No / material fields.
-- **Status:** (see the PR)
+- **Status:** ✓ (PR #31): full suite on 761fa8e (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; goldens changed vs main: only the t39 cases, s8_cp_cl_sr_tg (t39_standard / odd / skewed / stiff; t39_lp* and t39_cross ids only) and video_status t39_v1), CI 47128480067 on 761fa8e (T39V1 to the end, model saved, rule B 0; end plate 10 x 254 x 254.6, 4 stiffeners 10 x 85 x 380.4, 3 x 2 M20), docs/steel/parity/t39_v1.png; app = web on 13 cases.
 
 ## T37 · Seating cap (37): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** 1 `nvHJyAEayok` (Basecamp, "Seating cap (37)", 0:53, inch): W16X50 column, W10X30 beam on its head (the beam end flush with the
