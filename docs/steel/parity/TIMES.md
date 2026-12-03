@@ -159,3 +159,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 02:34 | T103 | HOsDhP9gHtg | 5:38 12:55 13:34 14:07 | hd720 | 3 (14:07 empty) | 24.2 | 0.199 | 31.9 |
 | 2026-12-03 02:49 | T103 | HOsDhP9gHtg | 13:45 13:50 14:00 14:07 | hd720 | 0 (navigation 3 times) | 8.5 | 0.069 | 40.4 |
 | 2026-12-03 03:04 | T103 | HOsDhP9gHtg | 14:00 14:07 | hd720 | 0 (navigation 3 times) | 7.9 | 0.065 | 48.3 |
+| 2026-12-03 03:10 | T103 | HOsDhP9gHtg | 14:00 14:07 | hd720 | 2 (one page per timestamp) | 29.0 | 0.238 | 77.3 |
