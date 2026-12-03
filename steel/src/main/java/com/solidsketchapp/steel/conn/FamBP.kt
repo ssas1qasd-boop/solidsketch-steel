@@ -131,15 +131,26 @@ object FamBP {
     private fun hole24(p: D3, n: D3, r: Double): Mesh { val u = perpTo(n); val v = n cross u
         return com.solidsketchapp.steel.geom.Prism.extrude(com.solidsketchapp.steel.geom.Region(poly(24, r)), 4000.0, com.solidsketchapp.steel.geom.Prism.Frame(p.add(n, -2000.0), u, v, n)) }
 
+    /** Web bpGrid70: lengthwise bnx at bpx x widthwise bny at bpy (spacing lists); the plate half sizes = the grid + edge (at least the column + 10). */
+    private fun grid70(x: FamCtx, m: MemberFrame): Pair<List<DoubleArray>, DoubleArray>? {
+        if (!(num14(x, "bnx", 0.0) >= 1)) return null
+        val xs = at14(list14(raw14(x, "bpx"), num14(x, "bnx", 2.0).toInt(), 100.0)); val ys = at14(list14(raw14(x, "bpy"), max(1, num14(x, "bny", 2.0).toInt()), 100.0))
+        val pts = ArrayList<DoubleArray>(); for (xx in xs) for (yy in ys) pts += doubleArrayOf(xx, yy)
+        return pts to doubleArrayOf(max(xs.last() + num14(x, "bex", 50.0), m.h / 2 + 10), max(ys.last() + num14(x, "bey", 50.0), m.b / 2 + 10))
+    }
+
     private fun bp70(x: FamCtx, m: MemberFrame) {
         val low = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
-        val t = x.n("t"); val l = m.h / 2 + x.n("ext"); val w = m.b / 2 + x.n("side"); val o = low
+        val t = x.n("t"); var l = m.h / 2 + x.n("ext"); var w = m.b / 2 + x.n("side"); val o = low
+        val grid = grid70(x, m); if (grid != null) { l = grid.second[0]; w = grid.second[1] }   // v70 T1042 videos: Tekla's Bolts tab grid
         x.cut(x.aId, Joints.box3(o, xd, yd, -l * 4, l * 4, -w * 4, w * 4, -1000.0, t))
         val na = max(2, jsInt(x.n("anchors"))); val ax = if (x.n("gx") > 0) x.n("gx") / 2 else m.h / 2 + x.n("ext") * 0.55; val ay = if (x.n("gy") > 0) x.n("gy") / 2 else max(m.b / 2 - 40, 50.0)
-        val pts = ArrayList<DoubleArray>()
-        if (na == 2) { pts += doubleArrayOf(0.0, -ay); pts += doubleArrayOf(0.0, ay) } else {
+        var pts = ArrayList<DoubleArray>()
+        if (grid != null) pts = ArrayList(grid.first) else if (na == 2) { pts += doubleArrayOf(0.0, -ay); pts += doubleArrayOf(0.0, ay) } else {
             for (sx in listOf(-1, 1)) for (sy in listOf(-1, 1)) pts += doubleArrayOf(sx * ax, sy * ay)
             if (na >= 6) { pts += doubleArrayOf(0.0, -ay); pts += doubleArrayOf(0.0, ay) }; if (na >= 8) { pts += doubleArrayOf(-ax, 0.0); pts += doubleArrayOf(ax, 0.0) } }
+        if (grid != null && x.s("awith") == "rods") { val del = x.s("bdel").split(Regex("[\\s,;]+")).filter { it.isNotEmpty() }.mapNotNull { it.toDoubleOrNull()?.toInt() }.toSet()
+            pts = ArrayList(pts.filterIndexed { i, _ -> (i + 1) !in del }) }   // rods are parts, not a bolt group: 'Bolts to delete' here
         fun at(p: DoubleArray) = o.add(xd, p[0]).add(yd, p[1])
         val d = x.n("bolt").takeIf { it != 0.0 && !it.isNaN() } ?: 20.0; val rods = x.s("awith") == "rods"
         val tol = tk(x, "tol", if (d <= 24) 2.0 else 3.0); val hr = (d + tol) / 2

@@ -1,0 +1,53 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1042",
+   [
+    0
+   ],
+   {
+    "awith": "rods",
+    "bex": 60,
+    "bey": 50,
+    "bnx": 2,
+    "bny": 3,
+    "bolt": 20,
+    "bpx": 400,
+    "bpy": 150,
+    "gorder": "tekla",
+    "t": 25
+   }
+  ]
+ ],
+ "description": "HEA300 column, Bolt grid 2 lengthwise at 400 x 3 widthwise at 150, edges 60 / 50, ROD20 anchor rods (Tekla defaults), plate 25.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA300",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1042_grid_hea300_2x3_rods",
+ "pageErrors": []
+}

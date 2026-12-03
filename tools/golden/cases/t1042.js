@@ -15,4 +15,17 @@ module.exports = [
     members: [col('HEA300', [0, 0, 0], 4000, 'Top')], conns: [['T1042', [0], { t: 25, ext: 75, side: 50, anchors: 4, bolt: 24, awith: 'rods', ahdir: 'y', anut: 2, awash: 1, gt: 40, gm: 40, cast: 6, castd: 60, gorder: 'tekla' }]] },
   { name: 't1042_ipe360_skew30_inward_6', description: 'IPE360 column turned 30 deg, 6 ROD20, hooks inward along X, M20 L400 (b 80), grout with slopes, no cast plate.',
     members: [col('IPE360', [1000, 2000, 0], 5000, 'Top', 30)], conns: [['T1042', [0], { t: 20, ext: 60, side: 40, anchors: 6, bolt: 20, awith: 'rods', aL: 400, ahdir: '-x', anut: 1, awash: 1, gt: 30, gm: 25, gslope: 'slope', gorder: 'tekla' }]] },
+  // v70 T1042 two-video test (docs/steel/PARITY.md "T1042"): Tekla's Bolts tab grid (lengthwise x widthwise counts at spacing lists, the
+  // plate = the grid + 2 x edge), rods deleted by number; the video cases from tests/steel/videos/T1042/VIDEO_*.txt.
+  { name: 't1042_grid_hea300_2x3_rods', description: 'HEA300 column, Bolt grid 2 lengthwise at 400 x 3 widthwise at 150, edges 60 / 50, ROD20 anchor rods (Tekla defaults), plate 25.',
+    members: [col('HEA300', [0, 0, 0], 4000, 'Top')], conns: [['T1042', [0], { t: 25, bolt: 20, awith: 'rods', bnx: 2, bpx: 400, bny: 3, bpy: 150, bex: 60, bey: 50, gorder: 'tekla' }]] },
+  { name: 't1042_grid_heb240_4x2_bolts', description: 'HEB240 column, v69 anchor bolts (not rods) on a 4 x 2 grid at 100 120 100 / 160, edges 50, cast plate 6 (no grout: the Tekla-order grout is not drilled for bolts, see HANDOFF).',
+    members: [col('HEB240', [0, 0, 0], 4000, 'Top')], conns: [['T1042', [0], { t: 20, bolt: 20, bnx: 4, bpx: '100 120 100', bny: 2, bpy: 160, cast: 6, gorder: 'tekla' }]] },
+  { name: 't1042_grid_ipe360_skew30_3x3_del5', description: 'IPE360 column turned 30 deg, 3 x 3 rods at 200 / 120 with rod 5 (the centre, inside the column) deleted, hooks inward along X.',
+    members: [col('IPE360', [1000, 2000, 0], 5000, 'Top', 30)], conns: [['T1042', [0], { t: 20, bolt: 20, awith: 'rods', bnx: 3, bpx: 200, bny: 3, bpy: 120, bdel: '5', ahdir: '-x', gorder: 'tekla' }]] },
+  { name: 't1042_v1', videoFaithful: true,
+    description: 'Video 1 (sOIIUmpj7Mo, Gani sk, "how to create standard column base plate 1042 in Tekla", inch): W16X40 column (built-up BI406.4-7.75-177.8-12.83); Parts plate 1/2" (12.7); Anchor rods ROD1 (1" -> 24 here), 1" heavy hex nut, 1" washer, grout 0; Bolts tolerance 5/16" (7.9375), lengthwise edge 5" (127), 3 at 5" (127), widthwise edges 2" (50.8), 2 at 5" (Bright Data 720p frame 5:39; Gemini pass 1).',
+    videoStatus: { tekla: [{ t: '06:12', where: 'frame bd_sOIIUmpj7Mo_6-12.png', text: '' }], expect: [], symbol: 'green (2:37, 7:01)', noWarning: 'No warning in the frames' },
+    members: [col('BI406.4-7.75-177.8-12.83', [0, 0, 0], 4000, 'Top')],
+    conns: [['T1042', [0], { t: 12.7, bolt: 24, tol: 7.9375, awith: 'rods', anut: 1, awash: 1, bnx: 3, bpx: 127, bex: 127, bny: 2, bpy: 127, bey: 50.8, gorder: 'tekla' }]] },
 ];
