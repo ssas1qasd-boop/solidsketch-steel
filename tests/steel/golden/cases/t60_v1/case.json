@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "be1": 50.8,
+    "beb": 50.8,
+    "bet": 50.8,
+    "bnh": 1,
+    "bnv": 2,
+    "bolt": 22,
+    "bsv": "114.3",
+    "pb": 100,
+    "ph": 127,
+    "pt": 4.8
+   }
+  ]
+ ],
+ "description": "Video (ydbu5ZglvpE, Gani sk, \"Tekla Structures Tutorial: Seat Type 5 (60)\", inch): W16X40 main beam (built-up BI406-7.9-178-12.8 here), a W16X40 secondary over its top flange (top 200 higher here: the video moves it up, the value is not legible); Parts seat profile L 5 x 3 15/16 x 3/16 (127 x 100 x 4.8, typed at 3:00); Bolts 7/8\" (M22 here) A325N, tolerance 1/16, slotted / parallel, 1 along at 2\" (50.8) from the heel, 2 across at 4 1/2\" (114.3) with 2\" edges (4:10).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "BI406-7.9-178-12.8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5200
+    ],
+    "p2": [
+     4000,
+     0,
+     5200
+    ],
+    "prof": "BI406-7.9-178-12.8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "g1": 20
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: the secondary end 20 from the seat toe (Picture top). (Picture left, the seat Z offset, is covered with no bolts in t60_help_no_bolts: with bolts it leaves air on the shank.)",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_help_gap",
+ "pageErrors": []
+}

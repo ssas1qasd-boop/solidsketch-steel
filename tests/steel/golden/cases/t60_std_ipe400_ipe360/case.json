@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "IPE400 main beam, an IPE360 secondary over its top flange (top 150 higher), Seat type 5 (60) with the v70 defaults: seat L100*100*10, 1 x 2 bolts M20 (50 from the heel, 100 across, edges 50), the secondary cut back past the vertical leg.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_std_ipe400_ipe360",
+ "pageErrors": []
+}

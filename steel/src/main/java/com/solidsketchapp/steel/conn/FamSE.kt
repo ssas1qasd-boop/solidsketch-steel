@@ -27,7 +27,7 @@ object FamSE {
             return if (p.isString) p.content else p.content.toDoubleOrNull()?.let { if (it.isFinite()) JsNumber.format(it) else p.content } ?: p.content }
     }
 
-    fun gen(x: FamCtx) = gen(x, x.q)
+    fun gen(x: FamCtx) { if (FamT60.applies(x) && FamT60.gen(x)) return; gen(x, x.q) }
 
     /** FAM.SE with the settings [q] (FAM.JO: `FAM.SE(Object.assign({}, X, { q }))`); parts, cuts, bolts and welds go to [x]. */
     fun gen(x: FamCtx, q0: JsonObject) {

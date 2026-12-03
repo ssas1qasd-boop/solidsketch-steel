@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "bdv": 20,
+    "beb": 60,
+    "bet": 60,
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: the bolt group 20 off the secondary web line across (the left box of the Bolts picture), edges 60 / 60.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_help_offset",
+ "pageErrors": []
+}

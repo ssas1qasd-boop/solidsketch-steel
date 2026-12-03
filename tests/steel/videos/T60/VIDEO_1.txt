@@ -1,0 +1,20 @@
+T60 · Seat type 5 (60) · video 1 (the only one found; Tekla's help page for 60 is 404)
+URL: https://www.youtube.com/watch?v=ydbu5ZglvpE (Gani sk, "Tekla Structures Tutorial: Seat Type 5 (60)", 5:33, inch)
+Read: Bright Data 720p frames 0:40 1:00 1:15 1:40 2:00 2:25 2:45 3:00 3:30 4:00 4:10 4:20 4:30 4:40 5:00 (three runs, TIMES ledger
+14:37 / 14:39 / 14:44). No Gemini read (the free tier's daily quota is spent until about 08:00 UTC).
+Members: W16X40 main beam and W16X40 secondary; 0:40 the secondary frames into the main web, tops level; 1:15 the secondary moved up
+("The object properties were modified"): its end over the main's top flange, its bottom flange below the main's top.
+Here: W16X40 = BI406-7.9-178-12.8, the secondary's top 200 above the main's (the video's value is not legible).
+Catalog (1:40, 2:00): search "60", "Seat Type 5 (60)"; pick main part, then the secondary.
+Picture (2:25): three boxes: the secondary end from the seat toe (top, 0"), the seat Z offset over the main flange (left, 0"), the cut
+length from the main web (bottom, blank). Tabs: Picture, Parts, Parameters, General, Bolts (Parameters never opened in the video).
+Parts (2:45, 3:00): Seat profile t / b / h (typed: h 5", b 3 15/16", t 3/16"), Pos_No a 1, Material, Name; Seat length if no Bolts.
+Bolts (3:30, 4:00, 4:10): 7/8" A325N, tolerance 1/16, thread in mat Yes, Site; hole type Slotted, rotate slots Parallel; the horizontal
+group 1 at 2" from the edge; the vertical group 2" / 2 at 4 1/2" / 2"; Seat Z offset (If NO Bolts), Edge Tolerance for Deleting Bolts,
+Eliminate Bolts ie 1 3 10 (all blank).
+3D (2:00 defaults, 4:10 / 4:20 values, 4:40 done): the seat angle's horizontal leg on the main's top flange, its vertical leg hanging down
+past the flange tip, the secondary's web standing on it (bottom flange and lower web cut back), 2 bolts down through the seat and the
+main flange, either side of the secondary web. Status bar 2:00-4:30 "Bolt edge distance of the bolt with id ... is too small" (with the
+blank defaults); 4:40 "Pick position" (no warning). Symbol yellow at 2:00, green at 4:40.
+Result (t60_v1): seat L127*100*4.8, 2 bolts M22 (7/8") at 114.3 across, 50.8 from the heel.
+Parity option in the recording: seat thickness 6, Modify.

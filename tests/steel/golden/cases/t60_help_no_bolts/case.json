@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "bnv": 0,
+    "bolt": 20,
+    "sl": 160,
+    "szn": 3
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: no bolts (across 0): the seat 160 long (Parts: seat length if no bolts), 3 over the flange (Bolts: seat Z offset if no bolts), welded to the main part.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_help_no_bolts",
+ "pageErrors": []
+}

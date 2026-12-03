@@ -63,6 +63,14 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T60, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) One video, no help page (404): the geometry is read from the
+  frames and the Picture tab: the seat on the main beam's top flange, the vertical leg down past the flange tip, the secondary's web on the
+  seat, its lower part cut back. (2) The secondary's height over the main is not legible: top 200 above here. (3) Parts t / b / h: h = the
+  horizontal leg (5"), b = the vertical leg (3 15/16"), blank = 100 / 100 / 10. (4) Bolt edges measured from the heel (the vertical leg face)
+  along, from the seat ends across; the group centred on the secondary web. (5) v69's seat on a column face stays (T60 there and every
+  existing T60): only a horizontal main beam with the secondary over its flange takes the new path. (6) The Picture seat Z offset with bolts
+  leaves air on the shank (rule B): no golden for it; the no-bolt offset has one. (7) Weld size uses the seat thickness rounded down, as the
+  rule check does (4.8 -> 2.8 mm).
 - **T39, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) One video only: Gemini's free quota was spent and two of the four
   videos give Bright Data no player; the frames were picked evenly (1:30 ... 7:30) and then around the dialog (2:15 ... 5:30). (2) The beam's
   profile is not legible: UB406*178*60 (BI406-7.9-178-12.8) stands in. (3) Bolt spacing along the beam blank = 70 (the frames show 3 evenly
@@ -155,6 +163,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T60 ✓** (PR #32, Group 2 Seated connections): Seat type 5 (60), one video (ydbu5ZglvpE), help page 404; the seat angle on the main beam's top flange under the secondary web, the secondary cut back, bolts through the seat and the flange (`web/v70/t60.js`, `FamT60.kt`); 6 dialog-only options. **Group 2 done** (BLOCKED: T1004 video, T151 / T190). Next: Group 3 (Haunch and moment, Splices, Bracing), starting with T40 Haunch (two videos found: NIm2RdvRTJ0, -c3tamBHRT4).
 - **T39 ✓** (PR #31, Group 2 Seated connections): Seating (39), one video + conn_39_help; the end plate on the column head bolted through one or two beams' flanges, stiffeners in the column flange planes, washer plates (`web/v70/t39.js`, `FamT39.kt`); 10 help-page-only options; v69's Lp cap (R12 / R13 MBC2001) kept. Next: T60 (help page 404; video ydbu5ZglvpE).
 - **T37 ✓** (PR #30, Group 2 Seated connections): Seating cap (37), one video + conn_37_help; the cap on the column head bolted through the beam flange, the sec end plate down the column flange, stiffeners (`web/v70/t37.js`, `FamT37.kt`); 8 help-page-only options. Next: T39 (Gemini's free daily quota is spent until about 08:00 UTC tomorrow: frames by Bright Data only), T60.
 - **T30 ✓** (PR #29, Group 2 Seated connections): Seating (30), one video + conn_30_help; the bolt grid through both flanges, stiffeners in the beams, gap plates (`web/v70/t30.js`, `FamT30.kt`); 8 help-page-only options. Next: T37, T39, T60.

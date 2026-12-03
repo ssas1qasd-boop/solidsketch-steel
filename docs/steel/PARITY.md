@@ -447,6 +447,27 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T60 · Seat type 5 (60): one video, no help page (main session, 2026-12-03; Group 2, Seated connections)
+- **Video:** `ydbu5ZglvpE` (Gani sk, "Seat Type 5 (60)", 5:33, inch): W16X40 main beam, a W16X40 secondary moved up over its top flange;
+  Parts seat profile L 5 x 3 15/16 x 3/16; Bolts 7/8" A325N, slotted / parallel, 1 along at 2", 2 across at 4 1/2" with 2" edges. 15 Bright
+  Data 720p frames in three runs (no Gemini: the free daily quota was spent). VIDEO_1.txt.
+- **Help page:** none (conn_60_help / detail_60_help are 404). The options the video's dialog shows at 0 / blank are built from the dialog's
+  own labels and get "dialog only, not in the video" cases.
+- **Built** (`web/v70/t60.js`, app `FamT60.kt`, dispatched from FamSE): v69 built a seat angle L100*100*12 on a column face with two bolts in
+  each leg (that stays for seats on a column face: the s9 t60_* goldens are unchanged). T60 now, on a horizontal main beam with the
+  secondary's end over its top flange and its top above it: the seat angle (Parts t / b / h, blank 10 / 100 / 100) with its horizontal leg on
+  the main's top flange and its vertical leg hanging down past the flange tip; the secondary ends at the seat toe (+ Picture top gap), its
+  lower part (bottom flange and the web under the seat top) cut back past the vertical leg (or to the Picture bottom cut length from the main
+  web); the bolt grid (along the secondary from the heel, across centred on the secondary web, edges and spacings as Tekla's Bolts picture)
+  down through the seat and the main's top flange; the seat welded to the secondary web (and to the main part when there are no bolts); the
+  Picture seat Z offset, the Bolts tab's seat Z offset if no bolts, edge tolerance for deleting bolts and bolts eliminated by number; seat
+  length if no bolts. Weld size min(a, 0.7 x the seat thickness rounded down) (rule check). New components get `t60: 1`.
+- **Cases:** t60_std_ipe400_ipe360, t60_odd_hea300_ipe300_m16, t60_skew_ipe400_ipe360_30deg, t60_v1; dialog only, not in the video:
+  t60_help_gap, t60_help_cut_length, t60_help_no_bolts, t60_help_eliminate, t60_help_edge_tolerance, t60_help_offset. Rule B 0 on all 9
+  gated cases + the video case (green, no warning, as at 4:40). App = web (S7T144Test). `comp/s9_st_se_jo.json` unchanged.
+- **Not built (recorded):** the Parameters tab (never opened in the video), slotted holes (round holes are cut), Pos_No / material fields.
+- **Status:** ✓ (PR #32): full suite on 215eaf0 (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; goldens changed vs main: only the t60 cases and video_status t60_v1; s9 t60_* (v69 seats on a column face) unchanged), CI 47134441466 on 215eaf0 (T60V1 to the end, model saved, rule B 0; seat L127*100*4.8, 2 M22 at 114.3 across), docs/steel/parity/t60_v1.png; app = web on 10 cases.
+
 ## T39 · Seating (39): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** `9GSUvvBIFp0` (Tritio Darma, "Tekla Structures 2021 - Component Seating (39)", 9:02, mm): UC254*254*73 column, top 5000, a
   continuous beam over it; Parts Stiffeners 10; Bolts 3 x 2 Middle / Middle; the rest standard. 10 Bright Data 720p frames (no Gemini: the

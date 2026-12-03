@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "c3": 160
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: the secondary cut length 160 from the main web (Picture bottom) instead of past the vertical leg.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_help_cut_length",
+ "pageErrors": []
+}

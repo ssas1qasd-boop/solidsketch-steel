@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60",
+   [
+    0,
+    1
+   ],
+   {
+    "be1": 30,
+    "beb": 40,
+    "bet": 40,
+    "bnh": 2,
+    "bnv": 3,
+    "bolt": 16,
+    "bsh": "45",
+    "bsv": "60",
+    "elim": "2 5",
+    "ph": 130
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: HEA300 main, seat L130*100*10, 2 along (30 from the heel, 45 apart) x 3 across at 60 (edges 40): bolts 2 and 5 (the middle ones, on the secondary web line) eliminated (\"2 5\").",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     5000
+    ],
+    "p2": [
+     0,
+     3000,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -40,
+     0,
+     5150
+    ],
+    "p2": [
+     4000,
+     0,
+     5150
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60_help_eliminate",
+ "pageErrors": []
+}
