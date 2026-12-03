@@ -468,7 +468,10 @@ goldens, the report). Never sit idle waiting for CI.
   R12's 186; (4) deck fill width blank = the plate width (the video typed 6 1/2"); (5) on a column web only the far side stiffeners;
   (6) profiles not legible: IPE400 into HEB300, imperial values converted (3/4" -> M20); (7) one video + the help page.
 - **Not built (recorded):** doubler plate, loose fills, chamfers, bolt staggering, slotted holes, the Analysis tab.
-- **Status:** app = web green; full suite next.
+- **Status:** app = web green; full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; no regenerated golden changed). Emulator CI 47178017954 on 085346b green,
+  rule B 0 on the emulator's t134_v1.ss, parity PNG t134_v1.png (flange plates 12.7 x 180 x 254, shear tab 10, shim 11.1 x 165.1, stiffeners
+  6.4 (4), M20 3 + 6 + 6). **T134 ✓** (2026-12-03), delivered through PR #37.
 
 ## T106 · Apex haunch (106): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `DowBas-ihFs` (Mohamed Magdi, "Apex haunch (106) in Tekla Structures", Tekla 2026, mm): Parts End Plate 20, Haunch Profile
