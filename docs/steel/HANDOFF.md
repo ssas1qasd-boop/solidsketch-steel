@@ -170,6 +170,12 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   use 2000; (4) "5 | 100" = count | spacing; (5) blank haunch parts = plates web 8 / flange 10; (6) profiles not legible: IPE450 (v1), IPE500 (v2).
 - **T130 BLOCKED** (2026-12-03): Moment connection (130): no video names it. vsearch 14 named / 99 hits; frames checked: HMGdFGEr_I8 (Shear & Moment Part 4, the dialog title cut off: a 134 / 181 lead), oxE8X925l9A (US "1 Sided Beam to Column Flg MC" macro), lH9ObJAzCLk (hand-modelled AISC drawing exercise). Moved to the end of the HA list; next T134.
 - **T106 ✓** (PR #36, 2026-12-03): Apex haunch (106), two videos; emulator CI 47169751618 green (rerun after the corrupt system image), t106_v1.png. Next: T134, then the Splices (T6 first).
+- **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
+  (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
+  gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").
+  (5) Beam into a column web: only the far side stiffeners (the near ones would sit in the flange plates). (6) The video's profiles are not
+  legible: IPE400 into HEB300, imperial values converted, 3/4" bolts as M20. (7) One video + Tekla's help page (XhFD6rrTP5k is Structure3D).
+  Not built: doubler plate, loose fills, chamfers, staggering, slotted holes, the Analysis tab.
 - **T181 BLOCKED** (2026-12-03): Moment connection (181): no video names it. vsearch 9 generic "moment connection" hits (Jp5LKPvpeoM = 134, oxE8X925l9A macro, custom components, CET design tools), none 181; HMGdFGEr_I8 lists "Moment connection (181)" in its catalog search (15:00) but the dialog it opens (12:00) is Clip angle (141). Moved to the end of the HA list; next the Splices (T6 first) after T106 / T134.
 - **T102 ✓** (PR #35, 2026-12-03) (Group 3): Eaves haunch (102), two videos (wBX6BCwW9bo, yIbbC1_Eiuc), no help page read (`web/v70/t102.js` on T40's generator,
   `FamT40.applies102`). Decisions made here (owner may change): (1) the same generator as T40 (the same joint), only new T102s (`t102: 1`).
