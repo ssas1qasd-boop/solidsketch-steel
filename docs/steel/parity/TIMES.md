@@ -243,3 +243,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 21:51 | T152 | jAMouaT2uWk | 1:30 3:00 4:30 5:45 6:45 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung before any frame and was cancelled at the 20 min limit -->
 | 2026-12-03 22:12 | T152 | jAMouaT2uWk | 3:00 4:30 6:00 | hd720 | 3 | 12.1 | 0.100 | 623.2 |
 | 2026-12-03 22:22 | T176 | Yi8AR6gH-3A | 4:00 7:00 10:00 | hd720 | 3 | 9.7 | 0.080 | 620.8 |
+| 2026-12-03 22:30 | T176 | Yi8AR6gH-3A | 4:00 7:00 10:00 | hd720 | 3 | 9.7 | 0.080 | 620.8 |   <!-- not asked for: the PR #39 merge commit changed frames_request.json on main, so the push trigger ran the T176 request again -->

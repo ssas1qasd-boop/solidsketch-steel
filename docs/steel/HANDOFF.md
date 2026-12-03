@@ -203,6 +203,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   welds; the help's welds are the flange plates. (5) Beam not legible: IPE500. (6) Rule B: the distance between the angles is a configured gap.
 - **Bright Data frames, 2026-12-03:** two 5-timestamp runs in a row (T137, T152) hung before the first frame; both 3-timestamp retries worked
   in under a minute. Frames requests from here on use 3 timestamps.
+- **Frames on merge, 2026-12-03:** a merge commit to main that changes `tools/video/frames_request.json` fires the frames job's push trigger
+  (merge commits carry no [skip ci]): the PR #39 merge re-ran the T176 request (9.7 MB, ledger row marked). Before each merge from here on,
+  `frames_request.json` on the branch is set back to main's content, so the merge does not change it.
 - **T132, T135 BLOCKED (no video), 2026-12-03:** T132's only hit (8ZxAScSxS5U) applies Column splice (42) in its frames; T135 has no hit
   after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
 - **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);
