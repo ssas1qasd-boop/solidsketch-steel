@@ -156,3 +156,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | date (UTC) | component | video | timestamps | quality | frames | MB | USD at list price | MB this month |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-03 02:21 | T144 | VLQiysAuEr4 | 24:21 24:31 | hd720 | 2 | 7.7 | 0.063 | 7.7 |
+| 2026-12-03 02:34 | T103 | HOsDhP9gHtg | 5:38 12:55 13:34 14:07 | hd720 | 3 (14:07 empty) | 24.2 | 0.199 | 31.9 |

@@ -99,6 +99,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       }
       const outF = [], c = document.createElement('canvas');
       for (const t of ts) {
+        for (let i = 0; i < 40 && !(v.videoWidth > 0); i++) { await v.play().catch(() => {}); await sleep(500); }   // the player can drop its source between seeks: let it load again
         v.pause(); await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = t; setTimeout(r, 8000); });
         await v.play().catch(() => {}); await sleep(900); v.pause(); await sleep(300);
         for (let i = 0; i < 20 && v.readyState < 2; i++) await sleep(250);
@@ -114,7 +115,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
     if (res.err) throw new Error(res.err);
     res.frames.forEach((f, i) => {
       const lab = a.t[i];
-      if (!f.d.startsWith('data:') || f.ad) { console.log('frame', lab, 'failed:', f.ad ? 'ad playing' : f.d.slice(0, 120)); return; }
+      if (!f.d.startsWith('data:') || f.ad || !(f.w > 0 && f.h > 0) || f.d.length < 1000) { console.log('frame', lab, 'failed:', f.ad ? 'ad playing' : !(f.w > 0) ? 'empty video (0x0: the player reset)' : f.d.slice(0, 120)); return; }
       const file = path.join(out, 'bd_' + a.video + '_' + lab.replace(/:/g, '-') + '.png');
       fs.writeFileSync(file, Buffer.from(f.d.split(',', 2)[1], 'base64')); saved.push(file);
       console.log('frame', lab, 'at', f.at.toFixed(2), 's', f.w + 'x' + f.h, f.q, '->', path.relative(REPO, file));
