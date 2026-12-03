@@ -1,0 +1,262 @@
+Simple bolt connection (5) | Trimble Help
+Skip to main content
+Help
+not-allowed-link
+search
+menu
+search
+close
+CONTACT SUPPORT
+closewebEnglish
+webchevron_leftEnglish
+Language
+English
+English (United Kingdom)
+Dansk (Danmark)
+Deutsch (Deutschland)
+Español (España)
+Español (México)
+Français (France)
+Italiano (Italia)
+Nederlands (Nederland)
+Norsk bokmål (Norge)
+Polski (Polska)
+Português (Brasil)
+Suomi (Suomi)
+Svenska (Sverige)
+Čeština (Česká republika)
+Русский (Россия)
+日本語 (日本) / Japanese (Japan)
+简体中文 (中国) / Chinese (Simplified, China)
+繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+한국어 (대한민국) / Korean (South Korea)
+Home
+chevron_right
+Trimble documentation
+chevron_right
+Tekla Structures
+chevron_right
+System components
+chevron_right
+Steel components
+chevron_right
+Bracing components
+chevron_right
+Gusset plate connections
+chevron_right
+Simple bolt connection (5)
+chevron_right
+Select product version
+2026
+2025
+2024
+2023
+2022
+2021
+Apply
+Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+TensionersExpand
+Windbracing connectionsExpand
+Bracing connection elementsExpand
+Glossary of parts
+Gusset plate connectionsExpand
+Gusseted cross (62)
+Std bracing connection (67)
+Portal bracing (105)
+Central gusset (169)
+Bolted gusset (196)
+Simple bolt connection (5)
+Welded gusset (10)
+Bolted gusset (11)
+Bracing cross (19)
+Tube gusset (20)
+Tube crossing (22)
+Traction bar (52)
+Wrapped cross (61)
+Bent gusset (140)
+Corner bracing connectionsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+Print page
+Print page and subpages
+Simple bolt connection (5)
+Modified: 28 Oct 2025
+Tekla Structures 2025
+2025
+Tekla Structures
+Simple bolt connection
+(5) creates a bolted connection between two steel profiles.
+Objects created
+Bolts
+Use for
+Situation
+Description
+Bolted connection
+Bolted connection, skewed secondary part
+Before you start
+Create two steel profiles.
+Selection order
+Select the main part (first steel profile).
+Select the secondary part (second steel profile).
+The connection is created automatically when you select the secondary
+part.
+Part identification key
+Description
+1
+Bolts
+Picture tab
+Use the Picture tab to define the dimensions and position
+of the bolts.
+Dimensions
+Description
+1
+Bolt edge distance from the main part edge.
+2
+Horizontal bolt distance from the center of the secondary
+part.
+3
+Vertical bolt distance from the center of the secondary
+part.
+4
+Bolt offset from the line defined by the horizontal bolt
+distance (2).
+5
+Number of bolts.
+6
+Bolt spacing.
+Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values.
+7
+Horizontal bolt distance from the edge of the secondary
+part.
+Bolts tab
+Use the Bolts tab to define the bolt
+properties.
+Basic bolt properties
+Option
+Description
+Default
+Bolt size
+Bolt diameter.
+Available sizes are defined in the bolt assembly catalog.
+20 mm
+Bolt standard
+Bolt standard
+to be used inside the component.
+Available standards are defined in the bolt assembly catalog.
+7990
+Tolerance
+Gap between
+the bolt and the hole.
+3 mm
+Thread in mat
+Defines
+whether the thread may be within the bolted parts when bolts
+are used with a shaft.
+This has no effect when full-threaded bolts are used.
+Yes
+Assembly type
+Location where
+the bolts should be attached.
+Site
+Rotation
+Defines the
+bolt rotation.
+Back
+Slotted holes
+You can define slotted, oversized, or tapped holes.
+Option
+Description
+Default
+1
+Vertical dimension of slotted hole.
+0, which results in a round hole.
+2
+Horizontal dimension of slotted hole, or allowance for oversized holes.
+0, which results in a round hole.
+Hole type
+Slotted creates slotted holes.
+Oversized creates oversized holes.
+No hole does not create holes.
+Tapped creates tapped holes.
+Rotate Slots
+When the hole type is
+Slotted, this option rotates the slotted holes.
+Slots in
+Part(s) in which slotted holes are created. The options depend on the component in question.
+Bolt assembly
+The selected check boxes define which component objects (bolt, washers, and nuts) are used in the bolt assembly.
+If you want to create a hole only, clear all the check boxes.
+To modify the bolt assembly in an existing component, select the
+Effect in modify check box and click
+Modify.
+Bolt length increase
+Define how much the bolt length is increased. Use this option when, for example, painting requires the bolt length to be increased.
+Bolt position
+Option
+Description
+Default
+Bolts created
+through the bottom flange.
+AutoDefaults can change this option.
+Bolts created
+through the bottom flange.
+Bolts creates
+through the top flange.
+Bolts created
+through both flanges.
+One bolt
+created through both flanges.
+General tab
+Click the link below to find out more:
+General tab
+Analysis tab
+Click the link below to find out more:
+Analysis tab
+Was this helpful?Yes
+No
+How could we improve the content?
+Submit
+Leave this field blank
+Previous
+Next
+Table of Contents
