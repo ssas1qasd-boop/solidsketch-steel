@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {
+    "gauge": 120,
+    "ph": 700,
+    "rowsAt": "50 120 320 420 520"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: plate height 700 typed in, rows as a list 50 120 320 420 520 (as R12's apex), gauge 120.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     16000,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_help_rows_list",
+ "pageErrors": []
+}

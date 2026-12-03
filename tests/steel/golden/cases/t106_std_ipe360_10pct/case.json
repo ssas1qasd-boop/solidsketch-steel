@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE360 rafters rising 1:10 over 8 m to the apex, Apex haunch (106) with the v70 defaults: end plates 20 from 90 above the rafter top to 20 under the haunch, haunch 900 horizontal / 250 plumb (web 8, flange 10), 4 rows M20 from 70 under the plate top at 100, gauge 100.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     16000,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_std_ipe360_10pct",
+ "pageErrors": []
+}

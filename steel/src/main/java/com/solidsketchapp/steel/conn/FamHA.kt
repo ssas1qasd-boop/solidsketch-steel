@@ -51,6 +51,7 @@ object FamHA {
         val b = x.b ?: throw IllegalStateException("not built"); val bId = x.bId!!
         if (FamT40.applies(x) && FamT40.gen(x)) return   // v70 T40: Tekla's Haunch (40) for components saved after v70 (web web/v70/t40.js)
         if (FamT40.applies102(x) && FamT40.gen(x)) return   // v70 T102: Tekla's Eaves haunch (102) on the T40 generator (web web/v70/t102.js)
+        if (FamT106.applies(x)) { FamT106.gen(x); return }   // v70 T106: Tekla's Apex haunch (106) mapped onto C03's Tekla apex (web web/v70/t106.js)
         if (x.s("kind") == "apex" && x.n("ph") > 0) return ClassicV34.GEN.getValue("apex")(x)   // v70 C03: T106 with a plate height = v54's Tekla apex (web FAM.HA wrapper)
         if (x.s("kind") == "apex") apex(x, b, bId) else knee(x, b, bId)
     }

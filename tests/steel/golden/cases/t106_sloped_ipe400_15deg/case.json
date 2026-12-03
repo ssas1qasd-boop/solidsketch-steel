@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {
+    "depth": 300,
+    "len": 1500,
+    "nr": 5,
+    "sp": "90"
+   }
+  ]
+ ],
+ "description": "Steep IPE400 rafters (15 deg, 1608 over 6 m), haunch 1500 / 300, rows 70 + 4 at 90.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     6000,
+     0,
+     7607.7
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     12000,
+     0,
+     6000
+    ],
+    "p2": [
+     6000,
+     0,
+     7607.7
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_sloped_ipe400_15deg",
+ "pageErrors": []
+}

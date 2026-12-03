@@ -362,12 +362,13 @@
     "cpt": 10,
     "du": 75,
     "nu": 5,
-    "su": "175",
-    "hH2": 500
+    "su": "175"
    },
    "ok": true,
-   "status": 1,
-   "msgs": [],
+   "status": 2,
+   "msgs": [
+    "Eaves haunch (102) #1: Bolt spacing is too small: 27 mm < 40 mm (2.2·d0, M16)"
+   ],
    "symPos": [
     9.95,
     0,
@@ -840,6 +841,71 @@
     "expect": [],
     "symbol": "green (2:45, 5:28, 8:09, 8:13)",
     "noWarning": "Status bar: \"Material name specified not found in the catalog.\" (5:28, 7:30) only"
+   }
+  },
+  "t106_v1": {
+   "k": "T106",
+   "members": [
+    [
+     "RAFTER",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6500
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE450",
+      "p1": [
+       20000,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6500
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tol": 2,
+    "tp": 20,
+    "hprof": "IPE300",
+    "du": 70,
+    "nr": 5,
+    "sp": "100"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    10000,
+    0,
+    6500
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
    }
   },
   "t119_v1": {
