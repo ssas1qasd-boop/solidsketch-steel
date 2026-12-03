@@ -1,0 +1,15 @@
+T30 · Seating (30) · video 1
+URL: https://www.youtube.com/watch?v=5UnVVz5owo0 ("20240319 Tekla Beam Hangs on Beam - Seating Connection (30) - Vlog 23", Basecamp / Gaming style, 1:00, mm)
+Read: Gemini pass 1 (gemini-3-flash-preview, static) + pass 2 (0:00-1:00) (read_v1_5UnVVz5owo0.json) + Bright Data 720p frames 0:08 0:21 0:31 0:32 0:35 0:36 0:37 0:39 0:46 0:52.
+Pass 1 ("Seat L100*10, seat type angle") is not in the frames: pass 2 and the frames are used.
+Members (pass 2, properties pane): main W250X49 ("BEAM"), the other beam S310X60.7 ("MONORAIL"). Frames 0:08 / 0:21: the upper beam crosses the
+lower one at about 90 deg in plan, touching (no gap): no connection plate. The Picture tab draws part 1 (main) under part 2 (secondary).
+Here: main W250X49 = BI247-7.4-202-11 below, secondary S310X60.7 = BI305-11.7-133-16.7 on it (no catalog W / S shapes).
+Picture (0:31): secondary fitting / plate type icons at their defaults; 3 (sec stiffener tolerance) 1.50.
+Parts (0:32-0:35): Prim stiffeners t 0.00 (none); Plate blank; Sec stiffeners t 10.00; Int stiffeners blank.
+Parameters (0:36): chamfers 32.00 (main stiffener, horizontal) and 32.00 (secondary stiffener, vertical); type Line (default icon).
+Bolts (0:39): 19.05 A325N (M20 here), tolerance 1.59, Yes, Site; Slotted 0 / 0 (round); horizontal group 2 at 70 Middle; vertical group 2 at 130 Middle.
+Symbol green (0:20, 0:44). Status bar "1 objects and 0 handles selected" only.
+Result (t30_v1): 4 bolts M20 at +-35 along the main beam x +-65 along the upper beam, through both flanges; 2 sec stiffeners 10 in the upper
+beam (each side of the web, 268.6 high = 305 - 2 x 16.7 - 2 x 1.5, chamfered 32 x 32 at the web corners); rule B 0.
+Parity option in the recording: Sec stiffeners 12, Modify.

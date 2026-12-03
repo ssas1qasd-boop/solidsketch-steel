@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "HEA300 main beam, IPE300 on it at 90 deg (no gap), Seating (30) with the v70 defaults: 2 bolts at 70 along the main part x 2 at 130 along the secondary, sec stiffeners 10 each side of the IPE300 web (tolerance 1.5, chamfers 32 x 32 line), no prim stiffeners.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5300
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5300
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_std_hea300_ipe300",
+ "pageErrors": []
+}

@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bdh": 40,
+    "bdv": 50,
+    "bolt": 20,
+    "brh": "left",
+    "brv": "below"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the horizontal group from Left at 40, the vertical group from Below at 50.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5300
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5300
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_help_bolt_refs",
+ "pageErrors": []
+}

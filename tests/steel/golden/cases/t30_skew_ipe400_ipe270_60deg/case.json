@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "bsv": 120
+   }
+  ]
+ ],
+ "description": "IPE400 main beam, IPE270 crossing it at 60 deg in plan, the default grid (a parallelogram along both parts), sec stiffeners 10.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1500.0000000000002,
+     -2598.076211353316,
+     5270
+    ],
+    "p2": [
+     1500.0000000000002,
+     2598.076211353316,
+     5270
+    ],
+    "prof": "IPE270"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_skew_ipe400_ipe270_60deg",
+ "pageErrors": []
+}

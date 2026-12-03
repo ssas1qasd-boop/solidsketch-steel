@@ -63,6 +63,15 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T30, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) Which beam is which in the video: the Picture tab draws part 1
+  (main) under part 2 and the frames show the stiffener in the upper beam (Parts: Sec stiffeners 10), so the main part is the LOWER beam;
+  the profiles W250X49 (main) / S310X60.7 come from the Gemini pass 2 properties-pane read (not legible in the frames). (2) Bolt groups: the
+  horizontal group (Left / Middle / Right) runs along the main part, the vertical (Top / Middle / Below) along the secondary: the only way
+  the video's 70 / 130 fit both flanges (130 across the 133 S310 flange would miss it). (3) Picture 1 ("distance of the secondary stiffener
+  from the secondary beam edge"): read as two pairs that far in from the other part's flange edges; blank = one pair at the crossing.
+  (4) Over-50 gap: the help page's "vertical plate with stiffeners" built as a vertical plate under the upper beam's web on a connection
+  plate bolted to the lower beam, internal stiffeners each side at the crossing (no picture of it in the video). (5) New T30s default to the
+  video's 'standard' values (sec stiffeners 10, tolerance 1.5, chamfers 32, bolts 2 at 70 x 2 at 130).
 - **T1068, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1068 runs on the v70 1042 / 1004 path with the tapered
   column replaced by its bottom section (BI of the bottom depth, centred there); only T1068 changes (R13 has none). (2) Bolts tab
   "horizontal" = along the column depth, "vertical" = across (video 2: 42.5 + 100 + 42.5 = the plate b 185; 120 + 100 + 120 = 340 = the

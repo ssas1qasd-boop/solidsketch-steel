@@ -35,7 +35,7 @@ object FamCP {
         fun js(k: String): String = jsStr(o[k])
     }
 
-    fun gen(x: FamCtx) { if (FamT14.applies(x) && FamT14.gen(x)) return; if (FamT2.applies(x) && FamT2.gen(x)) return; if (FamT27.applies(x) && FamT27.gen(x)) return; gen(x, x.q) }   // v70 T14 / T2 / T27: Tekla's Column - 2 beams / Seating cap plate / Bolted cap plate (web web/v70/t14.js, t2.js, t27.js)
+    fun gen(x: FamCtx) { if (FamT14.applies(x) && FamT14.gen(x)) return; if (FamT2.applies(x) && FamT2.gen(x)) return; if (FamT27.applies(x) && FamT27.gen(x)) return; if (FamT30.applies(x) && FamT30.gen(x)) return; gen(x, x.q) }   // v70 T14 / T2 / T27 / T30: Tekla's Column - 2 beams / Seating cap plate / Bolted cap plate / Seating (web web/v70/t14.js, t2.js, t27.js, t30.js)
 
     /** FAM.CP with the settings [q] (FAM.JO: `FAM.CP(Object.assign({}, X, { q }))`); parts, cuts, bolts and welds go to [x]. */
     fun gen(x: FamCtx, q: JsonObject) {

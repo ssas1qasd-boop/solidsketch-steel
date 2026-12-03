@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "bsh": 110,
+    "bsv": 150,
+    "st1": 10,
+    "st2": 8
+   }
+  ]
+ ],
+ "description": "HEB240 main beam, HEA200 on it, M16 bolts 2 at 110 along the main part x 2 at 150, sec stiffeners 8, prim stiffeners 10 (tolerance 0) in the HEB240 (an odd bolt count would put a row on a web line).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEB240"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5190
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5190
+    ],
+    "prof": "HEA200"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_odd_heb240_hea200_m16",
+ "pageErrors": []
+}

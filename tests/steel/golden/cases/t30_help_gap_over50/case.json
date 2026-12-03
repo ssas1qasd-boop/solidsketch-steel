@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "pt": 15,
+    "ti": 10
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: an 80 gap: the connection plate 15 on the main beam, bolted to its flange, a vertical plate 15 under the IPE300 web up to its flange, internal stiffeners 10 each side.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5380
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5380
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_help_gap_over50",
+ "pageErrors": []
+}

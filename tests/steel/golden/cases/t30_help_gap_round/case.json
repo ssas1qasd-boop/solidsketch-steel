@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T30",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "pb": 320,
+    "ph": 320,
+    "ptype": "round"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the 20 gap with a round connection plate (diameter 320).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEA300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1.8369701987210297e-13,
+     -3000,
+     5320
+    ],
+    "p2": [
+     1.8369701987210297e-13,
+     3000,
+     5320
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t30_help_gap_round",
+ "pageErrors": []
+}
