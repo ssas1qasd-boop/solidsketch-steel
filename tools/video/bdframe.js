@@ -39,7 +39,8 @@ function apiKey() {
 }
 async function bdGet(key, p) {
   const r = await fetch(new URL(p, 'https://api.brightdata.com'), { headers: { Authorization: 'Bearer ' + key } });
-  if (!r.ok) throw new Error('api.brightdata.com refused ' + p.replace(/\?.*/, '') + ' (' + r.status + ')');
+  if (!r.ok) { const shape = 'key length ' + key.length + ', API-key format (36-char UUID) ' + (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(key) ? 'yes' : 'no') + (/^["']|["']$|\s/.test(key) ? ', has quotes or spaces' : '');   // the shape only, never the key
+    throw new Error('api.brightdata.com refused ' + p.replace(/\?.*/, '') + ' (' + r.status + '; ' + shape + ')'); }
   return r.json();
 }
 async function endpoint() {
