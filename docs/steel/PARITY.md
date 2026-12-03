@@ -636,6 +636,28 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** Loose parts (stored only), slotted holes, the Analysis tab.
 - **Status:** app = web green; full suite next.
 
+## T152 · 2L Splice (152): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `jAMouaT2uWk` (Tritio Darma, "Component 2L Splice (152) dan 2L Splice (63)", 13:42, mm, Tekla 2021): Picture 50 between the
+  angles, edge distance 100; Parts primary side L L100X100X13; Bolts M16 tolerance 5 both groups, primary spacing 60, workshop; 5 rows in the
+  picture. Bright Data 720p frames 3:00 4:30 6:00 (VIDEO_1.txt; the first 5-timestamp run hung before any frame). Help help_152_2025.txt.
+- **Built** (`web/v70/t152.js`, app `FamT152.kt` via FamSP): v69's generic plates kept for old T152s. v70: at each beam end an angle pair
+  (far and near / near / far side), the web legs bolted through the web (primary bolts on the main part: own size, tolerance, number,
+  spacing, edge, horizontal position; secondary bolts on the secondary part), the outstanding legs facing each other across the gap
+  (Picture 1) and bolted through both on the secondary rows, at the edge distance from the toe of the shorter outstanding leg; the angles
+  end the edge distance (Picture 2, blank flange + root radius + 5) from the beam edges; the beams cut back square to the leg backs; main /
+  secondary angle longest leg perpendicular or parallel to the web (unequal angles); top / bottom flange plates (thickness entered) over the
+  flanges with the four overlaps, welded. Keys end in 52. New components get `t152: 1`.
+- **Cases:** t152_std_ipe400, t152_odd_heb300_unequal, t152_sloped_ipe300_8deg, t152_v1 (IPE500); help page only, not in the videos:
+  t152_help_flange_plates, t152_help_near_side_primary_bolts, t152_help_far_side_top_rows. Rule B 0 on all, app = web (S7T144Test), video
+  status green.
+- **Rule B (shared, T152 only):** the distance between the angles is a configured gap for the bolts across it (as T125's clearance).
+- **Goldens changed:** `comp/s9_sp_pu.json` t152_standard / odd_profile / skewed / cols3 (T152's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T152s; (2) Picture 2 read as the edge distance from the beam top / bottom (the
+  video's 100 on a 500 beam leaves 300 for 5 rows at 60); (3) the bolts across the gap on the secondary rows; (4) no angle welds (the help's
+  "welded" read as the flange plates); (5) the beam size is not legible: IPE500.
+- **Not built (recorded):** bevel / connection fittings and the angle orientation to the symbol (stored), slotted holes, the Analysis tab.
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "al52": "far",
+    "ma52": "par",
+    "ppL52": "L120*80*10",
+    "sv52": 50
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: angles on the far side only, the bolt group 50 from the top of the angle, main angle longest leg parallel (L120*80*10).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_help_far_side_top_rows",
+ "pageErrors": []
+}

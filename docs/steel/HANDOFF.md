@@ -198,6 +198,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   Diaphragms / backing / support plates only when their thickness is set. (5) Keys end in 7 so the shared label table is unchanged. (6) Rule B:
   a T137 diaphragm may sit at its configured clearance. (7) Bright Data's first T137 run hung (no frames, no ledger row, so its MB are
   not known); the retry used 3 timestamps.
+- **T152, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T152s (`t152: 1`). (2) Picture 2 = the angle edge
+  distance from the beam top / bottom (blank flange + root radius + 5). (3) The bolts across the gap on the secondary rows. (4) No angle
+  welds; the help's welds are the flange plates. (5) Beam not legible: IPE500. (6) Rule B: the distance between the angles is a configured gap.
+- **Bright Data frames, 2026-12-03:** two 5-timestamp runs in a row (T137, T152) hung before the first frame; both 3-timestamp retries worked
+  in under a minute. Frames requests from here on use 3 timestamps.
 - **T132, T135 BLOCKED (no video), 2026-12-03:** T132's only hit (8ZxAScSxS5U) applies Column splice (42) in its frames; T135 has no hit
   after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
 - **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);
