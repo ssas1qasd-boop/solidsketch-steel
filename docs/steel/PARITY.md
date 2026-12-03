@@ -407,6 +407,7 @@ goldens, the report). Never sit idle waiting for CI.
   Channels are not cased: the generic ST tab centres on the web line (v69), not on a channel's web.
 - **Rule check difference:** Tekla shows "Bolt edge distance of the bolt with id ... is too small" at 14:07 without naming the part; our
   check (plates only, 1.5 d) measures 31 / 40 / 45.5 and stays green (`expect: []`, recorded in HANDOFF.md).
+- **Status: ✓ (2026-12-03 01:55)** PR #21: CI 47012607129 on 33e84a5 (T103V1 to the end, model saved), docs/steel/parity/t103_v1.png; app = web (5 cases); R13 unchanged.
 
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only

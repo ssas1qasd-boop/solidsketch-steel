@@ -72,6 +72,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T187 ✓** (PR #19): Column with stiffeners S (187) = Tekla's 186 with the shaped tab.
 - **T147 ✓** (PR #20): Welded to top flange (147): the ST tab up to the main top flange, chamfered (c147).
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
+- **T103 ✓** (PR #21, Group 2 first): Shear plate (103): one video, no help page; plate between the beam flanges less the clearances, first bolt from the column centre line. Next: Group 2 Base plates in catalog order.
 - **T103: owner decision** (one video HOsDhP9gHtg, read; no help page: conn_103_help is Squeezed tube). **Shear tabs and Clip angles: every component with a video is done.** T188 BLOCKED (no 188 video), T3 BLOCKED (no video names Angle cleat (3)); Clip angles left: BLOCKED (T31, T82, T116, T25, T33, T117, T44).
 - **(was) T143 next:** one video (Mpgzpn4P0GE: W16X40, 4 x L4X4X3/8, 4 at 3" both sides) + help conn_143_help; v60v5c8beZs models the joint by hand (not 143). Plan: route T143 through the T141 generator (second secondary, shared primary bolts).
 - **Earlier plan (from 08:00 UTC):** Gemini static reads (time-range clipped) of T141 (OqDUxVPyBg0 whole 5:14, zrVMzn37N9M), T143, T129 (KdLpbvZPCx8, 5D3UFfJ1fLA), then T147 / T184 / T187 / T103; thumbnails as the parity frames where no frame can be taken.
