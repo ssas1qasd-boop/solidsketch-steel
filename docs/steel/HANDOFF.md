@@ -53,6 +53,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T1004 / T1042 search, 2026-12-03:** T1004 has no video naming it alone; IlLstJMSCuo ("CH2_2 Connections Base Plate (1042 & 1040 &
   1004)", 7:59) covers it, so T1004 = that video + Tekla's help page + its R13 fix (C16), keeping every R13 match. T1042 has 11 videos
   (sOIIUmpj7Mo, GoFTbjVzPaQ, QjhWpxUg_SM, RMFjsiyTaaU, hhzkujCOIeQ, 8BgjAvr90dc, 9sLw26gPGgY, IlLstJMSCuo, mF6ESX_rJ-A, BV1s3Nt6TEd6, ...).
+- **T1004 BLOCKED (video), 2026-12-03:** the Gemini read of IlLstJMSCuo (read_v1_IlLstJMSCuo.json) shows Base plate (1004) only in the
+  catalog pane at 0:18; the narrator applies 1042. No video applies 1004, so it joins the BLOCKED list for video parity; its R13 fix (C16,
+  goldens t1004_r12_str9001) stays and keeps every R13 match. Next in the order: T1014.
 - **T71, 2026-12-03:** the beam stiffeners sit under the column flanges' centre lines (the frames show them at the column flanges, not
   exactly where). Stiffeners 3 / 6 are read as the pair on the column web line outside the flanges (6:31 frame); 1, 2, 4, 5, 7, 8 are not
   built (no video shows them). The beam stiffener chamfer is at least the beam's root radius + 0.5 (rule B; Tekla's own default unknown).
