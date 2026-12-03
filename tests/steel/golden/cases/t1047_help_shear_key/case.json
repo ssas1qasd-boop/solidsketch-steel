@@ -1,0 +1,50 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "kL": 200,
+    "kdx": 20,
+    "kdz": 10,
+    "kprof": "HEA100",
+    "krot": 90,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEA200, shear key HEA100 200 long under the plate, 10 below it, 20 off along X, turned 90 deg; grout 38.1 cut round it.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_shear_key",
+ "pageErrors": []
+}

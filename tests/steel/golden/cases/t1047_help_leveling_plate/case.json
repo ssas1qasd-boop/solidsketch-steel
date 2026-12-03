@@ -1,0 +1,49 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "lpb": 120,
+    "lpd": 30,
+    "lph": 100,
+    "lpt": 10,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEA200, leveling plate 10 x 120 x 100 with a 30 hole on the foundation at the grout bottom (grout 38.1, cut round it).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_leveling_plate",
+ "pageErrors": []
+}

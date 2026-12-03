@@ -1,0 +1,31 @@
+{
+ "url": "https://www.youtube.com/watch?v=4FP8oDzLAKw",
+ "component": "Tapered column base plate (1068)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "pause": 70,
+ "context": "'TAPERED COLUMN BASE PLATE' (DW, 11:13, Tekla Structures pre-engineered building tutorial): a tapered PEB column and Tekla's Tapered column base plate (1068); read the members, every dialog tab and its values (plate, bolts / anchor rods, grout, stiffeners, welds), presses and the finished joint.",
+ "pieces": [
+  {
+   "start": "02:45",
+   "end": "04:08",
+   "ask": "the Picture tab of Tapered column base plate (1068): every field (number on the picture or label) and value"
+  },
+  {
+   "start": "04:08",
+   "end": "05:28",
+   "ask": "the Parts tab: every row (end / base plate, web stiffener, flange stiffener...) with t, b, h, material, name, and values"
+  },
+  {
+   "start": "05:28",
+   "end": "06:52",
+   "ask": "the Bolts tab: bolt size, standard, tolerance, every edge distance and spacing (horizontal and vertical), hole type, anchor or bolt options"
+  },
+  {
+   "start": "07:30",
+   "end": "08:40",
+   "ask": "the column picked (profile), the finished joint in 3D: plate size vs the column, bolts (count), stiffeners, grout; the symbol colour"
+  }
+ ]
+}

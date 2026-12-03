@@ -1,0 +1,49 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "hrot": 1,
+    "hty": "slot",
+    "slx": 30,
+    "sly": 0,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEA200, slotted rod holes in the base plate, 30 along X (2) and 0 along Y (1), rotated (the slots along Y).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_slotted_holes",
+ "pageErrors": []
+}

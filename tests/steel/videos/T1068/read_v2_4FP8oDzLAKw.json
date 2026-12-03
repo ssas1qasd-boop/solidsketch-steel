@@ -1,0 +1,94 @@
+{
+ "url": "https://www.youtube.com/watch?v=4FP8oDzLAKw",
+ "component": "Tapered column base plate (1068)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 39400,
+   "candidatesTokenCount": 629,
+   "totalTokenCount": 42012,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 401
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 38999
+    }
+   ],
+   "thoughtsTokenCount": 1983,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "PEB Tapered Section",
+      "t": "07:51",
+      "how": "Picked column web",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "02:45",
+      "end": "04:08",
+      "values": "No stiffener options selected; End plate distance to column flange = 10; Web stiffener edge distance = 0.00; Flange cut = 0.00; End plate offset = 0.00"
+     },
+     {
+      "tab": "Parts",
+      "start": "04:08",
+      "end": "05:28",
+      "values": "End plate thickness t = 16.00, width b = 185.00, Material = Q345B, Name = BASE PLATE; Web stiffener thickness t = 0.00; Flange stiffener thickness t = 0.00"
+     },
+     {
+      "tab": "Bolts",
+      "start": "05:28",
+      "end": "06:52",
+      "values": "Bolt size = 20, Bolt standard = 8.8FIRE, Tolerance = 6.00; Bolt edge distance = 42.50, Bolt spacing = 2 100.00; Vertical edge distance = 120.00, Vertical spacing = 2 100.00"
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:18",
+      "button": "Save as"
+     },
+     {
+      "t": "07:35",
+      "button": "OK"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "07:50",
+      "text": "Pick main part",
+      "sure": true
+     },
+     {
+      "t": "07:52",
+      "text": "Pick position",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "08:10",
+      "colour": "Green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "mm",
+    "notes": "Tutorial demonstrates creating a base plate connection on a tapered column using Tekla component 1068 (Tapered column base plate)."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": []
+}

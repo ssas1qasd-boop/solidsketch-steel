@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bex": 50,
+    "bey": 50,
+    "bnx": 2,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 450,
+    "bpy": 450,
+    "c1h": 30,
+    "c1k": 15,
+    "c1w": 20,
+    "c3h": 25,
+    "c3k": 15,
+    "c3w": 25,
+    "sb1": 80,
+    "sb3": 80,
+    "sh1": 140,
+    "sh3": 150,
+    "so3": 40,
+    "so7": -40,
+    "spos": "1 2 3 4 5 6 7 8",
+    "st1": 12,
+    "st3": 12,
+    "t": 25
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEB300, stiffeners 1 2 3 4 5 6 7 8; 1 2 4 5 12 x 80 x 140 with a 20 x 30 top chamfer and a 15 weld gap; 3 6 7 8 12 x 80 x 150 with a 25 x 25 top chamfer and a 15 weld gap; stiffener 3 offset 40, 7 offset -40.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB300",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_stiff_chamfer_offset",
+ "pageErrors": []
+}

@@ -7,6 +7,7 @@ import com.solidsketchapp.steel.model.jsArr
 import com.solidsketchapp.steel.model.jsNum
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
@@ -28,8 +29,73 @@ object FamBP {
 
     /** v54 L15798: the live definition. */
     fun gen(x: FamCtx) {
+        val k0 = x.parts.size
         gen0(x)
-        if (x.conn?.type == "T1047" && jsInt(x.n("t1047")) == 1 && x.s("awith") == "rods") stiff47(x)   // v70 T1047 Stiffeners tab (web/v70/t1047.js)
+        if (x.conn?.type == "T1047" && jsInt(x.n("t1047")) == 1 && x.s("awith") == "rods") { stiff47(x); opt47(x, k0) }   // v70 T1047 Stiffeners tab + help-page options (web/v70/t1047.js)
+    }
+
+    private fun blank47(x: FamCtx, k: String): Boolean { val e = x.q[k] ?: return true; if (e is JsonNull) return true; val p = e as? JsonPrimitive ?: return false; return p.isString && p.content.isEmpty() }
+    /** Web num47: blank or not a finite number -> [d]. */
+    private fun num47(x: FamCtx, k: String, d: Double): Double { if (blank47(x, k)) return d; val p = x.q[k] as? JsonPrimitive ?: return d
+        val v = if (p.isString) p.content.trim().let { if (it.isEmpty()) 0.0 else it.toDoubleOrNull() ?: Double.NaN } else (p.content.toDoubleOrNull() ?: if (p.content == "true") 1.0 else if (p.content == "false") 0.0 else Double.NaN)
+        return if (v.isFinite()) v else d }
+    private fun str47(x: FamCtx, k: String): String = if (blank47(x, k)) "" else jsStr(x.q[k])
+    /** Web stf47: a stiffener out [b] from the column face along [u], [h] up, [ts] thick about the plane at [o]; top chamfer cw x ch, bottom inner clip k. */
+    private fun stf47(o: D3, u: D3, ts: Double, b: Double, h: Double, cw: Double, ch: Double, k: Double): Mesh {
+        val v = D3.Z; val nn = u cross v
+        val raw = listOf(doubleArrayOf(k, 0.0), doubleArrayOf(b, 0.0), doubleArrayOf(b, h - ch), doubleArrayOf(b - cw, h), doubleArrayOf(0.0, h), doubleArrayOf(0.0, k))
+        val pg = raw.filterIndexed { i, p -> val q = raw[(i + raw.size - 1) % raw.size]; abs(p[0] - q[0]) + abs(p[1] - q[1]) > 1e-6 }
+        return com.solidsketchapp.steel.geom.Prism.extrude(com.solidsketchapp.steel.geom.Region(pg), ts, com.solidsketchapp.steel.geom.Prism.Frame(o.add(nn, -ts / 2), u, v, nn))
+    }
+    private fun prism47(pg: List<DoubleArray>, h: Double, o: D3, u: D3, v: D3): Mesh =
+        com.solidsketchapp.steel.geom.Prism.extrude(com.solidsketchapp.steel.geom.Region(pg), h, com.solidsketchapp.steel.geom.Prism.Frame(o, u, v, D3.Z))
+    private fun minus47(x: FamCtx, i: Int, ms: List<Mesh>) { if (i < 0 || ms.isEmpty()) return; val p = x.parts[i]
+        x.parts[i] = ConnPart(p.name, p.pieces, bolts = p.bolts, prof = p.prof, minus = p.minus + ms, group = p.group, hole = p.hole, mat = p.mat, len = p.len) }
+
+    /** v70 T1047 help page only (web/v70/t1047.js `opt47`): shear key, levelling plate, shim plates, slotted / oversized holes, corner chamfers, grout hole. */
+    private fun opt47(x: FamCtx, k0: Int) {
+        val m = Joints.mf(x.a, x.profiles); if (abs(m.a.z) < 0.8 || m.kind == "O") return
+        val o = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
+        val grid = grid70(x, m) ?: return; val l = grid.second[0]; val w = grid.second[1]; val t = x.n("t").takeIf { !it.isNaN() } ?: 0.0
+        val d = x.n("bolt").takeIf { it != 0.0 && !it.isNaN() } ?: 20.0; val tol = tk(x, "tol", if (d <= 24) 2.0 else 3.0); val hr = (d + tol) / 2
+        val del = x.s("bdel").split(Regex("[\\s,;]+")).filter { it.isNotEmpty() }.mapNotNull { it.toDoubleOrNull()?.toInt() }.toSet()
+        val pts = grid.first.filterIndexed { i, _ -> (i + 1) !in del }
+        fun at(px: Double, py: Double, pz: Double = 0.0) = o.add(xd, px).add(yd, py).add(n, pz)
+        fun box(x0: Double, x1: Double, y0: Double, y1: Double, z0: Double, z1: Double) = Joints.box3(o, xd, yd, x0, x1, y0, y1, z0, z1)
+        val bpI = (k0 until x.parts.size).firstOrNull { x.parts[it].name == "BASE PLATE" } ?: -1; val grI = (k0 until x.parts.size).firstOrNull { x.parts[it].name == "GROUT" } ?: -1
+        val gt = if (grI >= 0) (x.n("gt").takeIf { !it.isNaN() } ?: 0.0) else 0.0
+        val hty = str47(x, "hty"); val rot = x.t("hrot"); val sl = if (rot) doubleArrayOf(num47(x, "sly", 0.0), num47(x, "slx", 0.0)) else doubleArrayOf(num47(x, "slx", 0.0), num47(x, "sly", 0.0))
+        val bpCut = ArrayList<Mesh>()
+        if (hty == "slot" && (sl[0] > 0 || sl[1] > 0)) for (p in pts) { val px = p[0]; val py = p[1]; val sx = sl[0]; val sy = sl[1]
+            bpCut += hole24(at(px - sx / 2, py - sy / 2), n, hr); bpCut += hole24(at(px + sx / 2, py + sy / 2), n, hr)
+            if (sx > 0) bpCut += box(px - sx / 2, px + sx / 2, py - hr, py + hr, -1.0, t + 1); if (sy > 0) bpCut += box(px - hr, px + hr, py - sy / 2, py + sy / 2, -1.0, t + 1) }
+        if (hty == "over" && num47(x, "hov", 0.0) > 0) for (p in pts) bpCut += hole24(at(p[0], p[1]), n, hr + num47(x, "hov", 0.0) / 2)
+        for (c in 1..4) { val v = str47(x, "cc$c").split("*").map { it.trim().toDoubleOrNull() ?: Double.NaN }.filter { it > 0 }; if (v.isEmpty()) continue
+            val cw = v[0]; val chh = if (v.size > 1) v[1] else v[0]; val sx = if (c == 1 || c == 4) 1.0 else -1.0; val sy = if (c <= 2) 1.0 else -1.0; val cx = sx * l; val cy = sy * w
+            bpCut += prism47(listOf(doubleArrayOf(cx + sx, cy + sy), doubleArrayOf(cx - sx * cw, cy + sy), doubleArrayOf(cx - sx * cw, cy), doubleArrayOf(cx, cy - sy * chh), doubleArrayOf(cx + sx, cy - sy * chh)), t + 2, at(0.0, 0.0, -1.0), xd, yd) }
+        if (num47(x, "ghd", 0.0) > 0) bpCut += hole24(at(num47(x, "ghx", 0.0), num47(x, "ghy", 0.0)), n, num47(x, "ghd", 0.0) / 2)
+        minus47(x, bpI, bpCut)
+        val grCut = ArrayList<Mesh>()
+        val kp = str47(x, "kprof"); val pr = if (kp.isNotEmpty()) x.profiles.lookup(kp) else null
+        if (pr != null) { val kL = num47(x, "kL", 150.0); val kz = num47(x, "kdz", 0.0); val ang = num47(x, "krot", 0.0) * PI / 180
+            val u = xd * cos(ang) + yd * sin(ang); val v = n cross u
+            val h = (pr.h ?: pr.d)?.takeIf { it != 0.0 && !it.isNaN() } ?: 100.0; val b = (pr.b ?: pr.d)?.takeIf { it != 0.0 && !it.isNaN() } ?: h; val tw = pr.tw ?: 0.0; val tf = pr.tf ?: 0.0
+            val pg = if (pr.kind == "I" && tw > 0 && tf > 0) listOf(-h / 2 to -b / 2, -h / 2 + tf to -b / 2, -h / 2 + tf to -tw / 2, h / 2 - tf to -tw / 2, h / 2 - tf to -b / 2, h / 2 to -b / 2, h / 2 to b / 2, h / 2 - tf to b / 2, h / 2 - tf to tw / 2, -h / 2 + tf to tw / 2, -h / 2 + tf to b / 2, -h / 2 to b / 2)
+                else listOf(-h / 2 to -b / 2, h / 2 to -b / 2, h / 2 to b / 2, -h / 2 to b / 2)
+            val km = prism47(pg.map { doubleArrayOf(it.first, it.second) }, kL, at(num47(x, "kdx", 0.0), num47(x, "kdy", 0.0), -kz - kL), u, v)
+            x.parts += ConnPart("SHEAR KEY", listOf(km), prof = kp); grCut += km
+            x.weld("Shear key to base plate", x.n("a").let { if (it.isNaN() || it == 0.0) 5.0 else it }, 2 * (h + b)) }
+        if (num47(x, "lpt", 0.0) > 0) { val lt = num47(x, "lpt", 0.0); val lb = num47(x, "lpb", 100.0) / 2; val lh = num47(x, "lph", 100.0) / 2; val z0 = -(if (gt > 0) gt else lt)
+            val lpd = num47(x, "lpd", 0.0); val rect = listOf(doubleArrayOf(-lb, -lh), doubleArrayOf(lb, -lh), doubleArrayOf(lb, lh), doubleArrayOf(-lb, lh))
+            val lm = com.solidsketchapp.steel.geom.Prism.extrude(com.solidsketchapp.steel.geom.Region(rect, if (lpd > 0) listOf(poly(24, lpd / 2).reversed()) else emptyList()), lt, com.solidsketchapp.steel.geom.Prism.Frame(at(0.0, 0.0, z0), xd, yd, n))
+            x.parts += ConnPart("LEVELING PLATE", listOf(lm), prof = "PL" + JsNumber.format(lt)); grCut += lm }   // the plate's hole stays grout (web: the grout minus the holed plate)
+        if (num47(x, "shn", 0.0) >= 1) { val st = num47(x, "sht", 3.0); val sb = num47(x, "shb", 2 * l) / 2; val sh = num47(x, "shh", 2 * w) / 2; val shp = str47(x, "shs")
+            for (k in 0 until num47(x, "shn", 0.0).toInt()) { val z1 = -k * st; val z0 = z1 - st; val sm = box(-sb, sb, -sh, sh, z0, z1); val cut = ArrayList<Mesh>()
+                for (p in pts) { val px = p[0]; val py = p[1]; cut += hole24(at(px, py), n, hr)
+                    if (shp == "fingerh") { val s = if (px == 0.0) 1.0 else kotlin.math.sign(px); cut += box(minOf(px, s * 2 * sb), maxOf(px, s * 2 * sb), py - hr, py + hr, z0 - 1, z1 + 1) }
+                    if (shp == "fingerv") { val s = if (py == 0.0) 1.0 else kotlin.math.sign(py); cut += box(px - hr, px + hr, minOf(py, s * 2 * sh), maxOf(py, s * 2 * sh), z0 - 1, z1 + 1) } }
+                x.parts += ConnPart("SHIM PLATE", listOf(sm), prof = "PL" + JsNumber.format(st), minus = cut); grCut += sm } }
+        minus47(x, grI, grCut)
     }
 
     /** v70 T1047 (web/v70/t1047.js `stiff47`): stiffeners 3 / 6 on the web line outside the flanges, 7 / 8 between the flanges each side of the web. */
@@ -40,11 +106,22 @@ object FamBP {
         val t = x.n("t").takeIf { !it.isNaN() } ?: 0.0; val ts = tk(x, "st3", 10.0); val b = tk(x, "sb3", 100.0); val h = tk(x, "sh3", 100.0)
         val a0 = x.n("a").let { if (it.isNaN() || it == 0.0) 5.0 else it }; val aw = minOf(a0, kotlin.math.floor(0.7 * ts * 10) / 10)
         if (!(ts > 0 && b > 0 && h > 0)) return
+        // help page only: offsets so1..so8, chamfers c3w / c3h / c3k and c1w / c1h / c1k, stiffeners 1 2 4 5 (row st1 / sb1 / sh1) at the flange tips
+        fun so(p: Double) = num47(x, "so" + p.toInt(), 0.0)
+        val c3 = doubleArrayOf(num47(x, "c3w", 0.0), num47(x, "c3h", 0.0), num47(x, "c3k", 0.0)); val poly3 = c3.any { it > 0 }
+        val wp = grid70(x, m)?.second?.get(1) ?: (m.b / 2 + (x.n("side").takeIf { !it.isNaN() } ?: 0.0))
+        val ts1 = num47(x, "st1", m.tf); val b1 = num47(x, "sb1", wp - m.b / 2); val h1 = num47(x, "sh1", 1.75 * b1); val aw1 = minOf(a0, kotlin.math.floor(0.7 * ts1 * 10) / 10)
+        val c1 = doubleArrayOf(num47(x, "c1w", 0.0), num47(x, "c1h", 0.0), num47(x, "c1k", 0.0))
+        fun at(px: Double, py: Double, pz: Double) = o.add(xd, px).add(yd, py).add(n, pz)
         for (p in pos) {
             if (p == 3.0 || p == 6.0) { val sg = if (p == 3.0) -1.0 else 1.0; val x0 = sg * m.h / 2; val x1 = sg * (m.h / 2 + b)
-                x.plate("STIFFENER", Joints.box3(o, xd, yd, minOf(x0, x1), maxOf(x0, x1), -ts / 2, ts / 2, t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (b + h)) }
+                if (poly3 || so(p) != 0.0) x.plate("STIFFENER", stf47(at(x0, so(p), t), xd * sg, ts, b, h, c3[0], c3[1], c3[2]), ts)
+                else x.plate("STIFFENER", Joints.box3(o, xd, yd, minOf(x0, x1), maxOf(x0, x1), -ts / 2, ts / 2, t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (b + h)) }
             if (p == 7.0 || p == 8.0) { val sg = if (p == 7.0) -1.0 else 1.0; val y0 = sg * m.tw / 2; val y1 = sg * minOf(m.tw / 2 + b, m.b / 2)
-                if (abs(y1 - y0) > 1) { x.plate("STIFFENER", Joints.box3(o, xd, yd, -ts / 2, ts / 2, minOf(y0, y1), maxOf(y0, y1), t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (abs(y1 - y0) + h)) } }
+                if (abs(y1 - y0) > 1) { if (poly3 || so(p) != 0.0) x.plate("STIFFENER", stf47(at(so(p), y0, t), yd * sg, ts, abs(y1 - y0), h, c3[0], c3[1], c3[2]), ts)
+                    else x.plate("STIFFENER", Joints.box3(o, xd, yd, -ts / 2, ts / 2, minOf(y0, y1), maxOf(y0, y1), t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (abs(y1 - y0) + h)) } }
+            if ((p == 1.0 || p == 2.0 || p == 4.0 || p == 5.0) && ts1 > 0 && b1 > 1 && h1 > 0) { val sx = if (p == 1.0 || p == 5.0) 1.0 else -1.0; val sy = if (p == 1.0 || p == 2.0) 1.0 else -1.0
+                x.plate("STIFFENER", stf47(at(sx * (m.h / 2 - m.tf / 2) + so(p), sy * m.b / 2, t), yd * sy, ts1, b1, h1, c1[0], c1[1], c1[2]), ts1); x.weld("Stiffener to column and base plate", aw1, 2 * (b1 + h1)) }
         }
     }
 
