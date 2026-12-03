@@ -50,6 +50,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   tutorials). The BLOCKED list holds: its 2 new hits were false (a tutorial numbered 73, a keyboard video). T71 now uses the two-video
   method: video 1 419IdVvVBvw (column W8X18 standing on a W16X40 beam, base plate on the beam's top flange, 4 bolts through the flange,
   a beam web stiffener under the column) and video 2 SbHbYS1mvSA.
+- **T71, 2026-12-03:** the beam stiffeners sit under the column flanges' centre lines (the frames show them at the column flanges, not
+  exactly where). Stiffeners 3 / 6 are read as the pair on the column web line outside the flanges (6:31 frame); 1, 2, 4, 5, 7, 8 are not
+  built (no video shows them). The beam stiffener chamfer is at least the beam's root radius + 0.5 (rule B; Tekla's own default unknown).
+  Default plate: 25 thick, column + 2 x 75 long (v69's BP ext), beam flange wide; 2 x 2 bolts at 40 from the ends. The catalog's pick
+  prompts for T71 become 'main part', 'secondary part' (Tekla's), which changes T71's row in tk_ui.json; one-pick T71s keep v69's plate.
 
 ## Where things are
 - **Branch:** `claude/steel-handoff-continuation-vn4lw5`: T32 code `28f2c7a`, CI commit `ea1340d`, T32 ✓ + this handoff on top (see the

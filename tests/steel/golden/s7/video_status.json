@@ -2736,6 +2736,145 @@
     "noWarning": "No warning in the video"
    }
   },
+  "t71_v1": {
+   "k": "T71",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       -3000,
+       4000
+      ],
+      "p2": [
+       0,
+       3000,
+       4000
+      ]
+     }
+    ],
+    [
+     "COLUMN",
+     {
+      "prof": "BI206.8-5.84-133.4-8.38",
+      "p1": [
+       0,
+       0,
+       4000
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t": 9.525,
+    "bp": 349.25,
+    "hp": 177.8
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    3898.4
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "00:58",
+      "where": "frame bd_419IdVvVBvw_0-58.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (0:12, 0:20)",
+    "noWarning": "No warning in the frames"
+   }
+  },
+  "t71_v2": {
+   "k": "T71",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "BI406.4-7.75-177.8-12.83",
+      "p1": [
+       0,
+       -3000,
+       4000
+      ],
+      "p2": [
+       0,
+       3000,
+       4000
+      ]
+     }
+    ],
+    [
+     "COLUMN",
+     {
+      "prof": "BI413-9.65-179.6-16",
+      "p1": [
+       0,
+       0,
+       4000
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "t": 12.7,
+    "bp": 558.8,
+    "hp": 203.2,
+    "bolt": 16,
+    "tol": 1.5875,
+    "cols": 2,
+    "gauge": 101.6,
+    "rows": 4,
+    "pitch": "152.4 177.8 152.4",
+    "bst": 12.7,
+    "bsb": 82.55,
+    "bsh": 381,
+    "bsc": 12.7,
+    "spos": "3 6",
+    "tcs": 6.35,
+    "bcs": 69.85,
+    "hcs": 101.6,
+    "ccs": 25.4
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    3898.4
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "07:18",
+      "where": "frame bd_SbHbYS1mvSA_7-18.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (7:18)",
+    "noWarning": "No warning in the frames"
+   }
+  },
   "tcap_v1": {
    "k": "Tcap",
    "members": [

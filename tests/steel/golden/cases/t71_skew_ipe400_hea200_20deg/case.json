@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T71",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "IPE400 beam turned 20 deg in plan, HEA200 column square to the grid: the plate and the stiffeners follow the beam.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -1026.0604299770062,
+     -2819.0778623577253,
+     4000
+    ],
+    "p2": [
+     1026.0604299770062,
+     2819.0778623577253,
+     4000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA200"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t71_skew_ipe400_hea200_20deg",
+ "pageErrors": []
+}

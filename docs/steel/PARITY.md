@@ -428,6 +428,20 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status after the reopen: ✓ (2026-12-03 03:35)** CI 47026143228 on 8418ab4 (T103V1 to the end, model saved, rule B 0 on it),
   docs/steel/parity/t103_v1.png redone (Bright Data 14:07 frame); full suite: baseline only; R13 unchanged (839 / 3701 + 6 NEAR).
 
+## T71 · U.S. Base plate connection (71) (main session, 2026-12-03; Group 2, Base plates first)
+- **Videos:** 1 `419IdVvVBvw` (W8X18 column on a W16X40 beam; plate 3/8" x 1'-1 3/4" x 7"), 2 `SbHbYS1mvSA` (Gani sk: W16X50 on W16X40;
+  plate 1/2" x 1'-10" x 8", 2 x 4 bolts 5/8", beam stiffeners, stiffeners 3 / 6). Both in inch; Bright Data 720p frames + Gemini pass 1.
+  VIDEO_1.txt, VIDEO_2.txt. The screening first listed only video 1 (the name match missed "U S" / "us"; see HANDOFF).
+- **v69:** T71 = the BP family's column-foot base plate (one pick). Tekla's 71 is a column standing on a beam: main part the beam,
+  secondary the column. v70 (`web/v70/t71.js`, app `FamT71`, only `t71 = 1` with two parts): the base plate on the beam's top flange under
+  the column (Parts b along the beam, blank = column + 2 x `pext` 75; h across, blank = beam flange width), bolted through the flange
+  (`cols` across at `gauge`, `rows` along at the spacing list `pitch`); beam web stiffeners on both sides of the web under the column
+  flanges (Beam Stiff t / b / h, chamfer at least the root radius); column stiffeners 3 / 6 (Stiffeners: positions) on the column web line
+  outside the flanges, chamfered at the flange-plate corner. The column is cut at the plate's top. Pick order: main part, secondary part.
+- **Cases** (`tools/golden/cases/t71.js`): standard IPE400 / HEA200, odd HEA300 / HEB160 with stiffeners 3 6, column turned, beam skewed
+  20 deg, t71_v1, t71_v2; rule B 0 each (the default 15 chamfer cut into IPE400's 21 root radius: chamfer = max(chamfer, r + 0.5)).
+- **Not built (recorded):** stiffeners 1, 2, 4, 5, 7, 8 (no video shows them), Parameters / General / Design tabs (no values in the videos).
+
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only
   settings: Top FS / Bottom FS t 0, near side stiffeners 3/8", Top NS b 4"; then No stiffeners; bolts default, tolerance 1/16") + help
