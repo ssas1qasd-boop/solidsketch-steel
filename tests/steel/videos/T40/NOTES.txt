@@ -1,0 +1,10 @@
+T40 · Haunch (40) · screening notes (frames so far; VIDEO_1.txt follows when the component is built)
+Video 1: NIm2RdvRTJ0 (Mohamed Magdi, "07I Haunch 40 in Tekla Structures", 30:10, Arabic, Tekla 2026, mm). Video 2 candidate:
+-c3tamBHRT4 (Civilianoo, "Column To Rafter Connection ( Haunch 40 )", 32:05). Others name a haunch but not 40.
+3:00 the frame sketch (IPE600 column, IPE200 haunch). 6:00 Picture: top / bottom plate extensions 50, bolt edge boxes, the rotation point.
+8:00 / 10:00 / 13:00 Parameters: End plate 20, Add. stiffener 10, Rafter bolt stiffener 10, Compr. stiffener 10, Top plate 10 x 80 x 80,
+Cap plate 10; chamfers b / c 5; stiffener clearances 30. 15:30 Beam stiffener 10, chamfers 0.
+18:00 / 21:00 Haunch tab: Haunch prof IPE200, closure plate 10; Haunch type Default; L2 1500, H2 200; symmetrical profile cut; tolerance 20.
+24:00 Extra plates: web plate 10, upper / lower bolt plates 10 (bolted plates on the column web side).
+27:00 Bolts: M20 933 (?), Site, slotted / parallel; the upper group Top, the lower group Below, Middle across.
+Tabs: Picture, Parameters, General, Haunch, Extra plates, Chamfers, Holes, Bolts, Open beam, Design, Analysis.
