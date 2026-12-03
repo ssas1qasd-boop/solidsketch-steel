@@ -1,3 +1,36 @@
-{"url": "https://www.youtube.com/watch?v=5snS7pxrrEM", "component": "Tapered column base plate (1068)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+{
+ "url": "https://www.youtube.com/watch?v=5snS7pxrrEM",
+ "component": "Tapered column base plate (1068)",
+ "model": "gemini-3.6-flash",
+ "mode": "static",
+ "pass1": false,
+ "pause": 70,
  "context": "'Tekla Structure Create Tapered Column with Base plate Connection & Anchor Bolt (connection:1068)' (Tekla Learning House, 8:03): a tapered (built-up, varying depth) column and Tekla's Tapered column base plate (1068); read the members, every dialog tab and its values (plate, bolts / anchor rods, grout, stiffeners, welds), presses and the finished joint.",
- "pieces": []}
+ "pieces": [
+  {
+   "start": "01:20",
+   "end": "02:27",
+   "ask": "the column picked (its profile name / dimensions in any property pane or label), the dialog's Picture and Parts tabs: every field and value"
+  },
+  {
+   "start": "02:28",
+   "end": "03:30",
+   "ask": "the Anchor rods tab: every field and value (rod, nut, washer, lengths, projection, grout, hooks)"
+  },
+  {
+   "start": "03:30",
+   "end": "04:38",
+   "ask": "the Anchor rods / Bolts tab: every field and value (counts, spacings, edge distances), and the Modify result"
+  },
+  {
+   "start": "04:39",
+   "end": "05:52",
+   "ask": "the Picture tab stiffener fields and the Anchor rods spacing changes (every value), and the 3D result after each Modify"
+  },
+  {
+   "start": "06:50",
+   "end": "07:50",
+   "ask": "the finished joint in 3D: base plate shape vs the tapered column, stiffeners (count, where), anchor rods (count), grout; any cut lines"
+  }
+ ]
+}
