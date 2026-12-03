@@ -1,0 +1,14 @@
+T1047 · U.S. Base plate (1047) · video 1
+URL: https://www.youtube.com/watch?v=hFtiwdb3eVs ("How to Model A Base Plate with #1047 U.S. Base Plate Component in Tekla Structures", Detailio, 13:17, inch)
+Read: Gemini pass 1 (read_v1_hFtiwdb3eVs.json) + Bright Data 720p frames 3:47 5:58 8:43 12:15, read by Claude.
+Member: W10X39 column (1:58), built-up BI252-8-202.8-13.5 here.
+Parts (3:47): plate t 1" (25.4), b 1'-4", h 1'-4" (406.4), A36; stiffeners / key / levelling plate / fitting plates blank.
+Bolts (5:58): size Default, tolerance 9/16" (14.2875), thread Yes, Site; edges 2" (50.8) each side, counts blank (2 x 2 at the plate
+corners: 12" grid).
+Anchor rods (8:43 -> 12:15): rod ROD3/4 (F1554-GR36; M20 here), nut 3/4_HEAVY_HEX_NUT (A563), washer 3/4_USS_WASHER (F436), grout 1"1/2
+(38.1) Above with slope, Base plate with Anchor rods; rod 1'-6" -> 1'-9 1/4" (539.75), above the plate 2 1/2" -> 2" (50.8), hook b
+4" -> 3" (76.2); the anchor rod assembly with the levelling nut and washer under the plate (3D at 8:43).
+Symbol green (2:04, 2:11, 13:00). Status bar: "polygon depth value put as zero", "Material name specified not found" (information).
+Result (t1047_v1): plate 25.4 x 406.4 x 406.4; 4 rods M20 L 539.75 at +-152.4, nut + washer on the plate, levelling nut + washer under
+it, grout 38.1 with slopes; rule B 0.
+Parity option in the recording: the 8:43 rods (1'-6" long, 2 1/2" above the plate, hook 4").

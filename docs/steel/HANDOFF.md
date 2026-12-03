@@ -63,6 +63,12 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T1047, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1047 reuses the v70 1042 / 1004 path; the new levelling
+  nut and washer (`alev`) and stiffeners (`spos`) run only for T1047, so R13 / C01 / C16 / T1042 / T1014 / T71 stay byte-identical (checked
+  before the merge, owner request). (2) New components get Tekla's defaults (rods, levelling nut, grout 1 1/2" with slope, 12" grid); the
+  three v69 comp goldens of T1047 change with them. (3) The grout is cut round the levelling nut and washer (rule B: otherwise they overlap).
+  (4) Video 2's column size is not shown: IPE300; its hooks point across the column (as the 9:16 3D; along X they cross the next rods).
+  (5) ROD3/4 -> M20, D25 -> M24 (the bolt list). (6) Stiffeners 1 2 4 5, key profile, levelling / fitting plates and slotted rod holes not built.
 - **T1014, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) the Tekla stiffeners run only when the new Stiffeners tab type
   `s14` is set; blank keeps v69's 1014 so the 6 s8_bp goldens and R13 are unchanged (a new 1014 from the catalog still opens with v69's
   stiffener choice until s14 is picked). (2) The chair plate's outer face sits at the web stiffener's end (frames 8:40-11:40); with the
@@ -108,6 +114,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
 - **T71 ✓** (PR #23, Group 2 Base plates first): U.S. Base plate connection (71), two videos; column on a beam (new generator `web/v70/t71.js`, `FamT71.kt`). Next: T1004, then T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1042** (Group 2 Base plates): Base plate (1042) two-video test; the Bolts tab grid on 1042 / 1004, rods deleted by number (C01 / C16 kept). Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
+- **T1047 ✓** (Group 2 Base plates): U.S. Base plate (1047), two videos; levelling nut, stiffeners 3 6 7 8 on the 1042 / 1004 path (`web/v70/t1047.js`, `FamBP.stiff47`). Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1042 ✓** (Group 2 Base plates): Base plate (1042), two videos; Tekla's Bolts tab grid on 1042 / 1004 (only when `bnx` is set: R13 untouched), rods deleted by index; video 2 read at 1080p. Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1014 ✓** (PR #24, Group 2 Base plates): Stiffened base plate (1014), two videos; web stiffeners / chair plates / flange plates 4 pcs, the bolt grid (`web/v70/t1014.js`, `FamBP.bp1014`). Next: T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T103 ✓** (PR #21, Group 2 first): Shear plate (103): one video, no help page; plate between the beam flanges less the clearances, first bolt from the column centre line. Next: Group 2 Base plates in catalog order.

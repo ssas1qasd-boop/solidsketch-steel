@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bex": 50,
+    "bey": 50,
+    "bnx": 2,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 450,
+    "bpy": 450,
+    "sb3": 80,
+    "sh3": 150,
+    "spos": "3 6 7 8",
+    "st3": 12,
+    "t": 25
+   }
+  ]
+ ],
+ "description": "HEB300 column, stiffeners 3 6 7 8 (12 thick, 80 out, 150 high: 3 / 6 on the web line outside the flanges, 7 / 8 between the flanges each side of the web), 2 x 2 rods M24 at 450, edges 50.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB300",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_stiff_heb300_3678",
+ "pageErrors": []
+}

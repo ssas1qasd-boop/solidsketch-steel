@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "aL": 500,
+    "ahdir": "y",
+    "ahw": 150,
+    "alev": 1,
+    "anut": 1,
+    "aup": 80,
+    "awash": 1,
+    "bex": 70,
+    "bey": 65,
+    "bnx": 4,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 120,
+    "bpy": 220,
+    "gt": 0,
+    "nutL": 25,
+    "sb3": 100,
+    "sh3": 100,
+    "spos": "3 6 7 8",
+    "st3": 5,
+    "t": 20,
+    "washT": 3
+   }
+  ]
+ ],
+ "description": "Video 2 (evPQnGWCmUc, Engr Maidul / teklabd, \"U.S. Base Plate (1047) in Tekla Structures\", mm): a W-shape column whose size is not shown (IPE300 here: 300 x 150 fits the 500 x 350 plate with the rods outside the flange tips); Parts plate 20 x 350 x 500, stiffeners 3,6,7,8 5 x 100 x 100 (6:05); Stiffeners positions 3 6 7 8 (5:05); Anchor rods D25 (M24 here), NUT_M25, nut 25, washer 3, rod 500, 80 above the plate, hook b 150 (hooks outward across the column, 9:16), grout blank (none) (7:55); Bolts 4 lengthwise at 120 x 2 widthwise at 220 (edges 70 / 65: the 500 x 350 plate), slotted holes (not built: rods get round holes) (9:16) (Bright Data 720p frames 5:05 6:05 7:55 9:16 9:20).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "IPE300",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_v2",
+ "pageErrors": []
+}

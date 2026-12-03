@@ -28,10 +28,32 @@ object FamBP {
 
     /** v54 L15798: the live definition. */
     fun gen(x: FamCtx) {
+        gen0(x)
+        if (x.conn?.type == "T1047" && jsInt(x.n("t1047")) == 1 && x.s("awith") == "rods") stiff47(x)   // v70 T1047 Stiffeners tab (web/v70/t1047.js)
+    }
+
+    /** v70 T1047 (web/v70/t1047.js `stiff47`): stiffeners 3 / 6 on the web line outside the flanges, 7 / 8 between the flanges each side of the web. */
+    private fun stiff47(x: FamCtx) {
+        val m = Joints.mf(x.a, x.profiles); if (abs(m.a.z) < 0.8 || m.kind != "I") return
+        val pos = x.s("spos").split(Regex("[\\s,]+")).filter { it.isNotEmpty() }.map { it.toDoubleOrNull() ?: Double.NaN }; if (pos.isEmpty()) return
+        val o = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
+        val t = x.n("t").takeIf { !it.isNaN() } ?: 0.0; val ts = tk(x, "st3", 10.0); val b = tk(x, "sb3", 100.0); val h = tk(x, "sh3", 100.0)
+        val a0 = x.n("a").let { if (it.isNaN() || it == 0.0) 5.0 else it }; val aw = minOf(a0, kotlin.math.floor(0.7 * ts * 10) / 10)
+        if (!(ts > 0 && b > 0 && h > 0)) return
+        for (p in pos) {
+            if (p == 3.0 || p == 6.0) { val sg = if (p == 3.0) -1.0 else 1.0; val x0 = sg * m.h / 2; val x1 = sg * (m.h / 2 + b)
+                x.plate("STIFFENER", Joints.box3(o, xd, yd, minOf(x0, x1), maxOf(x0, x1), -ts / 2, ts / 2, t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (b + h)) }
+            if (p == 7.0 || p == 8.0) { val sg = if (p == 7.0) -1.0 else 1.0; val y0 = sg * m.tw / 2; val y1 = sg * minOf(m.tw / 2 + b, m.b / 2)
+                if (abs(y1 - y0) > 1) { x.plate("STIFFENER", Joints.box3(o, xd, yd, -ts / 2, ts / 2, minOf(y0, y1), maxOf(y0, y1), t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (abs(y1 - y0) + h)) } }
+        }
+    }
+
+    private fun gen0(x: FamCtx) {
         if (FamT71.applies(x) && FamT71.gen(x)) return   // v70 T71: column on a beam (web/v70/t71.js)
         if (x.conn?.type == "T1014" && (x.s("s14") == "web" || x.s("s14") == "chair" || x.s("s14") == "tips") && bp1014(x)) return   // v70 T1014 (web/v70/t1014.js)
         val m = Joints.mf(x.a, x.profiles); val vert = abs(m.a.z) > 0.8; val round = x.s("shape") == "round" || m.kind == "O"
-        if ((x.s("awith") == "rods" || x.s("gorder") == "tekla") && vert && !round && !x.t("bearing")) return bp70(x, m)   // v70 C01 / C16
+        val pre47 = x.conn?.type == "T1047" && jsInt(x.n("t1047")) != 1   // v70 T1047 (web/v70/t1047.js): saved before v70 -> v69's anchor bolts
+        if (!pre47 && (x.s("awith") == "rods" || x.s("gorder") == "tekla") && vert && !round && !x.t("bearing")) return bp70(x, m)   // v70 C01 / C16
         if (!vert || round || x.t("bearing") || !(x.n("gx") > 0 || x.n("gy") > 0 || x.n("gt") > 0 || x.n("cast") > 0 || x.n("pw") > 0)) return bp22(x)
         val low = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
         val t = x.n("t"); val l = m.h / 2 + x.n("ext"); val w = m.b / 2 + x.n("side"); val o = low
@@ -160,12 +182,15 @@ object FamBP {
         x.plate("BASE PLATE", Joints.box3(o, xd, yd, -l, l, -w, w, 0.0, t), x.n("t"), minus = holes)
         if (!rods) anchors(x, bb!!, pts.size)
         x.weld("Column to base plate", x.n("a"), perim(x) * 1000)
+        val lev = rods && jsInt(x.n("alev")) == 1; val lvN = tk(x, "nutL", d); val lvT = tk(x, "washT", lvN / 2)   // v70 T1047: levelling nut and washer under the plate
+        val pdL = "PD" + JsNumber.format(2 * d) + "*" + JsNumber.format(d / 2)
+        val levM = if (lev) pts.map { listOf(ringPart("WASHER", at(it).add(n, -lvT), n, d, d / 2, lvT, pdL), ringPart("NUT", at(it).add(n, -(lvT + lvN)), n, d, d / 2, lvN, pdL)) } else emptyList()
         val gt = x.n("gt").takeIf { !it.isNaN() } ?: 0.0; val tek = x.s("gorder") == "tekla"; val cz = if (tek) -tk(x, "castd", gt) else 0.0
         if (x.n("cast") > 0) x.plate("CAST PLATE", Joints.box3(o, xd, yd, -l, l, -w, w, cz - x.n("cast"), cz), x.n("cast"), minus = holes)
         if (gt > 0) { val z1 = if (tek) 0.0 else -(if (x.t("cast")) x.n("cast") else 0.0); val gm = x.n("gm")
             val g = if (x.s("gslope") == "slope" && gm > 0) { fun rect(hl: Double, hw: Double, z: Double) = listOf(o.add(xd, -hl).add(yd, -hw).add(n, z), o.add(xd, hl).add(yd, -hw).add(n, z), o.add(xd, hl).add(yd, hw).add(n, z), o.add(xd, -hl).add(yd, hw).add(n, z))
                 loft(rect(l + gm, w + gm, z1 - gt), rect(l, w, z1)) } else Joints.box3(o, xd, yd, -l - gm, l + gm, -w - gm, w + gm, z1 - gt, z1)
-            x.parts += ConnPart("GROUT", listOf(g), prof = "PL" + jsStr(x.q["gt"]), minus = if (!tek) holes else emptyList()) }
+            x.parts += ConnPart("GROUT", listOf(g), prof = "PL" + jsStr(x.q["gt"]), minus = if (!tek) holes else if (lev) levM.flatten().flatMap { it.pieces } else emptyList()) }
         if (!rods) { if (x.t("pw")) for (p in pts) { val pp = at(p); val r0 = d / 2 + 1
                 x.parts += ring("PLATE WASHER", pp.add(n, t), 20.0, r0, 10.0)
                 val zf = t + 10.0 + 1.2 * d - (t + 10.0 + x.n("anch")); x.parts += ring("ANCHOR WASHER", pp.add(n, zf), 20.0, r0, 20.0) }
@@ -177,7 +202,8 @@ object FamBP {
             val hole = JsonObject(linkedMapOf("pts" to JsonArray(listOf(jsArr(top.x, top.y, top.z))), "ax" to jsArr(0.0, 0.0, -1.0), "d" to jsNum(d), "d0" to jsNum(d + tol), "L" to jsNum(len), "poly" to jsNum(24.0)))
             x.parts += ConnPart("ANCHOR ROD", rod(top, hd, n, d, len, a, b), prof = "ROD" + JsNumber.format(d), hole = hole)
             var z = t; if (jsInt(x.n("awash")) != 0) { x.parts += ringPart("WASHER", pp.add(n, z), n, d, d / 2, wT, pd); z += wT }
-            for (k in 0 until minOf(2, nn)) { x.parts += ringPart("NUT", pp.add(n, z), n, d, d / 2, nutL, pd); z += nutL } }
+            for (k in 0 until minOf(2, nn)) { x.parts += ringPart("NUT", pp.add(n, z), n, d, d / 2, nutL, pd); z += nutL }
+            if (lev) x.parts += levM[pts.indexOf(p)] }
     }
 
     /** v69 `X.out.parts.push({name: 'ANCHOR BOLTS', bolts: {pts, ax, d: q.bolt, n, grade, L: round(anch + t + 2.6·bolt)}})`. */

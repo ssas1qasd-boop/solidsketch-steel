@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "aL": 600,
+    "ahdir": "y",
+    "ahw": 100,
+    "alev": 0,
+    "anut": 2,
+    "bex": 60,
+    "bey": 55,
+    "bnx": 3,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 170,
+    "bpy": 330,
+    "gslope": "",
+    "gt": 30,
+    "t": 30
+   }
+  ]
+ ],
+ "description": "HEB240 column, 3 lengthwise at 170 x 2 widthwise at 330 (rods outside the flange tips), M24 rods L 600 hooked along Y, two nuts on the plate, no levelling nut, grout 30 without slopes.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB240",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_odd_heb240_3x2_nolev",
+ "pageErrors": []
+}

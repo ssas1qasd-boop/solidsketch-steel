@@ -1,0 +1,45 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "HEA200 column, U.S. Base plate (1047) with the v70 defaults: plate 20, 2 x 2 ROD20 at 304.8 (12\"), edges 50.8, hooked rods L 539.75 (b 76.2), nut + washer on the plate, levelling nut + washer under it, grout 38.1 with slopes.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_std_hea200_defaults",
+ "pageErrors": []
+}

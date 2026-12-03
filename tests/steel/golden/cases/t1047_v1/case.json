@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "aL": 539.75,
+    "ahw": 76.2,
+    "alev": 1,
+    "anut": 1,
+    "aup": 50.8,
+    "awash": 1,
+    "bex": 50.8,
+    "bey": 50.8,
+    "bnx": 2,
+    "bny": 2,
+    "bolt": 20,
+    "bpx": 304.8,
+    "bpy": 304.8,
+    "gslope": "slope",
+    "gt": 38.1,
+    "t": 25.4,
+    "tol": 14.2875
+   }
+  ]
+ ],
+ "description": "Video 1 (hFtiwdb3eVs, Detailio, \"How to Model A Base Plate with #1047 U.S. Base Plate Component\", inch): W10X39 column (built-up BI252-8-202.8-13.5); Parts plate 1\" (25.4) x 1'-4\" x 1'-4\" (406.4), A36 (3:47); Bolts tolerance 9/16\" (14.2875), edges 2\" (50.8) each side, 2 x 2 (5:58: the plate = 12\" grid + 2 x 2\"); Anchor rods ROD3/4 (19.05; M20 here) F1554-GR36, 3/4 heavy hex nut, 3/4 USS washer, levelling nut and washer under the plate, grout 1 1/2\" (38.1) Above with slope, rod 1'-9 1/4\" (539.75), 2\" (50.8) above the plate, hook b 3\" (76.2) (12:15) (Bright Data 720p frames 3:47 5:58 8:43 12:15).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "BI252-8-202.8-13.5",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_v1",
+ "pageErrors": []
+}
