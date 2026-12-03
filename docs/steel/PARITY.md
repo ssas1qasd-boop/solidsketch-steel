@@ -428,6 +428,20 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status after the reopen: ✓ (2026-12-03 03:35)** CI 47026143228 on 8418ab4 (T103V1 to the end, model saved, rule B 0 on it),
   docs/steel/parity/t103_v1.png redone (Bright Data 14:07 frame); full suite: baseline only; R13 unchanged (839 / 3701 + 6 NEAR).
 
+## T1042 · Base plate (1042): the two-video test (main session, 2026-12-03; Group 2, Base plates)
+- **Videos:** 1 `sOIIUmpj7Mo` (Gani sk, inch: W16X40, plate 1/2", ROD1 with nut and washer, Bolts lengthwise 3 at 5" edge 5", widthwise 2 at
+  5" edges 2"), 2 `mF6ESX_rJ-A` (BIM360.CONSTRUCCIONES, mm, Spanish UI: HEB300, plate 25, 4 rods ANCLAJE_M12 at the corners). Bright Data
+  720p frames + Gemini pass 1. VIDEO_1.txt, VIDEO_2.txt.
+- **R13 (C01 / C16) fix kept:** the anchor rods, nuts, washers, grout and cast plate are unchanged. New (both videos use it): Tekla's Bolts
+  tab grid, a "Bolt grid" tab on 1042 and 1004 (`bnx` at `bpx` lengthwise x `bny` at `bpy` widthwise, spacing lists; the plate = the grid +
+  2 x edge `bex` / `bey`), and for rods (parts, not a bolt group) the Bolts tab's "Bolts to delete". Only when `bnx` is set: every R13 base,
+  the C01 / C16 goldens and their geometry are unchanged (their dumps only gain the new blank defaults). Web `bpGrid70`, app `FamBP.grid70`.
+- **Cases** (`tools/golden/cases/t1042.js`): HEA300 2 x 3 rods, HEB240 4 x 2 anchor bolts, IPE360 turned 30 deg 3 x 3 less rod 5, t1042_v1,
+  t1042_v2; rule B 0 each.
+- **Not built (recorded):** round columns (video 1's PIPE8STD) keep v69's round plate; the Tekla-order grout is not drilled for anchor
+  BOLTS (rods are fine): a case with bolts and grout is red in rule B, so the bolts case uses a cast plate only (HANDOFF).
+- **Status:** see the owner-status row in R13-REPORT.md.
+
 ## T1014 · Stiffened base plate (1014) (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `qaf63qsjFuU` (HEB450, mm: plate 20, web plates 10, flange plates 4 pcs 10, M24 3 x 3 at 300 / 225 with bolt 5 deleted,
   both stiffener rows 300 high), 2 `GTEllBic1K8` (Gani sk, inch: W12X53, 1" bolts 4 x 2 at 7", edges 2", plate 1/2", web stiffeners 6" x 4"

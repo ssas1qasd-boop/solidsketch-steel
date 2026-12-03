@@ -1,0 +1,12 @@
+T1042 · Base plate (1042) · video 1
+URL: https://www.youtube.com/watch?v=sOIIUmpj7Mo ("how to create standard column base plate 1042 in Tekla", Gani sk, 12:33, inch)
+Read: Gemini pass 1 (read_v1_sOIIUmpj7Mo.json) + Bright Data 720p frames 5:39 6:12 9:08 9:20 11:48 12:10 (3:56 came back empty;
+frames/bd_sOIIUmpj7Mo_*.png: the ones kept), read by Claude.
+Members: W16X40 column (2:28; and 6:55 for the second layout), PIPE8STD column (10:43). Built-up BI406.4-7.75-177.8-12.83.
+Parts (2:53): plate 1/2". Anchor rods (3:12-4:04): ROD1, 1_HEAVY_HEX_NUT, 1_WASHER, grout 0.
+Bolts (5:39): Default, tolerance 5/16", thread in material Yes, Site, slotted holes; lengthwise edge 5", 3 at 5"; widthwise edges 2" / 2",
+2 at 5". Second layout (7:17-9:08): edge 2", 5 at 6". PIPE8STD (11:48): lengthwise edge 2", 2 at 6"; widthwise 2 at 1'-0".
+3D (6:12, 9:08, 11:48): hooked rods with nut and washer through the plate. Symbol green (2:37, 7:01, 10:48). No warning.
+Result (t1042_v1): plate 12.7 x 508 x 228.6 (the grid + 2 x edge); 6 rods (ROD1 -> 24) at x 0 / +-127, y +-63.5, nut and washer; rule B 0.
+Parity option in the recording: the second layout (lengthwise 5 at 6", edges 2").
+Not built: the PIPE8STD base (round columns keep v69's round plate, which has no Bolt grid).

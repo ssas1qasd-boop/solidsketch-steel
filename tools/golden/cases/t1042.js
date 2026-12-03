@@ -28,4 +28,9 @@ module.exports = [
     videoStatus: { tekla: [{ t: '06:12', where: 'frame bd_sOIIUmpj7Mo_6-12.png', text: '' }], expect: [], symbol: 'green (2:37, 7:01)', noWarning: 'No warning in the frames' },
     members: [col('BI406.4-7.75-177.8-12.83', [0, 0, 0], 4000, 'Top')],
     conns: [['T1042', [0], { t: 12.7, bolt: 24, tol: 7.9375, awith: 'rods', anut: 1, awash: 1, bnx: 3, bpx: 127, bex: 127, bny: 2, bpy: 127, bey: 50.8, gorder: 'tekla' }]] },
+  { name: 't1042_v2', videoFaithful: true,
+    description: 'Video 2 (mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, "Base Plate Connection (1042)", mm, Spanish UI): HEB300 column; Partes plate t 25 (6:01); Anclajes rod ANCLAJE_M12 (11:49): 4 rods M12 at the corners; Tornillos tolerance 4 (9:24). The grid spacings are too small to read in the 720p frames: measured on the plan view at 11:49 against the 300 flange: about 400 along the column depth x 250 across (Gemini read 250), plate about 520 x 360 (edges 60 / 55).',
+    videoStatus: { tekla: [{ t: '11:49', where: 'frame bd_mF6ESX_rJ-A_11-49.png', text: '' }], expect: [], symbol: 'green (8:25, 10:12, 11:49)', noWarning: 'No warning in the frames' },
+    members: [col('HEB300', [0, 0, 0], 4000, 'Top')],
+    conns: [['T1042', [0], { t: 25, bolt: 12, tol: 4, awith: 'rods', anut: 1, awash: 1, bnx: 2, bpx: 400, bex: 60, bny: 2, bpy: 250, bey: 55, gorder: 'tekla' }]] },
 ];
