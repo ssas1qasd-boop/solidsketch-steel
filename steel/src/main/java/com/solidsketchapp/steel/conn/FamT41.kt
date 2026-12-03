@@ -34,6 +34,7 @@ object FamT41 {
     private fun meet(p: DoubleArray, d: DoubleArray, q: DoubleArray, e: DoubleArray): DoubleArray? { val den = d[0] * e[1] - d[1] * e[0]; if (abs(den) < 1e-12) return null
         val t = ((q[0] - p[0]) * e[1] - (q[1] - p[1]) * e[0]) / den; return dd(p[0] + d[0] * t, p[1] + d[1] * t) }
 
+    private data class Quad(val q: DoubleArray, val d: DoubleArray, val p: DoubleArray, val side: Char)
     private class Haunch(val l: Double, val d: Double, val q: DoubleArray, val dir: DoubleArray, val p: DoubleArray, val side: Char)
 
     fun gen(x: FamCtx): Boolean {
@@ -63,13 +64,14 @@ object FamT41 {
         val t1 = num(x, "tp1", 20.0); val t2 = num(x, "tp2", 20.0)
         var yHi = yIn; for (h in hs) { val x0 = if (h.side == 'A') t1 else -t2; val y = h.q[1] + x0 * h.dir[1] / h.dir[0] + sIn * h.d; yHi = if (sIn > 0) max(yHi, y) else min(yHi, y) }
         val eo = num(x, "eo", 10.0); val ei = num(x, "ei", 10.0); val pw = num(x, "pwb", max(ma.b, mb.b) + 20)
-        val y0 = yOut - sIn * eo; val y1 = yHi + sIn * ei
+        var y0 = yOut - sIn * eo; var y1 = yHi + sIn * ei
+        if (!blank(x, "plb") && num(x, "plb", 0.0) > 0) { val ym = (y0 + y1) / 2; val l = num(x, "plb", 0.0); y0 = ym - sIn * l / 2; y1 = ym + sIn * l / 2 }
         x.cut(x.aId, f.box(-BIG, t1, -BIG, BIG, -BIG, BIG)); x.cut(bId, f.box(-t2, BIG, -BIG, BIG, -BIG, BIG))
         val e1 = f.box(0.0, t1, y0, y1, -pw / 2, pw / 2); val e2 = f.box(-t2, 0.0, y0, y1, -pw / 2, pw / 2)
         val nr = max(0, num(x, "nr", 4.0).toInt()); val nc = max(0, num(x, "nc", 2.0).toInt()); val cl = num(x, "cl", 40.0); val g = min(num(x, "gg", 100.0), min(ma.b, mb.b) - 50)
         val z0 = cOut + sIn * cl; val zEnd = cIn - sIn * cl; val ys = ArrayList<Double>()
         if (nr > 0) { if (blank(x, "rs")) for (i in 0 until nr) ys += if (nr > 1) z0 + (zEnd - z0) * i / (nr - 1) else (z0 + zEnd) / 2
-            else { var y = z0; ys += y; for (s in FamT37.list(x.s("rs"), nr, 90.0)) { y += sIn * s; ys += y } } }
+            else { val sp = FamT37.list(x.s("rs"), nr, 90.0); var y = (z0 + zEnd) / 2 - sIn * sp.sum() / 2; ys += y; for (s in sp) { y += sIn * s; ys += y } } }
         val zs = List(nc) { i -> if (nc > 1) -g / 2 + g * i / (nc - 1) else 0.0 }
         val bl = ArrayList<D3>(); for (y in ys) for (z in zs) bl += f.p(t1 + 0.1, y, z)
         val d = x.n("bolt").takeIf { it != 0.0 && !it.isNaN() } ?: 20.0
@@ -86,6 +88,9 @@ object FamT41 {
             val pi = dd(pd[0] + m[0] * ht, pd[1] + m[1] * ht); val pdi = meet(pi, hyp, pd, dd(0.0, 1.0)) ?: continue; val ti = meet(pi, hyp, qx, dv) ?: continue
             x.plate("HAUNCH WEB", f.poly(listOf(qx, ti, pdi), -vt / 2, vt / 2), vt)
             x.plate("HAUNCH FLANGE", f.poly(listOf(pd, tt, ti, pdi), -hbw / 2, hbw / 2), ht); tips += Tip(tt, dv, h.p, h.side) }
+        for ((q, dv, p, side) in listOf(Quad(qBi, b2, pB, 'B'), Quad(qAi, a2, pA, 'A'))) { if (tips.any { it.side == side }) continue
+            val x0 = if (side == 'A') t1 else -t2; val tS = num(x, if (side == 'A') "cst" else "bst", 0.0); if (!(tS > 0)) continue
+            val qx = dd(x0, q[1] + x0 * dv[1] / dv[0]); tips += Tip(dd(qx[0] + dv[0] * tS / 2, qx[1] + dv[1] * tS / 2), dv, p, side) }
         var nA = 0; var nB = 0
         for (tp in tips) { val mm = if (tp.side == 'A') ma else mb; val t = if (tp.side == 'A') num(x, "cst", 0.0) else num(x, "bst", 0.0); if (!(t > 0)) continue
             val h = mm.h; val tf = mm.tf; val tw = mm.tw; val bw = mm.b; val r = mm.r; val p = tp.p; val dv = tp.d; val c = dd(tp.t[0] - p[0] * h / 2, tp.t[1] - p[1] * h / 2)

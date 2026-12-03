@@ -3501,6 +3501,78 @@
     "noWarning": "Status bar: \"Polygon cannot have less than three points -- Material name specified not found in the catalog\" (Tekla's own message from the blank second haunch profile)"
    }
   },
+  "t41_v2": {
+   "k": "T41",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI306.3-8.76-253.9-14.6",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "BI406.9-7.75-177.7-12.8",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       8000,
+       0,
+       8000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tp1": 12.7,
+    "tp2": 12.7,
+    "plb": 609.6,
+    "pwb": 203.2,
+    "hvt": 6.35,
+    "hht": 6.35,
+    "cst": 6.35,
+    "bst": 6.35,
+    "nr": 4,
+    "rs": "3*101.6",
+    "nc": 2,
+    "gg": 76.2
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    24.67,
+    0,
+    5802.62
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "5:30",
+      "where": "frame bd_peuBZNhdPec_5-30.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [

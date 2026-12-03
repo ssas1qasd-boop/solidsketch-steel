@@ -6,6 +6,7 @@
 const member = (set, extra) => ({ set, extra });
 const COL = (prof, top, o) => member('COLUMN', Object.assign({ prof, p1: [0, 0, 0], p2: [0, 0, top], rot: 'Top' }, o || {}));   // rot Top: the web in the knee's plane (XZ)
 const RAF = (prof, p1, p2, o) => member('RAFTER', Object.assign({ prof, p1, p2 }, o || {}));
+const W12X53 = 'BI306.3-8.76-253.9-14.6', W16X40 = 'BI406.9-7.75-177.7-12.8';   // built-up from the AISC tables (as t1014_v2)
 module.exports = [
   { name: 't41_std_hea300_ipe360', description: 'HEA300 column ending at +6000, IPE360 rafter from the column top rising 1000 over 10 m, Cranked beam (41) with the v70 defaults: end plates 20 on the knee bisector, 10 beyond both corners, 4 rows x 2 M20 at gauge 100, no haunch.',
     members: [COL('HEA300', 6000), RAF('IPE360', [0, 0, 6000], [10000, 0, 7000])], conns: [['T41', [0, 1], {}]] },
@@ -26,5 +27,12 @@ module.exports = [
     videoStatus: { tekla: [{ t: '13:30', where: 'frame bd_jD-f8uQjg5c_13-30.png', text: 'Polygon cannot have less than three points' }], expect: [], symbol: 'green', noWarning: 'Status bar: "Polygon cannot have less than three points -- Material name specified not found in the catalog" (Tekla\'s own message from the blank second haunch profile)' },
     members: [COL('IPE450', 6500), RAF('IPE450', [0, 0, 6500], [10000, 0, 7500])],
     conns: [['T41', [0, 1], { bolt: 16, tol: 2, tp1: 20, tp2: 20, hvt: 10, hht: 10, nr: 4, nc: 2, hL1: 500, hD1: 250, hL2: 500, hD2: 250 }]],
+  },
+  {
+    name: 't41_v2', videoFaithful: true,
+    description: 'Video 2 (peuBZNhdPec, Gani sk, "How to Create Cranked Beam", inch): the column top and the rafter end on the knee plane, two plates bolted; Parts Plate / Sec plate 1/2" (12.7) x 2\'-0" (609.6, b: the length along the knee) x 8" (203.2, h: the width), haunch plates 1/4", Column / Beam stiffener 1/4" (6.35) (3:30, 7:30); Bolts 3/4" (M20 here), tolerance 1/16", 4 rows at 4" (101.6), 2 across at 3" (76.2), Middle / Middle, slotted (5:30). No haunch dimensions seen: the stiffeners at the knee\'s inner corner (the 7:30 3D). Profiles not legible: W12X53 column to +6000 and W16X40 rafter rising 1:4 here (built-up from the AISC tables).',
+    videoStatus: { tekla: [{ t: '5:30', where: 'frame bd_peuBZNhdPec_5-30.png', text: '' }], expect: [], symbol: 'green' },
+    members: [COL(W12X53, 6000), RAF(W16X40, [0, 0, 6000], [8000, 0, 8000])],
+    conns: [['T41', [0, 1], { bolt: 20, tp1: 12.7, tp2: 12.7, plb: 609.6, pwb: 203.2, hvt: 6.35, hht: 6.35, cst: 6.35, bst: 6.35, nr: 4, rs: '3*101.6', nc: 2, gg: 76.2 }]],
   },
 ];

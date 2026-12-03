@@ -5,10 +5,10 @@
   // (a web plate and a flange plate, or cut from a haunch profile) under the secondary and on the main part's inner face; a stiffener in
   // each member at its haunch tip. Not built (recorded): Chamfers, Holes, Analysis tabs, slotted holes, haunch types other than Default.
   // Only for components saved after v70 ('t41: 1') on two I members whose webs lie in the plane of the knee; v69's mitre otherwise.
-  Object.assign(CONN.T41.def, { t41: 1, bolt: 20, grade: '8.8', a: 6, tp1: 20, tp2: 20, eo: '', ei: '', pwb: '', nr: 4, rs: '', nc: 2, gg: 100, cl: 40,
+  Object.assign(CONN.T41.def, { t41: 1, bolt: 20, grade: '8.8', a: 6, tp1: 20, tp2: 20, eo: '', ei: '', pwb: '', plb: '', nr: 4, rs: '', nc: 2, gg: 100, cl: 40,
     hL1: '', hD1: '', hL2: '', hD2: '', hprof: '', hvt: 10, hht: 10, cst: 0, bst: 0 });
   Object.assign(ST_LBL, { t41: 'Cranked beam (41) as Tekla (end plates on the knee plane, bolted, plated haunches)', tp1: 'Plate thickness (main part)', tp2: 'Sec plate thickness',
-    eo: 'Plate beyond the outer corner', ei: 'Plate beyond the inner corner / haunch', pwb: 'Plate width', nr: 'Bolt rows', rs: 'Bolt row spacing', nc: 'Bolts across', gg: 'Bolt gauge',
+    eo: 'Plate beyond the outer corner', ei: 'Plate beyond the inner corner / haunch', pwb: 'Plate width', plb: 'Plate length along the knee', nr: 'Bolt rows', rs: 'Bolt row spacing', nc: 'Bolts across', gg: 'Bolt gauge',
     cl: 'Bolt clearance from the flanges', hL1: 'Haunch length (secondary)', hD1: 'Haunch depth (secondary)', hL2: 'Haunch length (main part)', hD2: 'Haunch depth (main part)',
     hvt: 'Vert haunch plate', hht: 'Horiz haunch plate', cst: 'Column stiffener', bst: 'Beam stiffener' });
   {
@@ -19,15 +19,15 @@
       { name: 'Picture', pic: 'apex', dims: [
         TKF('eo', 'Outer', { at: [70, 15], ph: '10', tip: 'End plates beyond the outer corner of the knee' }),
         TKF('ei', 'Inner', { at: [70, 85], ph: '10', tip: 'End plates beyond the inner corner (or the haunch)' }),
-        TKF('pwb', 'Width', { at: [30, 95], ph: 'auto', tip: 'End plate width (blank: the wider flange + 20)' })] },
-      { name: 'Parts', parts: [['Plate', 'END PLATE', { t: 'tp1', b: 'pwb' }], ['Sec plate', 'SEC END PLATE', { t: 'tp2' }], ['Vert haunch pl', 'HAUNCH WEB', { t: 'hvt' }],
+        TKF('pwb', 'Width', { at: [30, 95], ph: 'auto', tip: 'End plate width (blank: the wider flange + 20)' }), TKF('plb', 'Length', { at: [90, 50], ph: 'auto', tip: 'End plate length along the knee, centred (blank: from the outer corner to the inner corner / haunch with the extensions)' })] },
+      { name: 'Parts', parts: [['Plate', 'END PLATE', { t: 'tp1', b: 'plb', h: 'pwb' }], ['Sec plate', 'SEC END PLATE', { t: 'tp2' }], ['Vert haunch pl', 'HAUNCH WEB', { t: 'hvt' }],
         ['Horiz haunch pl', 'HAUNCH FLANGE', { t: 'hht' }], ['Column stiffener', 'COLUMN STIFFENER', { t: 'cst' }], ['Beam stiffener', 'BEAM STIFFENER', { t: 'bst' }]],
         groups: [['Haunch', [TKF('hprof', 'Haunch prof', { type: 'text', ph: 'plates', tip: 'A profile to cut the haunches from (blank: the haunch plates)' })]], offG('Not built', ['Haunch prof 2 (same as Haunch prof)'])] },
       { name: 'Parameters', groups: [['Haunch on the secondary', [TKF('hL1', 'Length', { ph: 'none', tip: 'Along the secondary\'s inner face from the knee plane' }), TKF('hD1', 'Depth', { ph: 'none', tip: 'Along the knee plane beyond the inner face' })]],
         ['Haunch on the main part', [TKF('hL2', 'Length', { ph: 'none' }), TKF('hD2', 'Depth', { ph: 'none' })]]] },
       tab('General'),
       { name: 'Bolts', pic: 'bolts', dims: [
-        TKF('nr', 'Rows', { at: [20, 40], dv: 4, tip: 'Bolt rows along the knee plate, between the flanges' }), TKF('rs', 'Spacing', { type: 'list', at: [40, 40], ph: 'even', tip: 'Row spacing, one value per space (blank: even between the flange clearances)' }),
+        TKF('nr', 'Rows', { at: [20, 40], dv: 4, tip: 'Bolt rows along the knee plate, between the flanges' }), TKF('rs', 'Spacing', { type: 'list', at: [40, 40], ph: 'even', tip: 'Row spacing, one value per space, the group centred between the flanges (blank: even between the flange clearances)' }),
         TKF('cl', 'Clearance', { at: [20, 15], dv: 40, tip: 'First / last row from the flanges\' inner faces' }),
         TKF('nc', 'Across', { at: [60, 90], dv: 2, tip: 'Bolts across (Middle)' }), TKF('gg', 'Gauge', { at: [80, 90], dv: 100, tip: 'Bolt gauge across (limited to the narrower flange less 50)' })],
         groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
@@ -67,13 +67,14 @@
       const t1 = num(q.tp1, 20) * U, t2 = num(q.tp2, 20) * U;
       let yHi = yIn; for (const [, D, Q, d, , , side] of H) { const x0 = side === 'A' ? t1 : -t2, y = Q[1] + x0 * d[1] / d[0] + sIn * D; yHi = sIn > 0 ? Math.max(yHi, y) : Math.min(yHi, y); }
       const eo = num(q.eo, 10) * U, ei = num(q.ei, 10) * U, pw = num(q.pwb, Math.max(MA.b, MB.b) + 20) * U;
-      const y0 = yOut - sIn * eo, y1 = yHi + sIn * ei, BIG = v49Big();
+      let y0 = yOut - sIn * eo, y1 = yHi + sIn * ei; const BIG = v49Big();
+      if (!blank(q.plb) && num(q.plb, 0) > 0) { const ym = (y0 + y1) / 2, l = num(q.plb, 0) * U; y0 = ym - sIn * l / 2; y1 = ym + sIn * l / 2; }   // Parts b: the plate length, centred on the knee
       cut(A.id, F.box(-BIG, t1, -BIG, BIG, -BIG, BIG)); cut(B.id, F.box(-t2, BIG, -BIG, BIG, -BIG, BIG));
       let e1 = F.box(0, t1, y0, y1, -pw / 2, pw / 2), e2 = F.box(-t2, 0, y0, y1, -pw / 2, pw / 2);
       // bolts: rows along the plate in the clear zone between the flanges, nc across at the gauge
       const nr = Math.max(0, num(q.nr, 4) | 0), nc = Math.max(0, num(q.nc, 2) | 0), cl = num(q.cl, 40) * U, g = Math.min(num(q.gg, 100) * U, Math.min(MA.b, MB.b) * U - 50 * U);
       const z0 = cOut + sIn * cl, zEnd = cIn - sIn * cl, ys = [];
-      if (nr > 0) { if (blank(q.rs)) for (let i = 0; i < nr; i++) ys.push(nr > 1 ? z0 + (zEnd - z0) * i / (nr - 1) : (z0 + zEnd) / 2); else { let y = z0; ys.push(y); for (const s of list(q.rs, nr, 90)) ys.push(y += sIn * s * U); } }
+      if (nr > 0) { if (blank(q.rs)) for (let i = 0; i < nr; i++) ys.push(nr > 1 ? z0 + (zEnd - z0) * i / (nr - 1) : (z0 + zEnd) / 2); else { const sp = list(q.rs, nr, 90).map(v => v * U), tot = sp.reduce((a, b) => a + b, 0); let y = (z0 + zEnd) / 2 - sIn * tot / 2; ys.push(y); for (const s of sp) ys.push(y += sIn * s); } }
       const zs = []; for (let i = 0; i < nc; i++) zs.push(nc > 1 ? -g / 2 + g * i / (nc - 1) : 0);
       const bl = []; for (const y of ys) for (const z of zs) bl.push(F.P(t1 + 0.1 * U, y, z));
       if (bl.length) { const grip = t1 + t2 + 2 * U, BB = stBolts(bl, nb.clone().negate().toArray(), q.bolt, grip, U); for (const hc of BB.holes) { e1 = e1.subtract(hc); e2 = e2.subtract(hc); }
@@ -87,7 +88,10 @@
         const Pi = [Pd[0] + m[0] * ht, Pd[1] + m[1] * ht], Pdi = meet(Pi, hyp, Pd, [0, 1]), Ti = meet(Pi, hyp, Qx, d); if (!Pdi || !Ti) continue;
         plate('HAUNCH WEB', F.poly([Qx, Ti, Pdi], -vt / 2, vt / 2), vt / U);
         plate('HAUNCH FLANGE', F.poly([Pd, Tt, Ti, Pdi], -hbw / 2, hbw / 2), ht / U); tips.push([Tt, d, p, M, side]); }
-      // stiffeners square to the member at its haunch tip, sniped clear of the root radius
+      // stiffeners square to the member at its haunch tip (no haunch on that side: at the knee's inner corner, clear of the plate), sniped clear of the root radius
+      for (const [Q, d, p, side] of [[QBi, b2, pB, 'B'], [QAi, a2, pA, 'A']]) { if (tips.some(t => t[4] === side)) continue;
+        const x0 = side === 'A' ? t1 : -t2, tS = num(side === 'A' ? q.cst : q.bst, 0) * U; if (!(tS > 0)) continue;
+        const Qx = [x0, Q[1] + x0 * d[1] / d[0]]; tips.push([[Qx[0] + d[0] * tS / 2, Qx[1] + d[1] * tS / 2], d, p, side === 'A' ? A : B, side]); }
       const nst = { A: 0, B: 0 };
       for (const [Tt, d, p, M, side] of tips) {
         const MM = side === 'A' ? MA : MB, t = (side === 'A' ? num(q.cst, 0) : num(q.bst, 0)) * U; if (!(t > 0)) continue;
