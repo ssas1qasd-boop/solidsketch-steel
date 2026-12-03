@@ -27,4 +27,11 @@ module.exports = [
     members: PAIR('IPE450', 10000, 5000, 6500),
     conns: [['T106', [0, 1], { bolt: 20, tol: 2, tp: 20, hprof: 'IPE300', du: 70, nr: 5, sp: '100' }]],
   },
+  {
+    name: 't106_v2', videoFaithful: true,
+    description: 'Video 2 (73cfMsdikeY, Mohamed Hamada, Tekla, mm): the apex of a portal under purlins; Picture haunch length 2000 / 2000, the other boxes blank (2:00); Parts End Plate 20 x 250, haunch web / flange / profile blank (4:00); Bolts M16, 8.8XOX, Site, first row 50 under the plate top, 4 rows at 220, 2 across at 150 (7:30). Rafter profile and slope not legible: IPE500 rafters rising 1:10 over 10 m here.',
+    videoStatus: { tekla: [], expect: [], symbol: 'green' },
+    members: PAIR('IPE500', 10000, 6000, 7000),
+    conns: [['T106', [0, 1], { bolt: 16, grade: '8.8', tp: 20, pw: 250, len: 2000, du: 50, nr: 4, sp: '220', gauge: 150 }]],
+  },
 ];
