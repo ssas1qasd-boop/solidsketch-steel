@@ -322,6 +322,9 @@ object Fam {
     private fun optNum(x: FamCtx, k: String): Double { val e = x.q[k] as? JsonPrimitive ?: return Double.NaN; if (e.isString && e.content.isBlank()) return Double.NaN; return StBuild.jsNum(e) }
 
     /** ST · shear tabs (v40 L14939, the live definition): a tab on the main part, bolted through the secondary's web. */
+    // v70 T103: the half-space beyond the main part's face (offset along its normal), into the main part
+    private fun face103(j: Joints.Joint, n: D3, off: Double): List<Mesh> { val pf = j.pc.add(n, (if (j.flange) j.m.h / 2 else j.m.tw / 2) + off); val nn = -n; val ax = ((if (abs(nn.z) < 0.9) D3.Z else D3(1.0, 0.0, 0.0)) cross nn).normalize(); val ay = nn cross ax
+        return listOf(Joints.box3(pf, ax, ay, -20000.0, 20000.0, -20000.0, 20000.0, 0.0, 20000.0)) }
     fun st(x: FamCtx) {
         if (FamT129.applies(x) && FamT129.gen(x)) return   // v70 T129: Tekla's full depth shear tab (web web/v70/t129.js)
         if (FamT32.applies(x) && FamT32.gen(x)) return   // v70 T32t: Tekla's welded tee (32), the same generator as T32 (web web/v70/t32t.js)
@@ -330,7 +333,7 @@ object Fam {
             val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val t = x.n("t"); val e = x.n("e"); val nC = max(1, jsInt(x.n("cols")))
             val n0 = if (x.t("rows")) jsInt(x.n("rows")) else max(2, tkRows(bp.h)); val yc = (j.yHi + j.yLo) / 2
             val room = j.yHi - j.yLo - 2 * (bp.tf + (bp.r.takeIf { it != 0.0 } ?: 10.0) + 5); var n = n0
-            while (n > 1 && ((n - 1) * x.n("pitch") + 2 * x.n("e")) > room + 1e-9 && !x.t("full")) n--
+            while (n > 1 && ((n - 1) * x.n("pitch") + 2 * x.n("e")) > room + 1e-9 && !x.t("full") && !(x.conn?.type == "T103" && optNum(x, "t103") == 1.0 && x.n("rows") != 0.0)) n--   // v70 T103: Tekla keeps the rows asked for
             var y1 = yc + ((n - 1) * x.n("pitch") / 2 + x.n("e")); var y0 = yc - ((n - 1) * x.n("pitch") / 2 + x.n("e"))
             // v70 (web/v70_tekla_parity.js "C14"): Tekla's vertical position of the bolt group, measured on the secondary's own section
             val tk = x.s("refV").let { it == "Top" || it == "Middle" || it == "Below" }
@@ -344,6 +347,9 @@ object Fam {
             val k147 = x.conn?.type == "T147" && optNum(x, "t147") == 1.0 && x.t("top") && mainBeam && j.yTop.isFinite() && !j.flange
             val c147 = optNum(x, "c147").let { if (it > 0) it else (if (j.m.r != 0.0) j.m.r else 10.0) + 5 }
             if (k147) y1 = j.yTop
+            // v70 T103 (web/v70/t103.js): the plate between the secondary flanges less the clearances ct / cb; the bolts stay where the vertical position puts them
+            val k103 = x.conn?.type == "T103" && optNum(x, "t103") == 1.0; val yB103 = y1 - x.n("e")
+            if (k103) { val ct = optNum(x, "ct"); val cb = optNum(x, "cb"); if (ct.isFinite()) y1 = bp.h / 2 - bp.tf - ct; if (cb.isFinite()) y0 = -bp.h / 2 + bp.tf + cb }
             // v70 C17: a hanger under a sloped main part: measured from the main part's face at the secondary web's uphill face; the tab ends on the face plane
             val hang = x.s("hang") == "face"; val ku = (j.zb dot j.uDir) / ((j.x dot j.uDir).let { if (it == 0.0) 1.0 else it })
             val xFT = if (hang) minOf(j.xFace - bp.tw / 2 * ku, j.xFace + bp.tw / 2 * ku) else j.xFace
@@ -352,7 +358,7 @@ object Fam {
             val xe = if (colstiff && !j.flange && !mainBeam && j.m.kind == "I") j.m.b / 2 - j.m.tw / 2 else 0.0; val xF2 = xFT + xe
             val eH = optNum(x, "eh").let { if (it.isFinite()) it else e }   // v70: horizontal edge distance
             val tb = optNum(x, "tb")   // v70 C20: Plates tab 'Tab plate b' sets the tab's length from the main part
-            val bxv = optNum(x, "bx"); val xb0 = if (bxv > 0) xF2 + bxv else xF2 + x.n("gap") + eH   // v70 T35: the bolt group's distance from the main part along the secondary (blank = gap + edge distance)
+            val bxv = optNum(x, "bx"); val bxc = optNum(x, "bxc"); val xb0 = if (k103 && bxc > 0) ((j.pc - j.e) dot j.x) + bxc else if (bxv > 0) xF2 + bxv else xF2 + x.n("gap") + eH   // v70 T103: the first bolt from the main part's centre line   // v70 T35: the bolt group's distance from the main part along the secondary (blank = gap + edge distance)
             val x1 = if (tb > 0) xs0 + tb else xb0 + eH + (nC - 1) * x.n("pitchH"); val z0 = bp.tw / 2
             val side = x.n("side"); val sides = if (side == 2.0 || x.t("two")) listOf(1, -1) else if (side == -1.0) listOf(-1) else listOf(1)
             val f = Joints.Frame3(j.e, j.x, j.y)
@@ -360,12 +366,14 @@ object Fam {
             // secondary is cut parallel to the web at the gap, the copes too (v69 cut square, so a flange corner ran into the web / under the flange)
             val s35 = abs(j.zb dot j.m.es); val sk35 = x.conn?.type == "T35" && optNum(x, "t35") == 1.0 && !j.flange && s35 > 0.0017 && s35 < 0.9987; val c35 = sqrt(max(0.0, 1 - s35 * s35))   // skewed in plan (a slope in elevation is not)
             val f35 = if (sk35) Joints.Frame3(j.p(j.xFace, 0.0, 0.0), j.m.es * Math.signum(j.x dot j.m.es), j.y) else null
-            val xsT = if (hang) xs0 - (abs(j.zb dot j.uDir) / (abs(j.x dot j.uDir).let { if (it == 0.0) 1.0 else it }) * t + 5) else if (sk35) xs0 - ((z0 + t) * s35 / c35 + 1) else xs0
+            // v70 T103: a sloped or skewed secondary: the plate ends on the main part's face (its true normal, not uDir) and the secondary is cut parallel to it at the gap
+            val nF0 = if (j.flange) j.m.eh else j.m.es; val nF103 = nF0 * (Math.signum(j.uDir dot nF0).let { if (it == 0.0) 1.0 else it }); val c103 = abs(j.x dot nF103); val a103 = k103 && c103 < 0.9998 && c103 > 0.1
+            val xsT = if (a103) xs0 - (sqrt(1 - c103 * c103) / c103 * maxOf(abs(y0), abs(y1), z0 + t) + 5) else if (hang) xs0 - (abs(j.zb dot j.uDir) / (abs(j.x dot j.uDir).let { if (it == 0.0) 1.0 else it }) * t + 5) else if (sk35) xs0 - ((z0 + t) * s35 / c35 + 1) else xs0
             val sn = optNum(x, "sn").let { if (it > 0) it else 15.0 }   // v70 T187: the shaped tab's corner notch (v69 15)
             val tabs = sides.map { sg -> if (x.t("shaped")) f.poly(listOf(doubleArrayOf(xsT, y0), doubleArrayOf(x1 - sn, y0), doubleArrayOf(x1, y0 + sn), doubleArrayOf(x1, y1 - sn), doubleArrayOf(x1 - sn, y1), doubleArrayOf(xsT, y1)), sg * z0, sg * (z0 + t)) else f.box(xsT, x1, y0, y1, sg * z0, sg * (z0 + t)) }
             val faceCut = if (hang) { val pf = j.pc.add(j.uDir, if (j.flange) j.m.h / 2 else j.m.tw / 2); val nn = -j.uDir; val ax = ((if (abs(nn.z) < 0.9) D3.Z else D3(1.0, 0.0, 0.0)) cross nn).normalize(); val ay = nn cross ax
-                listOf(Joints.box3(pf, ax, ay, -20000.0, 20000.0, -20000.0, 20000.0, 0.0, 20000.0)) } else emptyList()
-            val bl = ArrayList<D3>(); val yb0 = y1 - (if (x.t("full") || x.t("top")) max(x.n("e"), (y1 - y0) / 2 - (n - 1) * x.n("pitch") / 2) else x.n("e"))
+                listOf(Joints.box3(pf, ax, ay, -20000.0, 20000.0, -20000.0, 20000.0, 0.0, 20000.0)) } else if (a103) face103(j, nF103, 0.0) else emptyList()
+            val bl = ArrayList<D3>(); val yb0 = if (k103) yB103 else y1 - (if (x.t("full") || x.t("top")) max(x.n("e"), (y1 - y0) / 2 - (n - 1) * x.n("pitch") / 2) else x.n("e"))
             for (jj in 0 until nC) for (i in 0 until n) bl += j.p(xb0 + jj * x.n("pitchH"), yb0 - i * x.n("pitch"), sides[0] * (z0 + t + (if (tk) 0.0 else 0.1)))
             val grip = sides.size * t + bp.tw + (if (tk) 0.0 else 2.0); var bax = j.zb * (-sides[0].toDouble())
             // v70: Tekla's heads on the Y x X side (R12: 68 / 68), grip = the plate stack
@@ -376,6 +384,7 @@ object Fam {
             if (f35 != null) { x.cut(bmId, j.box(-BIG, xF2 + (x.n("gap") - bp.b / 2 * s35) / c35, -BIG / 10, BIG / 10, -BIG / 10, BIG / 10)); x.cut(bmId, f35.box(-BIG, x.n("gap"), -BIG, BIG, -BIG, BIG))
                 if (j.cope) { val hb = bp.h / 2; val cL = j.m.b / 2 - j.m.tw / 2 + 15
                     if (hb > j.yTop - 10) x.cut(bmId, f35.box(-BIG, cL, j.yTop - 10, BIG, -BIG, BIG)); if (-hb < j.yBot + 10) x.cut(bmId, f35.box(-BIG, cL, -BIG, j.yBot + 10, -BIG, BIG)) } }
+            else if (a103) face103(j, nF103, x.n("gap")).forEach { x.cut(bmId, it) }
             else for (m in j.cutEnd(xF2 + (if (v186 && x.n("gap") < 0) 0.0 else x.n("gap")))) x.cut(bmId, m)
             // v70 C20: a skewed secondary's tab ends on the main part's web face (Tekla welds it there), not square to the beam
             val webClip = if (v186 && !j.flange && abs(j.x dot j.m.es) <= 0.9999) listOf(Joints.Frame3(j.m.c1, j.m.es, j.m.a).box(-j.m.tw / 2, j.m.tw / 2, -BIG, BIG, -BIG, BIG)) else emptyList()

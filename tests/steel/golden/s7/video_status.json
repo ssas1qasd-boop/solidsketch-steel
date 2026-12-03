@@ -125,6 +125,80 @@
     "noWarning": "Tekla shows no warning after the Modify at 02:44 / OK at 02:58."
    }
   },
+  "t103_v1": {
+   "k": "T103",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI250-9-250-14",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7500
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI250-9-250-14",
+      "p1": [
+       0,
+       0,
+       7000
+      ],
+      "p2": [
+       0,
+       6000,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "gap": 10,
+    "t": 12,
+    "side": -1,
+    "bolt": 20,
+    "tol": 2,
+    "rows": 3,
+    "pitch": 60,
+    "cols": 2,
+    "pitchH": 60,
+    "refV": "Middle",
+    "posV": 0,
+    "ct": 20,
+    "cb": 20,
+    "bxc": 170.5,
+    "eh": 40
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    6875
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "14:07",
+      "where": "status bar (frame HOsDhP9gHtg_0-14-07.jpg)",
+      "text": "Bolt edge distance of the bolt with id eafc845f-... is too small"
+     }
+    ],
+    "expect": [],
+    "symbol": "not readable",
+    "noWarning": "Tekla warns about one bolt (part not named); our plate-only check gives no warning (31 / 40 / 45.5 >= 30): recorded difference"
+   }
+  },
   "t119_v1": {
    "k": "T119",
    "members": [

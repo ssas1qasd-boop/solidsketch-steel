@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T103",
+   [
+    0,
+    1
+   ],
+   {
+    "bxc": 200,
+    "cb": 20,
+    "ct": 20,
+    "pitch": 70,
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "HEA300 column flange, IPE300 beam, Shear plate (103) with clearances 20 / 20 to the beam flanges, 3 rows at 70, first bolt 200 from the column centre line.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEA300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     7000
+    ],
+    "p2": [
+     0,
+     6000,
+     7000
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t103_std_hea300_ipe300",
+ "pageErrors": []
+}

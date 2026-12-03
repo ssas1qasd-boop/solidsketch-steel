@@ -391,6 +391,24 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (seen in video 1):** plate washers (10 x 30 x 40): an additive option for later (R13 has none, so it cannot alter an R13 match).
 - **Status: ✓ (2026-11-29 15:42)** PR #12: CI 46277999140 (T146V1 / T146V2 to the end, models saved), docs/steel/parity/t146_v1.png / t146_v2.png; app = web on both video cases; 0 golden files changed.
 
+## T103 · Shear plate (103) (main session, 2026-12-03; Group 2, first)
+- **Video:** 1 `HOsDhP9gHtg` (mm: H-250X250X9X14 column flange / beam, gap 10, clearances 20 / 20, plate 12 on the near side, M20
+  tolerance 2, Middle 0, 3 rows at 60, first bolt 170.50 from the column centre line, 2 at 60, edge 40; Apify HD frames 12:55-14:07 and a
+  Gemini read). **One video, no help page** (owner 2026-12-03): Tekla's `conn_103_help` is "Squeezed tube (103)"; the Shear plate reuses
+  the number (Tekla 2023+), as T34. VIDEO_1.txt.
+- **v69:** the generic ST tab (height from the bolts and their edge distances, rows cut to fit the beam, first bolt gap + edge from the
+  face, the beam cut square to its own axis). Tekla's 103, the v70 FAM.ST chain (`v70 T103`, app `Fam.st`), only `t103 = 1`:
+  the plate between the secondary's flanges less the Picture clearances `ct` / `cb` (blank = v69); the rows asked for are kept (Tekla
+  warns instead); the bolts where the vertical position puts them; `bxc` = first bolt from the main part's centre line (Bolts tab; blank =
+  v69); a sloped or skewed secondary: the plate ends on the main part's face (its true normal) and the secondary is cut parallel to it at
+  the gap. `web/v70/t103.js` (defaults, TKD.T103 = 146's tabs + the clearances and `bxc`).
+- **Cases** (`tools/golden/cases/t103.js`): standard HEA300 / IPE300, odd HEB240 / HEA200, sloped 10°, skewed 10° (rule B 0 each; the
+  sloped and skewed cases overlapped the flange by 2.7 mm before the face-parallel end, as v69 does); t103_v1 (video-faithful, rule B 0).
+  Channels are not cased: the generic ST tab centres on the web line (v69), not on a channel's web.
+- **Rule check difference:** Tekla shows "Bolt edge distance of the bolt with id ... is too small" at 14:07 without naming the part; our
+  check (plates only, 1.5 d) measures 31 / 40 / 45.5 and stays green (`expect: []`, recorded in HANDOFF.md).
+- **Status: ✓ (2026-12-03 01:55)** PR #21: CI 47012607129 on 33e84a5 (T103V1 to the end, model saved), docs/steel/parity/t103_v1.png; app = web (5 cases); R13 unchanged.
+
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only
   settings: Top FS / Bottom FS t 0, near side stiffeners 3/8", Top NS b 4"; then No stiffeners; bolts default, tolerance 1/16") + help
@@ -498,6 +516,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Owner question (not changed):** Tekla's tee is shop-welded to the MAIN part ("welded to the main part and bolted to the secondary
   beam web"), so Tekla puts it in the main part's assembly; v70 T32 (and so T32t) puts it in the secondary's (the EP family rule). Changing
   it would alter T32's accepted goldens (assembly marks / weights per assembly), so it waits for the owner.
+  **Decided (owner 2026-12-03):** the tee goes with the main part (the part it is welded to); `web/v70/t32.js` stOwner, `StRegen.owner`; the
+  14 T32 / T32t goldens change (TEE asm / amark, weights per assembly, drawings), nothing else.
 - **Status: ✓ (2026-11-29 17:15)** PR #14: CI 46286267685 (T32tV1 / T32tV2 to the end, models saved), docs/steel/parity/t32t_v1.png / t32t_v2.png; app = web; T32t = T32.
 
 ## T35 · Shear Pl Simple (35) (main session, 2026-11-29)

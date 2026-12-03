@@ -1,0 +1,163 @@
+{
+ "component": "T103",
+ "video": "HOsDhP9gHtg",
+ "input": {
+  "mode": "frames",
+  "url": "https://www.youtube.com/watch?v=HOsDhP9gHtg",
+  "start": "12:55",
+  "end": "14:07",
+  "every": 6,
+  "maxFrames": 13,
+  "quality": "hd"
+ },
+ "cap": 0.75,
+ "run": "RaxMP94DMEGWUBaGB",
+ "status": "SUCCEEDED",
+ "usageTotalUsd": 0.652,
+ "chargedEventCounts": {
+  "video-processed": 0,
+  "video-processed-hd": 1,
+  "frame-media": 13,
+  "frame-storyboard": 0,
+  "moment-search": 0
+ },
+ "month_usage_after": 0.6520070439651608,
+ "items": [
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 775,
+   "ts": "0:12:55",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-12-55.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 781,
+   "ts": "0:13:01",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-01.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 787,
+   "ts": "0:13:07",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-07.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 793,
+   "ts": "0:13:13",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-13.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 799,
+   "ts": "0:13:19",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-19.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 805,
+   "ts": "0:13:25",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-25.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 811,
+   "ts": "0:13:31",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-31.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 817,
+   "ts": "0:13:37",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-37.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 823,
+   "ts": "0:13:43",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-43.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 829,
+   "ts": "0:13:49",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-49.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 835,
+   "ts": "0:13:55",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-13-55.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 841,
+   "ts": "0:14:01",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-14-01.jpg"
+  },
+  {
+   "videoId": "HOsDhP9gHtg",
+   "t": 847,
+   "ts": "0:14:07",
+   "width": 854,
+   "height": 480,
+   "source": "media",
+   "file": "HOsDhP9gHtg_0-14-07.jpg"
+  },
+  {
+   "type": "summary",
+   "mode": "frames",
+   "videoId": "HOsDhP9gHtg",
+   "title": "Tekla Structures - Component Shear Plate (103)",
+   "frames": 13,
+   "every": 6,
+   "source": "media",
+   "resolution": "854x480",
+   "lowResolutionFallback": false,
+   "downloadedBytes": 13338121,
+   "proxy": "residential",
+   "variableCostUsd": 0.141245,
+   "stoppedByBudget": false,
+   "quality": "hd",
+   "hdAttempted": true,
+   "hdSkippedReason": "",
+   "videoEvent": "video-processed-hd"
+  }
+ ]
+}

@@ -68,6 +68,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T187 | Shear tabs (ST) | main session | 2026-11-30 11:55 | 2026-11-30 12:20 | 0.4 | 0.2 | 1 (+ Tekla help page) | v1: 1 (IPE300 1.4 mm short of 3 rows: IPE330 stand-in) | Tekla's 186 (R13 C20) with the shaped tab; T186 / R13 unchanged (r13 MATCHED); values read without frames |
 | T147 | Shear tabs (ST) | main session | 2026-11-30 12:00 | 2026-11-30 12:55 | 0.9 | 0.3 | 1 (+ Tekla help page) | v1: 1 (chamfer 25 under HEA400 r 27 overlaps: case set to 30) | the tab up to the main top flange, chamfered at the web corner (c147); built-up W24X55 / W16X31; values read without frames |
 | T186 | Shear tabs (ST) | main session | 2026-11-30 12:20 | 2026-11-30 13:05 | 0.75 | 0.3 | 1 (+ Tekla help page) | v1: 1 (stiffener t 0 threw: fixed, skipped) | the R13 C20 fix kept (two-video check); video case Stiffeners_NS_only; built-up W12X53 / W18X35; values read without frames |
+| T103 | Shear tabs (ST), Group 2 first | main session | 2026-12-03 00:40 | 2026-12-03 01:55 | 1.25 | 0.4 | 1 (no help page: conn_103_help is Squeezed tube) | v1: 3 (rows cut to fit: kept for 103; sloped / skewed overlap 2.7 mm in v69: face-parallel end; 3D stills from the far side: views turned) | plate between the beam flanges less the clearances, first bolt from the column centre line (bxc); Apify HD frames 12:55-14:07 (USD 0.652); Bright Data frames blocked (secret empty in Actions) |
 | T1020 | Cap plates / SD | main session | 2026-11-29 13:15 | 2026-11-29 13:20 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py 6 queries on YouTube / Bilibili: none naming LProf base detail / 1020); moved to the end of SD |
 | T1026 | SD | main session | 2026-11-29 13:20 | 2026-11-29 13:45 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py on YouTube / Bilibili, YouTube Data API 2 queries: nothing naming Connection plate (1026)); moved to the end of SD |
 
@@ -90,7 +91,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.83 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 0.65 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -101,6 +102,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 12:10 | T2 | JIeF2Tmq_r4 | 4:10-6:10 / 10 s / 13 | hd | 0.70 | 0.6520 | 2.5722 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:38 | T27 | sgBzqi2n2Yg | 4:00-6:10 / 10 s / 14 | hd | 0.70 | 0.6560 | 3.2283 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:44 | T27 | osCPGIaVb_Y | 6:20-8:40 / 10 s / 15 | hd | 0.70 | 0.6000 | 3.8284 | 2026-11-28 - 2026-12-27 |
+| 2026-12-03 00:54 | T103 | HOsDhP9gHtg | 12:55-14:07 / 6 s / 13 | hd | 0.75 | 0.6520 | 0.6520 | 2026-12-03 - 2027-01-02 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
