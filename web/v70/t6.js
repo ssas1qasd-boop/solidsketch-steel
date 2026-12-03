@@ -35,11 +35,12 @@
         TKF('bnz', '3', { at: [70, 45], dv: 2, tip: 'Number of bolts across' }), TKF('bsz', '4', { type: 'list', at: [85, 45], ph: '100', tip: 'Bolt spacing across (one value per space)' }),
         TKF('bez', '2', { at: [70, 15], dv: 40, tip: 'Bolt edge distance across (the plates are as wide as the bolts across plus these edges)' })],
         groups: [['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')], offG('Not built', ['Staggering of bolts'])] },
-      { name: 'End plates', dims: [
+      // a tab without a picture shows its fields as groups (dims are drawn on the picture only)
+      { name: 'End plates', groups: [['End plate', [
         TKF('eps', 'End plate shape', { type: 'sel', dv: 'auto', opts: [tkOpt('auto', 'Square (round on a round tube)'), tkOpt('square', 'Square'), tkOpt('round', 'Round')] }),
-        TKF('epx', '1', { dv: 15, tip: 'Horizontal dimension from the edge of the end plate to the tube' }),
-        TKF('epy', '2', { dv: 15, tip: 'Vertical dimension from the edge of the end plate to the tube' }),
-        TKF('epr', '1', { dv: 15, tip: 'Round end plate: from the edge of the end plate to the outer edge of the tube' })], groups: [offG('Not built', ['End plate chamfer dimensions'])] },
+        TKF('epx', '1 · Horizontal: end plate edge to the tube', { dv: 15, tip: 'Horizontal dimension from the edge of the end plate to the tube' }),
+        TKF('epy', '2 · Vertical: end plate edge to the tube', { dv: 15, tip: 'Vertical dimension from the edge of the end plate to the tube' }),
+        TKF('epr', '1 · Round end plate: edge to the tube', { dv: 15, tip: 'Round end plate: from the edge of the end plate to the outer edge of the tube' })]], offG('Not built', ['End plate chamfer dimensions'])] },
       T4.find(t => t.name === 'General'), T4.find(t => t.name === 'Design'), (TKD.T144.tabs.find(t => t.name === 'Welds') || null)].filter(Boolean) };
   }
   {
