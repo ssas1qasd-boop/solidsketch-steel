@@ -84,7 +84,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
     cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; });
     await page.route('**/*', r => { if (BLOCK.test(r.request().url())) { blocked++; return r.abort(); } return r.continue(); });
     await page.goto('https://www.youtube.com/watch?v=' + a.video, { waitUntil: 'domcontentloaded', timeout: 120000 });
-    const res = await page.evaluate(async ({ ts, q }) => {
+    const grab = () => page.evaluate(async ({ ts, q }) => {
       const sleep = ms => new Promise(r => setTimeout(r, ms));
       const b = [...document.querySelectorAll('button')].find(x => /Accept all|Reject all/i.test(x.innerText)); if (b) b.click();
       for (let i = 0; i < 40 && !document.querySelector('video'); i++) await sleep(250);
@@ -108,6 +108,9 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       }
       return { frames: outF };
     }, { ts: a.t.map(secs), q: a.q });
+    let res;   // YouTube may navigate once (consent, player reload): the page context goes away; wait for it to settle and grab again
+    for (let k = 0; ; k++) { try { res = await grab(); break; } catch (e) { if (k >= 2 || !/context was destroyed|navigation/i.test(String(e && e.message))) throw e;
+      await page.waitForLoadState('domcontentloaded').catch(() => {}); await page.waitForTimeout(3000); } }
     if (res.err) throw new Error(res.err);
     res.frames.forEach((f, i) => {
       const lab = a.t[i];
@@ -116,9 +119,9 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       fs.writeFileSync(file, Buffer.from(f.d.split(',', 2)[1], 'base64')); saved.push(file);
       console.log('frame', lab, 'at', f.at.toFixed(2), 's', f.w + 'x' + f.h, f.q, '->', path.relative(REPO, file));
     });
-  } finally { await browser.close().catch(() => {}); }
-  const mb = bytes / 1048576, usd = mb / 1024 * PRICE_PER_GB;
+  } finally { await browser.close().catch(() => {}); done(); }
+  function done() { if (done.k) return; done.k = 1; const mb = bytes / 1048576, usd = mb / 1024 * PRICE_PER_GB;
   ledger(['', new Date().toISOString().slice(0, 16).replace('T', ' '), a.comp, a.video, a.t.join(' '), a.q, saved.length, mb.toFixed(1), usd.toFixed(3), (used + mb).toFixed(1), ''].join(' | ').trim());
   console.log('saved ' + saved.length + ' frame(s) in ' + ((Date.now() - t0) / 1000).toFixed(0) + ' s; ' + mb.toFixed(1) + ' MB (' + (saved.length ? (mb / saved.length).toFixed(1) : '-') +
-    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + ep.zone);
+    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + ep.zone); }
 })().catch(e => { console.error('bdframe: ' + String(e && e.message || e).replace(/wss:\/\/[^@\s]+@/g, 'wss://***@')); process.exit(1); });
