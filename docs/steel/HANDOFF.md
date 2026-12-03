@@ -182,6 +182,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   IPE360 (H-300x150 too tight for the 280 web plate), T77 IPE360 (ISMB300). T33t plate 12 / main side 100 from the target drawing. T42 web
   plate read as 15 x 280 (typed swapped). T77 web bolt position 100 as an offset from the web centre line; the 75 gauge's edge warning on the
   internal plates kept. Each: one video + the help page.
+- **T124, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T124s (`t124: 1`). (2) Defaults not legible in Tekla: bolt
+  circle = part + 4 bolt diameters, plate = circle + 4 bolt diameters, stiffener width to the plate edge, height twice the width, chamfers 10,
+  4 stiffeners. (3) A part at an angle to the plates stops on the plate (no elliptic hole); its stiffeners follow its outline + 0.3 mm.
+  (4) "Parallel with the symbol" built as perpendicular to the main part. (5) Pipe not legible: CHS168.3x8. (6) Ring plates not built.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

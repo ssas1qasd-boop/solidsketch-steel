@@ -1144,6 +1144,73 @@
     "noWarning": "Tekla shows only the information line (and a passing \"Beam too short\" while the presenter deletes bolts); no warning at the end"
    }
   },
+  "t124_v1": {
+   "k": "T124",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "CHS168.3x8",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ]
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "CHS168.3x8",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "tp": 10,
+    "ts1": 5,
+    "ts2": 10,
+    "ns": 3,
+    "ch1": 10,
+    "ch2": 10,
+    "ch3": 10,
+    "wg": 0,
+    "bps": "round",
+    "bolt": 20,
+    "tol": 5,
+    "bcd": 300,
+    "id1": 180,
+    "id2": 180,
+    "ba": 0
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    3000,
+    0,
+    4915.85
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t129_v1": {
    "k": "T129",
    "members": [

@@ -539,6 +539,29 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** deck plates, web connection as profiles, staggering of bolts, bolt offset / bolting direction.
 - **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T42 (PR #39).
 
+## T124 · Round joining plates (124): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `n7EGX8RSNlo` (Tritio Darma, "Tekla Structures 2021 - Component Round Joining Plates (124)", 9:40, mm): two pipes end to end;
+  Parts base plate 10, tube stiffeners 1 / 2 thickness 5 / 10; Parameters 3 stiffeners, chamfers 10 / 10 / 10, weld gap 0; Bolts M20
+  tolerance 5, bolt circle 300, inner diameters 180 / 180, bolt angle 0. Bright Data 720p frames, 5 + 5 (VIDEO_1.txt). The second
+  candidate LNC56wbLEUk not framed; help page help_124_2025.txt. No Gemini.
+- **Built** (`web/v70/t124.js`, app `FamT124.kt` via FamSP): v69's round 'endplates' kept for old T124s. v70: a base plate on each part end,
+  back to back at the joint (round or square; square to the main part, the secondary part or the bisector; "parallel with the symbol" as
+  the main part), each part through its plate's hole (blank: the part + the bolt tolerance; 0: no hole, the part stops on the plate), tube
+  stiffeners around each part (Parts width / height, blank: to the plate edge / twice that; chamfers at the tip, the plate edge and the
+  part / plate corner), one bolt between every two stiffeners on the bolt circle (blank: the part + 4 bolt diameters; plate: the circle + 4
+  bolt diameters), the weld gap. A part at an angle to the plates stops on the plate's back face and its stiffeners follow its outline (a
+  bisection on the distance to its own axis, + 0.3 mm). Holes and stiffeners are centred where each part's own axis crosses the joint plane.
+  New components get `t124: 1`.
+- **Cases:** t124_std_chs219, t124_odd_chs273_column, t124_sloped_chs168_10deg, t124_v1 (CHS168.3x8); help page only, not in the videos:
+  t124_help_square_no_hole_gap, t124_help_bisect_kinked, t124_help_secondary_direction_sizes. Rule B 0 on all, app = web (S7T144Test),
+  video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t124_standard / odd_profile / skewed (T124's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T124s; (2) default sizes (bolt circle, plate, stiffener width / height) as above,
+  Tekla's not legible; (3) stiffeners 2 follow stiffeners 1 when blank; (4) the pipe not legible: CHS168.3x8; (5) one video + the help page.
+- **Not built (recorded):** ring plates (2025 help; not in the 2021 dialog of the video), plate type, overlap, additional components, the
+  Analysis tab.
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {
+    "bpd": "bisect"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: a kinked pipe line (the secondary 20 deg up): base plate direction \"bisects the angle of the main and secondary parts\", 4 stiffeners.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     5819,
+     0,
+     6026
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t124_help_bisect_kinked",
+ "pageErrors": []
+}

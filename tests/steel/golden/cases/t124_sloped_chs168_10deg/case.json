@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "A CHS168.3x8 rafter rising 10 deg, spliced mid-span: the plates square to the rafter, 4 stiffeners, defaults.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "prof": "CHS168.3x8"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "prof": "CHS168.3x8"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t124_sloped_chs168_10deg",
+ "pageErrors": []
+}

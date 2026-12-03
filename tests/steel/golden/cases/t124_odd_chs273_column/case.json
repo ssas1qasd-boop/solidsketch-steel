@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {
+    "ba": 15,
+    "bcd": 420,
+    "bolt": 24,
+    "bpw": 520,
+    "ns": 6,
+    "sb1": 80,
+    "sh1": 160,
+    "tp": 25,
+    "ts1": 12
+   }
+  ]
+ ],
+ "description": "A CHS273x10 column spliced at +4000: 6 stiffeners 12 x 80 x 160, base plates 25 on a 420 bolt circle (diameter 520), M24, bolt angle 15.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "CHS273x10"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "CHS273x10"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t124_odd_chs273_column",
+ "pageErrors": []
+}
