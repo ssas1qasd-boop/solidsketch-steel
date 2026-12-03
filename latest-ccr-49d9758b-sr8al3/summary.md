@@ -1,12 +1,12 @@
-# Emulator UI run 47019904061 (b417fe0)
+# Emulator UI run 47020921079 (3dab1c5)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
-- emulator tests step: cancelled
-- connectedDebugAndroidTest exit code: 0 (145 s)
-- job time until this step: 435 s = 7.2 min (billed: whole minutes, rounded up per job)
+- emulator tests step: success
+- connectedDebugAndroidTest exit code: 0 (203 s)
+- job time until this step: 948 s = 15.8 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -20,7 +20,27 @@ Night mode: yes
 [ ] com.android.internal.systemui.navbar.gestural
 ```
 
-JUnit (unit + instrumented): 62 tests, 0 failed
+JUnit (unit + instrumented): 64 tests, 0 failed
+
+| step | ok | ms | message |
+|---|---|---|---|
+| start | ✓ | 1521 |  |
+| steel | ✓ | 4797 |  |
+| grid | ✓ | 6113 |  |
+| orbit | ✓ | 1207 |  |
+| pan | ✓ | 1301 |  |
+| zoom | ✓ | 1285 |  |
+| column | ✓ | 2590 |  |
+| properties_apply | ✓ | 4859 |  |
+| beam | ✓ | 2568 |  |
+| properties_modify | ✓ | 3936 |  |
+| catalog | ✓ | 4192 |  |
+| endplate_dialog | ✓ | 2266 |  |
+| endplate_pick | ✓ | 3569 |  |
+| cleat_dialog | ✓ | 6119 |  |
+| save_open | ✓ | 1305 |  |
+| portal_create | ✓ | 19643 |  |
+| portal_modify | ✓ | 26647 |  |
 
 connected.log (end):
 ```
@@ -60,9 +80,9 @@ emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796265170043.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796265705067.json
 
-BUILD SUCCESSFUL in 2m 24s
+BUILD SUCCESSFUL in 3m 22s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
