@@ -1,0 +1,888 @@
+{
+ "component": "T40",
+ "names": [
+  "Haunch"
+ ],
+ "queries": [
+  "tekla haunch 40",
+  "tekla structures haunch component 40",
+  "tekla haunch connection"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla haunch 40",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla structures haunch component 40",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla haunch connection",
+   "status": 200,
+   "hits": 20
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-6gXB7Y0WK8",
+   "url": "https://www.youtube.com/watch?v=-6gXB7Y0WK8",
+   "title": "Cara membuat sambungan dengan haunch dan seating connection",
+   "by": "HVD CHANEL",
+   "len": "13:08",
+   "desc": "Tekla structure merupakan salah satu software BIM yang sangat simple untuk modelling struktur konstruksi yang kita rencanakan, ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UUL3zeXX5OE",
+   "url": "https://www.youtube.com/watch?v=UUL3zeXX5OE",
+   "title": "How to create Eaves Haunch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "19:30",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2eaIEHVdMos",
+   "url": "https://www.youtube.com/watch?v=2eaIEHVdMos",
+   "title": "Haunch and Custom Component (Tekla Part 5)",
+   "by": "Dizar Smart",
+   "len": "11:18",
+   "desc": "Tutorial Tekla Create Haunch and Custom Component Tekla. Haunch adalah koneksi yang menghubungkan antara kolom dan ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "EUkit5jh3uU",
+   "url": "https://www.youtube.com/watch?v=EUkit5jh3uU",
+   "title": "03 HaunchConnection (Tekla V.20)",
+   "by": "Designer Ndeso",
+   "len": "9:30",
+   "desc": "Simple Haunch Connection.",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MjAJSPlILsY",
+   "url": "https://www.youtube.com/watch?v=MjAJSPlILsY",
+   "title": "Tekla Structures Steel Column - Roof Beam Haunch Connection | Step-by-Step Tutorial",
+   "by": "İnşaat Ofis",
+   "len": "26:16",
+   "desc": "This tutorial video teaches you step-by-step how to create a gusset (Haunch) connection between a steel column and a roof ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-c3tamBHRT4",
+   "url": "https://www.youtube.com/watch?v=-c3tamBHRT4",
+   "title": "17. Tekla Structures Course - Column To Rafter Connection ( Haunch 40 ) - كورس برنامج التيكلا",
+   "by": "Civilianoo",
+   "len": "32:05",
+   "desc": "Tekla Strucutes Course : https://www.youtube.com/playlist?list=PLk4RBzDQSFjZICAJzfZYib0p8u_7q3aHd Staad Pro Course ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "kS0TRBld4X4",
+   "url": "https://www.youtube.com/watch?v=kS0TRBld4X4",
+   "title": "TEKLA - MOMENT CONNECTION HAUNCH TYPE  PART1",
+   "by": "Revit with RJ",
+   "len": "12:15",
+   "desc": "LEARN HOW TO CREATE A MOMENT HAUNCH TYPE CONNECTION PLEASE SUBSCRIBE AND SHARE FOR MORE SUCH ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HyA_9HyeEIw",
+   "url": "https://www.youtube.com/watch?v=HyA_9HyeEIw",
+   "title": "TEKLA HAUNCH CONNECTION SINGLE PART DRAWING",
+   "by": "Revit with RJ",
+   "len": "10:35",
+   "desc": "LEARN HOW TO CREATE HAUNCH CONNECTION IN TEKLA AND PART, ASSEMBLY DRAWINGS. PLEASE SUBSCRIBE, LIKE ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "opFsEFf_n9Q",
+   "url": "https://www.youtube.com/watch?v=opFsEFf_n9Q",
+   "title": "Apex Haunch Connection in Tekla Structure",
+   "by": "N&A Structural Engineering & Cost Consultancy",
+   "len": "22:33",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "86SpC2j1FuU",
+   "url": "https://www.youtube.com/watch?v=86SpC2j1FuU",
+   "title": "TEKLA HAUNCH CONNECTION BEAM TO COL",
+   "by": "Revit with RJ",
+   "len": "16:43",
+   "desc": "LEARN HOW TO CREATE A BEAM TO COLUMN HAUNCH CONNECTION IN TEKLA.\nPLEASE SHARE, LIKE AND SUBSCRIBE FOR MORE SUCH VIDEOS.",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mgctsR2yJoY",
+   "url": "https://www.youtube.com/watch?v=mgctsR2yJoY",
+   "title": "How to Create a Haunch Connection in Tekla Structures | Step-by-Step Tutorial",
+   "by": "Structural Arena",
+   "len": "12:33",
+   "desc": "Learn How to Create a Haunch Connection in Tekla Structures with this easy, step-by-step tutorial! 🏗️   In this video, I will show ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IW7bfUnQglQ",
+   "url": "https://www.youtube.com/watch?v=IW7bfUnQglQ",
+   "title": "Sambungan Haunch",
+   "by": "Heri Kasyanto",
+   "len": "0:59",
+   "desc": "teklastructures #tekla #teklatutorial #haunch #sambungan #baja #strukturbaja #sambunganhaunch #haunch(40)",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NIKTr9OlKfg",
+   "url": "https://www.youtube.com/watch?v=NIKTr9OlKfg",
+   "title": "Tekla Structures 2021 - Component Apex Haunch (106)",
+   "by": "Tritio Darma",
+   "len": "12:25",
+   "desc": "Jangan lupa like, komen dan subscribe agar channel ini terus berkembang Teman-teman :) . . . #darmadesain #teklastructures ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3sdyC27dzRY",
+   "url": "https://www.youtube.com/watch?v=3sdyC27dzRY",
+   "title": "Haunch Connection 102 || Column To Rafter Connection in Tekla Structures || Use Selection Filter",
+   "by": "Civil Raja",
+   "len": "16:17",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "1YcJGSejYBI",
+   "url": "https://www.youtube.com/watch?v=1YcJGSejYBI",
+   "title": "16. Tekla Structures Course - Column To Rafter Connection ( Eaves Haunch 102 ) - كورس برنامج التكلا",
+   "by": "Civilianoo",
+   "len": "27:06",
+   "desc": "Tekla Strucutes Course : https://www.youtube.com/playlist?list=PLk4RBzDQSFjZICAJzfZYib0p8u_7q3aHd Staad Pro Course ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyfufaaEzxc",
+   "url": "https://www.youtube.com/watch?v=NyfufaaEzxc",
+   "title": "Elearning Course : Seamless Steel Connection in Tekla : From Basics to Complex",
+   "by": "Sriram Santhanam",
+   "len": "3:13",
+   "desc": "... dive into the hidden features of various connections, like creating end plate connections with backing plates using haunch 40, ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NIm2RdvRTJ0",
+   "url": "https://www.youtube.com/watch?v=NIm2RdvRTJ0",
+   "title": "07I Haunch 40 in Tekla Structures",
+   "by": "Mohamed Magdi-محمد مجدى",
+   "len": "30:10",
+   "desc": "Steel Connections in Tekla | شرح الوصلات بالعربي الفيديو رقم 07 | Haunch 40 in Tekla Structures في الفيديو ده هشرح بشكل ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qUlRZoQV_wQ",
+   "url": "https://www.youtube.com/watch?v=qUlRZoQV_wQ",
+   "title": "34 Modeling haunch connections",
+   "by": "andrew myint myat",
+   "len": "6:17",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bGMaZX-9aJo",
+   "url": "https://www.youtube.com/watch?v=bGMaZX-9aJo",
+   "title": "3 3 3 apex haunch",
+   "by": "Attila László Joó",
+   "len": "1:49",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LiWj-7BTLjY",
+   "url": "https://www.youtube.com/watch?v=LiWj-7BTLjY",
+   "title": "Tekla Connection Seating with Backing Plate",
+   "by": "Sriram Santhanam",
+   "len": "3:09",
+   "desc": "Seating Connection with backing plate using Haunch 40.",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ae0b5wyVICw",
+   "url": "https://www.youtube.com/watch?v=ae0b5wyVICw",
+   "title": "Tekla Structures Course For Beginners   36 Haunch Connection",
+   "by": "sikhry",
+   "len": "22:31",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YCIyLguxW8c",
+   "url": "https://www.youtube.com/watch?v=YCIyLguxW8c",
+   "title": "Tekla Structures 2026 | Tutorial 12 | Two sided beam connections & Haunch Connections #tekla #steel",
+   "by": "Jitendra Choubisa | CIVIL 4 SURE ACADEMY |",
+   "len": "9:57",
+   "desc": "Hello everyone in this video we'll see how to incorporate two sided connections from application and components under Tekla ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F0E-sCIsa_U",
+   "url": "https://www.youtube.com/watch?v=F0E-sCIsa_U",
+   "title": "Tekla Structures Course For Beginners   37 Haunch Connection 2",
+   "by": "sikhry",
+   "len": "18:27",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dm9B91jOB9g",
+   "url": "https://www.youtube.com/watch?v=dm9B91jOB9g",
+   "title": "How To Create Eaves Haunch in Tekla | Step By Step ",
+   "by": "Structural Arena",
+   "len": "16:14",
+   "desc": "How to Create Eaves Haunch in Tekla Structures | Step-by-Step Tutorial Welcome to Structural Arena! In this tutorial, you will ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BG8InhHngAU",
+   "url": "https://www.youtube.com/watch?v=BG8InhHngAU",
+   "title": "Steel Detailing Haunch conection (Tekla Training 4)",
+   "by": "Tekla nesia",
+   "len": "17:54",
+   "desc": "This tutorial will help you to learn how to make connections between columns and rafter that will use the gutter. besides I will also ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-6gXB7Y0WK8",
+   "url": "https://www.youtube.com/watch?v=-6gXB7Y0WK8",
+   "title": "Cara membuat sambungan dengan haunch dan seating connection",
+   "by": "HVD CHANEL",
+   "len": "13:08",
+   "desc": "Tekla structure merupakan salah satu software BIM yang sangat simple untuk modelling struktur konstruksi yang kita rencanakan, ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MjAJSPlILsY",
+   "url": "https://www.youtube.com/watch?v=MjAJSPlILsY",
+   "title": "Tekla Structures Steel Column - Roof Beam Haunch Connection | Step-by-Step Tutorial",
+   "by": "İnşaat Ofis",
+   "len": "26:16",
+   "desc": "This tutorial video teaches you step-by-step how to create a gusset (Haunch) connection between a steel column and a roof ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-c3tamBHRT4",
+   "url": "https://www.youtube.com/watch?v=-c3tamBHRT4",
+   "title": "17. Tekla Structures Course - Column To Rafter Connection ( Haunch 40 ) - كورس برنامج التيكلا",
+   "by": "Civilianoo",
+   "len": "32:05",
+   "desc": "Tekla Strucutes Course : https://www.youtube.com/playlist?list=PLk4RBzDQSFjZICAJzfZYib0p8u_7q3aHd Staad Pro Course ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UUL3zeXX5OE",
+   "url": "https://www.youtube.com/watch?v=UUL3zeXX5OE",
+   "title": "How to create Eaves Haunch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "19:30",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NIm2RdvRTJ0",
+   "url": "https://www.youtube.com/watch?v=NIm2RdvRTJ0",
+   "title": "07I Haunch 40 in Tekla Structures",
+   "by": "Mohamed Magdi-محمد مجدى",
+   "len": "30:10",
+   "desc": "Steel Connections in Tekla | شرح الوصلات بالعربي الفيديو رقم 07 | Haunch 40 in Tekla Structures في الفيديو ده هشرح بشكل ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "kS0TRBld4X4",
+   "url": "https://www.youtube.com/watch?v=kS0TRBld4X4",
+   "title": "TEKLA - MOMENT CONNECTION HAUNCH TYPE  PART1",
+   "by": "Revit with RJ",
+   "len": "12:15",
+   "desc": "LEARN HOW TO CREATE A MOMENT HAUNCH TYPE CONNECTION PLEASE SUBSCRIBE AND SHARE FOR MORE SUCH ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HyA_9HyeEIw",
+   "url": "https://www.youtube.com/watch?v=HyA_9HyeEIw",
+   "title": "TEKLA HAUNCH CONNECTION SINGLE PART DRAWING",
+   "by": "Revit with RJ",
+   "len": "10:35",
+   "desc": "LEARN HOW TO CREATE HAUNCH CONNECTION IN TEKLA AND PART, ASSEMBLY DRAWINGS. PLEASE SUBSCRIBE, LIKE ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "opFsEFf_n9Q",
+   "url": "https://www.youtube.com/watch?v=opFsEFf_n9Q",
+   "title": "Apex Haunch Connection in Tekla Structure",
+   "by": "N&A Structural Engineering & Cost Consultancy",
+   "len": "22:33",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2eaIEHVdMos",
+   "url": "https://www.youtube.com/watch?v=2eaIEHVdMos",
+   "title": "Haunch and Custom Component (Tekla Part 5)",
+   "by": "Dizar Smart",
+   "len": "11:18",
+   "desc": "Tutorial Tekla Create Haunch and Custom Component Tekla. Haunch adalah koneksi yang menghubungkan antara kolom dan ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "86SpC2j1FuU",
+   "url": "https://www.youtube.com/watch?v=86SpC2j1FuU",
+   "title": "TEKLA HAUNCH CONNECTION BEAM TO COL",
+   "by": "Revit with RJ",
+   "len": "16:43",
+   "desc": "LEARN HOW TO CREATE A BEAM TO COLUMN HAUNCH CONNECTION IN TEKLA.\nPLEASE SHARE, LIKE AND SUBSCRIBE FOR MORE SUCH VIDEOS.",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mgctsR2yJoY",
+   "url": "https://www.youtube.com/watch?v=mgctsR2yJoY",
+   "title": "How to Create a Haunch Connection in Tekla Structures | Step-by-Step Tutorial",
+   "by": "Structural Arena",
+   "len": "12:33",
+   "desc": "Learn How to Create a Haunch Connection in Tekla Structures with this easy, step-by-step tutorial! 🏗️   In this video, I will show ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IW7bfUnQglQ",
+   "url": "https://www.youtube.com/watch?v=IW7bfUnQglQ",
+   "title": "Sambungan Haunch",
+   "by": "Heri Kasyanto",
+   "len": "0:59",
+   "desc": "teklastructures #tekla #teklatutorial #haunch #sambungan #baja #strukturbaja #sambunganhaunch #haunch(40)",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "EUkit5jh3uU",
+   "url": "https://www.youtube.com/watch?v=EUkit5jh3uU",
+   "title": "03 HaunchConnection (Tekla V.20)",
+   "by": "Designer Ndeso",
+   "len": "9:30",
+   "desc": "Simple Haunch Connection.",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lcg_fVqQF3g",
+   "url": "https://www.youtube.com/watch?v=lcg_fVqQF3g",
+   "title": "How to send component 40 connections from Tekla to PowerConnect",
+   "by": "BuildSoft",
+   "len": "1:43",
+   "desc": "Learn how to send component 40 connections from Tekla to PowerConnect using BIM Expert. Check the other benefits of our ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NIKTr9OlKfg",
+   "url": "https://www.youtube.com/watch?v=NIKTr9OlKfg",
+   "title": "Tekla Structures 2021 - Component Apex Haunch (106)",
+   "by": "Tritio Darma",
+   "len": "12:25",
+   "desc": "Jangan lupa like, komen dan subscribe agar channel ini terus berkembang Teman-teman :) . . . #darmadesain #teklastructures ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "3sdyC27dzRY",
+   "url": "https://www.youtube.com/watch?v=3sdyC27dzRY",
+   "title": "Haunch Connection 102 || Column To Rafter Connection in Tekla Structures || Use Selection Filter",
+   "by": "Civil Raja",
+   "len": "16:17",
+   "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "1YcJGSejYBI",
+   "url": "https://www.youtube.com/watch?v=1YcJGSejYBI",
+   "title": "16. Tekla Structures Course - Column To Rafter Connection ( Eaves Haunch 102 ) - كورس برنامج التكلا",
+   "by": "Civilianoo",
+   "len": "27:06",
+   "desc": "Tekla Strucutes Course : https://www.youtube.com/playlist?list=PLk4RBzDQSFjZICAJzfZYib0p8u_7q3aHd Staad Pro Course ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyfufaaEzxc",
+   "url": "https://www.youtube.com/watch?v=NyfufaaEzxc",
+   "title": "Elearning Course : Seamless Steel Connection in Tekla : From Basics to Complex",
+   "by": "Sriram Santhanam",
+   "len": "3:13",
+   "desc": "... dive into the hidden features of various connections, like creating end plate connections with backing plates using haunch 40, ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch 40",
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qUlRZoQV_wQ",
+   "url": "https://www.youtube.com/watch?v=qUlRZoQV_wQ",
+   "title": "34 Modeling haunch connections",
+   "by": "andrew myint myat",
+   "len": "6:17",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bGMaZX-9aJo",
+   "url": "https://www.youtube.com/watch?v=bGMaZX-9aJo",
+   "title": "3 3 3 apex haunch",
+   "by": "Attila László Joó",
+   "len": "1:49",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UxjL9vIRb58",
+   "url": "https://www.youtube.com/watch?v=UxjL9vIRb58",
+   "title": "How to create stub(119) connection in PEB  in Tekla Bangla",
+   "by": "Engr Maidul",
+   "len": "12:19",
+   "desc": "You can hire me as a part time detailer-for cantact- 01646926963 For tekla training Online call or whatsApp- 01646926963 For ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LiWj-7BTLjY",
+   "url": "https://www.youtube.com/watch?v=LiWj-7BTLjY",
+   "title": "Tekla Connection Seating with Backing Plate",
+   "by": "Sriram Santhanam",
+   "len": "3:09",
+   "desc": "Seating Connection with backing plate using Haunch 40.",
+   "names_component": true,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GmSi2Hs7Qco",
+   "url": "https://www.youtube.com/watch?v=GmSi2Hs7Qco",
+   "title": "Tekla Structures Tutorial 40 | How to Download and Import a New Component in Tekla Structures",
+   "by": "Gani sk",
+   "len": "4:10",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 40, How to ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "z_lHQ-3pKDE",
+   "url": "https://www.youtube.com/watch?v=z_lHQ-3pKDE",
+   "title": "Sample Modeling 01 using DS Component",
+   "by": "DSTECH",
+   "len": "4:11",
+   "desc": "Tekla Structures 20.0 * Default Environment.",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Hvw7ve0wEtI",
+   "url": "https://www.youtube.com/watch?v=Hvw7ve0wEtI",
+   "title": "Tekla Structures: Day 6 - Mastering Structural Connections",
+   "by": "Aan Kurniawan",
+   "len": "36:41",
+   "desc": "Selamat datang di \"Day 6\" dari seri tutorial Tekla Structures kami! Dalam video ini, kami akan membahas berbagai jenis ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "JUNDaUxZZ9g",
+   "url": "https://www.youtube.com/watch?v=JUNDaUxZZ9g",
+   "title": "How to export Tekla Model to 3D AutoCAD and 3D dwg file",
+   "by": "Steel Detailing",
+   "len": "4:21",
+   "desc": "In this lesson we will learn How to export Tekla Model to 3D AutoCAD and 3D dwg file.",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HSzd84JzUo4",
+   "url": "https://www.youtube.com/watch?v=HSzd84JzUo4",
+   "title": "Tekla Structures Complete Project 4 PEB with Design drawings Part 1",
+   "by": "Gani sk",
+   "len": "57:15",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2FK1f5_Nzj4",
+   "url": "https://www.youtube.com/watch?v=2FK1f5_Nzj4",
+   "title": "Tekla Structures/Beam to Column Eave Connection",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "8:48",
+   "desc": "This video showing how to model beam to column connection using different types of connection components in Tekla structures; ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures haunch component 40"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ae0b5wyVICw",
+   "url": "https://www.youtube.com/watch?v=ae0b5wyVICw",
+   "title": "Tekla Structures Course For Beginners   36 Haunch Connection",
+   "by": "sikhry",
+   "len": "22:31",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YCIyLguxW8c",
+   "url": "https://www.youtube.com/watch?v=YCIyLguxW8c",
+   "title": "Tekla Structures 2026 | Tutorial 12 | Two sided beam connections & Haunch Connections #tekla #steel",
+   "by": "Jitendra Choubisa | CIVIL 4 SURE ACADEMY |",
+   "len": "9:57",
+   "desc": "Hello everyone in this video we'll see how to incorporate two sided connections from application and components under Tekla ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F0E-sCIsa_U",
+   "url": "https://www.youtube.com/watch?v=F0E-sCIsa_U",
+   "title": "Tekla Structures Course For Beginners   37 Haunch Connection 2",
+   "by": "sikhry",
+   "len": "18:27",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "A5Ef61FfLkE",
+   "url": "https://www.youtube.com/watch?v=A5Ef61FfLkE",
+   "title": "How to create Apex Huanch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:52",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Apex ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dm9B91jOB9g",
+   "url": "https://www.youtube.com/watch?v=dm9B91jOB9g",
+   "title": "How To Create Eaves Haunch in Tekla | Step By Step ",
+   "by": "Structural Arena",
+   "len": "16:14",
+   "desc": "How to Create Eaves Haunch in Tekla Structures | Step-by-Step Tutorial Welcome to Structural Arena! In this tutorial, you will ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BG8InhHngAU",
+   "url": "https://www.youtube.com/watch?v=BG8InhHngAU",
+   "title": "Steel Detailing Haunch conection (Tekla Training 4)",
+   "by": "Tekla nesia",
+   "len": "17:54",
+   "desc": "This tutorial will help you to learn how to make connections between columns and rafter that will use the gutter. besides I will also ...",
+   "names_component": true,
+   "queries": [
+    "tekla haunch connection"
+   ]
+  }
+ ]
+}
