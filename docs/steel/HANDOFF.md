@@ -10,6 +10,31 @@ Central answers 429). A local, uncommitted `~/.gradle/init.d/mirror.gradle` puts
 Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Group 1 steps 6–7, "Video reading", "Skewed beams",
 "Rule B: the component's own configured gap", the T101 / T29 sections), this file.
 
+## Owner decisions 2026-12-03 (and the standing rule from now on)
+- **Never stop to wait for decisions (owner 2026-12-03):** when one is needed, take the most reasonable choice, write it here
+  ("Decisions taken without the owner" below), and keep going.
+- **Group 2 = Base plates, Bent plates, Seated connections**, in catalog order, the same two-video method. T103 (Shear plate (103)) is
+  built first, from its one video, like T34: marked "one video, no help page". For 1042 / 1004 (C01 / C16): start from the existing fix
+  and keep every R13 match (as T146 / T186).
+- **Groups 3 and 4 (proposal, owner: "don't wait for me"):** Group 3 = Haunch and moment, Splices, Bracing (the remaining joint
+  families, frame-critical, in catalog order). Group 4 = Purlins and cold rolled, Stiffeners and gussets, Tube connections, Welded /
+  fitting / notch, Other, Joists, Stanchions and posts, Generators (details, secondary members and generators, in catalog order).
+- **T32 / T32t:** the tee goes in the assembly of the part it is welded to, the main part, as Tekla does. Weld side checked: both T32
+  videos weld the tee flange to the main part (video 2: no primary bolts in the final 3D; video 1: fillet weld 6, the flange welded); the
+  v70 generator only welds it there (its primary bolts are listed, not used). Changed in `web/v70/t32.js` (stOwner) and `StRegen.owner`;
+  only the 14 T32 / T32t goldens change (the TEE's asm / amark, weights per assembly, drawings); geometry and NC unchanged.
+- **BLOCKED Group 1 components (no video; owner decides later), 41 after T103 left the list:**
+  - End plates (10): T24, T115, T27s, T65, T97, T111, T112, T48, T1020, T1026.
+  - Shear tabs (23): T34s, T118, T36, T149, T38t, T81, T185, T185s, T39f, T17, T38, T40s, T43w, T64, T80, T182, T41s, T131, T47, T189,
+    T43, T46, T188 (the only video found is a 186 one).
+  - Clip angles (8): T3 (no video names Angle cleat (3)), T31, T82, T116, T25, T33, T117, T44.
+- **Frames: Bright Data Browser API** is the main frame source (`tools/video/bdframe.js`; several frames per session, 720p, ads
+  blocked; free 1 GB a month, renews on the 1st; ledger in docs/steel/parity/TIMES.md "Bright Data ledger"); Apify / Scrape.do /
+  ScrapingAnt are the backups. Skill folders (`.agents/`, `.claude/skills/`, `skills-lock.json`) are not committed.
+
+### Decisions taken without the owner
+- (none yet)
+
 ## Where things are
 - **Branch:** `claude/steel-handoff-continuation-vn4lw5`: T32 code `28f2c7a`, CI commit `ea1340d`, T32 ✓ + this handoff on top (see the
   merge commit on main). Pushed, clean.

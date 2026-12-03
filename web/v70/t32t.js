@@ -8,6 +8,6 @@
   { const st32t = FAM.ST; FAM.ST = X => X.c && X.c.type === 'T32t' && X.c.q && +X.q.t32 === 1 && X.B && !X.B2
       ? FAM.EP(Object.assign({}, X, { c: Object.assign({}, X.c, { type: 'T32', q: Object.assign({}, X.c.q, { t32: 1 }) }) }))   // T32's welded tee
       : st32t(X); }
-  { const own32t = stOwner; stOwner = function (c, name, ix) {   // the tee's assembly as T32's (EP family rule: with the secondary)
+  { const own32t = stOwner; stOwner = function (c, name, ix) {   // the tee's assembly as T32's (the main part, owner 2026-12-03)
       if (c && c.type === 'T32t' && name === 'TEE' && +((c.q || {}).t32) === 1) return own32t(Object.assign({}, c, { type: 'T32' }), name, ix);
       return own32t(c, name, ix); }; }

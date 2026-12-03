@@ -85,3 +85,8 @@
           ['Bolt basic properties', grp('Bolt basic properties')], ['Slotted holes', grp('Slotted holes')], ['Bolt assembly', grp('Bolt assembly')]] },
       tab('Design'), { name: 'Analysis', groups: [['Analysis', off(['Analysis'])]] }, tab('Welds')].filter(Boolean) };
   } });
+  // Owner 2026-12-03: the tee goes in the assembly of the part it is welded to, the MAIN part, as Tekla does (both videos weld the tee
+  // flange to the main part; this generator only welds it there, its primary bolts are listed, not used). Was: with the secondary (EP rule).
+  { const own32 = stOwner; stOwner = function (c, name, ix) {
+      if (c && c.type === 'T32' && name === 'TEE' && +((c.q || {}).t32) === 1) return c.parts[0];
+      return own32(c, name, ix); }; }
