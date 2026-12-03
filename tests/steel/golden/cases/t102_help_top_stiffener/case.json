@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {
+    "ast": 12,
+    "bst": 10,
+    "hH2": 300
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: a top stiffener 12 in the column at the rafter top flange and a beam stiffener 10 at the haunch tip (the video has neither).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5800
+    ],
+    "p2": [
+     10000,
+     0,
+     6300
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_help_top_stiffener",
+ "pageErrors": []
+}

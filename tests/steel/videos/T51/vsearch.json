@@ -1,11 +1,15 @@
 {
  "component": "T51",
  "names": [
-  "Fit haunch"
+  "Fit haunch",
+  "Fitted haunch"
  ],
  "queries": [
   "tekla fit haunch 51",
-  "tekla fit haunch"
+  "tekla fit haunch",
+  "tekla structures fit haunch component",
+  "tekla haunch 51 connection",
+  "tekla 51 fit haunch rafter"
  ],
  "scrapedo_credits": 0,
  "log": [
@@ -16,27 +20,122 @@
    "hits": 18
   },
   {
+   "source": "bilibili",
+   "query": "tekla fit haunch 51",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla fit haunch 51",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla fit haunch 51",
+   "status": 200,
+   "hits": 1
+  },
+  {
    "source": "youtube",
    "query": "tekla fit haunch",
    "status": 200,
    "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla fit haunch",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla fit haunch",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla fit haunch",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla structures fit haunch component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla structures fit haunch component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla structures fit haunch component",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla structures fit haunch component",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla haunch 51 connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla haunch 51 connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla haunch 51 connection",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla haunch 51 connection",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 51 fit haunch rafter",
+   "status": 200,
+   "hits": 14
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 51 fit haunch rafter",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 51 fit haunch rafter",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 51 fit haunch rafter",
+   "status": 200,
+   "hits": 1
   }
  ],
  "named": [],
  "all": [
-  {
-   "src": "youtube",
-   "id": "4M8R0fyfyAY",
-   "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
-   "title": "Tekla Structures Tutorial 51 | How to Create Apex Connection in Tekla Structures",
-   "by": "Gani sk",
-   "len": "12:48",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 51 | How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51"
-   ]
-  },
   {
    "src": "youtube",
    "id": "wwBZoy0p4Ek",
@@ -48,76 +147,9 @@
    "names_component": false,
    "queries": [
     "tekla fit haunch 51",
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "VoXC6FulCi8",
-   "url": "https://www.youtube.com/watch?v=VoXC6FulCi8",
-   "title": "Inclined Steel Beam Column Endplate Haunch Connection",
-   "by": "structuraldetails store",
-   "len": "0:19",
-   "desc": "https://structuraldetails.com/products/inclined-steel-beam-column-endplate-haunch-connection Looking for a CAD detail drawing ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51",
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "okk9d2q-lmI",
-   "url": "https://www.youtube.com/watch?v=okk9d2q-lmI",
-   "title": "Modeling Industrial Warehouse by Tekla Structural Designer",
-   "by": "Infinity BIM ",
-   "len": "14:12",
-   "desc": "Unlock the full potential of warehouse structural design with Tekla Structures! In this comprehensive tutorial, you'll discover how to ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "5CPvIbw9Myg",
-   "url": "https://www.youtube.com/watch?v=5CPvIbw9Myg",
-   "title": "Tekla TIP 5 - Move to another plane",
-   "by": "Hóa Tekla",
-   "len": "0:32",
-   "desc": "nhóm Zalo group: https://zalo.me/g/ayctsc832 facebook group: https://www.facebook.com/groups/1540493702735737/ Liên hệ hỗ ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51",
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "XQK80mdxKY4",
-   "url": "https://www.youtube.com/watch?v=XQK80mdxKY4",
-   "title": "How to Create PEB Connections manually in Tekla Structures (Part - 1)",
-   "by": "Civil Engineering with ARAS",
-   "len": "19:07",
-   "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51",
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Bksk5HdGg0o",
-   "url": "https://www.youtube.com/watch?v=Bksk5HdGg0o",
-   "title": "How to create Ridge Rafter PEB Building in Tekla Structures",
-   "by": "Gani sk",
-   "len": "20:26",
-   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51",
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla structures fit haunch component",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -131,7 +163,116 @@
    "names_component": false,
    "queries": [
     "tekla fit haunch 51",
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla structures fit haunch component",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5CPvIbw9Myg",
+   "url": "https://www.youtube.com/watch?v=5CPvIbw9Myg",
+   "title": "Tekla TIP 5 - Move to another plane",
+   "by": "Hóa Tekla",
+   "len": "0:32",
+   "desc": "nhóm Zalo group: https://zalo.me/g/ayctsc832 facebook group: https://www.facebook.com/groups/1540493702735737/ Liên hệ hỗ ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "okk9d2q-lmI",
+   "url": "https://www.youtube.com/watch?v=okk9d2q-lmI",
+   "title": "Modeling Industrial Warehouse by Tekla Structural Designer",
+   "by": "Infinity BIM ",
+   "len": "14:12",
+   "desc": "Unlock the full potential of warehouse structural design with Tekla Structures! In this comprehensive tutorial, you'll discover how to ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla structures fit haunch component",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4M8R0fyfyAY",
+   "url": "https://www.youtube.com/watch?v=4M8R0fyfyAY",
+   "title": "Tekla Structures Tutorial 51 | How to Create Apex Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 51 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XQK80mdxKY4",
+   "url": "https://www.youtube.com/watch?v=XQK80mdxKY4",
+   "title": "How to Create PEB Connections manually in Tekla Structures (Part - 1)",
+   "by": "Civil Engineering with ARAS",
+   "len": "19:07",
+   "desc": "Here I am showing the manual creation of PEB connections without using components in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla structures fit haunch component",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyDCruLjww4",
+   "url": "https://www.youtube.com/watch?v=NyDCruLjww4",
+   "title": "Tekla Structures Tutorial 69 | How to Create Railings Corner Bend in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:57",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 69 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VoXC6FulCi8",
+   "url": "https://www.youtube.com/watch?v=VoXC6FulCi8",
+   "title": "Inclined Steel Beam Column Endplate Haunch Connection",
+   "by": "structuraldetails store",
+   "len": "0:19",
+   "desc": "https://structuraldetails.com/products/inclined-steel-beam-column-endplate-haunch-connection Looking for a CAD detail drawing ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Bksk5HdGg0o",
+   "url": "https://www.youtube.com/watch?v=Bksk5HdGg0o",
+   "title": "How to create Ridge Rafter PEB Building in Tekla Structures",
+   "by": "Gani sk",
+   "len": "20:26",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -158,7 +299,9 @@
    "names_component": false,
    "queries": [
     "tekla fit haunch 51",
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -171,7 +314,8 @@
    "desc": "Hi Friends, in this Video we see modeling & Making of Steel Structures using Tekla Structures Software.\n\nBIM Institute of ...",
    "names_component": false,
    "queries": [
-    "tekla fit haunch 51"
+    "tekla fit haunch 51",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -189,19 +333,6 @@
   },
   {
    "src": "youtube",
-   "id": "NyDCruLjww4",
-   "url": "https://www.youtube.com/watch?v=NyDCruLjww4",
-   "title": "Tekla Structures Tutorial 69 | How to Create Railings Corner Bend in Tekla Structures",
-   "by": "Gani sk",
-   "len": "12:57",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 69 | How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch 51"
-   ]
-  },
-  {
-   "src": "youtube",
    "id": "zm2QFxS07Xs",
    "url": "https://www.youtube.com/watch?v=zm2QFxS07Xs",
    "title": "Tekla training class-6 | column to beam connection 119",
@@ -210,7 +341,10 @@
    "desc": "For online tekla training call or whatsapp- 01646926963 For more video go to our channel https://www.youtube.com/c/EngrMaidul ...",
    "names_component": false,
    "queries": [
-    "tekla fit haunch 51"
+    "tekla fit haunch 51",
+    "tekla structures fit haunch component",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -249,7 +383,8 @@
    "desc": "A stiffener, in engineering and design, is a structural element added to a structure to increase its rigidity and strength. Stiffeners ...",
    "names_component": false,
    "queries": [
-    "tekla fit haunch 51"
+    "tekla fit haunch 51",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -262,7 +397,302 @@
    "desc": "Discover the fastest workflow to detail steel buildings in Autodesk Advance Steel! In this complete guide, you'll learn the ...",
    "names_component": false,
    "queries": [
+    "tekla fit haunch 51",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
     "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RvmyYCEF8",
+   "url": "https://www.bilibili.com/video/BV1RvmyYCEF8",
+   "title": "Tekla钢筋翻样 - 柱（功能讲解）",
+   "by": "学习中-功能尝试",
+   "len": "11:39",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fh41197Nm",
+   "url": "https://www.bilibili.com/video/BV1Fh41197Nm",
+   "title": "Tekla-17.0-门钢特训视频",
+   "by": "我一直想改个名字",
+   "len": "491:12",
+   "desc": "适合钢结构里面一般的门钢详图设计人员拆图用",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1g84WzNEN1",
+   "url": "https://www.bilibili.com/video/BV1g84WzNEN1",
+   "title": "Tekla节点插件视频教程-ST014单轨吊支座",
+   "by": "Tekla石头哥",
+   "len": "2:8",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1dZ4y1H7jH",
+   "url": "https://www.bilibili.com/video/BV1dZ4y1H7jH",
+   "title": "Rebar Elearning 1 | Tekla 2020钢筋深化用户界面",
+   "by": "Tekla软件",
+   "len": "29:23",
+   "desc": "了解Tekla Structures用户界面的基本功能。\n了解如何打开Tekla Structures和Tekla Structures模型、使用功能区、在模型中导航、创建视图和使用剪裁平面。\n此外，学习如何隐藏和显示零件，以及如何使用选择开关和捕捉开关。",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DDgM6iEZb",
+   "url": "https://www.bilibili.com/video/BV1DDgM6iEZb",
+   "title": "TEKLA 19.0  ·  钢结构深化实战体系-从建模、节点到出图一套课程打通钢结构深化工作流-覆盖：桁架 · 门式刚架 · 网架结构 · 异形结构 · 节点",
+   "by": "1620谷爱凌",
+   "len": "2613:52",
+   "desc": "TEKLA 19.0  ·  钢结构深化实战体系-从建模、节点到出图一套课程打通钢结构深化工作流-覆盖：桁架 · 门式刚架 · 网架结构 · 异形结构 · 节点开发 · 图纸报表",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV198411D7S8",
+   "url": "https://www.bilibili.com/video/BV198411D7S8",
+   "title": "tekla基础操作：显示过滤",
+   "by": "tekla文远",
+   "len": "4:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1TS4y1N7LE",
+   "url": "https://www.bilibili.com/video/BV1TS4y1N7LE",
+   "title": "Tekla Structures混凝土钢筋功能介绍",
+   "by": "Tekla软件",
+   "len": "30:40",
+   "desc": "直播大纲\nTekla Structures 2022混凝土的改进和更新\n\n    a. 新的钢筋对象类型--钢筋构件\n    b. 更高效的创建浇注体图纸\n    c. 混凝土建模改进\n钢筋设置\n\n    a. 创建纵向钢筋\n    b. 创建横穿钢筋\n    c. 按面创建钢筋\n    d. 按参考线创建钢筋\n    e. 钢筋设置属性修改",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wV411t77H",
+   "url": "https://www.bilibili.com/video/BV1wV411t77H",
+   "title": "夏老师TEKLA二次开发之：创建三板H隅撑",
+   "by": "xc_happy",
+   "len": "2:36",
+   "desc": "夏老师从事钢结构深化设计近20年，擅长钢结构结构设计、深化设计及其LISP、VBA、C#的二次开发；本人也是一个非常热心的人，经常会为新人答疑解惑，帮助许多新人在这个行业慢慢成长为技术能手，跨入精英的行列。",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lw411W7Yx",
+   "url": "https://www.bilibili.com/video/BV1Lw411W7Yx",
+   "title": "Tekla节点插件视频教程-ST101梁柱腹板节点",
+   "by": "Tekla石头哥",
+   "len": "17:37",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18L411E7u6",
+   "url": "https://www.bilibili.com/video/BV18L411E7u6",
+   "title": "Tekla节点插件视频教程-ST612门撑节点",
+   "by": "Tekla石头哥",
+   "len": "4:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1T94y1i78x",
+   "url": "https://www.bilibili.com/video/BV1T94y1i78x",
+   "title": "tekla基础操作：选择过滤1",
+   "by": "tekla文远",
+   "len": "7:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nmAnzQEGQ",
+   "url": "https://www.bilibili.com/video/BV1nmAnzQEGQ",
+   "title": "Tekla安装+解决本地服务许可问题",
+   "by": "知鹿嘚吧嘚",
+   "len": "3:42",
+   "desc": "Tekla安装+解决本地服务许可问题，一键三连给大家发安装包哦",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jD4y1w7Td",
+   "url": "https://www.bilibili.com/video/BV1jD4y1w7Td",
+   "title": "TEKLA参数化节点教程-144节点",
+   "by": "晴天跑路",
+   "len": "14:22",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch 51",
+    "tekla fit haunch",
+    "tekla structures fit haunch component",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
    ]
   },
   {
@@ -275,20 +705,8 @@
    "desc": "Simple Haunch Connection.",
    "names_component": false,
    "queries": [
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "ZrvM_D3en8A",
-   "url": "https://www.youtube.com/watch?v=ZrvM_D3en8A",
-   "title": "How to Create Multiple Stiffener for PEB Tapered Column in Tekla Structure #tutorial #beginners #how",
-   "by": "Civil Cube",
-   "len": "3:04",
-   "desc": "How to Create Multiple Stiffener for PEB Tapered Column in Tekla Structure How to Create Multiple Stiffeners in Tekla Structures ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
    ]
   },
   {
@@ -301,33 +719,8 @@
    "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Apex ...",
    "names_component": false,
    "queries": [
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "BG8InhHngAU",
-   "url": "https://www.youtube.com/watch?v=BG8InhHngAU",
-   "title": "Steel Detailing Haunch conection (Tekla Training 4)",
-   "by": "Tekla nesia",
-   "len": "17:54",
-   "desc": "This tutorial will help you to learn how to make connections between columns and rafter that will use the gutter. besides I will also ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "JYZOAGN-AU4",
-   "url": "https://www.youtube.com/watch?v=JYZOAGN-AU4",
-   "title": "#6 Make a Manual Joint in 5 Minutes | Tekla structures |",
-   "by": "kry ting",
-   "len": "4:59",
-   "desc": "Make manual joints (haunch) on technical programs in a detailed manner. making it easier for the application. music by ...",
-   "names_component": false,
-   "queries": [
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
    ]
   },
   {
@@ -340,7 +733,36 @@
    "desc": "Like, Share & Subscribe!\nLearn STAAD Pro. / Structural Design on live project with Er. Om Shiv Raja Babu\nFor Any query ...",
    "names_component": false,
    "queries": [
-    "tekla fit haunch"
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZrvM_D3en8A",
+   "url": "https://www.youtube.com/watch?v=ZrvM_D3en8A",
+   "title": "How to Create Multiple Stiffener for PEB Tapered Column in Tekla Structure #tutorial #beginners #how",
+   "by": "Civil Cube",
+   "len": "3:04",
+   "desc": "How to Create Multiple Stiffener for PEB Tapered Column in Tekla Structure How to Create Multiple Stiffeners in Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BG8InhHngAU",
+   "url": "https://www.youtube.com/watch?v=BG8InhHngAU",
+   "title": "Steel Detailing Haunch conection (Tekla Training 4)",
+   "by": "Tekla nesia",
+   "len": "17:54",
+   "desc": "This tutorial will help you to learn how to make connections between columns and rafter that will use the gutter. besides I will also ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
    ]
   },
   {
@@ -351,6 +773,34 @@
    "by": "Gani sk",
    "len": "17:12",
    "desc": "Tekla Structures for Beginners - 4 | How to create Base plate #2 PDF example available for practice at ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "JYZOAGN-AU4",
+   "url": "https://www.youtube.com/watch?v=JYZOAGN-AU4",
+   "title": "#6 Make a Manual Joint in 5 Minutes | Tekla structures |",
+   "by": "kry ting",
+   "len": "4:59",
+   "desc": "Make manual joints (haunch) on technical programs in a detailed manner. making it easier for the application. music by ...",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AeKdMmqUTls",
+   "url": "https://www.youtube.com/watch?v=AeKdMmqUTls",
+   "title": "Create Wall Bracing In Tekla (Tekla Part 7)",
+   "by": "Dizar Smart",
+   "len": "10:22",
+   "desc": "Create Wall Bracing In Tekla 2016 - 2017. cara membuat wall brashing yang mudah diikuti oleh parah pemula yang baru belajar ...",
    "names_component": false,
    "queries": [
     "tekla fit haunch"
@@ -371,12 +821,12 @@
   },
   {
    "src": "youtube",
-   "id": "hVDCX_trXVE",
-   "url": "https://www.youtube.com/watch?v=hVDCX_trXVE",
-   "title": "Tekla Structure | Rafter to Rafter | Ridge Connection",
-   "by": "Tekla Learning House",
-   "len": "10:04",
-   "desc": "Tekla Structures tutorial Tekla Structure Rafter to Rafter Ridge Connection. rafter Ridge Connection in tekla Structure rafter ridge ...",
+   "id": "DLfCOORzsCc",
+   "url": "https://www.youtube.com/watch?v=DLfCOORzsCc",
+   "title": "Tekla Structures Tutorial 64 | How to Create Notch in Tekla Structures",
+   "by": "Gani sk",
+   "len": "9:24",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 64 | How to Create ...",
    "names_component": false,
    "queries": [
     "tekla fit haunch"
@@ -384,12 +834,12 @@
   },
   {
    "src": "youtube",
-   "id": "AeKdMmqUTls",
-   "url": "https://www.youtube.com/watch?v=AeKdMmqUTls",
-   "title": "Create Wall Bracing In Tekla (Tekla Part 7)",
-   "by": "Dizar Smart",
-   "len": "10:22",
-   "desc": "Create Wall Bracing In Tekla 2016 - 2017. cara membuat wall brashing yang mudah diikuti oleh parah pemula yang baru belajar ...",
+   "id": "GRZTSMEx3xc",
+   "url": "https://www.youtube.com/watch?v=GRZTSMEx3xc",
+   "title": "Tekla Structures Tutorial 110 | Welded Beam with stiffener in Tekla",
+   "by": "Gani sk",
+   "len": "6:08",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
    "names_component": false,
    "queries": [
     "tekla fit haunch"
@@ -422,16 +872,1025 @@
    ]
   },
   {
-   "src": "youtube",
-   "id": "GRZTSMEx3xc",
-   "url": "https://www.youtube.com/watch?v=GRZTSMEx3xc",
-   "title": "Tekla Structures Tutorial 110 | Welded Beam with stiffener in Tekla",
-   "by": "Gani sk",
-   "len": "6:08",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "src": "bilibili",
+   "id": "BV1iY4y1U7rC",
+   "url": "https://www.bilibili.com/video/BV1iY4y1U7rC",
+   "title": "tekla预制凸窗建模，三点视图平面模型",
+   "by": "元一年级",
+   "len": "43:59",
+   "desc": "装配式建筑中凸窗建模",
    "names_component": false,
    "queries": [
     "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BZnpzeEQd",
+   "url": "https://www.bilibili.com/video/BV1BZnpzeEQd",
+   "title": "tekla模型载入revit",
+   "by": "镖客BIM团队",
+   "len": "7:23",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "",
+   "url": "https://www.bilibili.com/video/",
+   "title": "Tekla软件-入门教学",
+   "by": "草还丹_SH",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15y4y1v7rz",
+   "url": "https://www.bilibili.com/video/BV15y4y1v7rz",
+   "title": "004--详解tekla中应用1047号节点创建柱脚节点",
+   "by": "海南BIM",
+   "len": "21:12",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Pb411P7hD",
+   "url": "https://www.bilibili.com/video/BV1Pb411P7hD",
+   "title": "（刷脂）SKOGG System Kettlebell with Michael Skogg",
+   "by": "Alex-lin",
+   "len": "367:9",
+   "desc": "https://www.youtube.com/\n一个壶铃（可用哑铃代替，做肱二头肌弯举在10-12次力竭就是你的哑铃OR壶铃）课表https://pan.baidu.com/s/1nqfxpNfrSF6PqARGO-OAzg",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VL4y1e73j",
+   "url": "https://www.bilibili.com/video/BV1VL4y1e73j",
+   "title": "tekla（xsteel）BIM模型矿煤槽",
+   "by": "xsteel玩家",
+   "len": "1:57",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rz411e7ua",
+   "url": "https://www.bilibili.com/video/BV1rz411e7ua",
+   "title": "Rebar Elearning 3 | Tekla 2020混凝土基础配筋",
+   "by": "Tekla软件",
+   "len": "12:42",
+   "desc": "学习钢筋设置，以及如何使用钢筋设置为基础配筋。钢筋深化基础，并将钢筋复制到其他类似对象中。此外，还将学习如何创建横穿钢筋，以及如何添加拆分器和属性修改器。",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yu411q7jL",
+   "url": "https://www.bilibili.com/video/BV1yu411q7jL",
+   "title": "深化技巧之【tekla中报告清单模板的制作】",
+   "by": "果芯数创",
+   "len": "5:25",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DX4y1K7ie",
+   "url": "https://www.bilibili.com/video/BV1DX4y1K7ie",
+   "title": "使用Tekla Structural Designer进行钢筋混凝土RC建筑物设计视频教程",
+   "by": "Jeanson-道士哥哥",
+   "len": "93:51",
+   "desc": "课程项目笔记代码下载地址：  http://dwz.date/dSpT \r\n主要内容简介：\r\n本课程将使用Tekla Structural Designer分析和设计钢筋混凝土建筑，出于学习原因，将选择三种类型的平板，梁板和肋板，该课程是针对初学者的，它将涵盖建模，分析和设计，从工程图网格到生成报告和工程图。\r\n\r\n放在最后：  \r\n  这套教程是由我自己翻译的，有个别单词可能理解有误！ 还请大家多多担待，多多理解！希望能帮助到大家更好的学习；",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ab421e7ne",
+   "url": "https://www.bilibili.com/video/BV1ab421e7ne",
+   "title": "tekla模型通过模袋云在线预览",
+   "by": "养不熟但煮的熟",
+   "len": "5:49",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UK4y1o7Rs",
+   "url": "https://www.bilibili.com/video/BV1UK4y1o7Rs",
+   "title": "【Caroline Girvan】EPIC Heat系列，50天健身挑战，硬核健身，高强度HIIT，复合腿部锻炼，持续跟进更新",
+   "by": "减脂学姐",
+   "len": "1915:22",
+   "desc": "https://www.youtube.com/channel/UCpis3RcTw6t47XO0R_KY4WQ\nCaroline Girvan  EPIC Heat系列\nCaroline Girvan 的其他健身系列：\n超强壶铃训练系列：BV1hB4y1P7cG\nEPIC II 10周健身计划（全50天）：BV1oV41147Tx\nEPIC新手版（持续5天每天30分钟，适合新手）：BV1Gy4y1v7Rc",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sc411D7kW",
+   "url": "https://www.bilibili.com/video/BV1sc411D7kW",
+   "title": "Tekla Structural Designer Tutorial 1",
+   "by": "俊涛_Arashi",
+   "len": "28:21",
+   "desc": "youtube\n简单易懂的tekla入门教学",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch",
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv411w7Yw",
+   "url": "https://www.bilibili.com/video/BV1kv411w7Yw",
+   "title": "20、Tekla添加腹板加劲肋",
+   "by": "Tekla软件",
+   "len": "2:45",
+   "desc": "在本课程中，您将学习如何在梁上添加腹板加劲肋。\n腹板加劲肋是用来增加梁腹板的抗剪承载力。\n您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla fit haunch"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UxjL9vIRb58",
+   "url": "https://www.youtube.com/watch?v=UxjL9vIRb58",
+   "title": "How to create stub(119) connection in PEB  in Tekla Bangla",
+   "by": "Engr Maidul",
+   "len": "12:19",
+   "desc": "You can hire me as a part time detailer-for cantact- 01646926963 For tekla training Online call or whatsApp- 01646926963 For ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_riB-tCmiq4",
+   "url": "https://www.youtube.com/watch?v=_riB-tCmiq4",
+   "title": "How to add stiffener?",
+   "by": "The How's of Tekla Structures",
+   "len": "14:21",
+   "desc": "This is a requested video from my email. if you have a video tutorial request on HOW to do it in Tekla Structures, please feel free to ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F0T5aZgibP8",
+   "url": "https://www.youtube.com/watch?v=F0T5aZgibP8",
+   "title": "Tekla structure - purlin connection plate with stiffener",
+   "by": "Engineer pshtewan",
+   "len": "14:24",
+   "desc": "Step by step tutorial my courses : https://t.me/+oh7BUIAijkgyOWVi My patreon page down load files there ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "oB7bzVfTYJ8",
+   "url": "https://www.youtube.com/watch?v=oB7bzVfTYJ8",
+   "title": "Column Base Plate connection. using Tekla Structures. part 1",
+   "by": "Novus Frontier Engineering",
+   "len": "12:30",
+   "desc": "simple steel column base foundation. with anchors in tekla structures.",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MvMQYLQ2Jk0",
+   "url": "https://www.youtube.com/watch?v=MvMQYLQ2Jk0",
+   "title": "Modeling a Warehouse in Tekla Structure | Part-29 | Clash Check",
+   "by": "Civil Engineering Software Learning",
+   "len": "2:30",
+   "desc": "Downspout Clash Check of a warehouse in Tekla Structure.",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "A0632dubruM",
+   "url": "https://www.youtube.com/watch?v=A0632dubruM",
+   "title": "PART.16 | Cara Memodifikasi Koneksi Componen Yang Duat Secara Manual | tutorial tekla structures",
+   "by": "BIMBEL TEKNIK SIPIL",
+   "len": "26:32",
+   "desc": "Satu Klik SUBSCRIBE,LIKE,SHARE, & COMMENT sangat berharga Bagi KAMI. Pada pembahasan kali ini masih seputar cara ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GhD-Ba6Mr2s",
+   "url": "https://www.youtube.com/watch?v=GhD-Ba6Mr2s",
+   "title": "end plate conection (TEKLA PART 4)",
+   "by": "Dizar Smart",
+   "len": "5:55",
+   "desc": "This tutorial explains how to use the connection component application on the software tekla structure. membuat pelat koneksi ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hVDCX_trXVE",
+   "url": "https://www.youtube.com/watch?v=hVDCX_trXVE",
+   "title": "Tekla Structure | Rafter to Rafter | Ridge Connection",
+   "by": "Tekla Learning House",
+   "len": "10:04",
+   "desc": "Tekla Structures tutorial Tekla Structure Rafter to Rafter Ridge Connection. rafter Ridge Connection in tekla Structure rafter ridge ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pq4y127zK",
+   "url": "https://www.bilibili.com/video/BV1pq4y127zK",
+   "title": "Lattice structures ABAQUS modelling of 3D printed kagome unit cell [1080p]",
+   "by": "我的突破像韦德",
+   "len": "14:49",
+   "desc": "https://www.youtube.com/watch?v=mgo5xLXzFpk",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1K4411e7oP",
+   "url": "https://www.bilibili.com/video/BV1K4411e7oP",
+   "title": "有限元网格划分工具Trelis的使用说明",
+   "by": "剪云者゜",
+   "len": "72:37",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component",
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ls4y1g7pd",
+   "url": "https://www.bilibili.com/video/BV1Ls4y1g7pd",
+   "title": "在Tekla Structures中从DWG创建轮廓",
+   "by": "Big_Dipper2",
+   "len": "6:47",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13u41137JP",
+   "url": "https://www.bilibili.com/video/BV13u41137JP",
+   "title": "使用 Trimble Connect 与任何人共享您的Tekla Structures 模型",
+   "by": "Tekla软件",
+   "len": "8:57",
+   "desc": "通过将Tekla Structures模型链接到 Trimble Connect 项目，您可以通过公共链接共享数据，轻松与任何人共享您的模型和参考模型。使用此选项可与不属于您的项目且没有 Trimble Connect 帐户的用户共享模型或文件。电子邮件通知将发送给指定用户，以便他们可以访问模型和/或文件，并且知道链接的任何人都可以访问该信息，而无需登录 Trimble 帐户。",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17o4y117EW",
+   "url": "https://www.bilibili.com/video/BV17o4y117EW",
+   "title": "优构节点视频合集",
+   "by": "Tekla插件商店",
+   "len": "1076:7",
+   "desc": "成长的路上你我结伴而行，推动详图技术发展，你我共同努力",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19R4y157qP",
+   "url": "https://www.bilibili.com/video/BV19R4y157qP",
+   "title": "Tekla Structures基于模型的数量计算 (QTO)",
+   "by": "Tekla软件",
+   "len": "2:50",
+   "desc": "使用可建造的模型更快、更精确地生成数据。帮您实现：准确的投标、盈利的项目以及更多的时间来投标新项目。\n\n更多内容请登录：https://www.tekla.com/ch/%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/%E5%9F%BA%E4%BA%8E%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%BC%B0%E7%AE%97",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17b411A7x9",
+   "url": "https://www.bilibili.com/video/BV17b411A7x9",
+   "title": "Conrad Potain MDT 389 Tower Crane by Cranes Etc TV_高清",
+   "by": "账号已注销",
+   "len": "6:54",
+   "desc": "优酷\ncrane etc",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1LLqoYSE76",
+   "url": "https://www.bilibili.com/video/BV1LLqoYSE76",
+   "title": "Tekla Structures 21.0中文版安装包下载+安装教程",
+   "by": "游戏大王忘",
+   "len": "0:16",
+   "desc": "下载地址：www.aiguo.lol",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ND4y1M7BD",
+   "url": "https://www.bilibili.com/video/BV1ND4y1M7BD",
+   "title": "科研用多孔结构、晶格结构、TPMS结构有限元模型设计（ansys LS-dyna abaqus等）",
+   "by": "飞旋乒乓",
+   "len": "14:41",
+   "desc": "该视频教程为科研用多孔结构、晶格结构、TPMS结构有限元模型设计（ansys LS-dyna abaqus等）提供建模方法，包括各种TPMS三周期极小曲面结构，如：Gyroid、Schwarz、Diamond、Lidinoid、SplitP、Neovius等，同时讲解了梯度渐变晶格建模方法（渐变密度晶格）。",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DM41137fV",
+   "url": "https://www.bilibili.com/video/BV1DM41137fV",
+   "title": "Create concrete lofted slabs in Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "4:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1da411N7mc",
+   "url": "https://www.bilibili.com/video/BV1da411N7mc",
+   "title": "Tekla参数化节点展示-水平隅撑（普通版）",
+   "by": "夜流年ゆ",
+   "len": "2:27",
+   "desc": "重新剪辑发布了B站的第一个视频哦。必剪BUG导致这个不到3分钟的视频减了3遍，花了4个多小时。囧",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yQkKBcEis",
+   "url": "https://www.bilibili.com/video/BV1yQkKBcEis",
+   "title": "Tekla structures 2023 安装教程",
+   "by": "wq主月",
+   "len": "3:15",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NL41177Jm",
+   "url": "https://www.bilibili.com/video/BV1NL41177Jm",
+   "title": "RecurDyn案例教程 - 挖掘机建模[模态柔体RFlex]",
+   "by": "FunctionBay",
+   "len": "7:37",
+   "desc": "相关链接\nFunctionBay 官网: https://functionbay.cn/cn\nRecurDyn技术支持: https://support.functionbay.cn/cn/\n官方论坛: functionbay.com/cnforum\n\n官方公众微信号：RecurDyn软件\n公众微信号ID：RecurDyn_",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ug411F7Mu",
+   "url": "https://www.bilibili.com/video/BV1Ug411F7Mu",
+   "title": "Tekla Structures 2020-点云模型操作",
+   "by": "SUTPC",
+   "len": "5:58",
+   "desc": "www.youtube.com\nBIM相关软件教程在群文件里有分享\nRevit 资源分享群:248764585\nArchicad 资源分享群:740267687\nVectorworks 资源分享群:964880367\n广东地区BIM交流群:256529877",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mo4y1H7Lz",
+   "url": "https://www.bilibili.com/video/BV1mo4y1H7Lz",
+   "title": "真正轻松的Tekla Structures安装，Tekla Structures免费下载安装(亲测可用)",
+   "by": "bili_31278261864",
+   "len": "3:26",
+   "desc": "自取链接：\nhttps://pan.baidu.com/s/15nm8PJAbxHuHF9e5P_gjbQ?pwd=rpyd",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gs4y1Q7r3",
+   "url": "https://www.bilibili.com/video/BV1Gs4y1Q7r3",
+   "title": "使用组件创建楼梯_ Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "16:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures fit haunch component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UUL3zeXX5OE",
+   "url": "https://www.youtube.com/watch?v=UUL3zeXX5OE",
+   "title": "How to create Eaves Haunch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "19:30",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NWpUzqYA26w",
+   "url": "https://www.youtube.com/watch?v=NWpUzqYA26w",
+   "title": "Tekla Structures/Hollow Section Cross Bracing",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "14:02",
+   "desc": "Modelling of cross bracing using circular hollow section by Tekla Structures 2020 with step by step explanation.",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NE8AvquNW-4",
+   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
+   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "9:27",
+   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8nMDHwA73JQ",
+   "url": "https://www.youtube.com/watch?v=8nMDHwA73JQ",
+   "title": "Tekla Structures- Part 6 Beam Column Connections",
+   "by": "Engineering Horizons",
+   "len": "17:40",
+   "desc": "Okay so in this part we will try to create the beam column connections we we have the connection catalog if you click on Ctrl f it will ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cqAiqih427o",
+   "url": "https://www.youtube.com/watch?v=cqAiqih427o",
+   "title": "HOW TO MODELING HSS BRACING CONNECTION IN TEKLA STRUCTURE Part- 2",
+   "by": "#FACE EDUCATION",
+   "len": "15:26",
+   "desc": "The diagonal bracing members of braced frames are often hollow structural sections (HSS) because of their compression load ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lldqJGig9i0",
+   "url": "https://www.youtube.com/watch?v=lldqJGig9i0",
+   "title": "Tekla Structures Tutorial 3- Create HSS Brace Connection Type1",
+   "by": "Gani sk",
+   "len": "12:24",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QPIUx_1-Qgw",
+   "url": "https://www.youtube.com/watch?v=QPIUx_1-Qgw",
+   "title": "Making sheet beams in the tekla structure",
+   "by": "metra sanat",
+   "len": "20:37",
+   "desc": "tekla#Structure#steel#civil#",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Dtpt2FbxrfE",
+   "url": "https://www.youtube.com/watch?v=Dtpt2FbxrfE",
+   "title": "KTS - Bolted Gusset (11) in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "19:44",
+   "desc": "This video shows how to use Bolted Gusset (11) system component in Tekla Structures to connect HSS bracing to a column and ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "kD33xyb-qsY",
+   "url": "https://www.youtube.com/watch?v=kD33xyb-qsY",
+   "title": "Tekla Structures Tutorial 105 | Beam to Beam Connection in Tekla",
+   "by": "Gani sk",
+   "len": "4:27",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1R94y1Y7sw",
+   "url": "https://www.bilibili.com/video/BV1R94y1Y7sw",
+   "title": "Tekla节点插件视频教程-ST614通风气楼",
+   "by": "Tekla石头哥",
+   "len": "2:46",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ZU4y1J799",
+   "url": "https://www.bilibili.com/video/BV1ZU4y1J799",
+   "title": "Tekla节点插件视频教程-ST611梁柱端板连接",
+   "by": "Tekla石头哥",
+   "len": "2:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16Z421g7zu",
+   "url": "https://www.bilibili.com/video/BV16Z421g7zu",
+   "title": "Tekla节点插件视频教程-ST05G511&515梯形屋架",
+   "by": "Tekla石头哥",
+   "len": "2:51",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Pm4y1x7wv",
+   "url": "https://www.bilibili.com/video/BV1Pm4y1x7wv",
+   "title": "Tekla节点插件视频教程-ST012安全挂钩",
+   "by": "Tekla石头哥",
+   "len": "2:36",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y1F7UY",
+   "url": "https://www.bilibili.com/video/BV1WX4y1F7UY",
+   "title": "Tekla节点插件视频教程-ST707螺栓节点",
+   "by": "Tekla石头哥",
+   "len": "3:50",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11w411p75r",
+   "url": "https://www.bilibili.com/video/BV11w411p75r",
+   "title": "Tekla节点插件视频教程-ST104梁与柱弱轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "11:17",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rCt8zkEJh",
+   "url": "https://www.bilibili.com/video/BV1rCt8zkEJh",
+   "title": "Accelerating Response Speed in Analog Circuits, Hyun Sik Kim",
+   "by": "NJU花半楼",
+   "len": "52:10",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oV411i72W",
+   "url": "https://www.bilibili.com/video/BV1oV411i72W",
+   "title": "TeklaGH-钢结构Tekla图纸视图自动对齐工具",
+   "by": "钢构之芯",
+   "len": "0:55",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Aq4y1y7tN",
+   "url": "https://www.bilibili.com/video/BV1Aq4y1y7tN",
+   "title": "tekla参数化节点教程-184号节点",
+   "by": "晴天跑路",
+   "len": "6:37",
+   "desc": "欢迎参加tekla技术交流群：371712980。更多精彩内容，赶快加群",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rM4y1S7C5",
+   "url": "https://www.bilibili.com/video/BV1rM4y1S7C5",
+   "title": "Tekla Structures 2020安装教程",
+   "by": "喵提线木偶",
+   "len": "3:44",
+   "desc": "Tekla Structures 2020安装教程",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1F5411r72P",
+   "url": "https://www.bilibili.com/video/BV1F5411r72P",
+   "title": "3.22 【1.10特别篇】Running Flink on Kubernetes natively",
+   "by": "Apache_Flink",
+   "len": "61:23",
+   "desc": "3.22 【1.10特别篇】Running Flink on Kubernetes natively\n讲师：王阳（阿里巴巴实时计算引擎团队研发专家）\n直播：3月26日 20:00-21:00 （UTC+8）\n\n观看方式：钉钉搜索群号 23138101 进群即可观看\t\n完整课程：https://ververica.cn/developers/flink-training-course3/\nApache Flink GitHub 地址：https://github.com/apache/fli",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12p4y1d793",
+   "url": "https://www.bilibili.com/video/BV12p4y1d793",
+   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
+   "by": "Tekla石头哥",
+   "len": "1:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eg411L7dF",
+   "url": "https://www.bilibili.com/video/BV1eg411L7dF",
+   "title": "Tekla节点插件视频教程-ST705中间大梁",
+   "by": "Tekla石头哥",
+   "len": "7:20",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla haunch 51 connection",
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KkeifpVy9LU",
+   "url": "https://www.youtube.com/watch?v=KkeifpVy9LU",
+   "title": "How To Calculate Slope || Slope Calculation || Ratio Calculation",
+   "by": "Survey Civil Rakesh",
+   "len": "5:19",
+   "desc": "How To Calculate Slope || Slope Calculation || Ratio Calculation #survey_civil_rakesh #slopecalculation #ratio #slope ...",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Nc41147tt",
+   "url": "https://www.bilibili.com/video/BV1Nc41147tt",
+   "title": "英国RSL爵士鼓7级《Kita‘s Five》",
+   "by": "魔鼓军团-贺龙",
+   "len": "2:57",
+   "desc": "英国RSL爵士鼓7级《Kita‘s Five》",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UyqgYVE5J",
+   "url": "https://www.bilibili.com/video/BV1UyqgYVE5J",
+   "title": "54 Katapult简介及配置方法",
+   "by": "一起玩儿科技",
+   "len": "1:41",
+   "desc": "Katapult简介及其配置方法",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WxsKe1Efh",
+   "url": "https://www.bilibili.com/video/BV1WxsKe1Efh",
+   "title": "Topf Tanz- Eckhard Kopetzki",
+   "by": "star_percussion",
+   "len": "7:40",
+   "desc": "Topf Tanz- Eckhard Kopetzki",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hz4y1S7SJ",
+   "url": "https://www.bilibili.com/video/BV1Hz4y1S7SJ",
+   "title": "4.Tekla定尺提料软件_计算方法",
+   "by": "bili_93713581853",
+   "len": "37:16",
+   "desc": "4.Tekla定尺提料软件_计算方法\n网站:www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hF411D7TE",
+   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
+   "title": "Tekla节点插件视频教程-ST306A梁支撑",
+   "by": "Tekla石头哥",
+   "len": "3:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hq4y1A78a",
+   "url": "https://www.bilibili.com/video/BV1Hq4y1A78a",
+   "title": "B i M-t e k l a钢结构十字柱,学员5点答疑",
+   "by": "知牧科技学院学习中心",
+   "len": "14:14",
+   "desc": "学习q q群：51734100\n 老师微信：Z M K J-L x p",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rdsEeyEfi",
+   "url": "https://www.bilibili.com/video/BV1rdsEeyEfi",
+   "title": "手机秒看tekla模型教程",
+   "by": "Aaron8118",
+   "len": "4:45",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1EV41167bM",
+   "url": "https://www.bilibili.com/video/BV1EV41167bM",
+   "title": "Rebar Elearning 2 | Tekla 2020柱的配筋",
+   "by": "Tekla软件",
+   "len": "7:3",
+   "desc": "本课程学习如何使用钢筋设置为柱配筋。学习在柱子内创建箍筋，在钢筋设置中分布钢筋，以及添加末端细部。",
+   "names_component": false,
+   "queries": [
+    "tekla 51 fit haunch rafter"
    ]
   }
  ]

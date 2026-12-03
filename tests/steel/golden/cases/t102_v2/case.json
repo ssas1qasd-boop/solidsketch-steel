@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "cpt": 10,
+    "cst": 15,
+    "du": 75,
+    "ext2": 50,
+    "grade": "8.8",
+    "hH2": 500,
+    "nu": 5,
+    "su": "175"
+   }
+  ]
+ ],
+ "description": "Video 2 (yIbbC1_Eiuc, Mohamed Hamada, \"CH2_4 Column Connections With Rafter (Eaves Haunch 102)\", 8:22, mm): the column ending at the eaves under a cap plate (4:00), the rafter into its flange, the haunch under the rafter, the compression stiffener across the column at the haunch flange; Picture 50 under the haunch, top blank (1:00); Parts End plate blank, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10 (2:30); Vertic/rafter bolts 16, 8.8XOX, 75 from the plate top, 5 rows at 175 (the count / spacing boxes, as T106 video 1: \"5 | 100\" with 5 bolts on its 3D) (4:00, 5:30). Profiles not legible: IPE450 column to +6000, IPE400 rafter rising 1:10 here. Haunch depth not legible: 500 here (the 5 rafter rows at 175 reach down past a rafter-deep haunch: rows 27 apart, rule check).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "IPE450",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_v2",
+ "pageErrors": []
+}

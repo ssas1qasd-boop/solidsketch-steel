@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "cpt": 10,
+    "cst": 15,
+    "ept": 20,
+    "ext1": 100,
+    "ext2": 100,
+    "nu": 3,
+    "tol": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (wBX6BCwW9bo, Mohamed Magdi, \"04I Eaves Haunch 102 in Tekla Structures\", Tekla 2026, mm): the rafter into the column flange, the column running on above it (views Plan +5000 / +6500), the haunch under the rafter (3:30); Picture end plate 100 above / 100 under (1:30); Parts End plate 20, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10 (3:30); Bolts M16 (6914), tolerance 2, Middle, 3 rows x 2 on the rafter (8:00). Profiles not legible: IPE400 column to +6500, IPE360 rafter from +5000 rising 1:10 here.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6500
+    ],
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     10000,
+     0,
+     6000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_v1",
+ "pageErrors": []
+}

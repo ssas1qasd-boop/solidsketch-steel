@@ -27,6 +27,8 @@ import kotlin.math.sqrt
  */
 object FamT40 {
     fun applies(x: FamCtx): Boolean = x.conn?.type == "T40" && num(x, "t40", 0.0) == 1.0 && x.b != null
+    /** v70 T102 · Eaves haunch (102) (web `web/v70/t102.js`): the same generator with T102's dialog and defaults. */
+    fun applies102(x: FamCtx): Boolean = x.conn?.type == "T102" && num(x, "t102", 0.0) == 1.0 && x.b != null
 
     private fun blank(x: FamCtx, k: String): Boolean { val e = x.q[k] as? JsonPrimitive ?: return true; return e.contentOrNull == null || (e.isString && e.content.isEmpty()) }
     private fun num(x: FamCtx, k: String, d: Double): Double { val e = x.q[k] as? JsonPrimitive ?: return d; if (e.contentOrNull == null) return d
@@ -57,7 +59,8 @@ object FamT40 {
         fun zBot(s: Double) = zTop(s) - rhv
         val tp = num(x, "ept", 20.0); val sf = ch / 2; val se = sf + tp; val e1 = num(x, "ext1", 10.0); val e2 = num(x, "ext2", 15.0); val pw = num(x, "epb", rb + 20)
         val hp = if (blank(x, "hprof")) rp else (x.profiles.lookup(x.s("hprof").trim()) ?: rp)
-        val hw = or(hp?.tw, or(rp?.tw, 9.0)); val hf = or(hp?.tf, or(rp?.tf, 13.0)); val hb = or(hp?.b, or(rp?.b, 180.0))
+        val hpl = blank(x, "hprof") && num(x, "hvt", 0.0) > 0   // v70 T102: vertical / horizontal haunch plates
+        val hw = if (hpl) num(x, "hvt", 0.0) else or(hp?.tw, or(rp?.tw, 9.0)); val hf0 = or(hp?.tf, or(rp?.tf, 13.0)); val hf = if (hpl) num(x, "hht", hf0) else hf0; val hb = or(hp?.b, or(rp?.b, 180.0))
         val h2 = num(x, "hH2", or(rp?.h, 400.0)); val l2 = num(x, "hL2", floor(ClassicV34.genSpan(x) / 20 + 0.5)); val hx = se + l2
         if (!(h2 > 0 && l2 > 0)) return false
         val zb0 = zBot(se); val m = (zBot(hx) - (zb0 - h2)) / (hx - se); val hfv = hf * sqrt(1 + m * m); val xi = se + (h2 - hfv) * (hx - se) / h2

@@ -1,0 +1,13 @@
+T102 · Eaves haunch (102) · video 1
+URL: https://www.youtube.com/watch?v=wBX6BCwW9bo (Mohamed Magdi, "04I Eaves Haunch 102 in Tekla Structures", 12:27, Arabic, Tekla 2026, mm)
+Read: Bright Data 720p frames 1:30 3:30 5:30 8:00 11:00 (TIMES ledger 16:36; a first run at 16:34 saved no frame, 9.0 MB). No Gemini.
+Members: a column (purple) and a rafter (green) into its flange; views Plan +5000 / +6500; the column runs on above the rafter (1:30).
+Profiles not legible. Here: IPE400 column to +6500, IPE360 rafter from +5000 rising 1:10.
+Picture (1:30): column 1, rafter 2 into its flange, the haunch (yellow) under the rafter; end plate 100 above, 100 under.
+Parts (3:30): End plate 20, Comp stiffener 15, Morris stiffener 0, Rib stiffeners 0, Cap plate 10; Vert / Horiz haunch pl and Haunch
+Profile blank (5:30: the profile browser opened, nothing chosen).
+Vertic/rafter (8:00): bolt 16, 6914, tolerance 2, Default, Site, Slotted / Parallel, Middle; the picture 3 rows x 2.
+Tabs: Picture, Parts, Parameters, General, Vertic/rafter, Vertic/haunch, Design, Analysis. Status bar 5:30 / 8:00: "Stiffener must lie
+within flanges of Beam" (Tekla's own warning). 11:00 is a file explorer (end of the video).
+Result (t102_v1): END PLATE PL20, haunch cut from the rafter (span / 20, rafter h), 2 compression stiffeners PL15, 6 + 4 M16.
+Not built: Morris and rib stiffeners, slotted holes (round holes are cut).
