@@ -1,12 +1,12 @@
-# Emulator UI run 47005888232 (d5a747d)
+# Emulator UI run 47006629039 (196785e)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: cancelled
-- connectedDebugAndroidTest exit code: - (- s)
-- job time until this step: 326 s = 5.4 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (204 s)
+- job time until this step: 773 s = 12.9 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -24,13 +24,6 @@ JUnit (unit + instrumented): 62 tests, 0 failed
 
 connected.log (end):
 ```
-> Task :app:mergeDebugJavaResource UP-TO-DATE
-> Task :app:checkDebugDuplicateClasses UP-TO-DATE
-> Task :app:mergeExtDexDebug UP-TO-DATE
-> Task :app:mergeLibDexDebug UP-TO-DATE
-> Task :app:mergeProjectDexDebug UP-TO-DATE
-> Task :app:mergeDebugJniLibFolders UP-TO-DATE
-> Task :app:mergeDebugNativeLibs UP-TO-DATE
 > Task :app:stripDebugDebugSymbols UP-TO-DATE
 > Task :app:validateSigningDebug UP-TO-DATE
 > Task :app:writeDebugAppMetadata UP-TO-DATE
@@ -64,5 +57,12 @@ connected.log (end):
 Starting 2 tests on emulator-5554 - 15
 
 emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
+emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
+emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
+Finished 2 tests on emulator-5554 - 15
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796259403927.json
+
+BUILD SUCCESSFUL in 3m 23s
+133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
