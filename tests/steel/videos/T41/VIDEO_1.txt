@@ -1,0 +1,15 @@
+T41 · Cranked beam (41) · video 1
+URL: https://www.youtube.com/watch?v=jD-f8uQjg5c (Mohamed Magdi, "03I Cranked Beam 41 in Tekla Structures", 16:29, Arabic, Tekla 2026, mm)
+Read: Bright Data 720p frames 2:00 4:30 7:00 10:00 13:30 (TIMES ledger 15:51). No Gemini read.
+Members: a column (purple) and a rafter (green) meeting at the knee; views Plan +3200 / +6500. Profiles not legible.
+Here: IPE450 column (web in the knee's plane) to +6500, IPE450 rafter from the column top rising 1:10.
+Picture (2:00): both members cut on the knee plane, an end plate on each, bolted; -50 boxes at the outer / inner corners.
+Parts (4:30): Plate 20, Sec plate 20, Haunch prof blank, Vert haunch pl 10, Horiz haunch pl 10, Haunch prof 2 / Vert / Horiz 2 blank,
+Column stiffener and Beam stiffener blank.
+Parameters (7:00, 13:30): haunch on the rafter 500 along, 250 deep; haunch on the column 500 down, 250 deep; Default type.
+Bolts (10:00): 16, 6914?, tolerance 2, Site, Slotted / Parallel; Middle / Middle; 2 across x 4 rows in the 3D.
+3D (13:30): the knee plates on the bisector with the bolts, the plated haunches inside the knee. Symbol green. Status bar "Polygon cannot
+have less than three points -- Material name specified not found in the catalog" (from the blank second haunch profile).
+Result (t41_v1): END PLATE / SEC END PLATE PL20, 2 HAUNCH WEB + 2 HAUNCH FLANGE PL10, 8 M16.
+Not built here: the -50 Picture boxes (not decoded: blank = 10 beyond the corners), slotted holes (round holes are cut), haunch types
+other than Default, Chamfers / Holes / Analysis tabs.

@@ -1,0 +1,12 @@
+T41 · Cranked beam (41) · video 2
+URL: https://www.youtube.com/watch?v=peuBZNhdPec (Gani sk, "How to Create Cranked Beam", 10:04, English, inch)
+Read: Bright Data 720p frames 1:30 3:30 5:30 7:30 9:30 (TIMES ledger 16:27; 9:30 is the channel page). No Gemini read.
+Members (1:30): a column (purple) on grid A-1 and a sloped rafter (green) from its top. Profiles not legible.
+Here: W12X53 column (built-up from the AISC table) to +6000, W16X40 rafter rising 1:4.
+Parts (3:30, 7:30): Plate and Sec plate t 1/2" (12.7), b 2'-0" (609.6), h 8" (203.2); Vert / Horiz haunch pl 1/4", the same for 2;
+Column stiffener 1/4", Beam stiffener 1/4" (6.35). b is read as the length along the knee, h as the width (a 2'-0" width would be wider
+than both members; HANDOFF).
+Bolts (5:30): 3/4" (M20 here), Default standard, tolerance 1/16", Site, Slotted / Parallel; 4 rows at 4" (101.6), 2 across at 3" (76.2);
+Middle / Middle.
+3D (5:30, 7:30): the bolts along the knee plate; a stiffener in the column at the knee's inner corner (no haunch dimensions seen).
+Result (t41_v2): END PLATE / SEC END PLATE PL12.7, 2 COLUMN STIFFENER + 2 BEAM STIFFENER PL6.35 at the inner corner, 8 M20.

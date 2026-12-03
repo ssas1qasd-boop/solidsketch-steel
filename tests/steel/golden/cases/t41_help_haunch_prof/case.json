@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T41",
+   [
+    0,
+    1
+   ],
+   {
+    "hD1": 250,
+    "hD2": 250,
+    "hL1": 500,
+    "hL2": 500,
+    "hprof": "IPE240"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the videos: Haunch prof IPE240 (the web and flange plates take its tw / tf / b).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t41_help_haunch_prof",
+ "pageErrors": []
+}
