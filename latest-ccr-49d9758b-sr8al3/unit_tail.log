@@ -1,8 +1,8 @@
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
-> Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-io:preBuild UP-TO-DATE
+> Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-view:preBuild UP-TO-DATE
 > Task :app:preBuild UP-TO-DATE
 > Task :core-io:preDebugBuild UP-TO-DATE
@@ -11,11 +11,11 @@ Daemon will be stopped at the end of the build
 > Task :app:generateDebugBuildConfig
 > Task :steel:preBuild UP-TO-DATE
 > Task :steel:preDebugBuild UP-TO-DATE
+> Task :steel:writeDebugAarMetadata
 > Task :core-io:writeDebugAarMetadata
 > Task :core-view:writeDebugAarMetadata
-> Task :app:generateDebugResValues
 > Task :core-io:generateDebugResValues
-> Task :steel:writeDebugAarMetadata
+> Task :app:generateDebugResValues
 > Task :core-view:generateDebugResValues
 > Task :core-io:generateDebugResources
 > Task :core-view:generateDebugResources
@@ -26,66 +26,66 @@ Daemon will be stopped at the end of the build
 > Task :steel:generateDebugResources
 > Task :steel:packageDebugResources
 > Task :core-view:extractDeepLinksDebug
-> Task :app:checkDebugAarMetadata
-> Task :core-io:processDebugManifest
-> Task :core-api:processResources NO-SOURCE
 > Task :core-view:processDebugManifest
-> Task :app:mapDebugSourceSetPaths
 > Task :steel:extractDeepLinksDebug
-> Task :app:generateDebugResources
-> Task :core-io:compileDebugLibraryResources
+> Task :core-io:processDebugManifest
 > Task :steel:processDebugManifest
+> Task :core-io:compileDebugLibraryResources
 > Task :core-view:compileDebugLibraryResources
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
 > Task :core-io:parseDebugLocalResources
 > Task :core-view:parseDebugLocalResources
+> Task :core-api:processResources NO-SOURCE
+> Task :app:generateDebugResources
 > Task :core-view:generateDebugRFile
 > Task :core-io:generateDebugRFile
 > Task :core-io:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :steel:compileDebugLibraryResources
 > Task :core-io:javaPreCompileDebug
 > Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :core-view:javaPreCompileDebug
-> Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :steel:parseDebugLocalResources
-> Task :steel:javaPreCompileDebug
+> Task :core-view:javaPreCompileDebug
+> Task :steel:generateDebugRFile
+> Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-io:mergeDebugShaders
+> Task :steel:javaPreCompileDebug
 > Task :core-io:compileDebugShaders NO-SOURCE
 > Task :core-io:generateDebugAssets UP-TO-DATE
-> Task :steel:generateDebugRFile
-> Task :core-io:packageDebugAssets
 > Task :core-view:mergeDebugShaders
+> Task :core-io:packageDebugAssets
 > Task :core-view:compileDebugShaders NO-SOURCE
 > Task :core-view:generateDebugAssets UP-TO-DATE
 > Task :steel:mergeDebugShaders
 > Task :steel:compileDebugShaders NO-SOURCE
-> Task :steel:generateDebugAssets UP-TO-DATE
 > Task :core-view:packageDebugAssets
 > Task :core-io:preDebugUnitTestBuild UP-TO-DATE
+> Task :steel:generateDebugAssets UP-TO-DATE
 > Task :core-io:generateDebugUnitTestStubRFile
 > Task :core-io:javaPreCompileDebugUnitTest
-> Task :app:packageDebugResources
-> Task :steel:packageDebugAssets
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :app:parseDebugLocalResources
 > Task :core-view:preDebugUnitTestBuild UP-TO-DATE
 > Task :core-view:generateDebugUnitTestStubRFile
 > Task :core-view:javaPreCompileDebugUnitTest
+> Task :steel:packageDebugAssets
 > Task :steel:preDebugUnitTestBuild UP-TO-DATE
-> Task :app:mergeDebugResources
-> Task :app:processDebugMainManifest
 > Task :steel:javaPreCompileDebugUnitTest
-> Task :app:processDebugManifest
-> Task :app:processDebugManifestForPackage
-> Task :app:javaPreCompileDebug
 > Task :steel:generateDebugUnitTestStubRFile
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:parseDebugLocalResources
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:mergeDebugResources
+> Task :app:processDebugManifest
 > Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug
 > Task :app:javaPreCompileDebugUnitTest
 > Task :app:mergeDebugShaders
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
-> Task :app:processDebugResources
 > Task :app:mergeDebugAssets
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
 > Task :app:packageDebugUnitTestForUnitTest
 > Task :app:generateDebugUnitTestConfig
 > Task :core-api:compileKotlin
@@ -109,8 +109,8 @@ To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@Ex
 This will become an error in Kotlin 2.1.
 
 > Task :core-io:compileDebugJavaWithJavac NO-SOURCE
-> Task :core-io:bundleLibCompileToJarDebug
 > Task :core-io:bundleLibRuntimeToJarDebug
+> Task :core-io:bundleLibCompileToJarDebug
 > Task :core-io:processDebugJavaRes
 > Task :core-io:compileDebugUnitTestKotlin
 > Task :core-io:compileDebugUnitTestJavaWithJavac NO-SOURCE
@@ -127,23 +127,23 @@ This will become an error in Kotlin 2.1.
 > Task :steel:compileDebugKotlin
 > Task :core-io:testDebugUnitTest
 > Task :steel:compileDebugJavaWithJavac NO-SOURCE
+> Task :steel:bundleLibCompileToJarDebug
 > Task :steel:processDebugJavaRes
 > Task :steel:bundleLibRuntimeToJarDebug
-> Task :steel:bundleLibCompileToJarDebug
 > Task :steel:compileDebugUnitTestKotlin
 > Task :steel:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :steel:processDebugUnitTestJavaRes
 > Task :app:compileDebugKotlin
 > Task :app:compileDebugJavaWithJavac
 > Task :app:processDebugJavaRes
-> Task :app:bundleDebugClassesToCompileJar
 > Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
 > Task :steel:testDebugUnitTest
 > Task :app:compileDebugUnitTestKotlin
 > Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :app:processDebugUnitTestJavaRes
 > Task :app:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/unit-1796267754888.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/unit-1796268960176.json
 
-BUILD SUCCESSFUL in 1m 44s
+BUILD SUCCESSFUL in 2m 6s
 93 actionable tasks: 93 executed
