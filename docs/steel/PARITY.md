@@ -590,6 +590,25 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** slotted holes, the Analysis tab, the cope's corner chamfer seen on the drawing.
 - **Status:** app = web green; full suite next.
 
+## T126 · Turnbuckle connection (126): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `3CgJ6LdlP0w` (HANNA TV1, "TEKLA TURNBUCKLE", 8:17, mm): a diagonal bracing rod with a turnbuckle; Picture: length 300,
+  opening 120, outer diameter 50, opening width 30, thread cut 100, 100 between the thread cuts. Bright Data 720p frames, 5 (VIDEO_1.txt).
+  The second candidate fvSyHF7izN8 does not name the component: not framed; help page help_126_2025.txt. No Gemini.
+- **Built** (`web/v70/t126.js`, app `FamT126.kt` via FamSP): v69's generic plates kept for old T126s. v70: a turnbuckle sleeve centred
+  between the rod ends (help defaults: length 50, opening length - 20, outer diameter the rod + 2 x the Parts thickness (blank 10), opening
+  width the rod - 1), open across its middle (opening length x width, through), the rods cut back to the distance between the thread cuts
+  (blank half the length), their thread zones (blank 100) cut 2 mm under the rod (threads cut) or 1 mm ("not cut" + "1 mm smaller"), the
+  sleeve threaded on those zones where they run through its ends (else bored for the rod + 1 mm). Profile `TB<D>*<L>`. Thread type and
+  assembly / single parts are stored only. New components get `t126: 1`.
+- **Cases:** t126_std_d20, t126_odd_d24_vertical, t126_sloped_d16_diagonal, t126_v1 (D20); help page only, not in the videos:
+  t126_help_no_thread_cut_smaller, t126_help_no_cut_lhrh_single. Rule B 0 on all, app = web (S7T144Test), video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t126_standard / odd_profile / skewed (T126's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T126s; (2) the thread cut is 2 mm under the rod (Tekla's depth not shown);
+  (3) the opening runs through the sleeve (the open-frame turnbuckle of the 3D view); (4) the sleeve threaded on the thread zone (contact),
+  else 1 mm clear; (5) the rod not legible: D20.
+- **Not built (recorded):** the turnbuckle as a custom component (Parts "Create as"); RH / LH as rod attributes (stored on the component).
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

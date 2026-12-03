@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {
+    "tbd": 56,
+    "tbl": 200,
+    "tbo": 110,
+    "tbw": 28,
+    "tcd": 120,
+    "tcl": 80
+   }
+  ]
+ ],
+ "description": "Two D24 rods end to end, vertical: turnbuckle 200 long, opening 110, outer diameter 56, opening width 28, thread cuts 80, 120 between them.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "D24"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "D24"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t126_odd_d24_vertical",
+ "pageErrors": []
+}

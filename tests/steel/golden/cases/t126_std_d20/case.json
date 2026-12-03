@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Two D20 rods end to end, Turnbuckle connection (126) with the help defaults: turnbuckle 50 long, opening 30, outer diameter 40 (the rod + 2 x 10), opening width 19, thread cuts 100, 25 between them.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t126_std_d20",
+ "pageErrors": []
+}

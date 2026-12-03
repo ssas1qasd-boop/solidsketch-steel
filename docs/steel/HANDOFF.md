@@ -190,6 +190,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   plate of each pair, the tab plate outside it (the dialog picture does not say). (3) Defaults are the video's values (Tekla's own not
   shown). (4) Tab plate height blank = the bolt span + 2 vertical edges, from the bolt origin less the edge. (5) The column is not legible:
   IPE400. (6) Rule B treats Picture 1 (the tab / moose clearance) as the configured gap the bolts cross (geom_checks, T125 only).
+- **T126, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T126s (`t126: 1`). (2) Thread cut depth 2 mm under the
+  rod ("1 mm smaller" when not cut). (3) The opening runs through the sleeve. (4) The sleeve is threaded on the thread zone, else 1 mm clear.
+  (5) The rod is not legible: D20. (6) Thread type and assembly / single parts stored only.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

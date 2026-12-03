@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {
+    "tbl": 160,
+    "tbt": 8,
+    "tcut": "no",
+    "tsz": "smaller"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Parameters \"Threads are not cut\" with \"Thread is created 1 mm smaller\"; turnbuckle 160 long, thickness 8.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t126_help_no_thread_cut_smaller",
+ "pageErrors": []
+}
