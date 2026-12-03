@@ -50,6 +50,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   tutorials). The BLOCKED list holds: its 2 new hits were false (a tutorial numbered 73, a keyboard video). T71 now uses the two-video
   method: video 1 419IdVvVBvw (column W8X18 standing on a W16X40 beam, base plate on the beam's top flange, 4 bolts through the flange,
   a beam web stiffener under the column) and video 2 SbHbYS1mvSA.
+- **T1004 / T1042 search, 2026-12-03:** T1004 has no video naming it alone; IlLstJMSCuo ("CH2_2 Connections Base Plate (1042 & 1040 &
+  1004)", 7:59) covers it, so T1004 = that video + Tekla's help page + its R13 fix (C16), keeping every R13 match. T1042 has 11 videos
+  (sOIIUmpj7Mo, GoFTbjVzPaQ, QjhWpxUg_SM, RMFjsiyTaaU, hhzkujCOIeQ, 8BgjAvr90dc, 9sLw26gPGgY, IlLstJMSCuo, mF6ESX_rJ-A, BV1s3Nt6TEd6, ...).
 - **T71, 2026-12-03:** the beam stiffeners sit under the column flanges' centre lines (the frames show them at the column flanges, not
   exactly where). Stiffeners 3 / 6 are read as the pair on the column web line outside the flanges (6:31 frame); 1, 2, 4, 5, 7, 8 are not
   built (no video shows them). The beam stiffener chamfer is at least the beam's root radius + 0.5 (rule B; Tekla's own default unknown).
