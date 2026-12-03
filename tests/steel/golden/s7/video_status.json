@@ -3352,6 +3352,78 @@
     "symbol": "green (01:41 read; the final frames show the selected tee)"
    }
   },
+  "t33t_v1": {
+   "k": "T33t",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE240",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE240",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "tp": 12,
+    "w1": 100,
+    "bolt": 16,
+    "tol": 2,
+    "rows": 2,
+    "pitches": "70",
+    "e": 25,
+    "eb": 25,
+    "refV": "Middle",
+    "posV": 0,
+    "cols": 2,
+    "pitchH": "60",
+    "posH": 45,
+    "eh": 35
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t34_v1": {
    "k": "T34",
    "members": [
