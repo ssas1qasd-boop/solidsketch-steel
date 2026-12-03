@@ -441,6 +441,9 @@ goldens, the report). Never sit idle waiting for CI.
   t1042_v2; rule B 0 each.
 - **Not built (recorded):** round columns (video 1's PIPE8STD) keep v69's round plate; the Tekla-order grout is not drilled for anchor
   BOLTS (rods are fine): a case with bolts and grout is red in rule B, so the bolts case uses a cast plate only (HANDOFF).
+- **Status: ✓ (2026-12-03 08:30)** CI 47061722386 on e5ea264 (T1042V1 / T1042V2 to the end, models saved, rule B 0 on both),
+  docs/steel/parity/t1042_v1.png, t1042_v2.png (video 2 against the 1080p frame 9:58); app = web (5 new cases); full suite: baseline only;
+  R13 unchanged.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 ## T1014 · Stiffened base plate (1014) (main session, 2026-12-03; Group 2, Base plates)

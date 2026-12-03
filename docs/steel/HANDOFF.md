@@ -108,6 +108,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
 - **T71 ✓** (PR #23, Group 2 Base plates first): U.S. Base plate connection (71), two videos; column on a beam (new generator `web/v70/t71.js`, `FamT71.kt`). Next: T1004, then T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1042** (Group 2 Base plates): Base plate (1042) two-video test; the Bolts tab grid on 1042 / 1004, rods deleted by number (C01 / C16 kept). Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
+- **T1042 ✓** (Group 2 Base plates): Base plate (1042), two videos; Tekla's Bolts tab grid on 1042 / 1004 (only when `bnx` is set: R13 untouched), rods deleted by index; video 2 read at 1080p. Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1014 ✓** (PR #24, Group 2 Base plates): Stiffened base plate (1014), two videos; web stiffeners / chair plates / flange plates 4 pcs, the bolt grid (`web/v70/t1014.js`, `FamBP.bp1014`). Next: T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T103 ✓** (PR #21, Group 2 first): Shear plate (103): one video, no help page; plate between the beam flanges less the clearances, first bolt from the column centre line. Next: Group 2 Base plates in catalog order.
 - **Group 2 screening (2026-12-03 02:20, vsearch: YouTube + Bilibili + tekla.com, no Scrape.do key here):** with a video naming the
