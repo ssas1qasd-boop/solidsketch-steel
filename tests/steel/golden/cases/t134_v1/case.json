@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T134",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "dft": 11.1,
+    "dfw": 165.1,
+    "e": 50.8,
+    "eh": 38.1,
+    "fbolt": 20,
+    "fe": 38.1,
+    "fg": 101.6,
+    "fng": 2,
+    "fnr": 3,
+    "fsp": "76.2",
+    "fx": 50.8,
+    "gap": 12.7,
+    "pitch": 76.2,
+    "posV": 0,
+    "refV": "Middle",
+    "rows": 3,
+    "stt1": 6.4,
+    "stt2": 6.4,
+    "stt3": 6.4,
+    "stt4": 6.4,
+    "tfp": 12.7,
+    "tfpl": 12.7
+   }
+  ]
+ ],
+ "description": "Video 1 (Jp5LKPvpeoM, Gani sk, \"Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection\", imperial): a W beam between two W columns, at the column flanges (1:00); Picture cut 1/2\" (2:30); Flange Pl upper / lower 1/2\" (6:30); the deck fill 7/16 x 6 1/2 (the shim on the top flange, 2:30); Stiffeners Top / Bottom NS / FS 1/4\" (9:00); Shear Blt 3/4\", 3 rows at 3\", 2\" edges, Middle, 1 1/2\" horizontal (5:30); Flange Blt 3/4\", 2 across at 4\", 1 1/2\" edges, 3 along (7:30). Profiles not legible (W16 beam): IPE400 into an HEB300 here, bolts M20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEB300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t134_v1",
+ "pageErrors": []
+}

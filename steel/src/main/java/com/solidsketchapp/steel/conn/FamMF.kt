@@ -21,6 +21,7 @@ object FamMF {
     private val BOLT_KEYS = listOf("ba_b", "ba_n", "ba_w", "bdel", "bdir", "blen", "htype", "sl1", "sl2", "srot", "stag", "tol")
 
     fun gen(x: FamCtx) {
+        if (FamT134.applies(x)) { FamT134.gen(x); return }   // v70 T134 (web/v70/t134.js): Tekla's Bolted moment connection (134)
         val b = x.b ?: throw IllegalStateException("not built"); val bId = x.bId!!
         // FAM.ST(Object.assign({}, X, { q: Object.assign({}, FAM_DEF.ST, { t, gap, bolt: q.bolt <= 24 ? q.bolt : 20, grade: '8.8', colstiff: 0 }) }))
         run {

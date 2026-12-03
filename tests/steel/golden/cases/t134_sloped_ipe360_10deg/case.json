@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T134",
+   [
+    0,
+    1
+   ],
+   {
+    "fnr": 4,
+    "fsp": "80"
+   }
+  ]
+ ],
+ "description": "IPE360 rafter rising 10 deg from an HEB320 column flange: the plates follow the beam and end on the column face, 4 x 2 flange bolts at 80.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEB320",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t134_sloped_ipe360_10deg",
+ "pageErrors": []
+}

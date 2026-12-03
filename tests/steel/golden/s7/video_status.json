@@ -1286,6 +1286,85 @@
     "noWarning": "Tekla shows a \"... is too small\" line at 01:10 (before the values were set)"
    }
   },
+  "t134_v1": {
+   "k": "T134",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEB300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "fbolt": 20,
+    "gap": 12.7,
+    "tfp": 12.7,
+    "tfpl": 12.7,
+    "dft": 11.1,
+    "dfw": 165.1,
+    "stt1": 6.4,
+    "stt2": 6.4,
+    "stt3": 6.4,
+    "stt4": 6.4,
+    "rows": 3,
+    "pitch": 76.2,
+    "e": 50.8,
+    "refV": "Middle",
+    "posV": 0,
+    "eh": 38.1,
+    "fng": 2,
+    "fg": 101.6,
+    "fe": 38.1,
+    "fx": 50.8,
+    "fnr": 3,
+    "fsp": "76.2"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t14_v1": {
    "k": "T14",
    "members": [

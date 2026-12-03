@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T134",
+   [
+    0,
+    1
+   ],
+   {
+    "fg": 120,
+    "fnr": 2,
+    "fsp": "90",
+    "sgap2": 0,
+    "sor": "perp",
+    "ssh": "gap",
+    "stb1": 100,
+    "stb4": 100,
+    "stt1": 12,
+    "stt2": 15,
+    "stt3": 15,
+    "stt4": 12
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: stiffeners typed in (Top NS / FS 12 x 100, Bottom 15), with a gap for the web rounding (and none to the flanges), perpendicular to the main part, flange bolts 2 along at 90, gauge 120.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEB300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t134_help_stiffener_sizes",
+ "pageErrors": []
+}

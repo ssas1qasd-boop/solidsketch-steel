@@ -323,7 +323,7 @@ object Fam {
 
     /** ST · shear tabs (v40 L14939, the live definition): a tab on the main part, bolted through the secondary's web. */
     // v70 T103: the half-space beyond the main part's face (offset along its normal), into the main part
-    private fun face103(j: Joints.Joint, n: D3, off: Double): List<Mesh> { val pf = j.pc.add(n, (if (j.flange) j.m.h / 2 else j.m.tw / 2) + off); val nn = -n; val ax = ((if (abs(nn.z) < 0.9) D3.Z else D3(1.0, 0.0, 0.0)) cross nn).normalize(); val ay = nn cross ax
+    internal fun face103(j: Joints.Joint, n: D3, off: Double): List<Mesh> { val pf = j.pc.add(n, (if (j.flange) j.m.h / 2 else j.m.tw / 2) + off); val nn = -n; val ax = ((if (abs(nn.z) < 0.9) D3.Z else D3(1.0, 0.0, 0.0)) cross nn).normalize(); val ay = nn cross ax
         return listOf(Joints.box3(pf, ax, ay, -20000.0, 20000.0, -20000.0, 20000.0, 0.0, 20000.0)) }
     fun st(x: FamCtx) {
         if (FamT129.applies(x) && FamT129.gen(x)) return   // v70 T129: Tekla's full depth shear tab (web web/v70/t129.js)
@@ -422,7 +422,7 @@ object Fam {
      * less than the root radius), near side = the secondary's side, K preparation (45 deg, t / 3 from each face) on the web and flange
      * edges. Returns, per level, how far along the secondary the near side stiffener's outer edge reaches (for the flange strip).
      */
-    private fun colStiff186(x: FamCtx, bm: JsonObject, dry: Boolean): Map<String, Double> {
+    internal fun colStiff186(x: FamCtx, bm: JsonObject, dry: Boolean): Map<String, Double> {
         val j = Joints.joint(x.a, bm, x.profiles); val bp = j.b; val m = j.m
         fun num(k: String, d: Double): Double { val v = optNum(x, k); return if (v.isFinite()) v else d }
         val o = j.e.add(j.x, j.xFace); val hb = bp.h / 2
