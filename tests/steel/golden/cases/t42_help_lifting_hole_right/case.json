@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "ld": 50,
+    "lift": "yes",
+    "lx": 40,
+    "ly": 80,
+    "wnS": 3,
+    "wpS": "70",
+    "wside": "Right"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Parameters \"Lifting hole is created\" (diameter 50, 40 off the centre line, 80 from the plate end) and \"Right side web plate is created\".",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t42_help_lifting_hole_right",
+ "pageErrors": []
+}

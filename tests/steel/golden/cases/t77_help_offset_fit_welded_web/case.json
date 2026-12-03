@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "gap": 10,
+    "gapt": "offsetS",
+    "watt": "welded",
+    "wside": "Front"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Picture gap 10 \"Offset fit: only the secondary part is cut\"; Parameters \"Web plates are welded/bolted\" (welded to the main part, bolted to the secondary); web plates on the front side only.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t77_help_offset_fit_welded_web",
+ "pageErrors": []
+}

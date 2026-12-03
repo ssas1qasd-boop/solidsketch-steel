@@ -475,6 +475,70 @@ goldens, the report). Never sit idle waiting for CI.
   and Chinese names finds no video that opens these components (T26: one MEP pipe-sleeve hit). No frames spent.
 - **Status:** BLOCKED; v69's builds stay. Picked up again if the owner sends a video.
 
+## T14j · Joining plates (14): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `QHVImAx8X1k` (Tritio Darma, "Tekla Structure 2021 - Component Joining Plates (14)", 14:54, mm): two beams end to end;
+  Picture the secondary end plate upper edge -50; Bolts M12, 3 at 50 vertical with edge 50, 2 at 150 across; the end plate drawing 8 thick,
+  200 x 220, 6 holes 60 / 50 / 50 / 60 by 25 / 150 / 25. Bright Data 720p frames, 5 (VIDEO_1.txt). Other candidates not framed; help page
+  help_14_2025.txt. No Gemini.
+- **Built** (`web/v70/t14j.js`, app `FamT14j.kt` via FamSP): v69's two end plates (section + 10, rows spread between the flanges) kept for
+  T14js saved before v70. v70: two end plates sized by the Picture edges (above / below / sides; blank: the section), one bolt group through
+  both (Bolts tab: rows / spacing / edges vertically, columns / spacing horizontally, from Top / Middle / Below), fitting plates 1-3 between
+  the end plates, stiffeners (size, edge inclination) on both beams. New components get `t14j: 1`.
+- **Cases:** t14j_std_ipe400, t14j_odd_heb300_column, t14j_sloped_ipe360_10deg, t14j_v1; help page only, not in the videos:
+  t14j_help_fitting_plates, t14j_help_stiffeners_extended, t14j_help_different_depths. Rule B 0 on all, app = web (S7T144Test).
+- **Decisions (owner may change, HANDOFF):** (1) only new T14js; (2) profile not legible: HEA320; (3) one video + the help page.
+- **Not built (recorded):** ear plates, finger shim plates, place plates centred, staggering of bolts.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T33t / T42 / T77 (PR #39).
+
+## T33t · Tab plate (33): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `l-pXMyTGMOc` (MJQ Machinery, "Tekla2021/How to create Tab plate(33) connection", 8:32, mm): two ISMB250 beams end to end;
+  the target drawing PL12*120, 4 holes D18; Bolts M16 tolerance 2, vertical Middle, edges 25 / 25, 2 at 70; horizontal 45 from the main
+  part end, edge 35, 2 at 60; the model 145 / 60 / 35 along. Bright Data 720p frames, 5 + 5 (VIDEO_1.txt). No Gemini.
+- **Built** (`web/v70/t33t.js`, app `FamT33t.kt` via FamSP): v69's 'tab' plate kept for old T33ts. v70: one plate welded to the main part
+  web and bolted to the secondary web, on the Right / Left / Middle (plates on both sides), clear of the thicker web; its height from the
+  Picture extensions, else the bolt edges, else the flange + root + 5; Bolts tab from the main part's end (horizontal position, edge, columns
+  / spacing; vertical reference Top / Middle / Below, rows / spacing / edges). New components get `t33t: 1`.
+- **Cases:** t33t_std_ipe300, t33t_odd_heb300_column, t33t_sloped_ipe360_10deg, t33t_v1 (IPE240: plate 240 x 120 as the drawing);
+  help page only, not in the videos: t33t_help_middle_both_sides, t33t_help_left_picture, t33t_help_different_depths. Rule B 0 on all,
+  app = web.
+- **Decisions (owner may change, HANDOFF):** (1) only new T33ts; (2) ISMB250 not in the catalog: IPE240; (3) plate 12 and main side 100
+  from the drawing (Picture / Parts not framed); (4) one video + the help page.
+- **Not built (recorded):** ear bolts, ear plate creation, gap size, galvanizing holes, staggering of bolts.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T42 / T77 (PR #39).
+
+## T42 · Column splice (42): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `ew1yPX1F9M4` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT COLUMN SPLICE (42)", 13:54, mm): two H-300x150 columns
+  split at the joint; gap 20, web plates 300 on each part; flange plates 15 x 150 x 800; web plates 15 x 280 (typed into t / b swapped);
+  Web bolts M20 tolerance 5, 2 at 150 across, 2 at 100 (main) / 3 at 100 (secondary); Flange bolts M20, 2 at 80 across, 2 at 300 along.
+  Bright Data 720p frames, 5 + 5 (VIDEO_1.txt). No Gemini.
+- **Built** (`web/v70/t42.js`, app `FamT42.kt` via FamSP): v69's 'cover' plates kept for old T42s. v70: web plates on both sides (or Right /
+  Left), flange plates on the outer faces, each bolted to both parts (Web / Flange bolts: across, and along each part from the joint; blank
+  secondary values follow the main part), shim plates where the depths differ (Picture shim thickness, blank: the difference), the lifting
+  hole through the web plates. New components get `t42: 1`.
+- **Cases:** t42_std_heb300_column, t42_odd_ipe360_beam, t42_sloped_ipe400_10deg, t42_v1 (IPE360); help page only, not in the videos:
+  t42_help_shims_different_depths, t42_help_lifting_hole_right, t42_help_picture_lengths_shim. Rule B 0 on all, app = web.
+- **Decisions (owner may change, HANDOFF):** (1) only new T42s; (2) web plate t / b read as 15 x 280 (typed swapped in the video);
+  (3) H-300x150 not in the catalog and too tight for the 280 plate: IPE360; (4) one video + the help page.
+- **Not built (recorded):** staggering of bolts, workshop bolts, loose parts / splice plate assemblies.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T77 (PR #39).
+
+## T77 · Splice connection (77): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `QSZ4cPNItjM` (MJQ Machinery, "Tekla2021/How to create 77 splice connection", 10:30, mm): two ISMB300 beams end to end;
+  external / internal flange plates 10 top and bottom, web plates both sides; Web bolts M20 tolerance 2, 3 at 85 with edge 50, 50 / 3 at 85 /
+  50 along each part; Flange bolts M20, gauge 75, edge 45, 1 per side, 50 / 3 at 85 / 50 along. Bright Data 720p frames, 5 + 5
+  (VIDEO_1.txt). No Gemini.
+- **Built** (`web/v70/t77.js`, app `FamT77.kt` via FamSP): v69's build kept for old T77s. v70: external and internal flange plates top and
+  bottom (thickness 0 = none; one continuous internal plate when the inner faces align), web plates on both / front / back sides, flange and
+  web spacers where the parts differ, web and flange bolts along each part from the joint, gap types (centre / offset fit S / M), bolted or
+  welded flanges and web, the lifting hole on the S or M side. New components get `t77: 1`.
+- **Cases:** t77_std_ipe400, t77_odd_heb300_column, t77_sloped_ipe360_10deg, t77_v1 (IPE360); help page only, not in the videos:
+  t77_help_offset_fit_welded_web, t77_help_welded_flanges_lifting_hole, t77_help_spacers_different_parts. Rule B 0 on all, app = web.
+- **Decisions (owner may change, HANDOFF):** (1) only new T77s; (2) ISMB300 not in the catalog: IPE360; (3) the web bolts' vertical position
+  100 is built as an offset from the web centre line (the model at 9:00 shows the group centred); (4) the video's 75 gauge leaves the internal
+  plates' bolts 14 mm from the inner edge on IPE360 (an edge warning; 19.75 on ISMB300): kept as typed; (5) one video + the help page.
+- **Not built (recorded):** deck plates, web connection as profiles, staggering of bolts, bolt offset / bolting direction.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T42 (PR #39).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

@@ -1,0 +1,92 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "fbolt": 20,
+    "fe": 45,
+    "feM": 50,
+    "feS": 50,
+    "fg": 75,
+    "fn": 1,
+    "fnM": 3,
+    "fnS": 3,
+    "foM": 50,
+    "foS": 50,
+    "fpM": "85",
+    "fpS": "85",
+    "gap": 5,
+    "tbe": 10,
+    "tbi": 10,
+    "tol": 2,
+    "tte": 10,
+    "tti": 10,
+    "weM": 50,
+    "weS": 50,
+    "wev": 50,
+    "wnM": 3,
+    "wnS": 3,
+    "wnr": 3,
+    "woM": 50,
+    "woS": 50,
+    "wpM": "85",
+    "wpS": "85",
+    "wpr": "85"
+   }
+  ]
+ ],
+ "description": "Video 1 (QSZ4cPNItjM, MJQ Machinery, \"Tekla2021/How to create 77 splice connection\", mm): two ISMB300 beams end to end (1:15); Parts top / bottom external and internal flange plates 10 (3:20); Web bolts M20 tolerance 2, 3 at 85 vertical with edge 50, 50 / 3 at 85 / 50 along each part (6:00, the model 9:00: 50 / 85 / 85 / 320 and 50 / 85 / 85 / 50); Flange bolts M20 tolerance 2, gauge 75, edge 45, 1 per side, 50 / 3 at 85 / 50 along each part (8:00). ISMB300 is not in the catalog, and its root radius leaves under 270 for the web plate: IPE360 here.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t77_v1",
+ "pageErrors": []
+}

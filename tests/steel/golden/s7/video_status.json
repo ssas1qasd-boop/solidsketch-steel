@@ -2293,6 +2293,77 @@
     "noWarning": "No warning read"
    }
   },
+  "t14j_v1": {
+   "k": "T14j",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "HEA320",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "HEA320",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "tp": 8,
+    "epb": 200,
+    "eph": 220,
+    "ext": -50,
+    "bolt": 12,
+    "rows": 3,
+    "pitches": "50",
+    "cols": 2,
+    "pitchH": "150",
+    "refV": "Middle",
+    "posV": 0,
+    "refH": "Middle",
+    "posH": 0
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t184_v1": {
    "k": "T184",
    "members": [
@@ -3281,6 +3352,78 @@
     "symbol": "green (01:41 read; the final frames show the selected tee)"
    }
   },
+  "t33t_v1": {
+   "k": "T33t",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE240",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE240",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "tp": 12,
+    "w1": 100,
+    "bolt": 16,
+    "tol": 2,
+    "rows": 2,
+    "pitches": "70",
+    "e": 25,
+    "eb": 25,
+    "refV": "Middle",
+    "posV": 0,
+    "cols": 2,
+    "pitchH": "60",
+    "posH": 45,
+    "eh": 35
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t34_v1": {
    "k": "T34",
    "members": [
@@ -3921,6 +4064,81 @@
     "symbol": "green"
    }
   },
+  "t42_v1": {
+   "k": "T42",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "IPE360",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       4000
+      ]
+     }
+    ],
+    [
+     "COLUMN",
+     {
+      "prof": "IPE360",
+      "p1": [
+       0,
+       0,
+       4000
+      ],
+      "p2": [
+       0,
+       0,
+       8000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "gap": 20,
+    "lw1": 300,
+    "lw2": 300,
+    "twp": 15,
+    "bwp": 280,
+    "tfp": 15,
+    "bfp": 150,
+    "hfp": 800,
+    "bolt": 20,
+    "tol": 5,
+    "wnc": 2,
+    "wph": "150",
+    "wnM": 2,
+    "wpM": "100",
+    "wnS": 3,
+    "wpS": "100",
+    "fbolt": 20,
+    "fnc": 2,
+    "fph": "80",
+    "fnM": 2,
+    "fpM": "300",
+    "fnS": 2,
+    "fpS": "300"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    4000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [
@@ -4361,6 +4579,99 @@
     "expect": [],
     "symbol": "green (7:18)",
     "noWarning": "No warning in the frames"
+   }
+  },
+  "t77_v1": {
+   "k": "T77",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE360",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE360",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "gap": 5,
+    "tte": 10,
+    "tti": 10,
+    "tbe": 10,
+    "tbi": 10,
+    "bolt": 20,
+    "tol": 2,
+    "wev": 50,
+    "wnr": 3,
+    "wpr": "85",
+    "weM": 50,
+    "woM": 50,
+    "wnM": 3,
+    "wpM": "85",
+    "weS": 50,
+    "woS": 50,
+    "wnS": 3,
+    "wpS": "85",
+    "fbolt": 20,
+    "fg": 75,
+    "fe": 45,
+    "fn": 1,
+    "feM": 50,
+    "foM": 50,
+    "fnM": 3,
+    "fpM": "85",
+    "feS": 50,
+    "foS": 50,
+    "fnS": 3,
+    "fpS": "85"
+   },
+   "ok": true,
+   "status": 2,
+   "msgs": [
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)"
+   ],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
    }
   },
   "tcap_v1": {

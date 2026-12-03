@@ -177,6 +177,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   inside the tube walls and the end plate. (3) Splice / connection plates 10, end plate 20 (v69). (4) Bolt defaults 2 x 2 M20 (50 from the
   joint, 70 along, 100 across, 40 edges). (5) Plates as wide as the bolts across plus their edges, at least the tube. (6) Tube not legible:
   SHS400x400x12.5. (7) One video + the help page. Not built: end plate chamfers, staggering, slotted holes, the Analysis tab.
+- **T14j / T33t / T42 / T77, 2026-12-03 (decisions made here, owner rule "never stop"):** only new components (`t14j` / `t33t` / `t42` /
+  `t77: 1`), v69's builds kept for saved ones. Profiles not in the catalog replaced: T14j HEA320 (not legible), T33t IPE240 (ISMB250), T42
+  IPE360 (H-300x150 too tight for the 280 web plate), T77 IPE360 (ISMB300). T33t plate 12 / main side 100 from the target drawing. T42 web
+  plate read as 15 x 280 (typed swapped). T77 web bolt position 100 as an offset from the web centre line; the 75 gauge's edge warning on the
+  internal plates kept. Each: one video + the help page.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

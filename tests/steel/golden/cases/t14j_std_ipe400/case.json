@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Two IPE400 beams end to end, Joining plates (14) with the v70 defaults: end plates 20, 10 beyond both flanges, the beam width; 4 rows (by the depth) at 70 x 2 at 90 M20, centred.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14j_std_ipe400",
+ "pageErrors": []
+}

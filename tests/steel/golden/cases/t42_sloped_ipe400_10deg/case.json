@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "fpM": "100",
+    "gap": 5,
+    "wnM": 3,
+    "wpM": "80"
+   }
+  ]
+ ],
+ "description": "An IPE400 rafter rising 10 deg, spliced mid-span: the plates square to the rafter, gap 5, web bolts 3 at 80, flange bolts 2 at 100.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t42_sloped_ipe400_10deg",
+ "pageErrors": []
+}

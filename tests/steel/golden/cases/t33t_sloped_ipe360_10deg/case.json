@@ -1,0 +1,69 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T33t",
+   [
+    0,
+    1
+   ],
+   {
+    "cols": 2,
+    "e": 40,
+    "pitchH": "70",
+    "pitches": "80",
+    "posV": 70,
+    "refV": "Top",
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "An IPE360 rafter rising 10 deg, spliced mid-span: the plate square to the rafter, 3 rows at 80 from the Top 70, 2 columns at 70.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t33t_sloped_ipe360_10deg",
+ "pageErrors": []
+}

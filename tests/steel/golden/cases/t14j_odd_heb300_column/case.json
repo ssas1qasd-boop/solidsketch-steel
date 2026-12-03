@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "ext": 0,
+    "extb": 0,
+    "pitchH": "160",
+    "pitches": "80",
+    "rows": 3,
+    "tp": 25
+   }
+  ]
+ ],
+ "description": "An HEB300 column spliced at +4000: end plates 25 flush with the flanges (edges 0), 3 rows at 80 x 2 at 160 M24.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t14j_odd_heb300_column",
+ "pageErrors": []
+}

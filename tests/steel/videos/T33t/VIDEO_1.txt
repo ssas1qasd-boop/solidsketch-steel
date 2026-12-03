@@ -1,0 +1,15 @@
+T33t · Tab plate (33) · video 1
+URL: https://www.youtube.com/watch?v=l-pXMyTGMOc (MJQ Machinery, "Tekla2021/How to create Tab plate(33) connection in telugu tutorial-18", 8:32, mm, Tekla 2021)
+Read: Bright Data 720p frames 1:30 3:00 4:30 6:00 7:50 and 3:45 5:00 5:20 5:40 6:40 (TIMES ledger 19:19, 19:22). No Gemini.
+Members (1:30): BEAM ISMB250, Top / Middle / Front, 6000 long, split at the joint (3:00: two beams end to end, the symbol on the joint).
+Parameters (3:45): the plate on one side of the secondary web (the picture: the plate right of the web).
+Target drawing (4:30, 5:00, "15 - STANDARD.pdf"): PL12*120, 4*D18; along: 100 (plate edge to the main part end) / 45 (to the first bolt) /
+  60 / 35; vertical: 65 from the top, 25 / 70 / 25.
+Bolts (5:20 blank, 5:40 edges 25 / 25, 6:00 2 at 70, 6:40): M16, standard Default, tolerance 2.00, thread in mat Yes, Site; vertical
+  Middle, edges 25.00 / 25.00, 2 at 70.00; horizontal: 45.00 from the main part end, edge 35.00, 2 at 60.00; hole type Slotted with 0 / 0
+  (round holes).
+Model (7:50, front view): 145.00 (plate edge to the first bolt) / 60.00 / 35.00 along; 25.00 / 70.00 / 25.00 vertical.
+Picture and Parts tabs not framed: the main side 100 and the plate 12 come from the drawing (Tekla's defaults: the main side as the
+  secondary side, thickness half the bolt diameter).
+ISMB250 is not in the catalog: IPE240 in the case (h 240, b 120).
+Other candidate: dyeAEpY8cYI (Gani sk, "Tekla 2021 Tutorial 24 | Connection with Example"): not framed (one video + Tekla's help page).

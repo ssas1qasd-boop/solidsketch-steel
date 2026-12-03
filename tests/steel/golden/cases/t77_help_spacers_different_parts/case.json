@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "wnr": 2,
+    "wpr": "85"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: HEB300 main, HEA300 secondary (centred): flange spacers 5 on the secondary flanges under the external plates, web spacers 1.25 on the thinner web, separate internal plates on each part.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "HEB300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t77_help_spacers_different_parts",
+ "pageErrors": []
+}

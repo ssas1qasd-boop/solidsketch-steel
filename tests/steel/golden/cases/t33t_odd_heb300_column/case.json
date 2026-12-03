@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T33t",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "cols": 2,
+    "e": 40,
+    "eh": 50,
+    "pitchH": "70",
+    "pitches": "60",
+    "rows": 3,
+    "tp": 15
+   }
+  ]
+ ],
+ "description": "An HEB300 column spliced at +4000 (webs in one plane): plate 15, 3 rows at 60 x 2 columns at 70, M24, edges 40 (the plate 200 between the root radii).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t33t_odd_heb300_column",
+ "pageErrors": []
+}

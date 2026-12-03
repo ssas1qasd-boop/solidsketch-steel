@@ -1,0 +1,17 @@
+T77 · Splice connection (77) · video 1
+URL: https://www.youtube.com/watch?v=QSZ4cPNItjM (MJQ Machinery, "Tekla2021/How to create 77 splice connection in telugu tutorial-17", 10:30, mm, Tekla 2021)
+Read: Bright Data 720p frames 2:00 4:00 6:00 8:00 10:00 and 1:15 2:45 3:20 5:00 9:00 (TIMES ledger 19:46, 19:49). No Gemini.
+Members (1:15): BEAM ISMB300, IS2062, Middle / Top / Front, 6000 long, split at the joint (2:00).
+Default (2:45): external and internal flange plates top and bottom, web plates both sides, all bolted.
+Parts (3:20): Top ext / Top int / Btm ext flange pl 10.00 (Btm int being typed); web plates, spacers blank.
+Web bolts (4:00 the size list, 5:00 M20 tolerance 2.00, 6:00 final): vertical position 100.00, edge 50.00, 3 at 85.00; along the main
+  part 50.00 / 50.00, 3 at 85.00; the secondary the same.
+Flange bolts (8:00): M20 tolerance 2.00, 75.00 (the gauge across the web), edge 45.00, 1 (per side); along each part 50.00 / 50.00,
+  3 at 85.00.
+Model (9:00, the web plate): 50 / 85 / 85 / 50 up; 50 / 85 / 85 / 320 along (the joint 50 + 5 gap + 50 from the third bolt); the whole
+  splice (10:00) with 6 x 2 bolts in each flange plate and 3 x 6 in the web plate.
+The web bolts' vertical position 100 does not fit a 270 plate under a 300 beam measured from the top; the model (9:00) shows the group
+  centred on the web: built centred (the position is an offset from the web centre line).
+ISMB300 is not in the catalog, and its root radius leaves under 270 for the web plate: IPE360 in the case (298.6 clear, b 170).
+Other candidate: I8wTVoEgth0 (Gani sk, "Tekla 2021 Tutorial 25"): not framed (one video + Tekla's help page).
+The internal flange plates get an edge-distance warning (14 mm on IPE360; on the video's ISMB300 it would be 19.75 mm): the video's own 75 gauge with 1 bolt per side puts the bolts that close to the root radius. Kept as typed in the video.

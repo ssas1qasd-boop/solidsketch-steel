@@ -1,0 +1,76 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T33t",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "cols": 2,
+    "e": 25,
+    "eb": 25,
+    "eh": 35,
+    "pitchH": "60",
+    "pitches": "70",
+    "posH": 45,
+    "posV": 0,
+    "refV": "Middle",
+    "rows": 2,
+    "tol": 2,
+    "tp": 12,
+    "w1": 100
+   }
+  ]
+ ],
+ "description": "Video 1 (l-pXMyTGMOc, MJQ Machinery, \"Tekla2021/How to create Tab plate(33) connection\", mm): two ISMB250 beams end to end (1:30); Bolts M16 tolerance 2, 2 vertical at 70, edges 25 / 25, Middle (6:00), 2 horizontal at 60, the first 45 from the main part end, edge 35 (6:40); the target drawing PL12*120, main side 100, 4*D18 (4:30); the model 145 / 60 / 35, 25 / 70 / 25 (7:50). ISMB250 is not in the catalog: IPE240 here.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE240",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE240",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t33t_v1",
+ "pageErrors": []
+}

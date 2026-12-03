@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {
+    "pitchH": "90",
+    "posH": 30,
+    "posV": 50,
+    "refH": "Left",
+    "refV": "Top",
+    "rows": 3
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: parts of different depths (IPE400 main, IPE300 secondary, top flanges level): the main end plate 10 beyond its own flanges, the secondary one by its edges, bolts from the Top 50, Left 30.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14j_help_different_depths",
+ "pageErrors": []
+}

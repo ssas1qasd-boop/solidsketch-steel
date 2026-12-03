@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {
+    "pitches": "75",
+    "posV": 60,
+    "refV": "Top",
+    "rows": 4
+   }
+  ]
+ ],
+ "description": "An IPE360 rafter rising 10 deg, spliced mid-span: plates square to the rafter, 4 rows at 75, bolts from the Top 60.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t14j_sloped_ipe360_10deg",
+ "pageErrors": []
+}

@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "lw1": 250,
+    "lw2": 350,
+    "tsh": 25,
+    "wnS": 3,
+    "wpS": "90"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Picture web plates 250 on the main part, 350 on the secondary; shim plate 25 typed (HEB300 / HEB260: 5 packing on the deeper part too).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB260"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t42_help_picture_lengths_shim",
+ "pageErrors": []
+}

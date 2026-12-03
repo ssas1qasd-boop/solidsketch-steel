@@ -1,0 +1,71 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T33t",
+   [
+    0,
+    1
+   ],
+   {
+    "ext": 30,
+    "extb": 30,
+    "gap": 20,
+    "pitches": "60",
+    "posV": 60,
+    "refV": "Below",
+    "rows": 3,
+    "side": "Left",
+    "w1": 150
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Parameters Left side; Picture 1 = 150 on the main part, 2 = 20 clearance, 3 = 30 from the upper / lower edge; bolts from Below 60.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t33t_help_left_picture",
+ "pageErrors": []
+}

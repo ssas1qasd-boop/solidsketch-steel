@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "fnM": 4,
+    "fpM": "80",
+    "wnr": 2,
+    "wpr": "100"
+   }
+  ]
+ ],
+ "description": "An IPE360 rafter rising 10 deg, spliced mid-span: the plates square to the rafter, web 2 at 100 vertical, flange 4 at 80 along each part.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5529
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5529
+    ],
+    "p2": [
+     6000,
+     0,
+     6058
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t77_sloped_ipe360_10deg",
+ "pageErrors": []
+}

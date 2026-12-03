@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T33t",
+   [
+    0,
+    1
+   ],
+   {
+    "e": 40,
+    "pitches": "100",
+    "posV": 70,
+    "refV": "Top"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: an IPE400 main part and an IPE300 secondary, top flanges level: the plate measured on the secondary part and clear of the thicker main web, 2 rows at 100 from the Top 70.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE300",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t33t_help_different_depths",
+ "pageErrors": []
+}

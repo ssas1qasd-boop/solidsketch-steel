@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "An HEB300 column spliced at +4000, Column splice (42) with the v70 defaults: gap 0, web plates 10 on both sides (190 across the clear web), flange plates 15 x 300, 2 x 2 M20 at 70 on each part (edges 50).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t42_std_heb300_column",
+ "pageErrors": []
+}

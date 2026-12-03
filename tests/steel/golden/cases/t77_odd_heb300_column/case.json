@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "fe": 40,
+    "fg": 100,
+    "fn": 2,
+    "fnM": 2,
+    "fpM": "90",
+    "fpa": "60",
+    "gap": 10,
+    "tbe": 15,
+    "tbi": 12,
+    "tte": 15,
+    "tti": 12,
+    "twp": 12,
+    "wnM": 2,
+    "wnr": 2,
+    "wpM": "90",
+    "wpr": "90"
+   }
+  ]
+ ],
+ "description": "An HEB300 column spliced at +4000: gap 10, flange plates 15 / 12, web plates 12, M24: 2 per side across at 60 (gauge 100, edge 40), 2 at 90 along; web 2 at 90 vertical.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t77_odd_heb300_column",
+ "pageErrors": []
+}
