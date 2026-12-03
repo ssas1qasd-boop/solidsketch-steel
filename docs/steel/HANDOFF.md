@@ -73,6 +73,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T147 ✓** (PR #20): Welded to top flange (147): the ST tab up to the main top flange, chamfered (c147).
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
 - **T103 ✓** (PR #21, Group 2 first): Shear plate (103): one video, no help page; plate between the beam flanges less the clearances, first bolt from the column centre line. Next: Group 2 Base plates in catalog order.
+- **Group 2 screening (2026-12-03 02:20, vsearch: YouTube + Bilibili + tekla.com, no Scrape.do key here):** with a video naming the
+  component: T71 (1), T1014 (5), T1047 (3), T1068 (1), T151 (1), T190 (1), T30 (3), T37 (1), T39 (6), T60 (1); T1004 / T1042 from their R13
+  fixes (C16 / C01). BLOCKED (no video naming it): T55, T1016, T1031, T1044, T1052, T1053, T1066, T7, T8, T12, T28, T36n, T72, T73, T74,
+  T75, T100, T104, T170, T1013, T1040, T1048, T1049 (23). Order of work: T71, T1004, T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T103: owner decision** (one video HOsDhP9gHtg, read; no help page: conn_103_help is Squeezed tube). **Shear tabs and Clip angles: every component with a video is done.** T188 BLOCKED (no 188 video), T3 BLOCKED (no video names Angle cleat (3)); Clip angles left: BLOCKED (T31, T82, T116, T25, T33, T117, T44).
 - **(was) T143 next:** one video (Mpgzpn4P0GE: W16X40, 4 x L4X4X3/8, 4 at 3" both sides) + help conn_143_help; v60v5c8beZs models the joint by hand (not 143). Plan: route T143 through the T141 generator (second secondary, shared primary bolts).
 - **Earlier plan (from 08:00 UTC):** Gemini static reads (time-range clipped) of T141 (OqDUxVPyBg0 whole 5:14, zrVMzn37N9M), T143, T129 (KdLpbvZPCx8, 5D3UFfJ1fLA), then T147 / T184 / T187 / T103; thumbnails as the parity frames where no frame can be taken.

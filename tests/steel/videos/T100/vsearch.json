@@ -1,0 +1,963 @@
+{
+ "component": "T100",
+ "names": [
+  "Column tube seating",
+  "Column tube seating (100)"
+ ],
+ "queries": [
+  "tekla Column tube seating 100",
+  "tekla component 100 Column tube seating"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Column tube seating 100",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Column tube seating 100",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Column tube seating 100",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Column tube seating 100",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla component 100 Column tube seating",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla component 100 Column tube seating",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla component 100 Column tube seating",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla component 100 Column tube seating",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "pJmWOrEGkMY",
+   "url": "https://www.youtube.com/watch?v=pJmWOrEGkMY",
+   "title": "Tekla Structures 2022 Tutorial 3 | Create steel column with example 1",
+   "by": "Gani sk",
+   "len": "9:46",
+   "desc": "Tekla Structures 2022 Tutorial 3 | Create steel column with example 1 GaniSK YouTube Channel Join link: ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mSadxBSb5kM",
+   "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+   "title": "Tekla Structures Tutorial 59 | How to Create Stub Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:35",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 59 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NyfufaaEzxc",
+   "url": "https://www.youtube.com/watch?v=NyfufaaEzxc",
+   "title": "Elearning Course : Seamless Steel Connection in Tekla : From Basics to Complex",
+   "by": "Sriram Santhanam",
+   "len": "3:13",
+   "desc": "Exciting News! Are you ready to take your steel detailing skills to the next level? 🏗️ Join our Tekla Connection Course today ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jch-bVzRPDI",
+   "url": "https://www.youtube.com/watch?v=jch-bVzRPDI",
+   "title": "Tekla-Bolted Gusset [11] Component/ Connection Part-1",
+   "by": "TCBIN",
+   "len": "16:48",
+   "desc": "Connects Braces to a Column Flange using a Gusset plate, which is bolted or welded to the beam or column.",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2Swtn2C7LC4",
+   "url": "https://www.youtube.com/watch?v=2Swtn2C7LC4",
+   "title": "Tekla Structures Tutorial 100 | Horizontal Brace in Tekla",
+   "by": "Gani sk",
+   "len": "9:47",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 100 | Horizontal ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NWpUzqYA26w",
+   "url": "https://www.youtube.com/watch?v=NWpUzqYA26w",
+   "title": "Tekla Structures/Hollow Section Cross Bracing",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "14:02",
+   "desc": "Modelling of cross bracing using circular hollow section by Tekla Structures 2020 with step by step explanation.",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rf0oBDvnNjE",
+   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
+   "title": "How to create End plate 144 connection between column to beam in Tekla",
+   "by": "Gani sk",
+   "len": "14:45",
+   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UUL3zeXX5OE",
+   "url": "https://www.youtube.com/watch?v=UUL3zeXX5OE",
+   "title": "How to create Eaves Haunch connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "19:30",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MWowFxJkzCk",
+   "url": "https://www.youtube.com/watch?v=MWowFxJkzCk",
+   "title": "eSDI - Rotation",
+   "by": "Engsoft100",
+   "len": "2:17",
+   "desc": "Create basic engineering drawings using Tekla #Function 1. Import Staad.Pro create Tekla member with OpenAPI 2.",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dAM0IWOpf6Y",
+   "url": "https://www.youtube.com/watch?v=dAM0IWOpf6Y",
+   "title": "Grasshopper Tekla Drawing : Bolt Plan",
+   "by": "Asha Bim",
+   "len": "2:16",
+   "desc": "Email: lnhhieu91@gmail.com Follow me on facebook : ▻ https://www.facebook.com/lenguyenhoanghieu91 ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "93LBHBWjwrQ",
+   "url": "https://www.youtube.com/watch?v=93LBHBWjwrQ",
+   "title": "Tekla Structures-TRUSS A-100 #4 || BUHUL ATAS",
+   "by": "MRF",
+   "len": "44:12",
+   "desc": "Terimakasih sudah mampir email : contruction.maruf@gmail.com Instagram : https://www.instagram.com/aljugjawy07/ #tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "kD33xyb-qsY",
+   "url": "https://www.youtube.com/watch?v=kD33xyb-qsY",
+   "title": "Tekla Structures Tutorial 105 | Beam to Beam Connection in Tekla",
+   "by": "Gani sk",
+   "len": "4:27",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-yy0sBOGBnw",
+   "url": "https://www.youtube.com/watch?v=-yy0sBOGBnw",
+   "title": "cara membuat custom profile baja di tekla struktur #shorts",
+   "by": "Aan Kurniawan",
+   "len": "1:26",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eRd5W-nUEZ4",
+   "url": "https://www.youtube.com/watch?v=eRd5W-nUEZ4",
+   "title": "Numbering in Tekla Structure",
+   "by": "Tekla Learning House",
+   "len": "6:15",
+   "desc": "It is the best design, analysis and drafting software. Every famous and intelligent steel designer like this software in the world.",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cqAiqih427o",
+   "url": "https://www.youtube.com/watch?v=cqAiqih427o",
+   "title": "HOW TO MODELING HSS BRACING CONNECTION IN TEKLA STRUCTURE Part- 2",
+   "by": "#FACE EDUCATION",
+   "len": "15:26",
+   "desc": "The diagonal bracing members of braced frames are often hollow structural sections (HSS) because of their compression load ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iAdi_x3enPE",
+   "url": "https://www.youtube.com/watch?v=iAdi_x3enPE",
+   "title": "Tekla Structures 2020 – Working with Base points",
+   "by": "Tekla Software",
+   "len": "31:28",
+   "desc": "Let's take a look at how to work more efficiently with base points in Tekla Structures. We'll demonstrate the importing and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F-7qUoOq8tk",
+   "url": "https://www.youtube.com/watch?v=F-7qUoOq8tk",
+   "title": "Create and edit drawing layouts in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "3:39",
+   "desc": "In this video, you will learn how to create drawing layouts in Tekla Structures. A drawing layout defines the tables, paper sizes, ...",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SK4y1K79K",
+   "url": "https://www.bilibili.com/video/BV1SK4y1K79K",
+   "title": "【天线吉他实验室】我最爱的Clean单块平台，性价比爆表的60年代Carlsbro嘉士伯CS60 PA音箱【寻宝记#2】",
+   "by": "SKYline吉他工作室",
+   "len": "12:9",
+   "desc": "今天是第二期的音箱寻宝记，我要为大家介绍和安利一下Carlsbro的CS PA音箱，是我个人最喜欢的首选clean平台音箱。也大量出现在我的以往视频中。这个音箱我想聊很久了，所以希望通过这个视频可以分享给大家我对于这台被埋没的宝藏音箱的一些使用经验。\n\n如果大家本期视频喜欢的话，不要忘记点赞收藏转发三连哦。\n有任何疑问或者感兴趣的话题欢迎弹幕评论给我留言。\n如果对更多吉他相关的视频内容感兴趣的话请记得关注我哦。\n\n感谢大家一路的支持，你们的肯定是我视频创作的动力来源！\n如果你想咨询\n吉他一对一网课\nrea",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14Q4y1C7JM",
+   "url": "https://www.bilibili.com/video/BV14Q4y1C7JM",
+   "title": "Serpent Column - Kathodos (full-album)",
+   "by": "溝呂木介系",
+   "len": "46:24",
+   "desc": "https://m.youtube.com/watch?v=kLQI7Be-kzk\n02.06:33.Kathodos \n03.13:23.Night of Absence \n04.16:22.Dereliction \n05.20:20.Anodos \n06.21:23.Seinsverlassenheit \n07.23:26.Splinters of Departure \n08.26:05. Wind and Fog \n09.29:06.Pathlessness \n10.32:09.Offering o",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1pV411T7UF",
+   "url": "https://www.bilibili.com/video/BV1pV411T7UF",
+   "title": "作曲家的秘密宝藏｜探索 Strezov Sampling 的作曲工具套装",
+   "by": "Native中国",
+   "len": "30:13",
+   "desc": "产品专家 Reuben Cornell 带我们了解 Strezov Sampling 史诗般的合唱、弦乐和打击乐库。\n详细了解每个库，并观看工具的实际操作。\n\n截至7月24日，购买Strezov Sampling的两个捆绑包和两个单独的库可节省高达80%的费用：\nhttps://www.native-instruments.com/zh/specials/komplete/strezov-sampling-offer-2023/",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FY4y147Td",
+   "url": "https://www.bilibili.com/video/BV1FY4y147Td",
+   "title": "vlookup&Column函数嵌套高级操作，一键实现数据批量查询",
+   "by": "Excel函数与vba实例",
+   "len": "10:10",
+   "desc": "vlookup&Column函数嵌套",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18k4y1z7t1",
+   "url": "https://www.bilibili.com/video/BV18k4y1z7t1",
+   "title": "【PVZ2 ECLISE】生存关Survival:Column Chaos最后3Flags全程录像",
+   "by": "某芳香的轮烯",
+   "len": "30:22",
+   "desc": "关卡介绍:本关是ECLISE1.6新出的生存关。这个夜晚关卡几乎集齐了ECLISE中的所有僵尸(除了魔音的几个僵尸和大部分巨人)，和除Escalation外的生存一样，本关的僵尸血量和攻击力会随关卡进度而提升，难度可想而知。不过我们有冬青这个跳出三界之外不在五行之中的植物，这货的属性会和僵尸的血量一起提升，所以自然成为了打生存关的第一选择。另外这关有类似一代排山倒海的特性，所有植物都是一次性种植一整列，但只消耗一棵植物的阳光，不过加长了冷却而且似乎对模仿者无效，但还是让开局大大简化了。\n这个是Column",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1PX4y1M7mB",
+   "url": "https://www.bilibili.com/video/BV1PX4y1M7mB",
+   "title": "METTLER TOLEDO FiveEasy pH meter manual",
+   "by": "立华奏Qfficial",
+   "len": "6:13",
+   "desc": "https://www.youtube.com/watch?v=zwlR53rfoXY\nTake care of your shared lab tools :)\r\nBe nice",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sU4y1y7Dm",
+   "url": "https://www.bilibili.com/video/BV1sU4y1y7Dm",
+   "title": "Data Manipulation- Worksheet Set Column Values to Reference Other Info in Origin",
+   "by": "老衲不是你爸爸",
+   "len": "6:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ay4y1z7uE",
+   "url": "https://www.bilibili.com/video/BV1ay4y1z7uE",
+   "title": "板岩 Slate Digital插件教学 VBC 总线母带压缩效果器 以及 推荐一个使用思路",
+   "by": "音乐的天职",
+   "len": "19:8",
+   "desc": "三个传奇母线压缩器，一个虚拟机架可以加载三个模块\nFG-GREY基于SSL 4000 Buss Compressor，更出色的紧密感和融合感，干净利落的母带压缩，独具个性色彩的声音;\nFG-RED基于Focusrite Red 3，独特, 悦耳的Attack和自动Release，可实现通透有力的声音，Drive让声音更温暖丰满, 清晰有力;\nFG-MU基于Fairchild 670和Manley Vari Mu，声音醇厚, 顺滑, 细腻，卓越的电子管特性，使低频紧密圆润, 中频厚实, 高频开放",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QZ4y1w7Yw",
+   "url": "https://www.bilibili.com/video/BV1QZ4y1w7Yw",
+   "title": "Spinal Column and Coccyx",
+   "by": "RAMmoo",
+   "len": "61:59",
+   "desc": "https://youtu.be/rRh1-xkSU3w",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ZYz4YkEYL",
+   "url": "https://www.bilibili.com/video/BV1ZYz4YkEYL",
+   "title": "复刻ocd单块能打吗？ocd1.4 vs 复刻ocd，顺便带上marshall guv‘nor和crunch box",
+   "by": "结它手KK",
+   "len": "3:16",
+   "desc": "单块：ocd1.4，VIKING ocd，marshall guv‘nor，峰仔crunch box",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1j64y1i7LA",
+   "url": "https://www.bilibili.com/video/BV1j64y1i7LA",
+   "title": "Spin Column Method Nucleic Acid Extraction Process -BioTeke kits",
+   "by": "ReyZhangLei",
+   "len": "6:6",
+   "desc": "Spin Column",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16b4y1z7oi",
+   "url": "https://www.bilibili.com/video/BV16b4y1z7oi",
+   "title": "AUTOTUNE Hardware - - Quick review of the TC Helicon Voicetone C1",
+   "by": "lil4ll",
+   "len": "8:59",
+   "desc": "http://youtube.com/watch?v=1-EgGzMPBWs&t=462s\n现场tune的小伙伴们看过来\n直通的确实analog很正点",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rC4h6tEN8",
+   "url": "https://www.bilibili.com/video/BV1rC4h6tEN8",
+   "title": "死亡金属最著名的三个晶体管箱头音色对比Ampeg vh140c,Marshall 8100,Crate gx130c",
+   "by": "O-S-D-M",
+   "len": "10:49",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cm736DEQG",
+   "url": "https://www.bilibili.com/video/BV1Cm736DEQG",
+   "title": "被无数效果器玩家推崇的HeadRush FRFR-Go，到底有多香？看 Andertons 评测小哥如何评价这款桌面全频神器！",
+   "by": "SAMICK三益电声乐器",
+   "len": "2:32",
+   "desc": "三益SAMICK【中国总代推荐】拒绝舞台箱的笨重，回归卧室纯粹音色！HeadRush FRFR-Go 移动全频吉他音箱，老玩家的退烧选择。",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Q54y1S7gm",
+   "url": "https://www.bilibili.com/video/BV1Q54y1S7gm",
+   "title": "TC Electronic Gauss Demo - 10 Delay Clips",
+   "by": "飞行的虫子",
+   "len": "7:23",
+   "desc": "来源ytb\nTC Electronic Gauss Demo - 10 Delay Clips",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hC4y1B7Kg",
+   "url": "https://www.bilibili.com/video/BV1hC4y1B7Kg",
+   "title": "Tekla节点插件视频教程-ST108&108A圆管柱节点",
+   "by": "Tekla石头哥",
+   "len": "11:57",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12D4y1h7M9",
+   "url": "https://www.bilibili.com/video/BV12D4y1h7M9",
+   "title": "梁梁铰接184号节点",
+   "by": "tekla文远",
+   "len": "12:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HF411d7or",
+   "url": "https://www.bilibili.com/video/BV1HF411d7or",
+   "title": "MESA - TRIPLE CROWN 100 - LOW TUNED DEMO",
+   "by": "刨坑埋了ppk",
+   "len": "14:37",
+   "desc": "youtube\n\n\n► Time Stamps: \n0:00-0:26 intro\n0:26-3:02 demo song\n3:02-7:01 channel 2 no boost \n7:01-8:04 channel 2 boosted \n8:04-12:34 channel 3 no boost\n12:34-14:03 channel 3 boosted \n14:03-end power soak\n► Gear Used:\nGuitar: Solar t1.627+\nCab: Mesa os 4x12",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1n7Ju",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1n7Ju",
+   "title": "KING TONE!清音激励的王者到底是谁？",
+   "by": "适度卷曲",
+   "len": "11:16",
+   "desc": "警告 ，这主要是一期话痨节目，介意的 从6分40秒切入。\n这是我过手的最满意的清音BOOST单块了，无愧于KING TONE的外号。",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Column tube seating 100",
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mLbeTrHMlyk",
+   "url": "https://www.youtube.com/watch?v=mLbeTrHMlyk",
+   "title": "Tekla for Beginner   Bolted Gusset Connection",
+   "by": "Celfrey Salamanes",
+   "len": "8:54",
+   "desc": "Tekla Default component Bolted gusset (11). It's been easy to use. Watch it and practice after.",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BKybFRBQOXY",
+   "url": "https://www.youtube.com/watch?v=BKybFRBQOXY",
+   "title": "STEEL STRUCTURE WORK BY USING TEKLA SOFTWARE",
+   "by": "Kruten Kini",
+   "len": "2:22",
+   "desc": "STEEL STRUCTURE - BASE PLATE, COLUMN, BEAM, BRACE, BOLTED GUSSET, SHEAR PLATE.",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HKUwsH4SL7Y",
+   "url": "https://www.youtube.com/watch?v=HKUwsH4SL7Y",
+   "title": "Tekla Structures Tutorial 83 | How to Create Embed Angle in Tekla",
+   "by": "Gani sk",
+   "len": "8:29",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 83 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4i_64znHDhI",
+   "url": "https://www.youtube.com/watch?v=4i_64znHDhI",
+   "title": "Create sub assembly",
+   "by": "Jamie Durrough",
+   "len": "2:51",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rCj4TLF6fZ0",
+   "url": "https://www.youtube.com/watch?v=rCj4TLF6fZ0",
+   "title": "Steel Structure Project 8 Single Slope Truss in Tekla Structures",
+   "by": "Gani sk",
+   "len": "37:36",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk Steel Structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "a6oobaN_ez4",
+   "url": "https://www.youtube.com/watch?v=a6oobaN_ez4",
+   "title": "Tekla Structures Complete Batch - Day 1 | Start Learning from Scratch",
+   "by": "Unique Civil Academy ",
+   "len": "1:01:51",
+   "desc": "BIM GURUKUL New Batch is going to start soon call seat confirmation call us ♢ ➡Call on: +91 95801 45601 Join the Batch ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wV3Ud9s13NY",
+   "url": "https://www.youtube.com/watch?v=wV3Ud9s13NY",
+   "title": "Complete Guide on How to Install the Latest Tekla Structures Application",
+   "by": "Tritio Darma",
+   "len": "16:52",
+   "desc": "Hello friends, this time I will continue from yesterday's Tekla video. If there are any of you who haven't watched the video ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p5CGX70XKq4",
+   "url": "https://www.youtube.com/watch?v=p5CGX70XKq4",
+   "title": "TUTORIAL TEKLA STRUCTURE 2022 BETON SERI 1",
+   "by": "Software Konstruksi",
+   "len": "19:58",
+   "desc": "Salam Pada Seri ini saya akan membuat video Tutorial Tekla Structure beton mulai dari Settingan Grid, Elevation dan View ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aEYu_c7EQ50",
+   "url": "https://www.youtube.com/watch?v=aEYu_c7EQ50",
+   "title": "structure column drawing basic information | स्ट्रक्चरल कॉलम फेब्रिकेशन ड्राइंग देखना सीखे",
+   "by": "Steel fitter training",
+   "len": "5:28",
+   "desc": "यह वीडियो में बताया गया है स्टील स्ट्रक्चर ड्रॉइंग देखने का तरीका ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "biXupckMOMQ",
+   "url": "https://www.youtube.com/watch?v=biXupckMOMQ",
+   "title": "1 minute to learn Installation of Sandwich Panel",
+   "by": "Canglong Steel Structure",
+   "len": "1:23",
+   "desc": "1 minute to learn how to install wall sandwich panel. Web :https://www.clsteelstructure.com Tel/Whatsapp:008615981850388 ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E7igBEE9o",
+   "url": "https://www.bilibili.com/video/BV1E7igBEE9o",
+   "title": "「花狐翻唱」₊˚⊹ 《Component 1 - Angel》Libera (天使之翼合唱团) | 给法芮尔的歌 | 自用 | 治愈 | 新年快乐",
+   "by": "小花狐啾啾",
+   "len": "5:25",
+   "desc": "于我而言，法芮尔才是我的天使。法芮尔，新年快乐！",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1akcBeQEAg",
+   "url": "https://www.bilibili.com/video/BV1akcBeQEAg",
+   "title": "无法运行游戏the following component(s) are required to run this program Directx runtim",
+   "by": "网络工程师1984",
+   "len": "2:37",
+   "desc": "无法运行游戏the following component(s) are required to run this program：DirectX Runtime",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cr1DzjE6f",
+   "url": "https://www.bilibili.com/video/BV1Cr1DzjE6f",
+   "title": "TEKLA多次出图构件、零件数量核动态核查表",
+   "by": "路人大卫同志",
+   "len": "3:46",
+   "desc": "本EXCEL表格模板功能：\n一，主要是校核TEKLA多次出图后，构件、零件下发数量是否有多发，少发，漏发的现场象，进行动态管理；\n二，可按加工单位、时间等分类汇总；\n有需要的可留言联系，版本最好理EXCEL365",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WP3m6KESC",
+   "url": "https://www.bilibili.com/video/BV1WP3m6KESC",
+   "title": "游戏无法运行，游戏运行错误，异星水域，the following component(s) Microsoft Visual c++ 2015-2022",
+   "by": "网络工程师1984",
+   "len": "2:36",
+   "desc": "游戏无法运行，游戏运行错误，异星水域，the following component(s) are required to run this program;Microsoft Visual c++ 2015-2022 Redistributable",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1m44y1b7YA",
+   "url": "https://www.bilibili.com/video/BV1m44y1b7YA",
+   "title": "UML Component Diagram 今天又是画图的一天，过去了。",
+   "by": "徐绿袖",
+   "len": "0:19",
+   "desc": "UML Component Diagram 是一种特殊的UML图，它具有特殊的用途。它描述了用于实现系统功能的所有单个组件，但不描述系统的功能。它可视化了系统内部的物理组件。组件可以是库、包、文件等。",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV198411D7S8",
+   "url": "https://www.bilibili.com/video/BV198411D7S8",
+   "title": "tekla基础操作：显示过滤",
+   "by": "tekla文远",
+   "len": "4:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Vw411K7z9",
+   "url": "https://www.bilibili.com/video/BV1Vw411K7z9",
+   "title": "LATTICE LCMXO2-256HC-4TG100C QFP-100 1432+ electronic component semiconductor",
+   "by": "智锐宏电子",
+   "len": "1:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zM4y157S6",
+   "url": "https://www.bilibili.com/video/BV1zM4y157S6",
+   "title": "Tekla节点插件视频教程-ST708系杆节点",
+   "by": "Tekla石头哥",
+   "len": "10:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16HHyzaEgJ",
+   "url": "https://www.bilibili.com/video/BV16HHyzaEgJ",
+   "title": "无畏契约进入游戏提示“ The following component(s) are required to run this program:解决方法",
+   "by": "我只是把镰刀",
+   "len": "2:1",
+   "desc": "https://wwtp.lanzoul.com/iI9xI35qbqgd\n密码:6rs8",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kpXRYcEtb",
+   "url": "https://www.bilibili.com/video/BV1kpXRYcEtb",
+   "title": "tekla二开建模插件 检修梯",
+   "by": "黑哥建模助手",
+   "len": "8:35",
+   "desc": "检修梯",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fq4y1D7as",
+   "url": "https://www.bilibili.com/video/BV1Fq4y1D7as",
+   "title": "tekla（xsteel）BIM模型，只有你想不到，没有做不到，还可以做仓储货架模型！！！",
+   "by": "xsteel玩家",
+   "len": "1:18",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17f4y1E7ZT",
+   "url": "https://www.bilibili.com/video/BV17f4y1E7ZT",
+   "title": "【捡单词】Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法【补档】",
+   "by": "KevinChow0412",
+   "len": "1:43",
+   "desc": "https://fanyi.baidu.com/#en/zh/component\n转载自百度翻译（https://fanyi.baidu.com/#en/zh/component），本期视频由UP主“捡单词”制作，我来补档一下。（转载的也能叫补档？）讲的是关于英语单词Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法。（视频有字幕）",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv4y187oE",
+   "url": "https://www.bilibili.com/video/BV1kv4y187oE",
+   "title": "Tekla教学-软件菜单的介绍和一些易出现的问题",
+   "by": "春柳恋秋枫",
+   "len": "38:17",
+   "desc": "针对tekla模型和图纸创建的教学视频",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CD4y1R7wx",
+   "url": "https://www.bilibili.com/video/BV1CD4y1R7wx",
+   "title": "Synopsys Sentaurus TCAD 器件仿真软件使用基本介绍使用1",
+   "by": "摆渡沧桑",
+   "len": "80:3",
+   "desc": "想做Sentaurus TCAD软件使用基本介绍很久了， 但因为由于丢下器件很长时间，已经转做设计很久了，趁着假期，和组内两个新生，又重新拾起之前对器件仿真软件的使用，视频内容介绍基本满足初学者对器件仿真的需求，初学者对软件和学习器件不懂的来说，是一个很好的视频。\nPS：本人之前做的器件仿真，纯理论模型和仿真，无实验。目前已发表论文三篇。毕竟不能忘记老本行，趁着还记得的时候，回忆一波。\n现主要方向为芯片设计方向，主要为计算机体系结构，密码芯片，SoC芯片设计，如外设，总线协议，还有一些算法设计",
+   "names_component": false,
+   "queries": [
+    "tekla component 100 Column tube seating"
+   ]
+  }
+ ]
+}

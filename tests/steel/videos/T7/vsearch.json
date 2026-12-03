@@ -1,0 +1,891 @@
+{
+ "component": "T7",
+ "names": [
+  "Bearing plate",
+  "Bearing plate (7)"
+ ],
+ "queries": [
+  "tekla Bearing plate 7",
+  "tekla component 7 Bearing plate"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Bearing plate 7",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Bearing plate 7",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Bearing plate 7",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Bearing plate 7",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla component 7 Bearing plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla component 7 Bearing plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla component 7 Bearing plate",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla component 7 Bearing plate",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "oB7bzVfTYJ8",
+   "url": "https://www.youtube.com/watch?v=oB7bzVfTYJ8",
+   "title": "Column Base Plate connection. using Tekla Structures. part 1",
+   "by": "Novus Frontier Engineering",
+   "len": "12:30",
+   "desc": "simple steel column base foundation. with anchors in tekla structures.",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AeKdMmqUTls",
+   "url": "https://www.youtube.com/watch?v=AeKdMmqUTls",
+   "title": "Create Wall Bracing In Tekla (Tekla Part 7)",
+   "by": "Dizar Smart",
+   "len": "10:22",
+   "desc": "Create Wall Bracing In Tekla 2016 - 2017. cara membuat wall brashing yang mudah diikuti oleh parah pemula yang baru belajar ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cG9eELy4iA0",
+   "url": "https://www.youtube.com/watch?v=cG9eELy4iA0",
+   "title": "Masonry bearing design (EN1996)",
+   "by": "Tekla Software",
+   "len": "4:06",
+   "desc": "This video demonstrates the Masonry bearing design calculation to the Eurocode. The calculation checks the bearing design of ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7lqakAnZ9Ac",
+   "url": "https://www.youtube.com/watch?v=7lqakAnZ9Ac",
+   "title": "Tekla Structure | Cable or Rod Bracing on Roof in Rafter.",
+   "by": "Tekla Learning House",
+   "len": "11:56",
+   "desc": "Tekla Structure | Cable or Rod Bracing on Roof in Rafter. tekla structure roof bracing cable bracing in tekla structure rod bracing in ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wwBZoy0p4Ek",
+   "url": "https://www.youtube.com/watch?v=wwBZoy0p4Ek",
+   "title": "Tekla Structures Basics - Working with Different Types of Cuts",
+   "by": "Tekla Software",
+   "len": "18:55",
+   "desc": "This video gets back to some basics of working in Tekla Structures. Ever wonder about all the different cut types in Tekla and ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XhdrvXC2l-8",
+   "url": "https://www.youtube.com/watch?v=XhdrvXC2l-8",
+   "title": "Export SAP2000 & Etabs to Tekla Structures.",
+   "by": "Tekla Steel Lab",
+   "len": "7:56",
+   "desc": "Got any questions about Tekla? Drop them in the comments — your question might just inspire my next video! Click the link below ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "juOAoz2LGaE",
+   "url": "https://www.youtube.com/watch?v=juOAoz2LGaE",
+   "title": "True-Shape Plate & Beam Nesting Inside Tekla Structures | PLTNest 1.1",
+   "by": "PLTNest",
+   "len": "4:38",
+   "desc": "PLTNest 1.1 turns plates and profiles from your Tekla Structures model into shop-ready cutting layouts — without leaving Tekla.",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rd1cMOJ_jkE",
+   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
+   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "7:59",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "z94cw6lS3cI",
+   "url": "https://www.youtube.com/watch?v=z94cw6lS3cI",
+   "title": "Tekla Open API: Creating your first Hello World application",
+   "by": "Tekla Software",
+   "len": "4:46",
+   "desc": "Watch the video to learn how to create your first \"Hello World\" application with Tekla Open API and run it in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zVKYDrZKfyQ",
+   "url": "https://www.youtube.com/watch?v=zVKYDrZKfyQ",
+   "title": "How to model Precast panel rebar in Tekla | Concrete Precast Panel reinforcement with Tekla",
+   "by": "IBU Learning",
+   "len": "9:30",
+   "desc": "Tekla Tutorial: Showing the way to create concrete precast panel reinforcement with openings and they way to modify bars dia or ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6eZbnQN1rqU",
+   "url": "https://www.youtube.com/watch?v=6eZbnQN1rqU",
+   "title": "Modelling Tips in Steel Lintel",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "0:26",
+   "desc": "Shorts For further training: https://www.tek1.com.au/category/tekla-tutorials/ https://www.tek1.com.au/category/steel-detailing/ ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tOyY3dZA9po",
+   "url": "https://www.youtube.com/watch?v=tOyY3dZA9po",
+   "title": "Tekla Structures Basic Training (Day 1 AM)",
+   "by": "The How's of Tekla Structures",
+   "len": "1:49:51",
+   "desc": "This video shows how to start using Tekla Structures. This is an actual training session (unedited). 1 of 8 Videos It can be applied ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "kMIjDXFstiw",
+   "url": "https://www.youtube.com/watch?v=kMIjDXFstiw",
+   "title": "تحديثات تكلا ٢٠٢٠ لكورس تكلا خرسانة مستوى مبتدئ وكورس تكلا خرسانة Tips & Tricks 🔥",
+   "by": "Ahmed Tresy",
+   "len": "7:08",
+   "desc": "أخيرا بفضل الله تم الانتهاء من تحديثات تكلا ٢٠٢٠: ١. التحديث الثاني لكورس تكلا خرسانة مستوى مبتدئ ٢. التحديث الاول لكورس تكلا ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "R5Fo8U5eFg8",
+   "url": "https://www.youtube.com/watch?v=R5Fo8U5eFg8",
+   "title": "Farrat Structural Thermal Break Plug-in for Tekla Structures",
+   "by": "Farrat Isolevel",
+   "len": "1:18",
+   "desc": "Introducing the Farrat plug-in tool, available for Tekla Structures. This tool facilitates the efficient design and detailing of Thermal ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QNE1BIc1EQU",
+   "url": "https://www.youtube.com/watch?v=QNE1BIc1EQU",
+   "title": "Tekla Tip #59 - Setting print line weight",
+   "by": "Konia Software Solutions",
+   "len": "1:31",
+   "desc": "FOR MORE INFORMATION PLEASE CONTACT US! COPYRIGHT BY KONIA COMPANY LTD Mobile: +84 906 121 726 Email: ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "PSUAQtolYW4",
+   "url": "https://www.youtube.com/watch?v=PSUAQtolYW4",
+   "title": "Tekla Structures - Sunken Bolts (m096)",
+   "by": "Construsoft CZ&SK",
+   "len": "0:49",
+   "desc": "Zapouštění šroubů nikdy nebylo jednoduší, jako je teď, stačí si vybrat prvky, do kterých chcete šrouby zapustit. V parametrech si ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "V64ogxxUCp0",
+   "url": "https://www.youtube.com/watch?v=V64ogxxUCp0",
+   "title": "Tekla Structure Custom Component Girder Single",
+   "by": "Aji Santiko",
+   "len": "13:12",
+   "desc": "Tekla Structure Version 2018i File Download : https://1drv.ms/u/s!AvFRQQRUeehHhdFHZa0W5Ocl08njHA.",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "j37HZ-937nM",
+   "url": "https://www.youtube.com/watch?v=j37HZ-937nM",
+   "title": "Steel detailing training Session#07 – Anchor Bolts (or) Anchor Rods",
+   "by": "Steel GPT by RK ",
+   "len": "18:06",
+   "desc": "steeldetailing #aisc #structuralsteel #steelconstruction #steelfabrication #engineeringtraining #structuralengineering ...",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SU4y177Cn",
+   "url": "https://www.bilibili.com/video/BV1SU4y177Cn",
+   "title": "Tekla节点插件视频教程-ST505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "7:54",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QL411E7mv",
+   "url": "https://www.bilibili.com/video/BV1QL411E7mv",
+   "title": "Tekla节点插件视频教程-ST809女儿墙檩托",
+   "by": "Tekla石头哥",
+   "len": "2:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1va4y187ni",
+   "url": "https://www.bilibili.com/video/BV1va4y187ni",
+   "title": "重兽测评-BOSS Katana Artist Mk-II Head & Waza 212 Cabinet",
+   "by": "重兽测评",
+   "len": "8:31",
+   "desc": "使用设备：\n声卡：\n          Antelope audio Orion Studio（主）\n          Antelope audio Zen Go (副)\n话筒：\n          Antelope audio Edge Solo/Edge Note\n话放：\n          Neve 511\n          IGS Alter 500(压缩)\n\n感谢朋友们的支持，欢迎三连~ 专业乐器代购: 北京土特产批发 【闲鱼】\n金属吉他教学私信",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z5411g7Yz",
+   "url": "https://www.bilibili.com/video/BV1z5411g7Yz",
+   "title": "重兽测评-BOSS Katana Artist MK2 吉他音箱",
+   "by": "重兽测评",
+   "len": "21:31",
+   "desc": "BOSS Katana 系列的旗舰产品，一款我超级喜欢的音箱。\n\n感谢朋友们的支持，欢迎三连~\n\n拍摄设备：\n声卡：RME UFX+\n软件：Cubase 10 Pro\n拍摄：佳能 M6 Mark II\n收音：Deity V3 Mic Pro\n          Tascam DR-10L\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iT421a7i9",
+   "url": "https://www.bilibili.com/video/BV1iT421a7i9",
+   "title": "Tekla节点插件视频教程-ST408A 支架节点",
+   "by": "Tekla石头哥",
+   "len": "7:56",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1E64y1s79h",
+   "url": "https://www.bilibili.com/video/BV1E64y1s79h",
+   "title": "Tekla节点插件视频教程-ST611A柱端板",
+   "by": "Tekla石头哥",
+   "len": "4:43",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vA411P7ny",
+   "url": "https://www.bilibili.com/video/BV1vA411P7ny",
+   "title": "Tekla节点插件视频-ST709系杆组件",
+   "by": "Tekla石头哥",
+   "len": "2:41",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1X94y137dL",
+   "url": "https://www.bilibili.com/video/BV1X94y137dL",
+   "title": "Tekla节点插件视频教程-ST103梁与柱强轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "18:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gs4y1Q7r3",
+   "url": "https://www.bilibili.com/video/BV1Gs4y1Q7r3",
+   "title": "使用组件创建楼梯_ Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "16:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1me4WzhE9M",
+   "url": "https://www.bilibili.com/video/BV1me4WzhE9M",
+   "title": "Tekla节点插件视频教程-ST712 制动行架",
+   "by": "Tekla石头哥",
+   "len": "11:12",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18L411E7u6",
+   "url": "https://www.bilibili.com/video/BV18L411E7u6",
+   "title": "Tekla节点插件视频教程-ST612门撑节点",
+   "by": "Tekla石头哥",
+   "len": "4:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eR4y1x7Zx",
+   "url": "https://www.bilibili.com/video/BV1eR4y1x7Zx",
+   "title": "【声音极客Test】Bartel Sugarland 12！",
+   "by": "声音极客Leo",
+   "len": "3:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nf4y1V7yd",
+   "url": "https://www.bilibili.com/video/BV1nf4y1V7yd",
+   "title": "Tekla节点插件视频教程-ST702鱼腹式吊车梁",
+   "by": "Tekla石头哥",
+   "len": "3:46",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iU4y147uQ",
+   "url": "https://www.bilibili.com/video/BV1iU4y147uQ",
+   "title": "5.Tekla定尺提料软件_型材目录",
+   "by": "bili_93713581853",
+   "len": "22:10",
+   "desc": "5.Tekla定尺提料软件_型材目录\n网站:www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14e4WzaEXG",
+   "url": "https://www.bilibili.com/video/BV14e4WzaEXG",
+   "title": "Tekla节点插件视频教程-ST713 走道板",
+   "by": "Tekla石头哥",
+   "len": "6:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Bearing plate 7",
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p-4rEEUQQcA",
+   "url": "https://www.youtube.com/watch?v=p-4rEEUQQcA",
+   "title": "Custom Components in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:57",
+   "desc": "In this video we take a beginning look at creating your own custom components in Tekla Structures. There are four \"types\" ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AMG6-7VMmIk",
+   "url": "https://www.youtube.com/watch?v=AMG6-7VMmIk",
+   "title": "Custom Components  - Getting Started with Formulas in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "17:28",
+   "desc": "In this month's tips and tricks we continue with discussing ways to make your custom components more intelligent. We look at ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GdLlQDeu2v8",
+   "url": "https://www.youtube.com/watch?v=GdLlQDeu2v8",
+   "title": "How to create a Grasshopper-powered component for Tekla Structures",
+   "by": "Tekla Software",
+   "len": "6:04",
+   "desc": "This video shows how you can create a Tekla Structures component using visual scripting in Grasshopper, instead of using the ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0VqA5bB0PX8",
+   "url": "https://www.youtube.com/watch?v=0VqA5bB0PX8",
+   "title": "base plate and cap plate",
+   "by": "SetfordOfficial",
+   "len": "0:54",
+   "desc": "www.Structure3D.com.",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XzkNop_f77E",
+   "url": "https://www.youtube.com/watch?v=XzkNop_f77E",
+   "title": "Tekla intelligent 3D modelling software /Reliant institute of Technology",
+   "by": "Reliant Institute of Technology",
+   "len": "4:36",
+   "desc": "Tekla intelligent 3D modelling software helps steel fabricators work more efficiently. Tekla helps at every stage of the process from ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17f4y1E7ZT",
+   "url": "https://www.bilibili.com/video/BV17f4y1E7ZT",
+   "title": "【捡单词】Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法【补档】",
+   "by": "KevinChow0412",
+   "len": "1:43",
+   "desc": "https://fanyi.baidu.com/#en/zh/component\n转载自百度翻译（https://fanyi.baidu.com/#en/zh/component），本期视频由UP主“捡单词”制作，我来补档一下。（转载的也能叫补档？）讲的是关于英语单词Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法。（视频有字幕）",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nN411e7cb",
+   "url": "https://www.bilibili.com/video/BV1nN411e7cb",
+   "title": "2-2、AB16 檩托板节点Z&C",
+   "by": "Tekla插件商店",
+   "len": "47:3",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kG41157bs",
+   "url": "https://www.bilibili.com/video/BV1kG41157bs",
+   "title": "07-节点计算（内置、外挂）",
+   "by": "乘风破浪喽",
+   "len": "14:50",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1At4y1f7J2",
+   "url": "https://www.bilibili.com/video/BV1At4y1f7J2",
+   "title": "knitting chart使用说明01",
+   "by": "七月的豆沙包",
+   "len": "6:12",
+   "desc": "ios系统里面的编织小工具knitting chart简单介绍",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kv4y187oE",
+   "url": "https://www.bilibili.com/video/BV1kv4y187oE",
+   "title": "Tekla教学-软件菜单的介绍和一些易出现的问题",
+   "by": "春柳恋秋枫",
+   "len": "38:17",
+   "desc": "针对tekla模型和图纸创建的教学视频",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mANqzCEbd",
+   "url": "https://www.bilibili.com/video/BV1mANqzCEbd",
+   "title": "tekla含子构件的构件的创建与出图的思路",
+   "by": "龙行雨虎行风-暴风眼",
+   "len": "8:32",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1m44y1b7YA",
+   "url": "https://www.bilibili.com/video/BV1m44y1b7YA",
+   "title": "UML Component Diagram 今天又是画图的一天，过去了。",
+   "by": "徐绿袖",
+   "len": "0:19",
+   "desc": "UML Component Diagram 是一种特殊的UML图，它具有特殊的用途。它描述了用于实现系统功能的所有单个组件，但不描述系统的功能。它可视化了系统内部的物理组件。组件可以是库、包、文件等。",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1i7ZHBYEvQ",
+   "url": "https://www.bilibili.com/video/BV1i7ZHBYEvQ",
+   "title": "【英语六级单词听写】component组成部分",
+   "by": "短视频制作小白",
+   "len": "1:45",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ty4y197ce",
+   "url": "https://www.bilibili.com/video/BV1Ty4y197ce",
+   "title": "【英语专四】近义词辨析：component- composition- factor- ingredient（Test 7）",
+   "by": "莹宝贝想睡个好觉",
+   "len": "0:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ua411H7PQ",
+   "url": "https://www.bilibili.com/video/BV1Ua411H7PQ",
+   "title": "Tekla怎么拆分与合并梁",
+   "by": "闭目鸽",
+   "len": "2:54",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1j2421Z7Tj",
+   "url": "https://www.bilibili.com/video/BV1j2421Z7Tj",
+   "title": "Tekla模型 导入有限元分析软件分析，效率大大提高！！！",
+   "by": "攻城狮是枪迷",
+   "len": "3:50",
+   "desc": "钢结构工程中，复杂节点常需要进行有限元分析，然而有限元建模是工程师的一大难点，本视频通过利用钢结构工程师熟悉的Tekla软件，并借助Tekla插件进行数据转化，实现了Tekla模型到有限元软件的操作，简化了建模流程，提高了分析效率。\n插件下载地址：链接：https://pan.baidu.com/s/1beHy1T0bDBzvchBH_NU68w?pwd=naco 提取码：naco --来自百度网盘超级会员V6的分享",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WP3m6KESC",
+   "url": "https://www.bilibili.com/video/BV1WP3m6KESC",
+   "title": "游戏无法运行，游戏运行错误，异星水域，the following component(s) Microsoft Visual c++ 2015-2022",
+   "by": "网络工程师1984",
+   "len": "2:36",
+   "desc": "游戏无法运行，游戏运行错误，异星水域，the following component(s) are required to run this program;Microsoft Visual c++ 2015-2022 Redistributable",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1akcBeQEAg",
+   "url": "https://www.bilibili.com/video/BV1akcBeQEAg",
+   "title": "无法运行游戏the following component(s) are required to run this program Directx runtim",
+   "by": "网络工程师1984",
+   "len": "2:37",
+   "desc": "无法运行游戏the following component(s) are required to run this program：DirectX Runtime",
+   "names_component": false,
+   "queries": [
+    "tekla component 7 Bearing plate"
+   ]
+  }
+ ]
+}
