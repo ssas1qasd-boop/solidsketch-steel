@@ -8,7 +8,7 @@ name: Emulator UI tests
 on:
   push:
     branches: ['**', '!ci-results']   # every branch but the results branch (each agent runs the full suite on its own branch; concurrency is per branch)
-    paths-ignore: ['docs/**', '**.md', 'tests/steel/ui/compare/**']   # documentation-only pushes do not start a run
+    paths-ignore: ['docs/**', '**.md', 'tests/steel/ui/compare/**', 'tools/video/frames_request.json', '.github/workflows/frames.yml']   # documentation-only pushes do not start a run
   workflow_dispatch:
 
 permissions:

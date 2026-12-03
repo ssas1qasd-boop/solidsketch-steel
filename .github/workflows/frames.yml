@@ -1,0 +1,47 @@
+# Video frames through Bright Data's Browser API (owner 2026-12-03; docs/steel/PARITY.md "Video reading"). The cloud sessions' agent proxy
+# carries no WebSocket upgrades and no non-443 ports, so the Browser API (wss://brd.superproxy.io:9222) is reached from this runner instead.
+# A session asks for frames by pushing tools/video/frames_request.json ({"comp": "T103", "video": "<id>", "t": ["13:34", "13:55"], "q": "hd720"}):
+# this job runs tools/video/bdframe.js and uploads the frames and the ledger row (artifact "frames"); the session adds the row to TIMES.md.
+# Needs the repository secret BRIGHTDATA_API_KEY (never printed).
+name: Video frames
+
+on:
+  push:
+    branches: ['**', '!ci-results']
+    paths: ['tools/video/frames_request.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frames-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Playwright (client only; the browser runs at Bright Data)
+        run: npm install --no-save playwright@1.48.2
+      - name: Frames
+        env:
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+        run: |
+          mkdir -p out
+          R=tools/video/frames_request.json
+          comp=$(node -p "require('./$R').comp"); video=$(node -p "require('./$R').video"); q=$(node -p "require('./$R').q || 'hd720'")
+          ts=$(node -p "require('./$R').t.join(' ')")
+          cp docs/steel/parity/TIMES.md /tmp/TIMES.before.md
+          node tools/video/bdframe.js --comp "$comp" --video "$video" --q "$q" --out out --t $ts 2>&1 | tee out/log.txt
+          diff /tmp/TIMES.before.md docs/steel/parity/TIMES.md | grep '^>' | sed 's/^> //' > out/ledger_row.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frames
+          path: out/
