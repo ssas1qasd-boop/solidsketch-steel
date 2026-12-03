@@ -771,6 +771,10 @@
   // 250, a 32, b 68, no nut, no washer; hooks outward along the plate's X (column depth) or Y; Tekla's rod is an 8-gon swept round the
   // bend in two chords; holes in the base and cast plate are 24-gons of radius d / 2 + 1; the grout (no holes) lies directly under the
   // plate, the margin on every side; the cast plate under the grout. Old models (awith '' / gorder '') are v69's unchanged.
+  for (const k of ['T1042', 'T1004']) { if (CONN[k]) Object.assign(CONN[k].def, { bnx: '', bpx: '', bny: '', bpy: '', bex: 50, bey: 50 }); const T = TKD[k]; if (!T) continue; const bi = T.tabs.findIndex(t => t.name === 'Bolts');
+    T.tabs.splice(bi + 1, 0, { name: 'Bolt grid', pic: 'bolts', dims: [TKF('bnx', 'Lengthwise', { at: [64, 40], ph: 'v69', tip: 'Number of anchors along the column depth (blank = the anchor count and gauges)' }), TKF('bpx', 'spacings', { type: 'list', at: [83, 40], ph: '100', tip: 'Spacings along the column depth, e.g. 127 127' }),
+      TKF('bny', 'Widthwise', { at: [8, 90], tip: 'Number of anchors across the column' }), TKF('bpy', 'spacings', { type: 'list', at: [30, 90], ph: '100', tip: 'Spacings across' }),
+      TKF('bex', 'Edge lengthwise', { at: [8, 66], dv: 50, tip: 'The plate = the grid + 2 x edge' }), TKF('bey', 'Edge widthwise', { at: [30, 66], dv: 50 })] }); }
   for (const k of ['T1042', 'T1004']) if (CONN[k]) Object.assign(CONN[k].def, { awith: '', aL: '', aup: 50, ahr: '', ahw: '', ahdir: 'x', anut: 1, awash: 1, nutL: '', washT: '', gorder: '', castd: '', gslope: '' });
   for (const k of ['T1042', 'T1004']) { const T = TKD[k]; if (!T) continue; const at = T.tabs.find(t => t.name === 'Anchor rods'); if (!at) continue;
     at.groups = (at.groups || []).concat([['Base plate with', [TKF('awith', 'Base plate with', { type: 'sel', dv: '', opts: [tkOpt('', 'Bolts (v69: an anchor bolt group)'), tkOpt('rods', 'Anchor rods (parts: rod, nut, washer, as Tekla)')] })]],
@@ -782,6 +786,14 @@
       ['Grout and cast plate (Tekla)', [TKF('gorder', 'Order under the plate', { type: 'sel', dv: '', opts: [tkOpt('', 'v69: cast plate under the plate, grout under it'), tkOpt('tekla', 'Tekla: grout under the plate, cast plate under the grout')] }),
         TKF('castd', '6 · Distance between the cast plate and the base plate', { ph: 'grout thickness' }),
         TKF('gslope', 'Grouting', { type: 'sel', dv: '', opts: [tkOpt('', 'Without slopes (a box, the margin on every side)'), tkOpt('slope', 'With slopes (the plate size at the top, the margin at the bottom)')] })]]]); }
+  function bpGrid70(q, M, U) {   // Tekla 1042 / 1004 Bolts tab: lengthwise (along the column depth) bnx at the spacing list bpx, widthwise bny at bpy; edges bex / bey
+    const blank = v => v === '' || v === undefined || v === null, num = (v, d) => blank(v) || !isFinite(+v) ? d : +v; if (!(num(q.bnx, 0) >= 1)) return null;
+    const list = (s, n, dflt) => { const out = []; for (const tok of String(blank(s) ? '' : s).trim().split(/[\s,]+/)) { if (!tok) continue; const m = /^(\d+)\*(-?\d+(?:\.\d+)?)$/.exec(tok); if (m) for (let i = 0; i < +m[1]; i++) out.push(+m[2]); else if (isFinite(+tok)) out.push(+tok); }
+      if (!out.length) for (let i = 0; i < n - 1; i++) out.push(dflt); while (out.length < n - 1) out.push(out[out.length - 1]); return out.slice(0, Math.max(0, n - 1)); };
+    const at = sp => { const L = sp.reduce((a, b) => a + b, 0); const r = [-L / 2]; for (const v of sp) r.push(r[r.length - 1] + v); return r; };
+    const xs = at(list(q.bpx, num(q.bnx, 2) | 0, 100)), ys = at(list(q.bpy, Math.max(1, num(q.bny, 2) | 0), 100)), pts = [];
+    for (const x of xs) for (const y of ys) pts.push([x * U, y * U]);
+    return { pts, L: Math.max(xs[xs.length - 1] + num(q.bex, 50), M.h / 2 + 10) * U, W: Math.max(ys[ys.length - 1] + num(q.bey, 50), M.b / 2 + 10) * U }; }
   function bpRod70(top, hd, n, d, L, a, b, U) {   // Tekla hook type 1: an 8-gon (vertices on the bend plane and across it) down from top, bent by a in two chords, b from the axis
     const r = d / 2, w = hd ? new THREE.Vector3().crossVectors(n, hd).normalize() : null, P = [top.clone()];
     const zl = top.clone().addScaledVector(n, -(L - r) * U);   // the hook leg's centre line level (the rod's lowest point is L below the top)
@@ -811,10 +823,12 @@
       const { U, q, A, cut, plate, weld } = X; if (q.awith !== 'rods' && q.gorder !== 'tekla') return bp69(X);
       const M = stMF(A.st); const vert = Math.abs(M.a.z) > 0.8; const round = q.shape === 'round' || M.p.kind === 'O'; if (!vert || round || q.bearing) return bp69(X);
       const low = M.c1.z <= M.c2.z ? M.c1 : M.c2; const n = new THREE.Vector3(0, 0, 1); const Xd = M.eh.clone().addScaledVector(n, -M.eh.dot(n)).normalize(), Yd = new THREE.Vector3().crossVectors(n, Xd);
-      const t = q.t * U, L = (M.h / 2 + q.ext) * U, W = (M.b / 2 + q.side) * U; const O = low.clone();
+      const t = q.t * U; let L = (M.h / 2 + q.ext) * U, W = (M.b / 2 + q.side) * U; const O = low.clone();
+      const grid = bpGrid70(q, M, U); if (grid) { L = grid.L; W = grid.W; }   // v70 T1042 videos: Tekla's Bolts tab grid (counts and spacings, the plate = the grid + 2 x edge)
       cut(A.id, stBox3(O, Xd, Yd, -L * 4, L * 4, -W * 4, W * 4, -1000 * U, t));
       const na = Math.max(2, q.anchors | 0); const ax = (q.gx > 0 ? q.gx / 2 : M.h / 2 + q.ext * 0.55) * U, ay = (q.gy > 0 ? q.gy / 2 : Math.max(M.b / 2 - 40, 50)) * U;
-      const pts = []; if (na === 2) pts.push([0, -ay], [0, ay]); else { for (const sx of [-1, 1]) for (const sy of [-1, 1]) pts.push([sx * ax, sy * ay]); if (na >= 6) pts.push([0, -ay], [0, ay]); if (na >= 8) pts.push([-ax, 0], [ax, 0]); }
+      let pts = []; if (grid) pts = grid.pts; else if (na === 2) pts.push([0, -ay], [0, ay]); else { for (const sx of [-1, 1]) for (const sy of [-1, 1]) pts.push([sx * ax, sy * ay]); if (na >= 6) pts.push([0, -ay], [0, ay]); if (na >= 8) pts.push([-ax, 0], [ax, 0]); }
+      if (grid && q.awith === 'rods') { const del = new Set(String(q.bdel || '').split(/[\s,;]+/).filter(Boolean).map(Number)); pts = pts.filter((p, i) => !del.has(i + 1)); }   // rods are parts, not a bolt group: 'Bolts to delete' here
       const at = p => O.clone().addScaledVector(Xd, p[0]).addScaledVector(Yd, p[1]); const d = +q.bolt || 20, rods = q.awith === 'rods';
       const tol = tkNum(q.tol, d <= 24 ? 2 : 3), hr = (d + tol) / 2; let holes = null;
       let BB = null; if (rods) holes = stUnion(pts.map(p => bpHole70(at(p), n, hr, U)));

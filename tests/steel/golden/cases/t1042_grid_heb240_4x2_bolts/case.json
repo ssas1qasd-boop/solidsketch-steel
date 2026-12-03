@@ -1,0 +1,51 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1042",
+   [
+    0
+   ],
+   {
+    "bnx": 4,
+    "bny": 2,
+    "bolt": 20,
+    "bpx": "100 120 100",
+    "bpy": 160,
+    "cast": 6,
+    "gorder": "tekla",
+    "t": 20
+   }
+  ]
+ ],
+ "description": "HEB240 column, v69 anchor bolts (not rods) on a 4 x 2 grid at 100 120 100 / 160, edges 50, cast plate 6 (no grout: the Tekla-order grout is not drilled for bolts, see HANDOFF).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB240",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1042_grid_heb240_4x2_bolts",
+ "pageErrors": []
+}

@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1042",
+   [
+    0
+   ],
+   {
+    "anut": 1,
+    "awash": 1,
+    "awith": "rods",
+    "bex": 127,
+    "bey": 50.8,
+    "bnx": 3,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 127,
+    "bpy": 127,
+    "gorder": "tekla",
+    "t": 12.7,
+    "tol": 7.9375
+   }
+  ]
+ ],
+ "description": "Video 1 (sOIIUmpj7Mo, Gani sk, \"how to create standard column base plate 1042 in Tekla\", inch): W16X40 column (built-up BI406.4-7.75-177.8-12.83); Parts plate 1/2\" (12.7); Anchor rods ROD1 (1\" -> 24 here), 1\" heavy hex nut, 1\" washer, grout 0; Bolts tolerance 5/16\" (7.9375), lengthwise edge 5\" (127), 3 at 5\" (127), widthwise edges 2\" (50.8), 2 at 5\" (Bright Data 720p frame 5:39; Gemini pass 1).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "BI406.4-7.75-177.8-12.83",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1042_v1",
+ "pageErrors": []
+}
