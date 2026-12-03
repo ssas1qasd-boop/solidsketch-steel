@@ -195,6 +195,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   (5) The rod is not legible: D20. (6) Thread type and assembly / single parts stored only.
 - **T132, T135 BLOCKED (no video), 2026-12-03:** T132's only hit (8ZxAScSxS5U) applies Column splice (42) in its frames; T135 has no hit
   after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
+- **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);
+  T175 and T1054 have no hit. Splices left with a video: T137, T152, T176.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").
