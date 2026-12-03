@@ -458,8 +458,18 @@ goldens, the report). Never sit idle waiting for CI.
   C01 / C16, T1042, T1014 and T71 goldens are byte-identical (only body ids shift in `comp/s8_bp.json`).
 - **Cases** (`tools/golden/cases/t1047.js`): HEA200 defaults, HEB240 3 x 2 without levelling nuts, IPE400 turned 30 deg 3 x 3 less rod 5,
   HEB300 stiffeners 3 6 7 8, t1047_v1, t1047_v2; rule B 0 each. `comp/s8_bp.json` t1047_standard / odd / sloped now get the rods (app = web).
-- **Not built (recorded):** stiffeners 1, 2, 4, 5; key profile, levelling plate, fitting plates (blank in both videos); slotted rod holes
-  (video 2) are round.
+- **Help page only, not in the videos** (owner rule 2026-12-03 "build the missing options"; detail_1047_help; `opt47` / `stf47` in
+  `web/v70/t1047.js`, app `FamBP.opt47` / `stiff47`; every key blank = nothing changes). One golden case each, rule B 0, app = web; the ✓
+  stays on the two video cases:
+  stiffeners 1 2 4 5 at the flange tips (row `st1 / sb1 / sh1`, defaults t = flange, b = to the plate edge, h = 1.75 b) `t1047_help_stiff1245`;
+  top chamfers / weld gap clips `c1w c1h c1k`, `c3w c3h c3k` and offsets `so1..so8` `t1047_help_stiff_chamfer_offset`; shear key
+  (`kprof kL kdz kdx kdy krot`, the grout cut round it) `t1047_help_shear_key`; levelling plate (`lpt lpb lph lpd`, at the grout bottom)
+  `t1047_help_leveling_plate`; shim plates (`shn sht shb shh`, blank = the base plate) with rod holes `t1047_help_shims_holes` and finger
+  slots (`shs fingerh / fingerv`) `t1047_help_shims_finger`; slotted holes (`hty slot`, `slx sly hrot`) `t1047_help_slotted_holes`;
+  oversized holes (`hty over`, `hov`) `t1047_help_oversized_holes`; corner chamfers `cc1..cc4` ('w' or 'w*h') and the grout hole
+  (`ghd ghx ghy`) `t1047_help_chamfers_grout_hole`.
+- **Still not built (recorded, help page unclear without a picture):** mounting grooves, two separate finger plates, tapped / no-hole types,
+  bolt group rotation, plate offsets, eliminate external bolts, extra plates 1 / 2, the levelling nut moved under the shims.
 - **Status: ✓ (2026-12-03 10:45)** CI 47080977463 on 48ce53f (T1047V1 / T1047V2 to the end, models saved, rule B 0 on both),
   docs/steel/parity/t1047_v1.png, t1047_v2.png; app = web (6 cases); full suite: baseline only; R13 and the 1042 / 1004 / 1014 / 71 goldens
   byte-identical (owner check before the merge).

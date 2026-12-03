@@ -68,7 +68,12 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   before the merge, owner request). (2) New components get Tekla's defaults (rods, levelling nut, grout 1 1/2" with slope, 12" grid); the
   three v69 comp goldens of T1047 change with them. (3) The grout is cut round the levelling nut and washer (rule B: otherwise they overlap).
   (4) Video 2's column size is not shown: IPE300; its hooks point across the column (as the 9:16 3D; along X they cross the next rods).
-  (5) ROD3/4 -> M20, D25 -> M24 (the bolt list). (6) Stiffeners 1 2 4 5, key profile, levelling / fitting plates and slotted rod holes not built.
+  (5) ROD3/4 -> M20, D25 -> M24 (the bolt list). (6) Help-page options (owner rule: build them, "help page only, not in the videos"):
+  stiffener numbering 1 +X flange +Y tip, 2 -X +Y, 4 -X -Y, 5 +X -Y (from video 2's 5:05 picture); offsets move a stiffener along its
+  thickness; corner chamfers 1 +X+Y, 2 -X+Y, 3 -X-Y, 4 +X-Y; the shear key is an I outline without root radii (or a b x h box); the shim plates
+  stack down from the base plate and the grout stops at their outline (the levelling nut is not moved: the shim cases turn it off); the
+  levelling plate sits on the foundation at the grout bottom; slots are cut in the base plate only. Mounting grooves, separate finger plates,
+  bolt group rotation, plate offsets, extra plates: not built (recorded in PARITY).
 - **T1014, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) the Tekla stiffeners run only when the new Stiffeners tab type
   `s14` is set; blank keeps v69's 1014 so the 6 s8_bp goldens and R13 are unchanged (a new 1014 from the catalog still opens with v69's
   stiffener choice until s14 is picked). (2) The chair plate's outer face sits at the web stiffener's end (frames 8:40-11:40); with the

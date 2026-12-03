@@ -1,0 +1,52 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bex": 50,
+    "bey": 50,
+    "bnx": 2,
+    "bny": 2,
+    "bolt": 24,
+    "bpx": 450,
+    "bpy": 450,
+    "spos": "1 2 4 5",
+    "t": 25
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEB300, stiffeners 1 2 4 5 with the Tekla defaults (t = the flange 19, out to the plate edge, h = 1.75 b), plate 2 x 2 at 450 / 450 (rods outside the stiffeners).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB300",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_stiff1245",
+ "pageErrors": []
+}

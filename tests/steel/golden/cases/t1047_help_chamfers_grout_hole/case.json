@@ -1,0 +1,52 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "cc1": 30,
+    "cc2": "30*20",
+    "cc3": 25,
+    "cc4": "40*15",
+    "ghd": 50,
+    "ghx": 0,
+    "ghy": 60,
+    "t": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEA200, base plate corner chamfers 1 30, 2 30*20, 3 25, 4 40*15 and a 50 grout hole at X 0 / Y 60.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_chamfers_grout_hole",
+ "pageErrors": []
+}

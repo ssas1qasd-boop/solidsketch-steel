@@ -1,0 +1,47 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1047",
+   [
+    0
+   ],
+   {
+    "bolt": 20,
+    "hov": 8,
+    "hty": "over",
+    "t": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: HEA200, oversized rod holes in the base plate (+8).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEA200",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1047_help_oversized_holes",
+ "pageErrors": []
+}
