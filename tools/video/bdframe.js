@@ -84,7 +84,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
     cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; });
     await page.route('**/*', r => { if (BLOCK.test(r.request().url())) { blocked++; return r.abort(); } return r.continue(); });
     await page.goto('https://www.youtube.com/watch?v=' + a.video, { waitUntil: 'domcontentloaded', timeout: 120000 });
-    const grab = () => page.evaluate(async ({ ts, q }) => {
+    const grab = (tsec) => page.evaluate(async ({ ts, q }) => {
       const sleep = ms => new Promise(r => setTimeout(r, ms));
       const b = [...document.querySelectorAll('button')].find(x => /Accept all|Reject all/i.test(x.innerText)); if (b) b.click();
       for (let i = 0; i < 40 && !document.querySelector('video'); i++) await sleep(250);
@@ -99,7 +99,6 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       }
       const outF = [], c = document.createElement('canvas');
       for (const t of ts) {
-        for (let i = 0; i < 40 && !(v.videoWidth > 0); i++) { await v.play().catch(() => {}); await sleep(500); }   // the player can drop its source between seeks: let it load again
         v.pause(); await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = t; setTimeout(r, 8000); });
         await v.play().catch(() => {}); await sleep(900); v.pause(); await sleep(300);
         for (let i = 0; i < 20 && v.readyState < 2; i++) await sleep(250);
@@ -108,10 +107,16 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
         outF.push({ t, at: v.currentTime, w: v.videoWidth, h: v.videoHeight, q: p.getPlaybackQuality ? p.getPlaybackQuality() : '', ad: p.classList.contains('ad-showing'), d });
       }
       return { frames: outF };
-    }, { ts: a.t.map(secs), q: a.q });
+    }, { ts: tsec, q: a.q });
     let res;   // YouTube may navigate once (consent, player reload): the page context goes away; wait for it to settle and grab again
-    for (let k = 0; ; k++) { try { res = await grab(); break; } catch (e) { if (k >= 2 || !/context was destroyed|navigation/i.test(String(e && e.message))) throw e;
-      await page.waitForLoadState('domcontentloaded').catch(() => {}); await page.waitForTimeout(3000); } }
+    try { res = await grab(a.t.map(secs)); }
+    catch (e) { if (!/context was destroyed|navigation/i.test(String(e && e.message))) throw e;
+      // YouTube navigated (autoplay, consent, player reload): one fresh page per timestamp, opened at that time (&t=), one frame each
+      res = { frames: [] };
+      for (const t of a.t.map(secs)) { let f = null;
+        for (let k = 0; k < 2 && !f; k++) { try { await page.goto('https://www.youtube.com/watch?v=' + a.video + '&t=' + Math.max(0, t - 2) + 's', { waitUntil: 'domcontentloaded', timeout: 120000 });
+          const r = await grab([t]); if (r.err) throw new Error(r.err); f = r.frames[0]; } catch (e2) { if (!/context was destroyed|navigation/i.test(String(e2 && e2.message))) throw e2; } }
+        res.frames.push(f || { t, at: 0, w: 0, h: 0, q: '', ad: false, d: 'ERR navigation' }); } }
     if (res.err) throw new Error(res.err);
     res.frames.forEach((f, i) => {
       const lab = a.t[i];
