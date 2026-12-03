@@ -28,6 +28,27 @@ object FamBP {
 
     /** v54 L15798: the live definition. */
     fun gen(x: FamCtx) {
+        gen0(x)
+        if (x.conn?.type == "T1047" && jsInt(x.n("t1047")) == 1 && x.s("awith") == "rods") stiff47(x)   // v70 T1047 Stiffeners tab (web/v70/t1047.js)
+    }
+
+    /** v70 T1047 (web/v70/t1047.js `stiff47`): stiffeners 3 / 6 on the web line outside the flanges, 7 / 8 between the flanges each side of the web. */
+    private fun stiff47(x: FamCtx) {
+        val m = Joints.mf(x.a, x.profiles); if (abs(m.a.z) < 0.8 || m.kind != "I") return
+        val pos = x.s("spos").split(Regex("[\\s,]+")).filter { it.isNotEmpty() }.map { it.toDoubleOrNull() ?: Double.NaN }; if (pos.isEmpty()) return
+        val o = if (m.c1.z <= m.c2.z) m.c1 else m.c2; val n = D3.Z; val xd = m.eh.add(n, -(m.eh dot n)).normalize(); val yd = n cross xd
+        val t = x.n("t").takeIf { !it.isNaN() } ?: 0.0; val ts = tk(x, "st3", 10.0); val b = tk(x, "sb3", 100.0); val h = tk(x, "sh3", 100.0)
+        val a0 = x.n("a").let { if (it.isNaN() || it == 0.0) 5.0 else it }; val aw = minOf(a0, kotlin.math.floor(0.7 * ts * 10) / 10)
+        if (!(ts > 0 && b > 0 && h > 0)) return
+        for (p in pos) {
+            if (p == 3.0 || p == 6.0) { val sg = if (p == 3.0) -1.0 else 1.0; val x0 = sg * m.h / 2; val x1 = sg * (m.h / 2 + b)
+                x.plate("STIFFENER", Joints.box3(o, xd, yd, minOf(x0, x1), maxOf(x0, x1), -ts / 2, ts / 2, t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (b + h)) }
+            if (p == 7.0 || p == 8.0) { val sg = if (p == 7.0) -1.0 else 1.0; val y0 = sg * m.tw / 2; val y1 = sg * minOf(m.tw / 2 + b, m.b / 2)
+                if (abs(y1 - y0) > 1) { x.plate("STIFFENER", Joints.box3(o, xd, yd, -ts / 2, ts / 2, minOf(y0, y1), maxOf(y0, y1), t, t + h), ts); x.weld("Stiffener to column and base plate", aw, 2 * (abs(y1 - y0) + h)) } }
+        }
+    }
+
+    private fun gen0(x: FamCtx) {
         if (FamT71.applies(x) && FamT71.gen(x)) return   // v70 T71: column on a beam (web/v70/t71.js)
         if (x.conn?.type == "T1014" && (x.s("s14") == "web" || x.s("s14") == "chair" || x.s("s14") == "tips") && bp1014(x)) return   // v70 T1014 (web/v70/t1014.js)
         val m = Joints.mf(x.a, x.profiles); val vert = abs(m.a.z) > 0.8; val round = x.s("shape") == "round" || m.kind == "O"

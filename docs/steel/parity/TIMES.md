@@ -175,3 +175,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 07:36 | T1042 | mF6ESX_rJ-A | 6:01 9:24 11:49 | hd720 | 3 | 12.9 | 0.106 | 158.0 + the failed run (the run's own counter: 141.3, lagging) |
 | 2026-12-03 07:48 | T1042 | mF6ESX_rJ-A | 9:58 (dialog grid fields, cropped) | hd1080 (1920x1080) | 1 | 11.7 | 0.096 | 169.7 |
 | 2026-12-03 09:17 | T1047 | hFtiwdb3eVs | 3:47 5:58 8:43 12:15 | hd720 | 4 | 8.6 | 0.070 | 178.3 |
+| 2026-12-03 09:51 | T1047 | evPQnGWCmUc | 5:05 6:05 7:55 9:16 9:20 | hd720 | 5 | 16.1 | 0.132 | 194.4 |

@@ -1,0 +1,14 @@
+T1047 · U.S. Base plate (1047) · video 2
+URL: https://www.youtube.com/watch?v=evPQnGWCmUc ("U.S. Base Plate (1047) in Tekla Structures | Complete English Tutorial", Engr Maidul, 10:23, mm)
+Read: Gemini pass 1 (read_v2_evPQnGWCmUc.json) + Bright Data 720p frames 5:05 6:05 7:55 9:16 9:20, read by Claude.
+Member: a W-shape column of a mezzanine model; its size is not shown in the frames (IPE300 here, recorded as a choice in HANDOFF).
+Stiffeners (5:05): positions "3 6 7 8" (Gemini: "3 6" first); the picture's distances 0.00.
+Parts (6:05): plate 20 x 350 x 500; stiffeners 1,2,4,5 and 3,6,7,8 both 5 x 100 x 100.
+Anchor rods (7:55): rod D25 (M24 here), NUT_M25, washer blank, grout blank (Default: none); nut 25, washer 3, rod 500, 80 above the plate,
+hook b 150.
+Bolts (9:16): size Default, tolerance blank, Yes, Site, slotted holes (not built: rod holes are round); right "4 | 120.00", bottom
+"2 | 220.00", edge fields blank (the 500 x 350 plate gives 70 / 65). The 3D shows 8 rods in two rows of 4, hooks out across the column.
+Symbol green (0:12, 2:17, 5:05, 7:16, 9:20).
+Result (t1047_v2): plate 20 x 500 x 350; 8 rods M24 L 500 at x -180 -60 60 180, y +-110, hooks along Y; stiffeners 3 / 6 on the web
+line outside the flanges and 7 / 8 between the flanges, 5 x 100 x 100; rule B 0.
+Parity option in the recording: the first stiffener positions "3 6".

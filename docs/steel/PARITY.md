@@ -446,6 +446,20 @@ goldens, the report). Never sit idle waiting for CI.
   R13 unchanged.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
+
+## T1047 · U.S. Base plate (1047): the two-video test (main session, 2026-12-03; Group 2, Base plates)
+- **Videos:** 1 `hFtiwdb3eVs` (Detailio, inch: W10X39, plate 1" x 16" x 16", 2 x 2 ROD3/4 at 12", heavy hex nut + USS washer, levelling
+  nut and washer, grout 1 1/2" with slope), 2 `evPQnGWCmUc` (Engr Maidul, mm: plate 20 x 500 x 350, 4 x 2 rods D25 at 120 / 220, hooks
+  across the column, stiffeners 3 6 7 8 5 x 100 x 100). Bright Data 720p frames + Gemini pass 1. VIDEO_1.txt, VIDEO_2.txt.
+- **Built** (`web/v70/t1047.js`, app `FamBP.bp70` / `stiff47`): T1047 on the v70 1042 / 1004 path (anchor rods as parts, the Bolts tab
+  grid, grout), new for 1047: the levelling nut and washer under the plate (`alev`; the grout is cast round them) and the Stiffeners tab
+  positions 3 / 6 (web line outside the flanges) and 7 / 8 (between the flanges each side of the web). New components get Tekla's defaults
+  (`t1047: 1`); a T1047 saved before v70 keeps v69's anchor bolts. The 1042 / 1004 path is unchanged when `alev` is not set: R13 and the
+  C01 / C16, T1042, T1014 and T71 goldens are byte-identical (only body ids shift in `comp/s8_bp.json`).
+- **Cases** (`tools/golden/cases/t1047.js`): HEA200 defaults, HEB240 3 x 2 without levelling nuts, IPE400 turned 30 deg 3 x 3 less rod 5,
+  HEB300 stiffeners 3 6 7 8, t1047_v1, t1047_v2; rule B 0 each. `comp/s8_bp.json` t1047_standard / odd / sloped now get the rods (app = web).
+- **Not built (recorded):** stiffeners 1, 2, 4, 5; key profile, levelling plate, fitting plates (blank in both videos); slotted rod holes
+  (video 2) are round.
 ## T1014 · Stiffened base plate (1014) (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `qaf63qsjFuU` (HEB450, mm: plate 20, web plates 10, flange plates 4 pcs 10, M24 3 x 3 at 300 / 225 with bolt 5 deleted,
   both stiffener rows 300 high), 2 `GTEllBic1K8` (Gani sk, inch: W12X53, 1" bolts 4 x 2 at 7", edges 2", plate 1/2", web stiffeners 6" x 4"
