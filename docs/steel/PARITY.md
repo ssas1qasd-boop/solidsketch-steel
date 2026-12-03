@@ -467,7 +467,7 @@ goldens, the report). Never sit idle waiting for CI.
   only t30_standard / t30_odd_profile / t30_skewed change (every other case: body ids only).
 - **Not built (recorded):** the 'Beam profile' connection plate, the secondary beam end cut / fitting (crossing beams run on), slotted holes
   (the video: 0 / 0 = round), Pos_No / material fields (as the other components).
-- **Status:** (see the PR)
+- **Status:** ✓ (PR #29): full suite on b53f336 (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; golden files changed: only video_status t30_v1), CI 47114402682 on b53f336 (T30V1 to the end, model saved, rule B 0), docs/steel/parity/t30_v1.png; app = web on 12 cases.
 ## T1068 · Tapered column base plate (1068): the two-video test (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `5snS7pxrrEM` (Tekla Learning House, mm: built-up tapered column, plate 40 x 325, M36 rods 3 along at 140 (edges 130) x 2
   across at 150, grout 40 with slope, web stiffeners 8 / 140 / 140 apart), 2 `4FP8oDzLAKw` (DW, PEB, mm: plate 16 x 185, M20 2 x 2 at
