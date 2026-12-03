@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "HEA300 column, a continuous IPE400 over it, Seating (39) with the v70 defaults: end plate 10 (d / 2) the size of the column head, 2 x 2 bolts M20 (70 along, the flange gauge across), no stiffeners (none without a thickness).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5410
+    ],
+    "p2": [
+     3000,
+     0,
+     5410
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_std_hea300_ipe400",
+ "pageErrors": []
+}

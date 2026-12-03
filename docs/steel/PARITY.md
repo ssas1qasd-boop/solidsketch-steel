@@ -447,6 +447,30 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T39 · Seating (39): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
+- **Video:** `9GSUvvBIFp0` (Tritio Darma, "Tekla Structures 2021 - Component Seating (39)", 9:02, mm): UC254*254*73 column, top 5000, a
+  continuous beam over it; Parts Stiffeners 10; Bolts 3 x 2 Middle / Middle; the rest standard. 10 Bright Data 720p frames (no Gemini: the
+  free daily quota was spent). The other three videos found: yovlByRMbw0 / ljrfdSmWSco (Gani sk) give Bright Data no player; 2ak74y2OU90
+  (Telugu) not read. VIDEO_1.txt.
+- **Help page:** conn_39_help (notes in docs/steel/help/seating_30_37_39.md): picks column, beam 1, beam 2; the end plate welded to the column
+  head and bolted to the beams' lower flanges; stiffeners and washer plates only with a thickness; distance between the beams; plate edges
+  from the column edges; stiffener gap / position; beam end cut Square / Bevel; chamfers; rounding.
+- **Built** (`web/v70/t39.js`, app `FamT39.kt`): v69 built the CP cap plate (column + 25 each side, or the Lp / Wp / xsAt plate of R12 /
+  R13's MBC2001). T39 now: the end plate on the column head (t blank = d / 2, edges from the column edges), the column cut under it; the bolt
+  grid (horizontal group along the beam, vertical across; n*s spacings; Left / Middle / Right, Top / Middle / Below) through the plate and
+  the beam flange; with two beams one group under each beam and both ends cut square g2 apart; stiffeners each side of the beam web in both
+  column flange planes (gap, offset, chamfer None / Line / Convex / Concave); washer plates; rounding. New keys `te` / `st` (v69's tp 20 /
+  ts 10 stay for the Lp path; v69's stiff 1 + ts still gives stiffeners). New components get `t39: 1`; a given Lp, the crossing kind and
+  T39s saved before v70 keep v69's plate (R12 / R13 untouched).
+- **Cases:** t39_std_hea300_ipe400, t39_odd_heb240_ipe360_m16, t39_skew_hea300_ipe400_30deg, t39_v1; help page only, not in the video:
+  t39_help_two_beams, t39_help_two_beams_gap, t39_help_washers, t39_help_plate_edges, t39_help_rounding, t39_help_stiff_gap_offset,
+  t39_help_chamfer_convex, t39_help_chamfer_concave, t39_help_chamfer_none, t39_help_bolt_refs. Rule B 0 on all 13 gated cases + the video
+  case (green, no warning). App = web (S7T144Test); `comp/s8_cp_cl_sr_tg.json`: only t39_standard / t39_odd_profile / t39_skewed / t39_stiff
+  change (the t39_lp* and t39_cross cases and every other case: body ids only).
+- **Not built (recorded):** the Holes tab, staggering, the Bevel end cut, the stiffener angle (square to a sloped beam's flange), the gap
+  limit, the end plate orientation, slotted holes (0 = round), Pos_No / material fields.
+- **Status:** ✓ (PR #31): full suite on 761fa8e (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; goldens changed vs main: only the t39 cases, s8_cp_cl_sr_tg (t39_standard / odd / skewed / stiff; t39_lp* and t39_cross ids only) and video_status t39_v1), CI 47128480067 on 761fa8e (T39V1 to the end, model saved, rule B 0; end plate 10 x 254 x 254.6, 4 stiffeners 10 x 85 x 380.4, 3 x 2 M20), docs/steel/parity/t39_v1.png; app = web on 13 cases.
+
 ## T37 · Seating cap (37): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** 1 `nvHJyAEayok` (Basecamp, "Seating cap (37)", 0:53, inch): W16X50 column, W10X30 beam on its head (the beam end flush with the
   column's outer face, the column web along the beam); Picture sec end plate -1/2" / -1'-1", the cap -4" past the column's inner edge;

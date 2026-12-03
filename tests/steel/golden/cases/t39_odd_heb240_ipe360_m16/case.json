@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bnh": 3,
+    "bolt": 16,
+    "bsh": "60",
+    "st": 10
+   }
+  ]
+ ],
+ "description": "HEB240 column, IPE360, M16 bolts 3 along at 60 x 2, stiffeners 10 in both column flange planes.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5368
+    ],
+    "p2": [
+     3000,
+     0,
+     5368
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_odd_heb240_ipe360_m16",
+ "pageErrors": []
+}

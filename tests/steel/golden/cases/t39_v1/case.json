@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bnh": 3,
+    "bnv": 2,
+    "bolt": 20,
+    "brh": "middle",
+    "brv": "middle",
+    "st": 10
+   }
+  ]
+ ],
+ "description": "Video (9GSUvvBIFp0, Tritio Darma, \"Tekla Structures 2021 - Component Seating (39)\", mm): UC254*254*73 column (built-up BI254-8.6-254.6-14.2), top 5000, a continuous beam over it (profile not legible: UB406*178*60 = BI406-7.9-178-12.8 here, NOT from the video); Picture all blank (standard); Parts End plate t blank, Stiffeners 10, Washer plates blank (3:45); Bolts Default (M20 here), the horizontal group 3 Middle, the vertical group 2 Middle (5:00) (Bright Data 720p frames 1:30 2:15 3:00 3:20 3:45 4:30 5:00 5:30 6:00).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "BI254-8.6-254.6-14.2",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5416
+    ],
+    "p2": [
+     3000,
+     0,
+     5416
+    ],
+    "prof": "BI406-7.9-178-12.8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_v1",
+ "pageErrors": []
+}

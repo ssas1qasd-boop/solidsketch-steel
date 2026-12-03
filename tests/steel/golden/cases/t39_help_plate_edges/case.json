@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "c1": -20,
+    "c2": 10,
+    "te": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the end plate 20 past the column edges along the beam (Picture 3 = -20) and 10 inside across (10), 20 thick.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5420
+    ],
+    "p2": [
+     3000,
+     0,
+     5420
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_help_plate_edges",
+ "pageErrors": []
+}

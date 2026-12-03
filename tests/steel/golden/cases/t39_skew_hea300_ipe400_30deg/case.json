@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "st": 10
+   }
+  ]
+ ],
+ "description": "The standard joint with stiffeners 10, turned 30 deg in plan (the column rAng 30, the beam along it).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rAng": 30,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -2598.076211353316,
+     -1499.9999999999998,
+     5410
+    ],
+    "p2": [
+     2598.076211353316,
+     1499.9999999999998,
+     5410
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_skew_hea300_ipe400_30deg",
+ "pageErrors": []
+}
