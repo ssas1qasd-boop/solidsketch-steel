@@ -463,7 +463,7 @@ goldens, the report). Never sit idle waiting for CI.
   (turned in plan, the other flange sloped, hooks), t1068_v1, t1068_v2; rule B 0 each; app = web; `comp/s8_bp.json`: only the 4 T1068 cases change.
 - **Not built (recorded):** flange stiffeners (t 0 in video 2, none seen in video 1's 3D), flange cut (7), end plate offset (8), web
   stiffener edge distance (4), slotted holes with sizes (both videos: slot 0 = round), bolt standards (8.8FIRE / 8.8S2SC).
-- **Status:** (see the PR)
+- **Status:** ✓ on 4437b30 (video cases t1068_v1 / t1068_v2: goldens, rule B 0, app = web, CI emulator 47109423531 green, T1068V1 / T1068V2 ran to the end, t1068_v1.ss / t1068_v2.ss saved, t1068_v1.png / t1068_v2.png beside the Bright Data frames 7:30 and 8:10; measured on the emulator model: v1 base plate 40 x 325 x 540 = 3 @ 140 + 2 x 130, 6 rods M36 x 1331, web stiffeners 8 x 140 x 146); full suite on 4437b30 + the docs: R13 839 MATCHED, 3701 + 6 NEAR, 64,014.62 kg (unchanged), rule B on R13_app 4 findings off the baseline (the known ones), rule B cases: only the parked t20g_r13_gable_vl_lead (the run also picked up the T30 work in progress, started while it ran: its t30 lines are not T1068's)
 ## T1047 · U.S. Base plate (1047): the two-video test (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `hFtiwdb3eVs` (Detailio, inch: W10X39, plate 1" x 16" x 16", 2 x 2 ROD3/4 at 12", heavy hex nut + USS washer, levelling
   nut and washer, grout 1 1/2" with slope), 2 `evPQnGWCmUc` (Engr Maidul, mm: plate 20 x 500 x 350, 4 x 2 rods D25 at 120 / 220, hooks
