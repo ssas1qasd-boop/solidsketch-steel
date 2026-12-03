@@ -466,7 +466,9 @@ goldens, the report). Never sit idle waiting for CI.
   2000; (4) "5 | 100" = count | spacing; (5) blank haunch parts = plates 8 / 10; (6) profiles not legible: IPE450 (v1), IPE500 (v2).
 - **Not built (recorded):** slotted holes (round holes are cut), the Holes and Analysis tabs.
 - **Status:** app = web green; full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
-  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; golden files changed 0). Pending the emulator CI.
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; golden files changed 0). Emulator CI 47169751618 on b8dbf12 green (attempt 2; attempt 1 hit the corrupt system image), rule B 0 on
+  the emulator's t106_v1.ss, parity PNG t106_v1.png (apex haunch flange 10.7 x 150 x 889.3, web 7.1 x 250 x 881.1, end plates 20 x 200 x 818,
+  5 x 2 M20 from 70 under the plate top). **T106 ✓** (2026-12-03), delivered through PR #36.
 
 ## T102 · Eaves haunch (102): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `wBX6BCwW9bo` (Mohamed Magdi, "04I Eaves Haunch 102 in Tekla Structures", 12:27, Tekla 2026, mm): Picture end plate 100
