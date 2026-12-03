@@ -1,0 +1,3 @@
+{"url": "https://www.youtube.com/watch?v=5UnVVz5owo0", "component": "Seating (30)", "model": "gemini-3.6-flash", "mode": "static", "pass1": true, "pause": 70,
+ "context": "'20240319 Tekla Beam Hangs on Beam - Seating Connection (30) - Vlog 23' (Gaming style, 1:00): a beam seated on another beam with Tekla's Seating (30); read the members, every dialog tab and its values (seat angle / plate, stiffener, bolts, welds), presses and the finished joint.",
+ "pieces": [{"start": "00:00", "end": "01:00", "ask": "the members (profiles), every dialog tab and value of Seating (30), and the finished joint in 3D: seat part (angle or plate, size), where it sits, bolts (count, which parts), welds"}]}
