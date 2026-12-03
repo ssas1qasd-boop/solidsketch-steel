@@ -40,6 +40,16 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T103, 2026-12-03:** the rows asked for are kept when they do not fit the beam (Tekla warns), only for `t103 = 1`; a sloped / skewed
   secondary ends parallel to the main part's face (v69's square cut ran 2.7 mm into the flange). The odd case uses HEA200, not a channel
   (the generic ST tab centres on the web line).
+- **T103 reopened, 2026-12-03:** the Bright Data 720p frames (5:38, 14:07) show the beam framing into the column WEB (a plate about 240
+  long; the beam's flanges cut back past the column flanges). t103_v1 now frames into the web. The beam's flanges are cut `fc` past the
+  column flange tips. `fc` is a new Picture-tab field, blank = 20 as read at 5:38. The cut applies only when the beam is wider than the
+  clear distance between the column flanges, and only for t103. Redelivered on PR #22.
+- **Screening, 2026-12-03:** the vsearch name match missed titles like "U S Base Plate ... 71" / "us base plate connection 71". A recheck
+  that also accepts the number in the title found 3 more T71 videos (SbHbYS1mvSA Gani sk 8:01, cYHyaCgEJMM Engr Maidul 4:03,
+  BA_VK2r2DYU 0:40), 4 more for T1047 (eOZMB8AkXTo, tRQ5uJkbml8, jtlGmmOcQaU, BV15y4y1v7rz) and 1 more for T1014 / T1068 (tapered column
+  tutorials). The BLOCKED list holds: its 2 new hits were false (a tutorial numbered 73, a keyboard video). T71 now uses the two-video
+  method: video 1 419IdVvVBvw (column W8X18 standing on a W16X40 beam, base plate on the beam's top flange, 4 bolts through the flange,
+  a beam web stiffener under the column) and video 2 SbHbYS1mvSA.
 
 ## Where things are
 - **Branch:** `claude/steel-handoff-continuation-vn4lw5`: T32 code `28f2c7a`, CI commit `ea1340d`, T32 ✓ + this handoff on top (see the
