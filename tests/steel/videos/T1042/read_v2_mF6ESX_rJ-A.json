@@ -1,0 +1,444 @@
+{
+ "url": "https://www.youtube.com/watch?v=mF6ESX_rJ-A",
+ "component": "Base plate (1042)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 44482,
+   "candidatesTokenCount": 3008,
+   "totalTokenCount": 48847,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 44077
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 405
+    }
+   ],
+   "thoughtsTokenCount": 1357,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "column",
+     "profile": "HEB300",
+     "t": "00:28",
+     "how": "profile selection dialog",
+     "sure": true
+    },
+    {
+     "role": "column",
+     "profile": "HEB300",
+     "t": "01:21",
+     "how": "picked",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Dibujo",
+     "start": "01:05",
+     "end": "01:14",
+     "values": "default"
+    },
+    {
+     "tab": "Partes",
+     "start": "01:14",
+     "end": "01:16",
+     "values": "default"
+    },
+    {
+     "tab": "Par\u00e1metros",
+     "start": "01:16",
+     "end": "01:17",
+     "values": "default"
+    },
+    {
+     "tab": "General",
+     "start": "01:17",
+     "end": "01:18",
+     "values": "default"
+    },
+    {
+     "tab": "Anclajes",
+     "start": "01:18",
+     "end": "01:19",
+     "values": "default"
+    },
+    {
+     "tab": "Placas adicionales",
+     "start": "01:19",
+     "end": "01:20",
+     "values": "default"
+    },
+    {
+     "tab": "Tornillos",
+     "start": "01:20",
+     "end": "01:21",
+     "values": "default"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "01:20",
+     "end": "01:33",
+     "values": "default"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "02:10",
+     "end": "02:25",
+     "values": "25"
+    },
+    {
+     "tab": "Partes",
+     "start": "02:18",
+     "end": "02:20",
+     "values": "default"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "02:32",
+     "end": "03:00",
+     "values": "25"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "04:10",
+     "end": "04:58",
+     "values": "25, 0"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "05:08",
+     "end": "05:21",
+     "values": "0"
+    },
+    {
+     "tab": "Partes",
+     "start": "05:24",
+     "end": "06:05",
+     "values": "t=25, b=200"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "06:12",
+     "end": "06:15",
+     "values": "default"
+    },
+    {
+     "tab": "Partes",
+     "start": "06:15",
+     "end": "06:25",
+     "values": "h=250"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "06:25",
+     "end": "06:32",
+     "values": "50"
+    },
+    {
+     "tab": "Partes",
+     "start": "06:35",
+     "end": "06:50",
+     "values": "h=300"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "06:57",
+     "end": "07:12",
+     "values": "50, 0"
+    },
+    {
+     "tab": "Par\u00e1metros",
+     "start": "07:15",
+     "end": "07:50",
+     "values": "various types"
+    },
+    {
+     "tab": "General",
+     "start": "07:50",
+     "end": "07:58",
+     "values": "default"
+    },
+    {
+     "tab": "Anclajes",
+     "start": "07:59",
+     "end": "08:04",
+     "values": "default"
+    },
+    {
+     "tab": "Placas adicionales",
+     "start": "08:04",
+     "end": "08:05",
+     "values": "default"
+    },
+    {
+     "tab": "Tornillos",
+     "start": "08:05",
+     "end": "09:08",
+     "values": "16, 120, 200, 230"
+    },
+    {
+     "tab": "Dibujo",
+     "start": "09:09",
+     "end": "09:24",
+     "values": "150, 220, 320"
+    },
+    {
+     "tab": "Tornillos",
+     "start": "09:24",
+     "end": "10:01",
+     "values": "160, 250"
+    },
+    {
+     "tab": "Anclajes",
+     "start": "10:01",
+     "end": "11:18",
+     "values": "M12, A36"
+    }
+   ],
+   "presses": [
+    {
+     "t": "02:35",
+     "button": "Modificar"
+    },
+    {
+     "t": "02:59",
+     "button": "Modificar"
+    },
+    {
+     "t": "03:00",
+     "button": "Aplicar"
+    },
+    {
+     "t": "04:15",
+     "button": "Modificar"
+    },
+    {
+     "t": "04:39",
+     "button": "Modificar"
+    },
+    {
+     "t": "04:56",
+     "button": "Modificar"
+    },
+    {
+     "t": "05:11",
+     "button": "Modificar"
+    },
+    {
+     "t": "05:32",
+     "button": "Modificar"
+    },
+    {
+     "t": "05:43",
+     "button": "Modificar"
+    },
+    {
+     "t": "06:00",
+     "button": "Modificar"
+    },
+    {
+     "t": "06:22",
+     "button": "Modificar"
+    },
+    {
+     "t": "06:31",
+     "button": "Modificar"
+    },
+    {
+     "t": "06:42",
+     "button": "Modificar"
+    },
+    {
+     "t": "07:08",
+     "button": "Modificar"
+    },
+    {
+     "t": "07:29",
+     "button": "Modificar"
+    },
+    {
+     "t": "07:35",
+     "button": "Modificar"
+    },
+    {
+     "t": "07:42",
+     "button": "Modificar"
+    },
+    {
+     "t": "08:24",
+     "button": "Modificar"
+    },
+    {
+     "t": "08:41",
+     "button": "Modificar"
+    },
+    {
+     "t": "08:47",
+     "button": "Modificar"
+    },
+    {
+     "t": "08:57",
+     "button": "Modificar"
+    },
+    {
+     "t": "09:09",
+     "button": "Modificar"
+    },
+    {
+     "t": "09:16",
+     "button": "Modificar"
+    },
+    {
+     "t": "09:21",
+     "button": "Modificar"
+    },
+    {
+     "t": "09:31",
+     "button": "Modificar"
+    },
+    {
+     "t": "09:35",
+     "button": "Modificar"
+    },
+    {
+     "t": "10:11",
+     "button": "Modificar"
+    },
+    {
+     "t": "10:27",
+     "button": "Modificar"
+    },
+    {
+     "t": "11:14",
+     "button": "Modificar"
+    },
+    {
+     "t": "11:48",
+     "button": "Modificar"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "01:21",
+     "text": "Elija una parte",
+     "sure": true
+    },
+    {
+     "t": "01:24",
+     "text": "Elija la posici\u00f3n",
+     "sure": true
+    },
+    {
+     "t": "01:41",
+     "text": "Elija una parte",
+     "sure": true
+    },
+    {
+     "t": "01:43",
+     "text": "Elija la posici\u00f3n",
+     "sure": true
+    },
+    {
+     "t": "02:03",
+     "text": "Elija una parte",
+     "sure": true
+    },
+    {
+     "t": "02:07",
+     "text": "Elija la posici\u00f3n",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "01:31",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "02:10",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "02:30",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "02:55",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "03:02",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "03:58",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "05:44",
+     "colour": "yellow",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "06:01",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "08:25",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "10:12",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "11:49",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "The user demonstrates the base plate connection (1042) on a HEB300 column, showing how to modify various parameters like plate thickness, bolt layout, and anchor rod types."
+  }
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}
