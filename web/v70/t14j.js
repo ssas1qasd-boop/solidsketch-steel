@@ -30,8 +30,8 @@
         TKF('sinc', '7', { at: [85, 20], dv: 25, tip: 'Stiffener edge inclination (0: rectangular; the stiffener width: triangular)' })] },
       { name: 'Parts', parts: [['Sec end plate', 'END PLATE', { t: 'tp', b: 'epb', h: 'eph' }], ['Prim end plate', 'END PLATE', { t: 'tpm', b: 'epbm', h: 'ephm' }],
         ['Fitting Plate 1', 'FITTING PLATE', { t: 'ft1' }], ['Fitting Plate 2', 'FITTING PLATE', { t: 'ft2' }], ['Fitting Plate 3', 'FITTING PLATE', { t: 'ft3' }], ['Stiffeners', 'STIFFENER', { t: 'tst', b: 'bst' }]],
-        dims: [TKF('nf1', 'Number of fitting pl. 1', { dv: 1 }), TKF('nf2', 'Number of fitting pl. 2', { dv: 1 }), TKF('nf3', 'Number of fitting pl. 3', { dv: 1 })],
-        groups: [offG('Not built', ['Ear plates', 'Finger shim plates', 'Place plates centered'])] },
+        groups: [['Fitting plates', [TKF('nf1', 'Number of fitting pl. 1', { dv: 1 }), TKF('nf2', 'Number of fitting pl. 2', { dv: 1 }), TKF('nf3', 'Number of fitting pl. 3', { dv: 1 })]],
+          offG('Not built', ['Ear plates', 'Finger shim plates', 'Place plates centered'])] },
       { name: 'Parameters', groups: [offG('Not built', ['Ear bolts', 'Ear plate creation', 'Gap size'])] },
       T4.find(t => t.name === 'General'),
       { name: 'Bolts', pic: 'bolts', dims: [

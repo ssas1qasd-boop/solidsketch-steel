@@ -1,0 +1,70 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T77",
+   [
+    0,
+    1
+   ],
+   {
+    "fatt": "welded",
+    "gapt": "offsetM",
+    "ld": 50,
+    "lh": 120,
+    "lift": "S",
+    "lv": 60,
+    "tbi": 0,
+    "tti": 0
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Parameters \"Flange plates are welded\" (no flange bolts, welds to both parts), lifting hole in the secondary part side (diameter 50, 60 above the web centre line, 120 from the secondary end), no internal plates (0), main part cut only.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t77_help_welded_flanges_lifting_hole",
+ "pageErrors": []
+}

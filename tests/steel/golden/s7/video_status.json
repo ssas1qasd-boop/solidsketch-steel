@@ -4581,6 +4581,99 @@
     "noWarning": "No warning in the frames"
    }
   },
+  "t77_v1": {
+   "k": "T77",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "IPE360",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "IPE360",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "gap": 5,
+    "tte": 10,
+    "tti": 10,
+    "tbe": 10,
+    "tbi": 10,
+    "bolt": 20,
+    "tol": 2,
+    "wev": 50,
+    "wnr": 3,
+    "wpr": "85",
+    "weM": 50,
+    "woM": 50,
+    "wnM": 3,
+    "wpM": "85",
+    "weS": 50,
+    "woS": 50,
+    "wnS": 3,
+    "wpS": "85",
+    "fbolt": 20,
+    "fg": 75,
+    "fe": 45,
+    "fn": 1,
+    "feM": 50,
+    "foM": 50,
+    "fnM": 3,
+    "fpM": "85",
+    "feS": 50,
+    "foS": 50,
+    "fnS": 3,
+    "fpS": "85"
+   },
+   "ok": true,
+   "status": 2,
+   "msgs": [
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)",
+    "Splice connection (77) #1: Bolt edge distance of the bolts 1, 2, 3, 4, 5, 6 (M20) in FLANGE PLATE is too small: 14 mm < 30 mm (1.5·d)"
+   ],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "tcap_v1": {
    "k": "Tcap",
    "members": [
