@@ -219,3 +219,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 18:01 | T134 | Jp5LKPvpeoM | 1:00 2:30 4:30 6:30 9:00 | hd720 | 0 | 0.0 | - | - (page.goto timed out, no frame saved) |
 | 2026-12-03 18:05 | T134 | Jp5LKPvpeoM | 1:00 2:30 4:30 6:30 9:00 | hd720 | 5 | 12.5 | 0.102 | 459.0 |
 | 2026-12-03 18:06 | T134 | Jp5LKPvpeoM | 3:30 5:30 7:30 10:00 10:50 | hd720 | 5 | 13.3 | 0.109 | 472.3 |
+| 2026-12-03 18:08 | T134 | XhFD6rrTP5k | 0:08 0:20 0:32 0:44 0:56 | hd720 | 5 | 6.2 | 0.051 | 478.5 |
