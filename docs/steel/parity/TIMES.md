@@ -149,3 +149,10 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 15:25 | T35 | 0sJWxzgqeiA | 2:50 4:00 5:30 | canvas | 3 | 25 | 83 |
 | 2026-11-29 16:35 | T103 | HOsDhP9gHtg | 3:30 8:00 13:00 | canvas | 0 | 25 | 44 |
 | 2026-11-29 17:16 | T141 | OqDUxVPyBg0 | 1:30 3:00 4:30 | canvas | 0 | 25 | 19 |
+
+## Bright Data ledger
+(owner 2026-12-03: Bright Data Browser API is the main frame source; free 1 GB a month, renews on the 1st; tools/video/bdframe.js writes this; MB = the CDP bytes of every response in the session)
+
+| date (UTC) | component | video | timestamps | quality | frames | MB | USD at list price | MB this month |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 02:21 | T144 | VLQiysAuEr4 | 24:21 24:31 | hd720 | 2 | 7.7 | 0.063 | 7.7 |
