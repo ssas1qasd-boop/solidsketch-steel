@@ -468,6 +468,11 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** end plate chamfers, bolt staggering, slotted holes, the Analysis tab.
 - **Status:** app = web green; full suite next.
 
+## T26 / T45 / T53 · Muffe (26), Box girder splice (45), Diagonal splice (53): BLOCKED (main session, 2026-12-03; Splices)
+- **Videos:** none. vsearch (tests/steel/videos/T26|T45|T53/vsearch.json) over YouTube, bilibili and Tekla's site with the English, German
+  and Chinese names finds no video that opens these components (T26: one MEP pipe-sleeve hit). No frames spent.
+- **Status:** BLOCKED; v69's builds stay. Picked up again if the owner sends a video.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

@@ -182,6 +182,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   (5) Beam into a column web: only the far side stiffeners (the near ones would sit in the flange plates). (6) The video's profiles are not
   legible: IPE400 into HEB300, imperial values converted, 3/4" bolts as M20. (7) One video + Tekla's help page (XhFD6rrTP5k is Structure3D).
   Not built: doubler plate, loose fills, chamfers, staggering, slotted holes, the Analysis tab.
+- **T26 / T45 / T53 BLOCKED** (2026-12-03): Muffe (26), Box girder splice (45), Diagonal splice (53): vsearch (YouTube, bilibili, Tekla) finds no video that opens them (T26: one MEP pipe-sleeve hit). Moved to the end of the Splices; the next splices are T33t, T42, T77 (built in the worktree).
+- **Picture-less dialog tabs (2026-12-03):** a tab without `pic` renders no `dims` (the same in v69 and the app), so the T6 End plates fields and the T14j / T42 / T77 dims on such tabs moved into `groups`. Found by the T6 recording (no node tk_epx).
+- **One PR for T14j + T33t + T42 + T77 (2026-12-03):** built in the worktree in turn, delivered through one full suite and one emulator run (REC_CLASSES with the four recording tests); each component still gets its own files, PNG and report row.
 - **T181 BLOCKED** (2026-12-03): Moment connection (181): no video names it. vsearch 9 generic "moment connection" hits (Jp5LKPvpeoM = 134, oxE8X925l9A macro, custom components, CET design tools), none 181; HMGdFGEr_I8 lists "Moment connection (181)" in its catalog search (15:00) but the dialog it opens (12:00) is Clip angle (141). Moved to the end of the HA list; next the Splices (T6 first) after T106 / T134.
 - **T102 ✓** (PR #35, 2026-12-03) (Group 3): Eaves haunch (102), two videos (wBX6BCwW9bo, yIbbC1_Eiuc), no help page read (`web/v70/t102.js` on T40's generator,
   `FamT40.applies102`). Decisions made here (owner may change): (1) the same generator as T40 (the same joint), only new T102s (`t102: 1`).
