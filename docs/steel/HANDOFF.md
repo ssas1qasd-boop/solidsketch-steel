@@ -163,6 +163,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T51 BLOCKED** (2026-12-03): Fit haunch (51): no video names it (vsearch 3 queries; T106 video 1's catalog shows the icon only).
+- **T102** (Group 3): Eaves haunch (102), two videos (wBX6BCwW9bo, yIbbC1_Eiuc), no help page read (`web/v70/t102.js` on T40's generator,
+  `FamT40.applies102`). Decisions made here (owner may change): (1) the same generator as T40 (the same joint), only new T102s (`t102: 1`).
+  (2) Comp stiffener = the stiffener in the column at the haunch flange (15); top stiffener 0 (the videos show none). (3) The plated haunch
+  (Vert / Horiz haunch pl) added to t40.js; T40's defaults leave it off, so T40's goldens do not move. (4) "5 | 175" = 5 rows at 175 (the
+  count / spacing boxes). (5) Morris / rib stiffeners not built (Tekla's own warning in video 1 says they lie outside the beam flanges at 0).
+  Next: T106, T130, T134, T181.
 - **T41 ✓** (PR #34, Group 3): Cranked beam (41), two videos (jD-f8uQjg5c, peuBZNhdPec), no help page read (`web/v70/t41.js`,
   `FamT41.kt`). Decisions made here (owner may change): (1) only new T41s (`t41: 1`) on two I members whose webs lie in the knee's plane;
   others keep v69's mitre. (2) The knee plane is v69's bisector; Plate t on the main part (first pick), Sec plate t on the secondary.

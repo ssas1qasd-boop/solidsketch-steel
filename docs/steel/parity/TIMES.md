@@ -77,6 +77,8 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T1047 (help options) | Base plates (BP), Group 2 | main session | 2026-12-03 10:55 | 2026-12-03 12:05 | 1.2 | 0.4 | 0 (help page) | 3 (the shims' grout cut: web kept grout in the shim holes, app did not -> both stop at the outline; a brace swallowed by a comment broke the page: every case timed out until fixed) | help page only, not in the videos: 9 options, 9 golden cases, rule B 0, app = web; the ✓ stays on the video cases |
 | T39 | Seated connections (CP), Group 2 | main session | 2026-12-03 13:52 | 2026-12-03 15:05 | 1.2 | 0.4 | 1 (+ conn_39_help; 2 videos give no player) | | new generator web/v70/t39.js + FamT39; 10 help-page-only cases |
 | T41 | Haunch and moment (WF), Group 3 | main session | 2026-12-03 15:50 | 2026-12-03 17:25 | 1.2 | 0.4 | 2 (no help page read) | 1 (rule B: a middle bolt through the webs in a dialog case, re-placed) | new generator web/v70/t41.js + FamT41; 3 dialog-only cases |
+| T51 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 16:30 | 2026-12-03 16:33 | 0.05 | 0 | 0 | - | BLOCKED: no video (vsearch 3 queries: nothing naming Fit haunch (51)) |
+| T102 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 16:33 | (open) | | | 2 (no help page read) | 2 (a frames run saved nothing; a JS string apostrophe) | T40's generator + plated haunch; 3 dialog-only cases |
 | T40 | Haunch and moment (HA), Group 3 | main session | 2026-12-03 15:05 | 2026-12-03 16:33 | 1.5 | 0.5 | 2 (no help page read) | 2 (rule B: the cap plate / stiffeners / fillets, the column orientation from the section) | new generator web/v70/t40.js + FamT40; 4 dialog-only cases |
 | T60 | Seated connections (SE), Group 2 | main session | 2026-12-03 14:35 | 2026-12-03 15:45 | 1.2 | 0.4 | 1 (help page 404) | 1 (rule B: bolts on the main web / the secondary web line in two dialog cases, re-placed; weld size vs the rule check) | new generator web/v70/t60.js + FamT60; 6 dialog-only cases |
 | T37 | Seated connections (CP), Group 2 | main session | 2026-12-03 13:15 | 2026-12-03 14:10 | 0.6 | 0.3 | 1 (+ conn_37_help) | 3 (COLUMN set's rot Front: the cases use rot Top; cap overrides kept the outer edge; washers clear of the root radius) | new generator web/v70/t37.js + FamT37; 8 help-page-only cases |
@@ -202,3 +204,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 15:32 | T40 | NIm2RdvRTJ0 | 11:30 14:00 16:30 25:30 29:30 | hd720 | 5 | 7.4 | 0.060 | 339.9 |
 | 2026-12-03 15:51 | T41 | jD-f8uQjg5c | 2:00 4:30 7:00 10:00 13:30 | hd720 | 5 | 7.5 | 0.062 | 347.4 |
 | 2026-12-03 16:27 | T41 | peuBZNhdPec | 1:30 3:30 5:30 7:30 9:30 | hd720 | 5 | 11.3 | 0.093 | 358.7 |
+| 2026-12-03 16:34 | T102 | wBX6BCwW9bo | 1:30 3:30 5:30 8:00 11:00 | hd720 | 0 | 9.0 | - | - (the browser closed, no frame saved) |
+| 2026-12-03 16:36 | T102 | wBX6BCwW9bo | 1:30 3:30 5:30 8:00 11:00 | hd720 | 5 | 10.0 | 0.082 | 368.7 |
+| 2026-12-03 16:39 | T102 | yIbbC1_Eiuc | 1:00 2:30 4:00 5:30 7:30 | hd720 | 5 | 10.9 | 0.090 | 369.6 |
+| 2026-12-03 17:06 | T106 | DowBas-ihFs | 1:30 3:00 4:30 6:30 8:30 | hd720 | 5 | 3.8 | 0.031 | 362.5 |

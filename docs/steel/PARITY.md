@@ -447,6 +447,28 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T102 · Eaves haunch (102): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
+- **Videos:** `wBX6BCwW9bo` (Mohamed Magdi, "04I Eaves Haunch 102 in Tekla Structures", 12:27, Tekla 2026, mm): Picture end plate 100
+  above / 100 under; Parts End plate 20, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10; Vertic/rafter M16, 3 rows x 2; the column runs on
+  above the rafter. `yIbbC1_Eiuc` (Mohamed Hamada, "CH2_4 Column Connections With Rafter (Eaves Haunch 102)", 8:22, mm): 50 under the
+  haunch, Comp stiffener 15, Cap plate 10 on the column ending at the eaves, Vertic/rafter M16 75 from the plate top, "5 | 175" = 5 rows at
+  175 (the count / spacing boxes). 5 + 5 Bright Data 720p frames (a first run saved none, 9.0 MB). VIDEO_1.txt, VIDEO_2.txt. No Gemini.
+- **Built** (`web/v70/t102.js` on T40's generator `web/v70/t40.js`, app `FamT40.kt` via `FamT40.applies102` in FamHA): v69 built T102 as the
+  v34 eaves knee with CONN.knee's fixed defaults (as 40 before v70; that stays for T102s saved before v70). Eaves haunch (102) is the same
+  joint as Haunch (40), so it runs on T40's v70 generator with T102's dialog (Picture, Parts, Parameters, General, Vertic/rafter,
+  Vertic/haunch, Design) and defaults: end plate 20 on the column flange 100 above the rafter and 100 under the haunch, the haunch from a
+  haunch profile, or (new in t40.js, T40's defaults unchanged) from vertical / horizontal haunch plates, or else the rafter profile (L span /
+  20, H the rafter depth), cap plate 10 where the column ends, compression stiffener 15 in the column at the haunch flange, top stiffener
+  0, bolt groups on the rafter (3 rows at 90) and on the haunch (2 rows at 90), gauge 100, M16. New components get `t102: 1`.
+- **Cases:** t102_std_hea300_ipe360, t102_odd_heb300_ipe450_plates, t102_sloped_hea300_ipe360_15deg, t102_v1, t102_v2; dialog only, not in
+  the videos: t102_help_top_stiffener, t102_help_haunch_profile, t102_help_bolt_groups. Rule B 0 on all gated cases + both video cases
+  (green; video 1 shows Tekla's own "Stiffener must lie within flanges of Beam" for its Morris / rib stiffeners at 0). App = web (S7T144Test).
+- **Goldens changed:** `comp/s9_mf_ha.json`: t102_odd_profile (T102's own case, now Tekla's 102); t102_skewed, t40_reversed_rafter,
+  t40_weld_tab and t106_* only by body ids. `app/s10_conns.json`: ha_T102_* (own). T40's own cases unchanged (hvt / hht are not in T40's
+  def). R12 / R13 have no T102.
+- **Not built (recorded):** Morris and rib stiffeners, slotted holes (round holes are cut), the Analysis tab.
+- **Status:** see R13-REPORT.md.
+
 ## T41 · Cranked beam (41): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `jD-f8uQjg5c` (Mohamed Magdi, "03I Cranked Beam 41 in Tekla Structures", 16:29, Tekla 2026, mm): Parts Plate 20, Sec
   plate 20, Vert / Horiz haunch pl 10; Parameters haunch 500 x 250 on the rafter and on the column; Bolts M16, Middle / Middle, 4 x 2.
