@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bdh": 50,
+    "bdv": 80,
+    "bolt": 20,
+    "brh": "left",
+    "brv": "top",
+    "bsh": "120",
+    "bsv": "140"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the horizontal group from Left at 50 (2 at 120), the vertical group from Top at 80 (2 at 140: lines at -70 and +70 across the flange).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5410
+    ],
+    "p2": [
+     3000,
+     0,
+     5410
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_help_bolt_refs",
+ "pageErrors": []
+}

@@ -3224,6 +3224,72 @@
     "noWarning": "No warning in the frames; the video's own values leave 1\" (25.4) under the lowest row (rows from 3\" at 3\", the plate to 1'-1\"): AISC's 1\" minimum for 3/4\" bolts, under the checker's 1.5 d"
    }
   },
+  "t39_v1": {
+   "k": "T39",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI254-8.6-254.6-14.2",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       5000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "BI406-7.9-178-12.8",
+      "p1": [
+       -3000,
+       0,
+       5416
+      ],
+      "p2": [
+       3000,
+       0,
+       5416
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "st": 10,
+    "bnh": 3,
+    "bnv": 2,
+    "brh": "middle",
+    "brv": "middle"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    -3000,
+    0,
+    5213
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "05:30",
+      "where": "frame bd_9GSUvvBIFp0_5-30.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (3:00, 3:20)",
+    "noWarning": "Status bar at 3:00-3:45: \"...is too small\" (a part id cut off: not read); none at 4:30-6:00"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [

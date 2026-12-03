@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "chs": 25,
+    "chty": "concave",
+    "st": 10
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: stiffeners 10 with concave chamfers 25.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5410
+    ],
+    "p2": [
+     3000,
+     0,
+     5410
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_help_chamfer_concave",
+ "pageErrors": []
+}

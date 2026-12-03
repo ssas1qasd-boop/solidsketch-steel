@@ -1,0 +1,16 @@
+T39 · Seating (39) · video 1 (the only one readable here)
+URL: https://www.youtube.com/watch?v=9GSUvvBIFp0 ("Tekla Structures 2021 - Component Seating (39)", Tritio Darma, 9:02, Indonesian, mm)
+Read: Bright Data 720p frames 1:30 2:15 3:00 3:20 3:45 4:30 5:00 5:30 6:00 7:30 (two runs, TIMES ledger 14:19 / 14:27). No Gemini read:
+the free tier's daily quota was spent (429 until about 08:00 UTC); yovlByRMbw0 (Gani sk) gave "no player" to Bright Data (0 frames, 0.6 MB).
+Members (properties pane 1:30): COLUMN UC254*254*73, S275, Top 5000, Bottom 0, rotation Below; a continuous beam over the column top (its
+profile is not shown in the frames). The column's flanges are square to the beam (both flange planes carry stiffeners at 3:00 / 5:30).
+Here: UC254*254*73 = BI254-8.6-254.6-14.2 (rot Top: the web along the beam); the beam UB406*178*60 = BI406-7.9-178-12.8 (NOT from the video).
+Picture (3:00 / 3:20 / 5:30): every box blank (standard); one box at the beam top read 20.00 at 3:00 and blank at 3:20 (cleared).
+Parts (3:45): End plate t blank, Stiffeners t 10.00, Washer plates blank.
+Parameters (4:30): chamfer / stiffener icons at their defaults.
+Bolts (5:00): Default size / standard, Yes, Site, slotted 0.00; the horizontal group 3 (Middle), the vertical group 2 (Middle); spacings blank.
+Holes (6:00): defaults. 7:30: the drawing (Document manager, 1 assembly drawing).
+3D (4:30, 5:00, 5:30): the end plate under the beam on the column head, 3 bolts along the beam in each line, the stiffeners each side of the
+beam web over both column flanges. Symbol green (3:00, 3:20). Status bar "... is too small" at 3:00-3:45 (a part id cut off), none later.
+Result (t39_v1): end plate 10 x 254.6 x 254.1 (the column head), 6 bolts M20 (3 at 70 x 2 at the gauge 108), 4 stiffeners 10 (2 pairs).
+Parity option in the recording: Stiffeners 12, Modify.

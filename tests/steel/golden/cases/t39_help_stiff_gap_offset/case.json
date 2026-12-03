@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T39",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "sg": 5,
+    "so": 30,
+    "st": 12
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: stiffeners 12, 5 short of each beam flange (gap), 30 outward of the column flange planes.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -3000,
+     0,
+     5410
+    ],
+    "p2": [
+     3000,
+     0,
+     5410
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t39_help_stiff_gap_offset",
+ "pageErrors": []
+}
