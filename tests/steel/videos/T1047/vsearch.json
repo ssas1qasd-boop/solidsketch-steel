@@ -1,0 +1,946 @@
+{
+ "component": "T1047",
+ "names": [
+  "U.S. Base plate",
+  "U.S. Base plate (1047)"
+ ],
+ "queries": [
+  "tekla U.S. Base plate 1047",
+  "tekla component 1047 U.S. Base plate"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla U.S. Base plate 1047",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla U.S. Base plate 1047",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla U.S. Base plate 1047",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla U.S. Base plate 1047",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla component 1047 U.S. Base plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla component 1047 U.S. Base plate",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla component 1047 U.S. Base plate",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla component 1047 U.S. Base plate",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "hFtiwdb3eVs",
+   "url": "https://www.youtube.com/watch?v=hFtiwdb3eVs",
+   "title": "How to Model A Base Plate with #1047 U.S. Base Plate Component in Tekla Structures",
+   "by": "Detailio",
+   "len": "13:17",
+   "desc": "In this video I am detailing a Base Plate to a W-shape column using the #1047 U.S. Base Plate Component in Tekla Structures.",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "evPQnGWCmUc",
+   "url": "https://www.youtube.com/watch?v=evPQnGWCmUc",
+   "title": "U.S. Base Plate (1047) in Tekla Structures | Complete English Tutorial",
+   "by": "Engr Maidul",
+   "len": "10:23",
+   "desc": "U.S. Base Plate (1047) in Tekla Structures | Complete English Tutorial To see our all course visit https://teklabd.com/all-courses/ ...",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0N4nHWoqy_4",
+   "url": "https://www.youtube.com/watch?v=0N4nHWoqy_4",
+   "title": "U.S Base plate component (1047) in Tekla structures",
+   "by": "Tekla Ayar",
+   "len": "46:39",
+   "desc": "Tekla knowledge sharing for beginners. ကျွန်တော် သိထားတဲ့ အတွေ့အကြုံလေးတွေကို ...",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "hFtiwdb3eVs",
+   "url": "https://www.youtube.com/watch?v=hFtiwdb3eVs",
+   "title": "How to Model A Base Plate with #1047 U.S. Base Plate Component in Tekla Structures",
+   "by": "Detailio",
+   "len": "13:17",
+   "desc": "In this video I am detailing a Base Plate to a W-shape column using the #1047 U.S. Base Plate Component in Tekla Structures.",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "evPQnGWCmUc",
+   "url": "https://www.youtube.com/watch?v=evPQnGWCmUc",
+   "title": "U.S. Base Plate (1047) in Tekla Structures | Complete English Tutorial",
+   "by": "Engr Maidul",
+   "len": "10:23",
+   "desc": "U.S. Base Plate (1047) in Tekla Structures | Complete English Tutorial To see our all course visit https://teklabd.com/all-courses/ ...",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eOZMB8AkXTo",
+   "url": "https://www.youtube.com/watch?v=eOZMB8AkXTo",
+   "title": "Tekla Structures 1047 Base Plate Headed Anchor Bolts Workaround",
+   "by": "Alex Bolewski",
+   "len": "4:08",
+   "desc": "A method of using actual bolts instead of the headed anchor bolt component within the 1047 component. This video is mostly for ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0N4nHWoqy_4",
+   "url": "https://www.youtube.com/watch?v=0N4nHWoqy_4",
+   "title": "U.S Base plate component (1047) in Tekla structures",
+   "by": "Tekla Ayar",
+   "len": "46:39",
+   "desc": "Tekla knowledge sharing for beginners. ကျွန်တော် သိထားတဲ့ အတွေ့အကြုံလေးတွေကို ...",
+   "names_component": true,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YyZTMtWeowU",
+   "url": "https://www.youtube.com/watch?v=YyZTMtWeowU",
+   "title": "KTS - Offset Base Plates in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "23:35",
+   "desc": "This video shows how to flex your manual modeling muscles in Tekla Structures by modeling in an asymmetrical or offset base ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GTEllBic1K8",
+   "url": "https://www.youtube.com/watch?v=GTEllBic1K8",
+   "title": "how to create Stiffened Base Plate in Tekla Structures",
+   "by": "Gani sk",
+   "len": "12:35",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tRQ5uJkbml8",
+   "url": "https://www.youtube.com/watch?v=tRQ5uJkbml8",
+   "title": "How to Create Base Plate Connection in Tekla I US Base Plate 1047 I টেকলা বেসপ্লেট @BuildWiseBanglad",
+   "by": "BuildWise Bangladesh",
+   "len": "10:14",
+   "desc": "How to Create Base Plate Connection in Tekla I US Base Plate 1047 I টেকলা বেসপ্লেট @BuildWiseBangladesh ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "T3-rvuc1GYE",
+   "url": "https://www.youtube.com/watch?v=T3-rvuc1GYE",
+   "title": "Tekla Tip - \"L\" Shape Baseplate",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "2:25",
+   "desc": "How to create L shape baseplates with some small manual modifications. For more Tekla Tips subscribe to our Tekla Tips at ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7Cr80DvP3Hg",
+   "url": "https://www.youtube.com/watch?v=7Cr80DvP3Hg",
+   "title": "How to create base plate in tekla",
+   "by": "Steel Detailer",
+   "len": "2:07",
+   "desc": "How to create base plate in tekla please like share comment and subscribe #tekla #steel #baseplate.",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Ydm376kuY3Q",
+   "url": "https://www.youtube.com/watch?v=Ydm376kuY3Q",
+   "title": "Base Plate Connection in Tekla | BasePlate | Base Plate Tutorial | Base Plate in Tekla Structure",
+   "by": "Make Me Engineer",
+   "len": "6:31",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "4arZQWzy0qU",
+   "url": "https://www.youtube.com/watch?v=4arZQWzy0qU",
+   "title": "How to create Base Plate connection தமிழில்",
+   "by": "Tekla Learn தமிழ்",
+   "len": "11:18",
+   "desc": "How to create Base Plate connection தமிழில் telegram link https://t.me/TeklastructureAtoZTamil.",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jtlGmmOcQaU",
+   "url": "https://www.youtube.com/watch?v=jtlGmmOcQaU",
+   "title": "Steel Building Detailing (PEB) Live Class 05 I How to Create Base Plate in Tekla(US Base Plate 1047)",
+   "by": "BuildWise Bangladesh",
+   "len": "33:49",
+   "desc": "Steel Building Detailing (PEB) Live Class 05 I How to Create Base Plate Connection in Tekla I US Base Plate 1047 I টেকলা ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AvF0hHtY29A",
+   "url": "https://www.youtube.com/watch?v=AvF0hHtY29A",
+   "title": "Create Base Plate and pad for post in Tekla Structure",
+   "by": "Technical-Talk",
+   "len": "9:26",
+   "desc": "tekla,tekla structures,tekla structures tutorial,structures,tekla structural designer,tekla structures 2019,tekla structures 2020 ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XDYtiitrNZU",
+   "url": "https://www.youtube.com/watch?v=XDYtiitrNZU",
+   "title": "Tekla 2021 Tutorial 6 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "15:16",
+   "desc": "... tekla structures, BIM, Tekla, tekla tutorial, tekla software, fabrication drawings, tekla 2021, Tekla Baseplate, steel Baseplate, ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eMMwnS0tuLE",
+   "url": "https://www.youtube.com/watch?v=eMMwnS0tuLE",
+   "title": "How to Create Stiffened Base Plate | In Tekla | With Example | Tamil | Base Plate Exercise-1",
+   "by": "BIMINDC-TEKLA",
+   "len": "23:48",
+   "desc": "In Video we will see how to create a Base plate in Tekla software with example. BIM Institute of Digital Construction is the Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zujNm-zbVNY",
+   "url": "https://www.youtube.com/watch?v=zujNm-zbVNY",
+   "title": "Important components of Tekla Structures End Plate(29)",
+   "by": "Tekla Steel Lab",
+   "len": "9:58",
+   "desc": "Subscribe to learn smarter, faster, and more practical Tekla techniques. Click the link below and subscribe: ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "O8AhxpMIaew",
+   "url": "https://www.youtube.com/watch?v=O8AhxpMIaew",
+   "title": "How to create grouting hole in Base plate | Tekla tutorial bangla",
+   "by": "Engr Maidul",
+   "len": "6:54",
+   "desc": "You can hire me as a part time detailer-for cantact- 01646926963 For tekla training Online call or whatsApp- 01646926963 Visit ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Dtpt2FbxrfE",
+   "url": "https://www.youtube.com/watch?v=Dtpt2FbxrfE",
+   "title": "KTS - Bolted Gusset (11) in Tekla Structures",
+   "by": "Keyack Technology Solutions",
+   "len": "19:44",
+   "desc": "This video shows how to use Bolted Gusset (11) system component in Tekla Structures to connect HSS bracing to a column and ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "l5EXYIwhsD0",
+   "url": "https://www.youtube.com/watch?v=l5EXYIwhsD0",
+   "title": "Tekla Structures Tutorial 84 | How to Create Beam Bearing Plate in Tekla",
+   "by": "Gani sk",
+   "len": "10:09",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 84 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6u3JOrDl-4s",
+   "url": "https://www.youtube.com/watch?v=6u3JOrDl-4s",
+   "title": "HOW TO CREATE ANCHOR BOLT  IN TEKLA STRUCTURE Part 1 ||  HOW TO MODELING ANCHOR BOLT IN TEKLA",
+   "by": "#FACE EDUCATION",
+   "len": "37:18",
+   "desc": "Anchor bolts are used to connect structural and non-structural elements to concrete.The connection can be made by a variety of ...",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1H4411k7GK",
+   "url": "https://www.bilibili.com/video/BV1H4411k7GK",
+   "title": "重兽测评-BOSS Katana 系列音箱V3版本固件介绍以及Katana Head/箱体展示",
+   "by": "重兽测评",
+   "len": "22:32",
+   "desc": "Boss Katana系列音箱更新的V3版本的固件，新增了3个效果模块，以及一些实用的功能。\n视频中选择了Katana Head以及箱体作为演示，也展示下一个非常高性价比的现场组合。\n\n拍摄设备：\n拾音：Shure SM57\n话放：Cloud CL1\n声卡：RME Babyface Pro\nDAW: Cubase 10 Pro\n吉他：LTD AS1 FR\n\n拍摄：佳能M6\n收音：Deity V3 Mic Pro\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15y4y1v7rz",
+   "url": "https://www.bilibili.com/video/BV15y4y1v7rz",
+   "title": "004--详解tekla中应用1047号节点创建柱脚节点",
+   "by": "海南BIM",
+   "len": "21:12",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iz4y1X7Dd",
+   "url": "https://www.bilibili.com/video/BV1iz4y1X7Dd",
+   "title": "【Tubes&Tone】Variac：从源头降低箱头音量",
+   "by": "TubesAndTone",
+   "len": "12:4",
+   "desc": "市电220V太高，我们给他降一点！\n\n上期回顾：BV1Z5411W7Eo【Tubes&Tone】Attenuator会吃tone吗？\n\nT&T粉丝群：361316932\n我们的个人频道：\nTrebor_TTTTT：space.bilibili.com/1991140\n雨点雨点：space.bilibili.com/4772331",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z5411g7Yz",
+   "url": "https://www.bilibili.com/video/BV1z5411g7Yz",
+   "title": "重兽测评-BOSS Katana Artist MK2 吉他音箱",
+   "by": "重兽测评",
+   "len": "21:31",
+   "desc": "BOSS Katana 系列的旗舰产品，一款我超级喜欢的音箱。\n\n感谢朋友们的支持，欢迎三连~\n\n拍摄设备：\n声卡：RME UFX+\n软件：Cubase 10 Pro\n拍摄：佳能 M6 Mark II\n收音：Deity V3 Mic Pro\n          Tascam DR-10L\n灯光：爱图仕 120D II",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1n7Ju",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1n7Ju",
+   "title": "KING TONE!清音激励的王者到底是谁？",
+   "by": "适度卷曲",
+   "len": "11:16",
+   "desc": "警告 ，这主要是一期话痨节目，介意的 从6分40秒切入。\n这是我过手的最满意的清音BOOST单块了，无愧于KING TONE的外号。",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19e4y1n7W8",
+   "url": "https://www.bilibili.com/video/BV19e4y1n7W8",
+   "title": "【听个响】Keeley Katana 电吉他清音推子单块效果器音色对比",
+   "by": "电吉他砖家",
+   "len": "3:18",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xh15z7EgP",
+   "url": "https://www.bilibili.com/video/BV1xh15z7EgP",
+   "title": "clove - delta tech 1.3x / theta tech 0.9x / 7dan tech 0.9x",
+   "by": "大老牛吃草",
+   "len": "6:54",
+   "desc": "https://www.youtube.com/watch?v=xgHw91ATlNA&t=104s",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17o4y117EW",
+   "url": "https://www.bilibili.com/video/BV17o4y117EW",
+   "title": "优构节点视频合集",
+   "by": "Tekla插件商店",
+   "len": "1076:7",
+   "desc": "成长的路上你我结伴而行，推动详图技术发展，你我共同努力",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17w411E7pn",
+   "url": "https://www.bilibili.com/video/BV17w411E7pn",
+   "title": "重兽测评-Lichtlaerm Audio Aesahaettr 现代高增益Boost效果器",
+   "by": "重兽测评",
+   "len": "9:19",
+   "desc": "使用设备：\n声卡：\n          Antelope audio Orion Studio（主）\n          Antelope audio Zen Go (副)\n话筒：\n          Antelope audio Edge Solo/Edge Note\n话放：\n          Neve 511\n          IGS Alter 500(压缩)\n\n感谢朋友们的支持，欢迎三连~ 专业乐器代购: 北京土特产批发 【闲鱼】\n金属吉他教学私信",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16b4y1z7oi",
+   "url": "https://www.bilibili.com/video/BV16b4y1z7oi",
+   "title": "AUTOTUNE Hardware - - Quick review of the TC Helicon Voicetone C1",
+   "by": "lil4ll",
+   "len": "8:59",
+   "desc": "http://youtube.com/watch?v=1-EgGzMPBWs&t=462s\n现场tune的小伙伴们看过来\n直通的确实analog很正点",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gb411i7RA",
+   "url": "https://www.bilibili.com/video/BV1Gb411i7RA",
+   "title": "kontakt 音源对比pianoteq 包含爱丽丝、斯坦威、My grandeur和pianoteq的音色对比",
+   "by": "索尼音质更赞",
+   "len": "3:38",
+   "desc": "软音源包含三个比较有名的alicia's keys\\galaxy steinway\\the grandeur。\n非专业，我觉得听起来他们之间有不同风格，但是它们都一样很出色的音源。\n本质上来说音质都是钢琴中比较不错的。\npianoteq虽然文件非常小，只有60MB，但是模拟的音色确实非常真实，很推荐。\n可能没有其他听起来那么华丽但真实。\n盲听的话，基本听不出来音质差异，就看大家喜欢不同的哪种风格了。",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RwUgBrEvC",
+   "url": "https://www.bilibili.com/video/BV1RwUgBrEvC",
+   "title": "【境界搬运】 kazuki演示 Petla Rev 过载单块效果器",
+   "by": "境界乐器种草姬",
+   "len": "18:47",
+   "desc": "https://www.youtube.com/watch?v=o1WjOD1MhBY\n更多新品欢迎咨询",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VKXsYhEHb",
+   "url": "https://www.bilibili.com/video/BV1VKXsYhEHb",
+   "title": "MEGATON KICK '25 Clip【RiraN】",
+   "by": "废材一支",
+   "len": "29:52",
+   "desc": "https://www.youtube.com/watch?v=goEBXCI4ztA\nDJ :‪@RiraNOfficial‬ \nVJ :Taiyo Yamamoto X: https://x.com/frnbr\n開催地: WOMBLIVE (https://womblive.jp/)\n\n今回使用した楽曲はこちら！\nNot Alone\nhttps://fanlink.tv/vHg6\nDrop The World\nhttps://riranofficial.bandcamp.com/al...\nLost ",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1dG4y1G7vC",
+   "url": "https://www.bilibili.com/video/BV1dG4y1G7vC",
+   "title": "t+pazolite - tsugihagi Construction",
+   "by": "废材一支",
+   "len": "4:11",
+   "desc": "youtu.be/tJdO4Wmuf0E",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ts411v77S",
+   "url": "https://www.bilibili.com/video/BV1Ts411v77S",
+   "title": "[手元][Tone Sphere]Linear Accelerator[EXPERT]Lv.12 6星全连",
+   "by": "音之幻风",
+   "len": "2:15",
+   "desc": "Tone Sphere的最终曲目&amp;gt;ω&amp;lt;~~~\n谱面速度超级快的说~~~而且6星要求就是非P判定在25个以内~~\n期待后续的第三章节~~",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jx4y1s7P6",
+   "url": "https://www.bilibili.com/video/BV1jx4y1s7P6",
+   "title": "重兽测评-Paint Audio CE-1 电脑效果器一体机",
+   "by": "重兽测评",
+   "len": "8:5",
+   "desc": "使用设备：\n声卡：\n          Antelope audio Orion Studio\n话筒：\n          Antelope audio Edge Solo/Edge Note\n话放：\n          Neve 511\n          IGS Alter 500(压缩)\n\n感谢朋友们的支持，欢迎三连~ 专业乐器代购: 北京土特产批发 【闲鱼】\n金属吉他教学私信",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Vk4y1E7V5",
+   "url": "https://www.bilibili.com/video/BV1Vk4y1E7V5",
+   "title": "【TAKUMI³】RENDA JOCKEY(Ins) 999,636 [INF]",
+   "by": "移动端音游搬运小队",
+   "len": "3:31",
+   "desc": "https://www.youtube.com/watch?v=9c0fsYTLWSA\n2023-04-30",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1aNn46jEp2",
+   "url": "https://www.bilibili.com/video/BV1aNn46jEp2",
+   "title": "KARA-NUEKI",
+   "by": "威尔蒙特斯",
+   "len": "1:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ug411a7BM",
+   "url": "https://www.bilibili.com/video/BV1Ug411a7BM",
+   "title": "【#BOF:ET】JUSTiFY | Trina Lydia vs. Kuro【BGA】",
+   "by": "TrinaLydia",
+   "len": "2:9",
+   "desc": "Kuro已授權轉載\n\nTHE BMS OF FIGHTERS : ET ~Summer Dream Traveler~ 参加作品\n\nTeam: TriKMasterz\nMusic: Trina Lydia, Kuro\nGenre: Dramatic Artcore\nBPM 202\nTime signatures: 4/4, 3/4, 7/8\n\nBGI by Kazoo\n\nAudio video: https://www.bilibili.com/video/BV1f8411x7df/?spm_id_fro",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla U.S. Base plate 1047",
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Bxo1rMbORXY",
+   "url": "https://www.youtube.com/watch?v=Bxo1rMbORXY",
+   "title": "TEKLA TAPERED SLAB",
+   "by": "Dave Berryman",
+   "len": "0:53",
+   "desc": "How to taper a concrete slab in Tekla Structures.",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "D09CTJSXU8w",
+   "url": "https://www.youtube.com/watch?v=D09CTJSXU8w",
+   "title": "Tekla 2021 Tutorial 10 | Create Baseplate with Example",
+   "by": "Gani sk",
+   "len": "9:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "fNsWdHkie6c",
+   "url": "https://www.youtube.com/watch?v=fNsWdHkie6c",
+   "title": "Tekla Structures for Beginners - 4 | Base plate #2 | PDF example",
+   "by": "Gani sk",
+   "len": "17:12",
+   "desc": "Tekla Structures for Beginners - 4 | How to create Base plate #2 PDF example available for practice at ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Lj_EX7LZnlc",
+   "url": "https://www.youtube.com/watch?v=Lj_EX7LZnlc",
+   "title": "Base Plate Connection in Tekla Structures | Base Plate in TEKLA STRUCTURES| Base Plate Tutorial",
+   "by": "Make Me Engineer",
+   "len": "5:16",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6Fwjo34DuU0",
+   "url": "https://www.youtube.com/watch?v=6Fwjo34DuU0",
+   "title": "Modeling a Warehouse in Tekla Structure | Part-14 |  Create Base Plate For Post",
+   "by": "Civil Engineering Software Learning",
+   "len": "2:22",
+   "desc": "Creating Base Plate For Post of a warehouse in Tekla Structure.",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oz4y1K7Es",
+   "url": "https://www.bilibili.com/video/BV1oz4y1K7Es",
+   "title": "kvrocks学习-1.1 kvrocks介绍与基本使用",
+   "by": "沈无奇",
+   "len": "12:40",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb4y1z7Yh",
+   "url": "https://www.bilibili.com/video/BV1Zb4y1z7Yh",
+   "title": "Tekla节点插件视频教程-ST607-609格构柱",
+   "by": "Tekla石头哥",
+   "len": "12:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17f4y1E7ZT",
+   "url": "https://www.bilibili.com/video/BV17f4y1E7ZT",
+   "title": "【捡单词】Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法【补档】",
+   "by": "KevinChow0412",
+   "len": "1:43",
+   "desc": "https://fanyi.baidu.com/#en/zh/component\n转载自百度翻译（https://fanyi.baidu.com/#en/zh/component），本期视频由UP主“捡单词”制作，我来补档一下。（转载的也能叫补档？）讲的是关于英语单词Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法。（视频有字幕）",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kq4y1W7eE",
+   "url": "https://www.bilibili.com/video/BV1Kq4y1W7eE",
+   "title": "tekla关于编号说明",
+   "by": "知牧科技学院学习中心",
+   "len": "10:56",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1akcBeQEAg",
+   "url": "https://www.bilibili.com/video/BV1akcBeQEAg",
+   "title": "无法运行游戏the following component(s) are required to run this program Directx runtim",
+   "by": "网络工程师1984",
+   "len": "2:37",
+   "desc": "无法运行游戏the following component(s) are required to run this program：DirectX Runtime",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WP3m6KESC",
+   "url": "https://www.bilibili.com/video/BV1WP3m6KESC",
+   "title": "游戏无法运行，游戏运行错误，异星水域，the following component(s) Microsoft Visual c++ 2015-2022",
+   "by": "网络工程师1984",
+   "len": "2:36",
+   "desc": "游戏无法运行，游戏运行错误，异星水域，the following component(s) are required to run this program;Microsoft Visual c++ 2015-2022 Redistributable",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb421q7JL",
+   "url": "https://www.bilibili.com/video/BV1Zb421q7JL",
+   "title": "025-1【SketchUp快速组件生成器】S4u To Component 点线面转组件全功能详解",
+   "by": "FYJH2025",
+   "len": "10:25",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bU4y1H7b9",
+   "url": "https://www.bilibili.com/video/BV1bU4y1H7b9",
+   "title": "歪工厂10周年落地箱头&Ceres高增益落地前级测评",
+   "by": "Metalion",
+   "len": "14:19",
+   "desc": "歪工厂10周年落地箱头&Ceres高增益落地前级测评",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1N4411r7ap",
+   "url": "https://www.bilibili.com/video/BV1N4411r7ap",
+   "title": "台湾残酷死亡金属乐团Fatuous Rump - Aberrant Seepage With Mephitic Component (2019)",
+   "by": "Brutal666",
+   "len": "4:56",
+   "desc": "Album: {Brutality}\nReleases: September 30, 2019 via Brutal Mind\nGenre: Slamming Brutal Death Metal\nLocation: Taipei, Taiwan",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yP4y1U7mS",
+   "url": "https://www.bilibili.com/video/BV1yP4y1U7mS",
+   "title": "通过ArgoCD部署和管理CI/CD环境",
+   "by": "正在旅程",
+   "len": "29:39",
+   "desc": "本视频演示了如何通过ArgoCD部署一个可以执行CI/CD的基础环境，环境中包括了vcluster、tekton、argoevents、vault、external-secrets、traefik、cert-manager、metallb等开源工具。\n【用kubernetes原生开源工具实现IDP】\n一、部署基础环境：BV1yP4y1U7mS\n二、构建CI流水线：BV1Fm4y1A7qL\n三、集成CD环境：BV1Be411G7H6\n四、WEB界面集成：BV1xe4y147qH\n五、统一认证：BV18D4y",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV168411W7NE",
+   "url": "https://www.bilibili.com/video/BV168411W7NE",
+   "title": "Tekla节点插件视频教程-ST106B箱形柱与钢梁连接",
+   "by": "Tekla石头哥",
+   "len": "7:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SK4y1K79K",
+   "url": "https://www.bilibili.com/video/BV1SK4y1K79K",
+   "title": "【天线吉他实验室】我最爱的Clean单块平台，性价比爆表的60年代Carlsbro嘉士伯CS60 PA音箱【寻宝记#2】",
+   "by": "SKYline吉他工作室",
+   "len": "12:9",
+   "desc": "今天是第二期的音箱寻宝记，我要为大家介绍和安利一下Carlsbro的CS PA音箱，是我个人最喜欢的首选clean平台音箱。也大量出现在我的以往视频中。这个音箱我想聊很久了，所以希望通过这个视频可以分享给大家我对于这台被埋没的宝藏音箱的一些使用经验。\n\n如果大家本期视频喜欢的话，不要忘记点赞收藏转发三连哦。\n有任何疑问或者感兴趣的话题欢迎弹幕评论给我留言。\n如果对更多吉他相关的视频内容感兴趣的话请记得关注我哦。\n\n感谢大家一路的支持，你们的肯定是我视频创作的动力来源！\n如果你想咨询\n吉他一对一网课\nrea",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Es4y1B7Cp",
+   "url": "https://www.bilibili.com/video/BV1Es4y1B7Cp",
+   "title": "英语四级词汇辨析一八五  element ,  component , Ingredient",
+   "by": "星期七自习室",
+   "len": "2:10",
+   "desc": "英语四级词汇辨析一八五  element ,  component , Ingredient",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1AZ421q7Da",
+   "url": "https://www.bilibili.com/video/BV1AZ421q7Da",
+   "title": "《有限元基础编程百科全书》| 平面Timoshenko梁单元",
+   "by": "易木木响叮当",
+   "len": "15:58",
+   "desc": "本期分享的是平面Timoshenko梁单元\n\n主要内容有：\n- 单元描述\n- “叠加原则”计算单元刚度矩阵\n- 参照Abaqus帮助文档对剪切部分刚度矩阵修正\n- 相关代码\n- 数值案例\n- 如何定义单元集？\n\n本期完整版代码已存放至《有限元基础编程百科全书》",
+   "names_component": false,
+   "queries": [
+    "tekla component 1047 U.S. Base plate"
+   ]
+  }
+ ]
+}

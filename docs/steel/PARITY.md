@@ -169,6 +169,17 @@ Applies to every video read for Tekla parity (Group 1 two-video method, step 1, 
   (marked "read from frame by Claude" in `VIDEO_*.txt`). Values with no frame at all are marked **"read without frames"** and confirmed
   later. Use Gemini again after the reset.
 - **Screenshot API (owner, 2026-11-28):** a screenshot of the YouTube EMBED page (`https://www.youtube.com/embed/<id>?start=<s>`) through the screenshot API key in the environment is allowed: it is not a download. Test the key with one call first; never print it.
+- **Bright Data Browser API: the main frame source (owner, 2026-12-03).** `tools/video/bdframe.js` drives Bright Data's remote browser
+  (zone `cli_browser`) on GitHub Actions (`.github/workflows/frames.yml`, secret `BRIGHTDATA_API_KEY`, never printed; the proxy here blocks
+  the secrets API, so it only runs on the runner). Request: edit `tools/video/frames_request.json` (`comp`, `video`, `t` list, `q` =
+  `hd720` when the dialog text must be readable) and push, or dispatch the workflow; the artifact "frames" holds the PNGs, `log.txt` and
+  the ledger row, then copy the frames to `tests/steel/videos/<comp>/frames/bd_<id>_<mm-ss>.png`.
+  - several timestamps per session; ads and other heavy requests blocked; empty frames (0x0) rejected. If YouTube navigates mid-session
+    ("Execution context was destroyed") the tool falls back to one fresh page per timestamp (worked for T103 14:00 / 14:07).
+  - cost: about 3.9-14.5 MB per frame at 720p (USD 8.4/GB list price, about USD 0.03-0.12 per frame); a failed run still costs 8 MB.
+    Free allowance 1 GB a month: stop at it. Every run gets a row in `docs/steel/parity/TIMES.md` "Bright Data ledger" (MB, cost,
+    month total).
+  - backups, in this order: Apify, Scrape.do (`sdframe.py`), ScrapingAnt.
 
 ## CI while working (owner, 2026-11-29)
 While a CI run is going, poll its status every 3–5 minutes (`gh run view <id>` / `gh run list`, or the GitHub MCP actions tools) and
@@ -408,6 +419,14 @@ goldens, the report). Never sit idle waiting for CI.
 - **Rule check difference:** Tekla shows "Bolt edge distance of the bolt with id ... is too small" at 14:07 without naming the part; our
   check (plates only, 1.5 d) measures 31 / 40 / 45.5 and stays green (`expect: []`, recorded in HANDOFF.md).
 - **Status: ✓ (2026-12-03 01:55)** PR #21: CI 47012607129 on 33e84a5 (T103V1 to the end, model saved), docs/steel/parity/t103_v1.png; app = web (5 cases); R13 unchanged.
+- **Reopened (2026-12-03, Bright Data 720p frames 5:38 / 14:07):** the 3D at 14:07 shows a plate about 240 long, which fits only a plate from
+  the column WEB face (4.5 to 270.5), and 5:38 shows the beam's flanges cut back past the column flanges. So the video's beam frames into
+  the column web, not the flange. t103_v1 now runs the beam along x into the web. The H250 beam (250 wide) does not fit between the
+  column flanges (222 apart), so in the v70 chain (t103 only, web connections only, only when the beam is wider than the clear distance)
+  the secondary's flanges are cut `fc` (Picture tab; blank = 20, as the 20.00 at 5:38) past the main part's flange tips, and the web stays
+  at the gap. Rule B on t103_v1: 0 (was 1 OVERLAP before the cut). The other T103 goldens only gain the `fc` field.
+- **Status after the reopen: ✓ (2026-12-03 03:35)** CI 47026143228 on 8418ab4 (T103V1 to the end, model saved, rule B 0 on it),
+  docs/steel/parity/t103_v1.png redone (Bright Data 14:07 frame); full suite: baseline only; R13 unchanged (839 / 3701 + 6 NEAR).
 
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only

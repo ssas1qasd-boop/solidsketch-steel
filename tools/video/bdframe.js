@@ -39,11 +39,15 @@ function apiKey() {
 }
 async function bdGet(key, p) {
   const r = await fetch(new URL(p, 'https://api.brightdata.com'), { headers: { Authorization: 'Bearer ' + key } });
-  if (!r.ok) throw new Error('api.brightdata.com refused ' + p.replace(/\?.*/, '') + ' (' + r.status + ')');
+  if (!r.ok) { const shape = 'key length ' + key.length + ', API-key format (36-char UUID) ' + (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(key) ? 'yes' : 'no') + (/^["']|["']$|\s/.test(key) ? ', has quotes or spaces' : '');   // the shape only, never the key
+    throw new Error('api.brightdata.com refused ' + p.replace(/\?.*/, '') + ' (' + r.status + '; ' + shape + ')'); }
   return r.json();
 }
 async function endpoint() {
-  const key = apiKey(); const { customer } = await bdGet(key, '/status');
+  const key = apiKey();
+  { const m = key.replace(/^wss:\/\//, '').replace(/@brd\.superproxy\.io(:\d+)?\/?$/, '').match(/^(brd-customer-[^:@\s]+-zone-([^:@\s]+)):([^@\s]+)$/);   // the Browser API's own credential (user:password, or the whole wss URL) works too
+    if (m) return { zone: m[2], url: 'wss://' + m[1] + ':' + m[3] + '@brd.superproxy.io:9222' }; }
+  const { customer } = await bdGet(key, '/status');
   let zone = (process.env.BRIGHTDATA_BROWSER_ZONE || '').trim();
   if (!zone) zone = ((await bdGet(key, '/zone/get_active_zones')) || []).filter(z => z.type === 'browser_api').map(z => z.name)[0];
   if (!zone) throw new Error('no Browser API zone on the account');
@@ -80,7 +84,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
     cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; });
     await page.route('**/*', r => { if (BLOCK.test(r.request().url())) { blocked++; return r.abort(); } return r.continue(); });
     await page.goto('https://www.youtube.com/watch?v=' + a.video, { waitUntil: 'domcontentloaded', timeout: 120000 });
-    const res = await page.evaluate(async ({ ts, q }) => {
+    const grab = (tsec) => page.evaluate(async ({ ts, q }) => {
       const sleep = ms => new Promise(r => setTimeout(r, ms));
       const b = [...document.querySelectorAll('button')].find(x => /Accept all|Reject all/i.test(x.innerText)); if (b) b.click();
       for (let i = 0; i < 40 && !document.querySelector('video'); i++) await sleep(250);
@@ -103,18 +107,27 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
         outF.push({ t, at: v.currentTime, w: v.videoWidth, h: v.videoHeight, q: p.getPlaybackQuality ? p.getPlaybackQuality() : '', ad: p.classList.contains('ad-showing'), d });
       }
       return { frames: outF };
-    }, { ts: a.t.map(secs), q: a.q });
+    }, { ts: tsec, q: a.q });
+    let res;   // YouTube may navigate once (consent, player reload): the page context goes away; wait for it to settle and grab again
+    try { res = await grab(a.t.map(secs)); }
+    catch (e) { if (!/context was destroyed|navigation/i.test(String(e && e.message))) throw e;
+      // YouTube navigated (autoplay, consent, player reload): one fresh page per timestamp, opened at that time (&t=), one frame each
+      res = { frames: [] };
+      for (const t of a.t.map(secs)) { let f = null;
+        for (let k = 0; k < 2 && !f; k++) { try { await page.goto('https://www.youtube.com/watch?v=' + a.video + '&t=' + Math.max(0, t - 2) + 's', { waitUntil: 'domcontentloaded', timeout: 120000 });
+          const r = await grab([t]); if (r.err) throw new Error(r.err); f = r.frames[0]; } catch (e2) { if (!/context was destroyed|navigation/i.test(String(e2 && e2.message))) throw e2; } }
+        res.frames.push(f || { t, at: 0, w: 0, h: 0, q: '', ad: false, d: 'ERR navigation' }); } }
     if (res.err) throw new Error(res.err);
     res.frames.forEach((f, i) => {
       const lab = a.t[i];
-      if (!f.d.startsWith('data:') || f.ad) { console.log('frame', lab, 'failed:', f.ad ? 'ad playing' : f.d.slice(0, 120)); return; }
+      if (!f.d.startsWith('data:') || f.ad || !(f.w > 0 && f.h > 0) || f.d.length < 1000) { console.log('frame', lab, 'failed:', f.ad ? 'ad playing' : !(f.w > 0) ? 'empty video (0x0: the player reset)' : f.d.slice(0, 120)); return; }
       const file = path.join(out, 'bd_' + a.video + '_' + lab.replace(/:/g, '-') + '.png');
       fs.writeFileSync(file, Buffer.from(f.d.split(',', 2)[1], 'base64')); saved.push(file);
       console.log('frame', lab, 'at', f.at.toFixed(2), 's', f.w + 'x' + f.h, f.q, '->', path.relative(REPO, file));
     });
-  } finally { await browser.close().catch(() => {}); }
-  const mb = bytes / 1048576, usd = mb / 1024 * PRICE_PER_GB;
+  } finally { await browser.close().catch(() => {}); done(); }
+  function done() { if (done.k) return; done.k = 1; const mb = bytes / 1048576, usd = mb / 1024 * PRICE_PER_GB;
   ledger(['', new Date().toISOString().slice(0, 16).replace('T', ' '), a.comp, a.video, a.t.join(' '), a.q, saved.length, mb.toFixed(1), usd.toFixed(3), (used + mb).toFixed(1), ''].join(' | ').trim());
   console.log('saved ' + saved.length + ' frame(s) in ' + ((Date.now() - t0) / 1000).toFixed(0) + ' s; ' + mb.toFixed(1) + ' MB (' + (saved.length ? (mb / saved.length).toFixed(1) : '-') +
-    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + ep.zone);
+    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + ep.zone); }
 })().catch(e => { console.error('bdframe: ' + String(e && e.message || e).replace(/wss:\/\/[^@\s]+@/g, 'wss://***@')); process.exit(1); });

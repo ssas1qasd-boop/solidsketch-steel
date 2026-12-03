@@ -26,7 +26,7 @@ module.exports = [
       symbol: 'not readable',
       noWarning: 'Tekla warns about one bolt (part not named); our plate-only check gives no warning (31 / 40 / 45.5 >= 30): recorded difference',
     },
-    members: [COL('BI250-9-250-14'), BEAM('BI250-9-250-14')],
+    members: [COL('BI250-9-250-14'), member('BEAM', { prof: 'BI250-9-250-14', p1: [0, 0, 7000], p2: [6000, 0, 7000] })],
     conns: [['T103', [0, 1], { gap: 10, t: 12, side: -1, bolt: 20, tol: 2, rows: 3, pitch: 60, cols: 2, pitchH: 60, refV: 'Middle', posV: 0, ct: 20, cb: 20, bxc: 170.5, eh: 40 }]],
   },
 ];
