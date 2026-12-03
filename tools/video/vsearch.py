@@ -28,6 +28,7 @@ def sd(u, cap, super_=False, render=False):
     """Scrape.do fetch (only after a direct refusal); 1 credit plain, 10 with super, x5 with render."""
     cost = (10 if super_ else 1) * (5 if render else 1)
     if CREDITS[0] + cost > cap: return 'cap', ''
+    if not os.environ.get('SCRAPEDO_API_KEY'): return 0, ''   # no key in this environment: skip the fallback (the direct result stands)
     q = {'token': os.environ['SCRAPEDO_API_KEY'], 'url': u}
     if super_: q['super'] = 'true'
     if render: q['render'] = 'true'
