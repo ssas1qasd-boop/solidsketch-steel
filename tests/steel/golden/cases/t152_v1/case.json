@@ -1,0 +1,67 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "ed52": 100,
+    "gl52": 50,
+    "pb52": 16,
+    "ppL52": "L100*100*13",
+    "psp52": "60",
+    "pt52": 5,
+    "se52": 40,
+    "sn52": 5,
+    "ssp52": "60",
+    "tol": 5
+   }
+  ]
+ ],
+ "description": "Video 1 (jAMouaT2uWk, Tritio Darma, \"Component 2L Splice (152) dan 2L Splice (63)\", mm): two beams end to end (the size is not legible: IPE500); 2L Splice (152) Picture 50 between the angles, edge distance 100 (3:00); Parts primary side L L100X100X13 (4:30); Bolts M16 tolerance 5 both groups, primary spacing 60 (6:00); 5 bolt rows (the picture).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "IPE500"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "al52": "near",
+    "pb52": 16,
+    "pn52": 4,
+    "psp52": "60",
+    "pt52": 3,
+    "pv52": 60
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: angles on the near side only; primary bolts M16 tolerance 3, 4 at 60, horizontal position 60 from the leg back.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_help_near_side_primary_bolts",
+ "pageErrors": []
+}

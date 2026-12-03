@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {
+    "tasm": "assembly",
+    "tbd": 50,
+    "tbl": 300,
+    "tbo": 120,
+    "tbw": 30,
+    "tcd": 100,
+    "tcl": 100,
+    "tcut": "yes",
+    "thr": "rhlh"
+   }
+  ]
+ ],
+ "description": "Video 1 (3CgJ6LdlP0w, HANNA TV1, \"TEKLA TURNBUCKLE\", mm): a diagonal bracing rod split for the turnbuckle (1:00); Turnbuckle connection (126) Picture: length 300, opening 120, outer diameter 50, opening width 30, thread cut 100, 100 between the thread cuts (2:30 - 5:30). The rod size is not legible: D20, diagonal in plan.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     2600,
+     2600,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     2600,
+     2600,
+     5000
+    ],
+    "p2": [
+     5200,
+     5200,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t126_v1",
+ "pageErrors": []
+}

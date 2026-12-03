@@ -120,6 +120,10 @@ def role(b, conn, bodies):
     if 'CLEAT' in n and 'STIFF' not in n: return 'CLEAT'
     return n or 'PART'
 
+def _cl(c, k):
+    try: return max(0.0, float((c.get('q') or {}).get(k)))
+    except (TypeError, ValueError): return 0.0
+
 def check(path):
     bodies, conns, form = load(path); fails = []
     kids = defaultdict(list)
@@ -147,7 +151,8 @@ def check(path):
         # 2 floating (component plates: touch or bolted to a part of the connection)
         for x in plates:
             STATS['plates'] += 1
-            ok = any((g is not None and g <= TOUCH) for g in (gap(x, y) for y in everything if y is not x))
+            tch = TOUCH + (_cl(c, 'dcl7') if t == 'T137' and name(x).startswith('DIAPHRAGM') else 0.0)   # Column site weld splice (137): the configured diaphragm clearance (welded across)
+            ok = any((g is not None and g <= tch) for g in (gap(x, y) for y in everything if y is not x))
             if not ok and not any(x['id'] in [str(p) for p in (bb['st'].get('parts') or [])] for bb in bolts):
                 fails.append(dict(check='FLOATING', conn=cid, type=t, part=name(x), value=None))
         # 3 overlap
@@ -182,6 +187,8 @@ def check(path):
             except (TypeError, ValueError): return 0.0
         q_ = c.get('q') or {}
         cgap = _num(q_.get('gap')) + (_num(q_.get('gap2')) if t in ('T142', 'T34') and q_.get('bgrp') == 'one' else 0.0) if t in EP_GAP else 0.0
+        if t == 'T125' and q_.get('t125') is not None: cgap = _num(q_.get('cl1'))
+        if t == 'T152' and q_.get('t152') is not None: cgap = _num(q_.get('gl52'))   # 2L Splice (152): Picture 1, the distance between the angles (the bolts across it)   # Moose splice (125): Picture 1, the clearance between the tab and the moose plate
         for pts, ax, d, tol, grip, L, parts in groups:
             if not pts or ax is None: continue
             for bi, (mat, res, span) in enumerate(stack_and_holes(pts, ax, d, tol, parts, L)):

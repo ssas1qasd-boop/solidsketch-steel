@@ -1,0 +1,71 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {
+    "ba": 0,
+    "bcd": 300,
+    "bolt": 20,
+    "bps": "round",
+    "ch1": 10,
+    "ch2": 10,
+    "ch3": 10,
+    "id1": 180,
+    "id2": 180,
+    "ns": 3,
+    "tol": 5,
+    "tp": 10,
+    "ts1": 5,
+    "ts2": 10,
+    "wg": 0
+   }
+  ]
+ ],
+ "description": "Video 1 (n7EGX8RSNlo, Tritio Darma, \"Tekla Structures 2021 - Component Round Joining Plates (124)\", mm): two pipes end to end (1:30); Parts base plate 10, tube stiffeners 1 / 2 thickness 5 / 10, widths and heights blank (2:00-2:50); Parameters 3 stiffeners, chamfers 10 / 10 / 10, weld gap 0, round plate (3:30, 4:15); Bolts M20 8.8 tolerance 5, bolt circle 300, inner diameters 180 / 180, bolt angle 0 (5:30). The pipe size is not legible (under the 180 hole): CHS168.3x8.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "CHS168.3x8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "CHS168.3x8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t124_v1",
+ "pageErrors": []
+}

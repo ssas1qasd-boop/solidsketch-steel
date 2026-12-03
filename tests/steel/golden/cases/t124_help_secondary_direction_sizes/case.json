@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {
+    "bpd": "sec",
+    "sb1": 90,
+    "sh1": 150,
+    "ts1": 12,
+    "ts2": 0
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: a kinked line (secondary 15 deg up) with the plates \"perpendicular to the secondary part\"; different pipes (CHS273x10 main, CHS219.1x8 secondary): stiffeners 2 none (thickness 0), stiffeners 1 12 x 90 x 150.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "CHS273x10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     5898,
+     0,
+     5776
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t124_help_secondary_direction_sizes",
+ "pageErrors": []
+}

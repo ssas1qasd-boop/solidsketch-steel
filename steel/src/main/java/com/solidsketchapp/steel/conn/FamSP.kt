@@ -46,6 +46,12 @@ object FamSP {
         if (FamT33t.applies(x)) { FamT33t.gen(x); return }
         if (FamT42.applies(x)) { FamT42.gen(x); return }
         if (FamT77.applies(x)) { FamT77.gen(x); return }
+        if (FamT124.applies(x)) { FamT124.gen(x); return }
+        if (FamT125.applies(x)) { FamT125.gen(x); return }
+        if (FamT126.applies(x)) { FamT126.gen(x); return }
+        if (FamT137.applies(x)) { FamT137.gen(x); return }
+        if (FamT152.applies(x)) { FamT152.gen(x); return }
+        if (FamT176.applies(x)) { FamT176.gen(x); return }
         when (x.s("kind")) { "stub" -> stub(x, b, x.bId!!); "angles" -> angles(x); else -> base(x) }
     }
 

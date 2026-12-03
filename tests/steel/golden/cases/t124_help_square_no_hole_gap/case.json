@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {
+    "bps": "square",
+    "bpw": 400,
+    "ch1": 15,
+    "ch2": 0,
+    "ch3": 20,
+    "id1": 0,
+    "id2": 0,
+    "wg": 3
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: \"Square base plate\" 400, inner diameters 0 (no holes: the pipes stop on the plates), weld gap 3, chamfers 15 / 0 / 20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t124_help_square_no_hole_gap",
+ "pageErrors": []
+}

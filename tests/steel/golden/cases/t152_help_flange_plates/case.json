@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "bt52": 10,
+    "o152": 150,
+    "o252": 120,
+    "tb52": 160,
+    "tt52": 12
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Parts top flange plate 12 x 160 and bottom 10 (width blank = the flange), overlaps 150 / 120 top, 100 / 100 bottom.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_help_flange_plates",
+ "pageErrors": []
+}

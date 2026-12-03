@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {
+    "bce": 120,
+    "beh": 45,
+    "bev": 40,
+    "bml": 300,
+    "bn": 3,
+    "bolt": 24,
+    "bsp": "75 85",
+    "cl2": 60,
+    "mb": 150,
+    "mt": 15,
+    "pv": 80,
+    "tb": 150,
+    "th": 260,
+    "tt": 12
+   }
+  ]
+ ],
+ "description": "An HEB300 column (rotated 90 deg) spliced at +4000: moose plates 15 x 150, tab plates 12 x 150 x 260, 60 between the pairs, 3 M24 at 75 / 85, horizontal edge 45, vertical edge 40, moose length 300, cope 120.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB300",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_odd_heb300_rotated",
+ "pageErrors": []
+}

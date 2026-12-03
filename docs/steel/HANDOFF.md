@@ -182,6 +182,39 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   IPE360 (H-300x150 too tight for the 280 web plate), T77 IPE360 (ISMB300). T33t plate 12 / main side 100 from the target drawing. T42 web
   plate read as 15 x 280 (typed swapped). T77 web bolt position 100 as an offset from the web centre line; the 75 gauge's edge warning on the
   internal plates kept. Each: one video + the help page.
+- **T124, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T124s (`t124: 1`). (2) Defaults not legible in Tekla: bolt
+  circle = part + 4 bolt diameters, plate = circle + 4 bolt diameters, stiffener width to the plate edge, height twice the width, chamfers 10,
+  4 stiffeners. (3) A part at an angle to the plates stops on the plate (no elliptic hole); its stiffeners follow its outline + 0.3 mm.
+  (4) "Parallel with the symbol" built as perpendicular to the main part. (5) Pipe not legible: CHS168.3x8. (6) Ring plates not built.
+- **T125, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T125s (`t125: 1`). (2) The moose plate is the inner
+  plate of each pair, the tab plate outside it (the dialog picture does not say). (3) Defaults are the video's values (Tekla's own not
+  shown). (4) Tab plate height blank = the bolt span + 2 vertical edges, from the bolt origin less the edge. (5) The column is not legible:
+  IPE400. (6) Rule B treats Picture 1 (the tab / moose clearance) as the configured gap the bolts cross (geom_checks, T125 only).
+- **T126, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T126s (`t126: 1`). (2) Thread cut depth 2 mm under the
+  rod ("1 mm smaller" when not cut). (3) The opening runs through the sleeve. (4) The sleeve is threaded on the thread zone, else 1 mm clear.
+  (5) The rod is not legible: D20. (6) Thread type and assembly / single parts stored only.
+- **T137, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T137s (`t137: 1`). (2) Defaults gusset 12 x 100, splice
+  plates 6 (the video's "standard"), clearance 10, 3 M20 at 70, edge 40. (3) Gussets in line with the side walls (the dialog icon). (4)
+  Diaphragms / backing / support plates only when their thickness is set. (5) Keys end in 7 so the shared label table is unchanged. (6) Rule B:
+  a T137 diaphragm may sit at its configured clearance. (7) Bright Data's first T137 run hung (no frames, no ledger row, so its MB are
+  not known); the retry used 3 timestamps.
+- **T152, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T152s (`t152: 1`). (2) Picture 2 = the angle edge
+  distance from the beam top / bottom (blank flange + root radius + 5). (3) The bolts across the gap on the secondary rows. (4) No angle
+  welds; the help's welds are the flange plates. (5) Beam not legible: IPE500. (6) Rule B: the distance between the angles is a configured gap.
+- **Bright Data frames, 2026-12-03:** two 5-timestamp runs in a row (T137, T152) hung before the first frame; both 3-timestamp retries worked
+  in under a minute. Frames requests from here on use 3 timestamps.
+- **Frames on merge, 2026-12-03:** a merge commit to main that changes `tools/video/frames_request.json` fires the frames job's push trigger
+  (merge commits carry no [skip ci]): the PR #39 merge re-ran the T176 request (9.7 MB, ledger row marked). Before each merge from here on,
+  `frames_request.json` on the branch is set back to main's content, so the merge does not change it.
+- **T132, T135 BLOCKED (no video), 2026-12-03:** T132's only hit (8ZxAScSxS5U) applies Column splice (42) in its frames; T135 has no hit
+  after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
+- **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);
+  T175 and T1054 have no hit. Splices left with a video: T137, T152, T176.
+- **T176, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T176s (`t176: 1`) and only between two angles (Tekla's
+  use); other profiles keep v69's plates, so S9's UPN case is unchanged. (2) The fitting only cuts the parts to the overlap; a part ending
+  short of it is not lengthened (recorded as not built). (3) The upper bolt group = the main angle's vertical leg (its section's eh leg),
+  rows from its toe, columns from the secondary end. (4) Staggering 1 / 2 as v69's bolt groups, 3 / 4 not staggered (as v69). (5) Angle
+  not legible in the video: L200*200*16. Splices are done after this; Bracing next.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

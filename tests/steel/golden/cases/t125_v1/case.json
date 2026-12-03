@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {
+    "bce": 100,
+    "beh": 40,
+    "bev": 30,
+    "bml": 250,
+    "bn": 2,
+    "bolt": 16,
+    "bsp": "70",
+    "cl1": 0,
+    "cl2": 80,
+    "mb": 180,
+    "mlt": 14,
+    "mlv": 100,
+    "mt": 10,
+    "pv": 64,
+    "rh": "none",
+    "tb": 180,
+    "tt": 10
+   }
+  ]
+ ],
+ "description": "Video 1 (Y8xp-cYg0AI, Gani sk, \"Tekla 2021 Tutorial 20 | Connection with Example\", mm): a column spliced (1:00); Moose splice (125), Picture clearance between the plates 80 (2:30); the drawing (4:00): PL10*180 moose and tab plates, 2 BOLTM16*45 at 70 with edges 30, 40 from the plate edge, the moose plate 250 below the bolt origin, the cope 34 + 30 below / above the joint, a D30 lifting hole 100 above the moose plate bottom; Rat holes None (5:15). The column size is not legible: IPE400 (400 between the flange faces on the drawing).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {
+    "rd": 30,
+    "rh": "both",
+    "rhh": 50,
+    "rt": "std"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Rat holes tab \"Both\", Standard (1): diameter 30, height 50, in the upper and the lower column webs.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_help_ratholes_both_standard",
+ "pageErrors": []
+}

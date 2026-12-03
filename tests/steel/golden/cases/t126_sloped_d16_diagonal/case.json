@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {
+    "tbl": 150,
+    "tbo": 90
+   }
+  ]
+ ],
+ "description": "A D16 bracing rod rising 35 deg in plan and elevation, the turnbuckle mid-length: 150 long, opening 90, defaults otherwise.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     2000,
+     1400,
+     2400
+    ],
+    "prof": "D16"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     2000,
+     1400,
+     2400
+    ],
+    "p2": [
+     4000,
+     2800,
+     4800
+    ],
+    "prof": "D16"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t126_sloped_d16_diagonal",
+ "pageErrors": []
+}

@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16
+   }
+  ]
+ ],
+ "description": "An IPE400 column leaning 5 deg, spliced mid-height: the plates along the column, defaults with M16.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     349,
+     0,
+     3985
+    ],
+    "prof": "IPE400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     349,
+     0,
+     3985
+    ],
+    "p2": [
+     698,
+     0,
+     7970
+    ],
+    "prof": "IPE400"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_sloped_ipe400_5deg",
+ "pageErrors": []
+}

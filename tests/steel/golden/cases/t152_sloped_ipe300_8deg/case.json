@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "sn52": 2,
+    "ssp52": "90"
+   }
+  ]
+ ],
+ "description": "An IPE300 rafter rising 8 deg split mid-length: the defaults with 2 bolts at 90.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     2971,
+     0,
+     5418
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     2971,
+     0,
+     5418
+    ],
+    "p2": [
+     5942,
+     0,
+     5836
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_sloped_ipe300_8deg",
+ "pageErrors": []
+}

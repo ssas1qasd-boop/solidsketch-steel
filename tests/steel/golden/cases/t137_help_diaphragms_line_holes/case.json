@@ -1,0 +1,67 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "dcd7": 60,
+    "dch7": "line",
+    "dcl7": 2,
+    "dcs7": 20,
+    "dhd7": 20,
+    "dhe7": 25,
+    "dl17": 150,
+    "dl27": 120,
+    "dpos7": "middle",
+    "dt17": 12,
+    "dt27": 10
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Diaphragm tab, upper and lower diaphragms 12 / 10 at 150 / 120 (Middle), clearance 2, corner holes 20 at 25, a centre hole 60, line chamfers 20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_help_diaphragms_line_holes",
+ "pageErrors": []
+}

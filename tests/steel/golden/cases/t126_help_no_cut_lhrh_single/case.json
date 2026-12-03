@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T126",
+   [
+    0,
+    1
+   ],
+   {
+    "tasm": "single",
+    "tbl": 240,
+    "tbo": 0,
+    "tcut": "no",
+    "thr": "lhrh",
+    "tsz": "same"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: threads not cut, thread size not changed (no thread zone), thread type LH - RH, single parts; turnbuckle 240 long, opening 0 (a closed sleeve).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "D20"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t126_help_no_cut_lhrh_single",
+ "pageErrors": []
+}

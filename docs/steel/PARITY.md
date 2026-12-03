@@ -539,6 +539,148 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** deck plates, web connection as profiles, staggering of bolts, bolt offset / bolting direction.
 - **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T42 (PR #39).
 
+## T124 · Round joining plates (124): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `n7EGX8RSNlo` (Tritio Darma, "Tekla Structures 2021 - Component Round Joining Plates (124)", 9:40, mm): two pipes end to end;
+  Parts base plate 10, tube stiffeners 1 / 2 thickness 5 / 10; Parameters 3 stiffeners, chamfers 10 / 10 / 10, weld gap 0; Bolts M20
+  tolerance 5, bolt circle 300, inner diameters 180 / 180, bolt angle 0. Bright Data 720p frames, 5 + 5 (VIDEO_1.txt). The second
+  candidate LNC56wbLEUk not framed; help page help_124_2025.txt. No Gemini.
+- **Built** (`web/v70/t124.js`, app `FamT124.kt` via FamSP): v69's round 'endplates' kept for old T124s. v70: a base plate on each part end,
+  back to back at the joint (round or square; square to the main part, the secondary part or the bisector; "parallel with the symbol" as
+  the main part), each part through its plate's hole (blank: the part + the bolt tolerance; 0: no hole, the part stops on the plate), tube
+  stiffeners around each part (Parts width / height, blank: to the plate edge / twice that; chamfers at the tip, the plate edge and the
+  part / plate corner), one bolt between every two stiffeners on the bolt circle (blank: the part + 4 bolt diameters; plate: the circle + 4
+  bolt diameters), the weld gap. A part at an angle to the plates stops on the plate's back face and its stiffeners follow its outline (a
+  bisection on the distance to its own axis, + 0.3 mm). Holes and stiffeners are centred where each part's own axis crosses the joint plane.
+  New components get `t124: 1`.
+- **Cases:** t124_std_chs219, t124_odd_chs273_column, t124_sloped_chs168_10deg, t124_v1 (CHS168.3x8); help page only, not in the videos:
+  t124_help_square_no_hole_gap, t124_help_bisect_kinked, t124_help_secondary_direction_sizes. Rule B 0 on all, app = web (S7T144Test),
+  video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t124_standard / odd_profile / skewed (T124's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T124s; (2) default sizes (bolt circle, plate, stiffener width / height) as above,
+  Tekla's not legible; (3) stiffeners 2 follow stiffeners 1 when blank; (4) the pipe not legible: CHS168.3x8; (5) one video + the help page.
+- **Not built (recorded):** ring plates (2025 help; not in the 2021 dialog of the video), plate type, overlap, additional components, the
+  Analysis tab.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
+## T125 · Moose splice (125): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `Y8xp-cYg0AI` (Gani sk, "Tekla 2021 Tutorial 20 | Connection with Example", 6:46, mm): a column splice; Picture clearance
+  between the plates 80; the assembly drawing: PL10*180 moose and tab plates, 2 BOLTM16*45 at 70 (edges 30, 40 from the plate edge), the
+  moose plate 250 below the bolt origin, the cope at the column side, the bolt origin 64 above the joint, a D30 lifting hole 100 above the
+  moose plate bottom; Rat holes None. Bright Data 720p frames, 5 (VIDEO_1.txt). The second candidate rpVpAbmW9Dw names the component only
+  in its tags: not framed; help page help_125_2025.txt. No Gemini.
+- **Built** (`web/v70/t125.js`, app `FamT125.kt` via FamSP): v69's 'cover' plates kept for old T125s. v70: on each flange face two plate
+  pairs either side of the web plane (Picture 2 between them), each a moose plate welded to the lower column (coped at the column side from
+  the cope edge below the bolt origin up, its outer strip twice the horizontal edge wide carrying the bolts) and a tab plate welded to the
+  upper column beside it (Picture 1 between them), bolted through both (the grip is the plates; the clearance is a configured gap in rule
+  B); the moose plate lifting hole (bolt + tolerance, blank: the bolt tolerance) on the bolt column; the column web lifting hole below the
+  joint; weld access holes in the webs at the column ends against each flange (None / Both / Top / Bottom; Standard: diameter + height;
+  Drilled: centre, radius, height; Quarter circle: radius); Parameters: the bolt origin above the joint, the bolt column from the flange
+  face. New components get `t125: 1`.
+- **Cases:** t125_std_hea400_column, t125_odd_heb300_rotated, t125_sloped_ipe400_5deg, t125_v1 (IPE400); help page only, not in the
+  videos: t125_help_ratholes_both_standard, t125_help_ratholes_top_quarter (with the tab / moose clearance 3),
+  t125_help_bottom_drilled_web_lifting (with the column web lifting hole, plate heights and the horizontal bolt group location). Rule B 0 on
+  all, app = web (S7T144Test), video status green.
+- **Shared code:** `tools/golden/geom_checks.py`: T125's Picture 1 clearance (`cl1`) is the configured gap the bolts cross (as EP_GAP's
+  gap); only T125 cases read it.
+- **Goldens changed:** `comp/s9_sp_pu.json` t125_standard / odd_profile / skewed (T125's own cases); other cases unchanged (body ids only).
+- **Decisions (owner may change, HANDOFF):** (1) only new T125s; (2) moose plates on the inner side of each pair, tab plates outside; (3)
+  defaults from the video (Tekla's not shown): 10 x 180 plates, 80, edges 40 / 30, 2 at 70, cope 100, length 250, origin 64, lifting hole
+  at 100; (4) tab plate height blank = the bolts + the edges; (5) the column not legible: IPE400; (6) the drilled weld access hole as a
+  half-slot to the column end + the drilled circle.
+- **Not built (recorded):** slotted holes, the Analysis tab, the cope's corner chamfer seen on the drawing.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
+## T126 · Turnbuckle connection (126): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `3CgJ6LdlP0w` (HANNA TV1, "TEKLA TURNBUCKLE", 8:17, mm): a diagonal bracing rod with a turnbuckle; Picture: length 300,
+  opening 120, outer diameter 50, opening width 30, thread cut 100, 100 between the thread cuts. Bright Data 720p frames, 5 (VIDEO_1.txt).
+  The second candidate fvSyHF7izN8 does not name the component: not framed; help page help_126_2025.txt. No Gemini.
+- **Built** (`web/v70/t126.js`, app `FamT126.kt` via FamSP): v69's generic plates kept for old T126s. v70: a turnbuckle sleeve centred
+  between the rod ends (help defaults: length 50, opening length - 20, outer diameter the rod + 2 x the Parts thickness (blank 10), opening
+  width the rod - 1), open across its middle (opening length x width, through), the rods cut back to the distance between the thread cuts
+  (blank half the length), their thread zones (blank 100) cut 2 mm under the rod (threads cut) or 1 mm ("not cut" + "1 mm smaller"), the
+  sleeve threaded on those zones where they run through its ends (else bored for the rod + 1 mm). Profile `TB<D>*<L>`. Thread type and
+  assembly / single parts are stored only. New components get `t126: 1`.
+- **Cases:** t126_std_d20, t126_odd_d24_vertical, t126_sloped_d16_diagonal, t126_v1 (D20); help page only, not in the videos:
+  t126_help_no_thread_cut_smaller, t126_help_no_cut_lhrh_single. Rule B 0 on all, app = web (S7T144Test), video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t126_standard / odd_profile / skewed (T126's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T126s; (2) the thread cut is 2 mm under the rod (Tekla's depth not shown);
+  (3) the opening runs through the sleeve (the open-frame turnbuckle of the 3D view); (4) the sleeve threaded on the thread zone (contact),
+  else 1 mm clear; (5) the rod not legible: D20.
+- **Not built (recorded):** the turnbuckle as a custom component (Parts "Create as"); RH / LH as rod attributes (stored on the component).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
+## T137 · Column site weld splice (137): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `AKEsGHn1eR0` (MJQ Machinery, "How To Create RHS Column With Splice(137) Connection", 7:15, mm, Tekla 2021): RHS250*150*8
+  columns 0 - 3000 - 6000, rotation Front; Gussets tab gusset plate 12, splice plates 6; the finished splice, two gussets on each face, a
+  splice plate either side of each, 3 bolts each side of the gap. Bright Data 720p frames 3:00 4:30 6:50 (VIDEO_1.txt; the first run with 5
+  timestamps hung at the 20 min job limit, no frames, no MB logged). The only video naming 137; help page help_137_2025.txt. No Gemini.
+- **Built** (`web/v70/t137.js`, app `FamT137.kt` via FamSP): v69's generic plates kept for old T137s. v70: on two opposite faces (Splice
+  orientation: the faces across the profile height or width) two gussets per face in line with the side walls (Splice plate distance, blank
+  the face width - the wall), each split at the gap (Picture 1 the gap midpoint above the lower column top, 2 the clearance, 3 the width)
+  into an upper gusset (upper column) and a lower gusset (lower column); splice plates either side of each gusset across the gap (width
+  blank = the gusset width, height blank = both bolt groups + edges + the gap), bolted through (Bolts: edge, number, spacing on each side of
+  the gap); gusset Arc chamfer on the far outer corner; Diaphragm tab: upper / lower inner diaphragms (location, Middle / Below / Up,
+  clearance, corner holes + edge, centre hole, line / convex / concave chamfers; no chamfer: corners on the hollow's inner radius); Columns
+  tab: clearance between the columns (each column cut back half), the upper backing plate (a ring inside the hollow across the joint) and
+  the lower support plate (a ring under it), clearances, corner radii (blank: the hollow's inner corner). Keys end in 7 (`gt7`, `so7`, ...) so
+  the shared label table stays as it is for the other components. New components get `t137: 1`.
+- **Cases:** t137_std_rhs250, t137_odd_rhs300_width_faces, t137_sloped_rhs200_raking, t137_v1; help page only, not in the videos:
+  t137_help_diaphragms_line_holes, t137_help_backing_support_gap, t137_help_arc_chamfer_concave. Rule B 0 on all, app = web (S7T144Test;
+  a deliberate 1 mm bolt shift failed all 7, so the cases are compared), video status green.
+- **Rule B (shared, T137 only):** a T137 diaphragm counts as touching within the configured diaphragm clearance (welded across it).
+- **Goldens changed:** `comp/s9_sp_pu.json` t137_standard / odd_profile / skewed (T137's own cases); t135_odd_profile only its body / assembly
+  ids moved (geometry equal); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T137s; (2) defaults: gusset 12 x 100, splice plates 6 (the video's "standard"),
+  clearance 10, 3 M20 at 70 with edges 40; (3) the gussets in line with the side walls; (4) diaphragms, backing and support plates are made
+  only when their thickness is set (Tekla's defaults not shown); (5) the video's bolt size and spacing are not legible: the defaults.
+- **Not built (recorded):** Loose parts (stored only), slotted holes, the Analysis tab.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
+## T152 · 2L Splice (152): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `jAMouaT2uWk` (Tritio Darma, "Component 2L Splice (152) dan 2L Splice (63)", 13:42, mm, Tekla 2021): Picture 50 between the
+  angles, edge distance 100; Parts primary side L L100X100X13; Bolts M16 tolerance 5 both groups, primary spacing 60, workshop; 5 rows in the
+  picture. Bright Data 720p frames 3:00 4:30 6:00 (VIDEO_1.txt; the first 5-timestamp run hung before any frame). Help help_152_2025.txt.
+- **Built** (`web/v70/t152.js`, app `FamT152.kt` via FamSP): v69's generic plates kept for old T152s. v70: at each beam end an angle pair
+  (far and near / near / far side), the web legs bolted through the web (primary bolts on the main part: own size, tolerance, number,
+  spacing, edge, horizontal position; secondary bolts on the secondary part), the outstanding legs facing each other across the gap
+  (Picture 1) and bolted through both on the secondary rows, at the edge distance from the toe of the shorter outstanding leg; the angles
+  end the edge distance (Picture 2, blank flange + root radius + 5) from the beam edges; the beams cut back square to the leg backs; main /
+  secondary angle longest leg perpendicular or parallel to the web (unequal angles); top / bottom flange plates (thickness entered) over the
+  flanges with the four overlaps, welded. Keys end in 52. New components get `t152: 1`.
+- **Cases:** t152_std_ipe400, t152_odd_heb300_unequal, t152_sloped_ipe300_8deg, t152_v1 (IPE500); help page only, not in the videos:
+  t152_help_flange_plates, t152_help_near_side_primary_bolts, t152_help_far_side_top_rows. Rule B 0 on all, app = web (S7T144Test), video
+  status green.
+- **Rule B (shared, T152 only):** the distance between the angles is a configured gap for the bolts across it (as T125's clearance).
+- **Goldens changed:** `comp/s9_sp_pu.json` t152_standard / odd_profile / skewed / cols3 (T152's own cases); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T152s; (2) Picture 2 read as the edge distance from the beam top / bottom (the
+  video's 100 on a 500 beam leaves 300 for 5 rows at 60); (3) the bolts across the gap on the secondary rows; (4) no angle welds (the help's
+  "welded" read as the flange plates); (5) the beam size is not legible: IPE500.
+- **Not built (recorded):** bevel / connection fittings and the angle orientation to the symbol (stored), slotted holes, the Analysis tab.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
+## T176 · Parallel L profiles (176): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `Yi8AR6gH-3A` (Gani sk, "Tekla Structures Tutorial 54 | How to Create Parallel L profiles Connection", 12:26, inch): two angles
+  end to end, the second moved up by the thickness (the help's note); Bolts 1/2", tolerance 1/16", the upper group 2 rows at 3" (edge 2"),
+  2 columns at 3" (edges 2" / 2"), so a 7" overlap; the lower group's edge 1 15/16". Bright Data 720p frames 4:00 7:00 10:00 (VIDEO_1.txt).
+  Help help_176_2025.txt ("Objects created: Bolts"; two bolt groups, the upper and the lower part of the L).
+- **Built** (`web/v70/t176.js`, app `FamT176.kt` via FamSP): v69's generic plates kept for old T176s and for other profiles. v70, between two
+  angles: the parts fitted to the overlap (Picture 1; blank = the upper bolts' edge distances plus their spacings along the profile) by
+  cutting the main angle ov / 2 past the joint and the secondary ov / 2 before it; two bolt groups (upper: the legs whose thickness runs along
+  the main angle's section side, i.e. its vertical leg; lower: the other legs), each with the edge distance from the main angle's leg toe,
+  the number / spacing across the leg, the edge distances / number / spacing along the profile (columns from the secondary end) and Delete
+  (bolt numbers left to right, top to bottom); the lower group's blank fields as the upper group; staggering types 1 / 2 as v69's bolt groups
+  (3 / 4 not staggered, as v69); the leg toes chamfered at both part ends (Picture: horizontal / vertical chamfer). The bolt head on the main
+  angle's side, the grip through both legs; holes in both angles. Keys end in 76. New components get `t176: 1`.
+- **Cases:** t176_std_l100, t176_odd_l150x100_unequal, t176_sloped_l120_10deg, t176_v1 (L200*200*16 stand-in); help page only, not in the
+  videos: t176_help_chamfers, t176_help_delete_staggered, t176_help_overlap_turned (the angles turned, overlap entered, the lower group's own
+  values). Rule B 0 on all, app = web (S7T144Test; a 1 mm bolt shift fails all 7), video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t176_standard / t176_skewed (T176's own angle cases); t176_odd_profile (UPN) keeps v69's plates.
+- **Decisions (owner may change, HANDOFF):** (1) only new T176s, and only between two angles (the help's use); (2) the fitting only cuts: a
+  part that ends short of the overlap is not lengthened; (3) "upper part of the L" read as the main angle's vertical leg (its section's eh
+  leg); (4) rows measured from the main angle's toe, columns from the secondary end; (5) the angle size is not legible: L200*200*16.
+- **Not built (recorded):** lengthening a part to the overlap, slotted holes (round holes are cut), the Analysis tab.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "An HEA400 column spliced at +4000, Moose splice (125) with the v70 defaults: moose and tab plates 10 x 180, 80 between the plate pairs, 2 M20 at 70 (edges 30 / 40), bolt origin 64 above the joint, moose plate 250 below it, cope 100 below it, lifting hole bolt + 2 at 100.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_std_hea400_column",
+ "pageErrors": []
+}

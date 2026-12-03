@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T152",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "ed52": 50,
+    "gl52": 30,
+    "ppL52": "L120*80*10",
+    "psL52": "L150*90*10",
+    "sa52": "par",
+    "se52": 45,
+    "sn52": 2,
+    "ssp52": "120"
+   }
+  ]
+ ],
+ "description": "Two HEB300 beams, unequal angles L120*80*10 (secondary L150*90*10, longest leg parallel with the web on the secondary), 30 between them, edge 50, 2 M24 at 120 (edge 45).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t152_odd_heb300_unequal",
+ "pageErrors": []
+}

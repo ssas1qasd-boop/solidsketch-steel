@@ -1,0 +1,12 @@
+T124 · Round joining plates (124) · video 1
+URL: https://www.youtube.com/watch?v=n7EGX8RSNlo (Tritio Darma, "Tekla Structures 2021 - Component Round Joining Plates (124)", 9:40, mm, Tekla 2021 educational)
+Read: Bright Data 720p frames 1:30 3:30 5:30 7:30 9:15 and 2:00 2:30 2:50 4:15 6:30 (TIMES ledger 20:13, 20:16). No Gemini.
+Members (1:30): two pipes end to end on grid 3 (green / yellow), catalog Splices: Round joining plates (124).
+Parts (2:00, 2:30, 2:50): base plate t 10 (b blank); tube stiffeners 1 / 2 t typed 5, 20, 5 then 10 (2:50, typing): read as 5 / 10;
+  widths and heights blank. The Tekla 2021 Parts tab has no ring plates (the 2025 help page adds them).
+Parameters (3:30, 4:15): quantity of stiffeners 3; chamfers 10 (tip), 10 (plate edge), 10 (part / plate corner); weld gap 0.00; the round
+  plate picture, plate type Default; base plate direction not changed (perpendicular to the main part).
+Bolts (5:30): M20 8.8CSK, tolerance 5.00, thread in mat Yes, Site; bolt circle 300.00, inner diameters 180.00 / 180.00, bolt angle 0.00.
+Model (3:30, 4:15, 6:30, 7:30): round base plates back to back, 3 triangular stiffeners on each pipe (one on top), 3 bolts between them.
+The pipe size is not legible (it passes the 180 holes): CHS168.3x8 in the case.
+Other candidate: LNC56wbLEUk (Gani sk, "Circular Pipe Splice Connection"): not framed (one video + Tekla's help page help_124_2025.txt).

@@ -233,3 +233,15 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 19:46 | T77 | QSZ4cPNItjM | 2:00 4:00 6:00 8:00 10:00 | hd720 | 5 | 7.1 | 0.058 | 559.6 |
 | 2026-12-03 19:49 | T77 | QSZ4cPNItjM | 1:15 2:45 3:20 5:00 9:00 | hd720 | 5 | 6.9 | 0.057 | 566.5 |
 | 2026-12-03 20:13 | T124 | n7EGX8RSNlo | 1:30 3:30 5:30 7:30 9:15 | hd720 | 5 | 11.2 | 0.092 | 577.7 |
+| 2026-12-03 20:16 | T124 | n7EGX8RSNlo | 2:00 2:30 2:50 4:15 6:30 | hd720 | 5 | 16.4 | 0.135 | 594.1 |
+| 2026-12-03 20:37 | T125 | Y8xp-cYg0AI | 1:00 2:30 4:00 5:15 6:30 | hd720 | 5 | 11.0 | 0.090 | 605.1 |
+| 2026-12-03 20:51 | T126 | 3CgJ6LdlP0w | 1:00 2:30 4:00 5:30 7:00 | hd720 | 5 | 6.0 | 0.049 | 611.1 |
+| 2026-12-03 20:58 | T132 | 8ZxAScSxS5U | 2:00 4:00 6:00 8:00 9:45 | hd720 | 5 | 3.8 | 0.031 | 614.9 |
+| 2026-12-03 21:16 | T133 | p_SAHyvisWU | 2:00 4:00 6:00 8:00 10:30 | hd720 | 4 | 44.0 | 0.361 | 658.9 |
+| 2026-12-03 21:17 | T137 | AKEsGHn1eR0 | 1:30 3:00 4:30 5:45 6:50 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung at the 20 min limit and was cancelled: no frames, no ledger row -->
+| 2026-12-03 21:38 | T137 | AKEsGHn1eR0 | 3:00 4:30 6:50 | hd720 | 3 | 11.8 | 0.097 | 622.9 |
+| 2026-12-03 21:51 | T152 | jAMouaT2uWk | 1:30 3:00 4:30 5:45 6:45 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung before any frame and was cancelled at the 20 min limit -->
+| 2026-12-03 22:12 | T152 | jAMouaT2uWk | 3:00 4:30 6:00 | hd720 | 3 | 12.1 | 0.100 | 623.2 |
+| 2026-12-03 22:22 | T176 | Yi8AR6gH-3A | 4:00 7:00 10:00 | hd720 | 3 | 9.7 | 0.080 | 620.8 |
+| 2026-12-03 22:30 | T176 | Yi8AR6gH-3A | 4:00 7:00 10:00 | hd720 | 3 | 9.7 | 0.080 | 620.8 |   <!-- not asked for: the PR #39 merge commit changed frames_request.json on main, so the push trigger ran the T176 request again -->
+| 2026-12-03 22:41 | T11 | ypfHxv6esaE | 2:00 3:30 5:00 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung before any frame and was cancelled at the 20 min limit -->

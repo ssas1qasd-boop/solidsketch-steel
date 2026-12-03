@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "bn7": 2,
+    "bsp7": "80"
+   }
+  ]
+ ],
+ "description": "RHS200x100x8 raking column 8 deg off vertical, split mid-length: the defaults with 2 bolts at 80.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     418,
+     0,
+     2975
+    ],
+    "prof": "RHS200x100x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     418,
+     0,
+     2975
+    ],
+    "p2": [
+     836,
+     0,
+     5950
+    ],
+    "prof": "RHS200x100x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_sloped_rhs200_raking",
+ "pageErrors": []
+}

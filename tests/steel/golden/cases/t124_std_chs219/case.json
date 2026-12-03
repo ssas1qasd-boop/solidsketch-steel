@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T124",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Two CHS219.1x8 beams end to end, Round joining plates (124) with the v70 defaults: round base plates 20 (the bolt circle + 4 bolt diameters), holes the pipe + 2, 4 stiffeners 10 (to the plate edge, twice as tall), chamfers 10, 4 M20 on the pipe + 4 bolt diameters.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "prof": "CHS219.1x8"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t124_std_chs219",
+ "pageErrors": []
+}
