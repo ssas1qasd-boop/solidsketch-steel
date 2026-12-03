@@ -1,300 +1,300 @@
-12-03 01:27:12.793  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-12-03 01:27:23.441  7522  7522 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
-12-03 01:28:17.738   577  4455 E SettingsToPropertiesMapper: key=persist.device_config.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
-12-03 01:28:17.738   577  4455 E SettingsToPropertiesMapper: key=persist.device_config.aconfig_flags.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
-12-03 01:28:17.840  1681  1681 E A       : onError
-12-03 01:28:17.840  1681  1681 E A       : com.google.android.apps.gsa.shared.speech.b.l: errorCode: 65561, engine: 2
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:23)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.ci.g.a.f.e(PG:9)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.p.c(PG:102)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.q.run(PG:1)
-12-03 01:28:17.840  1681  1681 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-03 01:28:17.840  1681  1681 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
-12-03 01:28:17.840  1681  1681 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-03 01:28:17.840  1681  1681 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-03 01:28:17.840  1681  1681 E A       : 	at java.lang.Thread.run(Thread.java:1012)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
-12-03 01:28:17.840  1681  1681 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:6)
-12-03 01:28:17.840  1681  1681 E A       : 	... 14 more
-12-03 01:28:17.840  1681  1681 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.i.b(PG:30)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hs(PG:11)
-12-03 01:28:17.840  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:135)
-12-03 01:28:17.840  1681  1681 E A       : 	... 12 more
-12-03 01:28:20.807   577   577 E DeviceConfig: Parsing int failed for location_mode
-12-03 01:28:27.195   577  8970 E GnssPsdsDownloader: No Long-Term PSDS servers were specified in the GnssConfiguration
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:28:55.368  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-03 01:28:56.741  1448  9245 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:29:05.146  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-03 01:29:06.595  1448  9244 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 2 milliseconds, 181891 nanoseconds delay) for pxi@43f45f8[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@c128ad1]]]
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kfm.en(PG:15)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at joy.en(PG:3)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at fto.j(PG:9)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at jow.a(PG:13)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at jos.w(PG:141)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at jos.y(PG:7)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at jos.c(PG:49)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:128)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-12-03 01:29:13.786  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-12-03 01:29:29.270  7522  7522 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:30:50.264  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-03 01:30:51.388  1448  9245 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: No service published for: ethernet
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:31:00.048  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: AbstractOpenableExtension$1.onFailure():143 failed to parse keyboard group def : 2132214033 -> 0_resource_name_obfuscated. 
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: java.util.concurrent.CancellationException: Task was cancelled.
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.r(PG:33)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.get(PG:3)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at a.i(PG:2)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at npy.t(PG:10)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pvy.run(PG:88)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pvh.execute(PG:1)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.h(PG:1)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:101)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.m(PG:17)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at puk.a(PG:3)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:30)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at euu.i(PG:60)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at euu.D(PG:1)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at euu.E(PG:1)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at jos.h(PG:33)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at kfm.aJ(PG:20)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at dia.c(PG:34)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at kfm.onConfigurationChanged(PG:211)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChangedInner(WindowTokenClient.java:211)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:155)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:112)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClientController.onWindowContextInfoChanged(WindowTokenClientController.java:207)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.handleWindowContextInfoChanged(ActivityThread.java:6595)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.WindowContextInfoChangeItem.execute(WindowContextInfoChangeItem.java:45)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at java.lang.reflect.Method.invoke(Native Method)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-12-03 01:31:00.068  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: AbstractOpenableExtension$1.onFailure():143 failed to parse keyboard group def : 2132214040 -> 0_resource_name_obfuscated. 
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: java.util.concurrent.CancellationException: Task was cancelled.
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.r(PG:33)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.get(PG:3)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at a.i(PG:2)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at npy.t(PG:10)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pvy.run(PG:88)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pvh.execute(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.h(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:101)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.m(PG:17)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at puk.a(PG:3)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:30)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.i(PG:60)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.D(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.E(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at jos.h(PG:33)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at kfm.aJ(PG:20)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at dia.c(PG:34)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at kfm.onConfigurationChanged(PG:211)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChangedInner(WindowTokenClient.java:211)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:155)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:112)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClientController.onWindowContextInfoChanged(WindowTokenClientController.java:207)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.handleWindowContextInfoChanged(ActivityThread.java:6595)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.WindowContextInfoChangeItem.execute(WindowContextInfoChangeItem.java:45)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at java.lang.reflect.Method.invoke(Native Method)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: AbstractOpenableExtension$1.onFailure():143 failed to parse keyboard group def : 2132214039 -> 0_resource_name_obfuscated. 
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: java.util.concurrent.CancellationException: Task was cancelled.
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.r(PG:33)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.get(PG:3)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at a.i(PG:2)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at npy.t(PG:10)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pvy.run(PG:88)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pvh.execute(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.h(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:101)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.m(PG:17)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at puk.a(PG:3)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.k(PG:30)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at pug.cancel(PG:53)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.i(PG:60)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.D(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at euu.E(PG:1)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at jos.h(PG:33)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at kfm.aJ(PG:20)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at dia.c(PG:34)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at kfm.onConfigurationChanged(PG:211)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChangedInner(WindowTokenClient.java:211)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:155)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClient.onConfigurationChanged(WindowTokenClient.java:112)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.window.WindowTokenClientController.onWindowContextInfoChanged(WindowTokenClientController.java:207)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.handleWindowContextInfoChanged(ActivityThread.java:6595)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.WindowContextInfoChangeItem.execute(WindowContextInfoChangeItem.java:45)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Handler.dispatchMessage(Handler.java:107)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loopOnce(Looper.java:232)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.os.Looper.loop(Looper.java:317)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at java.lang.reflect.Method.invoke(Native Method)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
-12-03 01:31:00.069  1448  1448 E AbstractOpenableExtension: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
-12-03 01:31:01.165  1448  9246 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
-12-03 01:31:07.507  7509  7509 I AndroidRuntime: VM exiting with result code 0.
-12-03 01:31:07.507   577  1969 E ActivityManager: Unable to freeze binder for 7522: -11
-12-03 01:31:10.085   577  2718 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-12-03 01:31:10.094   577  2718 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-12-03 01:31:10.096   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-12-03 01:31:10.132  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-12-03 01:31:10.133   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-03 01:31:10.137  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-12-03 01:31:10.170   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
-12-03 01:31:10.214   577  2718 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-12-03 01:31:10.284   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
-12-03 01:31:10.345  2583  9828 E IPCThreadState: Binder transaction failure. id: 500661, BR_*: 29202, error: 0 (Success)
-12-03 01:31:10.345  2583  9828 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 336)
-12-03 01:31:10.364   577  1025 E IPCThreadState: Binder transaction failure. id: 500737, BR_*: 29202, error: 0 (Success)
-12-03 01:31:10.430  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-12-03 01:31:10.441   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-12-03 01:31:10.479  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-12-03 01:31:10.490   577  2718 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-12-03 01:31:10.500   577  2718 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
-12-03 01:31:10.572   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
-12-03 01:31:10.577  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
-12-03 01:31:10.612  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
-12-03 01:31:11.156   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-03 01:31:11.183  9921  9921 E cessService0:12: Not starting debugger since process cannot load the jdwp agent.
-12-03 01:31:11.191   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
-12-03 01:31:11.218   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqra.run(PG:30)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqqd.execute(PG:1)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqod.o(PG:1)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqod.b(PG:41)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqrh.s(PG:9)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dksz.l(PG:5)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at cyat.a(PG:138)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at bilp.a(PG:29)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at cwzc.r(PG:24)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at cwws.a(PG:5)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dkqe.a(PG:13)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqoh.d(PG:3)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqoj.run(PG:42)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at dqso.run(PG:76)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at crzm.run(PG:3)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at cryq.run(PG:6)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+12-03 01:50:29.108  9314  9339 E dqod    : 	at csaw.run(PG:64)
+12-03 01:50:29.109  9314  9339 E dqod    : RuntimeException while executing runnable dqra{dkqj@bda2572} with executor MoreExecutors.directExecutor()
+12-03 01:50:29.109  9314  9339 E dqod    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cwru.b' on a null object reference in method 'void cyar.b(java.lang.Object)'
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cyar.b(PG:11)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dkqj.b(PG:13)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqra.run(PG:30)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqqd.execute(PG:1)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqod.o(PG:1)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqod.b(PG:41)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqrh.s(PG:9)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dksz.l(PG:5)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cyat.a(PG:138)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at bilp.a(PG:29)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cwzc.r(PG:24)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cwws.a(PG:5)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dkqe.a(PG:13)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqoh.d(PG:3)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqoj.run(PG:42)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqso.run(PG:76)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at crzm.run(PG:3)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cryq.run(PG:6)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at csaw.run(PG:64)
+12-03 01:50:29.109  9314  9339 E dqod    : RuntimeException while executing runnable dqra{dkqj@1000640} with executor MoreExecutors.directExecutor()
+12-03 01:50:29.109  9314  9339 E dqod    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cwru.b' on a null object reference in method 'void cyar.b(java.lang.Object)'
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cyar.b(PG:11)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dkqj.b(PG:13)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqra.run(PG:30)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqqd.execute(PG:1)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqod.o(PG:1)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqod.b(PG:41)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqrh.s(PG:9)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dksz.l(PG:5)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cyat.a(PG:138)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at bilp.a(PG:29)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cwzc.r(PG:24)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cwws.a(PG:5)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dkqe.a(PG:13)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqoh.d(PG:3)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqoj.run(PG:42)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at dqso.run(PG:76)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at crzm.run(PG:3)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at cryq.run(PG:6)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at java.lang.Thread.run(Thread.java:1012)
+12-03 01:50:29.109  9314  9339 E dqod    : 	at csaw.run(PG:64)
+12-03 01:50:29.109  9314  9339 E PhFileGroupPop: Failed to add file group 
+12-03 01:50:29.113  9314  9339 E MDD     : FileGroupManager: Trying to add expired group webref-model-local-index.
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: Failed to add file group
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: cxev
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at cxns.a(PG:941)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at dkqe.a(PG:13)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at dqoh.d(PG:3)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at dqoj.run(PG:42)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at dqso.run(PG:76)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at crzm.run(PG:3)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at cryq.run(PG:6)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at java.lang.Thread.run(Thread.java:1012)
+12-03 01:50:29.114  9314  9339 E PhFileGroupPop: 	at csaw.run(PG:64)
+12-03 01:50:29.175  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602476
+12-03 01:50:29.177  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602477
+12-03 01:50:29.202  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602478
+12-03 01:50:29.223  9314  9366 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602479
+12-03 01:50:29.246  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602480
+12-03 01:50:29.255  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602481
+12-03 01:50:29.276  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602482
+12-03 01:50:29.290  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602483
+12-03 01:50:29.303  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602484
+12-03 01:50:29.324  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602485
+12-03 01:50:29.341  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602486
+12-03 01:50:29.348  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602487
+12-03 01:50:29.391  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602488
+12-03 01:50:29.425  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602489
+12-03 01:50:29.432  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602490
+12-03 01:50:29.453  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602491
+12-03 01:50:29.515  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602492
+12-03 01:50:29.622  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602493
+12-03 01:50:29.643  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602494
+12-03 01:50:29.675  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602495
+12-03 01:50:29.692  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602496
+12-03 01:50:29.702  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602497
+12-03 01:50:29.708  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602498
+12-03 01:50:29.721  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602499
+12-03 01:50:29.745  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602500
+12-03 01:50:29.765  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602501
+12-03 01:50:29.781  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602502
+12-03 01:50:29.796  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602503
+12-03 01:50:29.814  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602504
+12-03 01:50:29.830  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602505
+12-03 01:50:29.842  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602506
+12-03 01:50:29.863  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602507
+12-03 01:50:29.883  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602508
+12-03 01:50:29.899  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602509
+12-03 01:50:29.916  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602510
+12-03 01:50:29.933  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602511
+12-03 01:50:29.950  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602512
+12-03 01:50:29.966  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602513
+12-03 01:50:29.991  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602514
+12-03 01:50:30.003  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602515
+12-03 01:50:30.018  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602516
+12-03 01:50:30.034  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602517
+12-03 01:50:30.239  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602519
+12-03 01:50:30.240  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602518
+12-03 01:50:30.480  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602520
+12-03 01:50:30.481  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602521
+12-03 01:50:30.720  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602523
+12-03 01:50:30.725  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602522
+12-03 01:50:30.753  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602524
+12-03 01:50:30.769  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602525
+12-03 01:50:30.781  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602526
+12-03 01:50:30.796  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602527
+12-03 01:50:30.836  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602528
+12-03 01:50:30.838  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602529
+12-03 01:50:30.861  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602531
+12-03 01:50:30.873  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602530
+12-03 01:50:30.903  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602532
+12-03 01:50:30.912  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602533
+12-03 01:50:30.948  9314  9340 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602534
+12-03 01:50:30.950  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602535
+12-03 01:50:30.983  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602537
+12-03 01:50:30.983  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602536
+12-03 01:50:31.007  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602538
+12-03 01:50:31.008  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602539
+12-03 01:50:31.237  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602541
+12-03 01:50:31.238  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602540
+12-03 01:50:31.285  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602542
+12-03 01:50:31.286  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602543
+12-03 01:50:31.318  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602544
+12-03 01:50:31.320  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602545
+12-03 01:50:31.340  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602546
+12-03 01:50:31.343  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602547
+12-03 01:50:31.372  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602549
+12-03 01:50:31.374  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602548
+12-03 01:50:31.600  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602550
+12-03 01:50:31.600  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602551
+12-03 01:50:31.633  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602552
+12-03 01:50:31.636  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602553
+12-03 01:50:31.672  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602554
+12-03 01:50:31.856  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602555
+12-03 01:50:31.928  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602556
+12-03 01:50:31.950  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602557
+12-03 01:50:32.060  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602559
+12-03 01:50:32.121  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602558
+12-03 01:50:32.284  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602561
+12-03 01:50:32.473  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602560
+12-03 01:50:32.497  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602562
+12-03 01:50:32.514  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602563
+12-03 01:50:32.671  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602564
+12-03 01:50:32.759  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602565
+12-03 01:50:32.782  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602566
+12-03 01:50:32.878  7493  7493 I AndroidRuntime: VM exiting with result code 0.
+12-03 01:50:32.900   577  1581 E ActivityManager: Unable to freeze binder for 7503: -11
+12-03 01:50:32.956  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602568
+12-03 01:50:32.989  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602567
+12-03 01:50:33.143  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602569
+12-03 01:50:33.252  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602570
+12-03 01:50:33.299  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602571
+12-03 01:50:33.341  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602572
+12-03 01:50:33.432  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602573
+12-03 01:50:33.723  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602574
+12-03 01:50:33.807  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602575
+12-03 01:50:33.942  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602576
+12-03 01:50:34.049  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602577
+12-03 01:50:34.145  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602578
+12-03 01:50:34.275  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602579
+12-03 01:50:34.294  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602580
+12-03 01:50:34.358  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602582
+12-03 01:50:34.628  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602581
+12-03 01:50:34.633  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602583
+12-03 01:50:34.685  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602585
+12-03 01:50:34.691  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602584
+12-03 01:50:34.720  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602586
+12-03 01:50:34.742  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602587
+12-03 01:50:34.753  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602588
+12-03 01:50:34.835  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602589
+12-03 01:50:34.867  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602590
+12-03 01:50:34.905  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602591
+12-03 01:50:34.922  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602592
+12-03 01:50:34.953  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602593
+12-03 01:50:34.965  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602594
+12-03 01:50:34.977  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602595
+12-03 01:50:34.995  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602596
+12-03 01:50:35.005  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602597
+12-03 01:50:35.036  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602598
+12-03 01:50:35.071  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602600
+12-03 01:50:35.074  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602599
+12-03 01:50:35.116  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602601
+12-03 01:50:35.131  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602602
+12-03 01:50:35.142  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602603
+12-03 01:50:35.231  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602605
+12-03 01:50:35.231  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602604
+12-03 01:50:35.291  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602607
+12-03 01:50:35.291  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602606
+12-03 01:50:35.318  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602608
+12-03 01:50:35.319  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602609
+12-03 01:50:35.381  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602611
+12-03 01:50:35.384  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602610
+12-03 01:50:35.665   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:35.690  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602613
+12-03 01:50:35.692  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602612
+12-03 01:50:35.761  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602615
+12-03 01:50:35.761  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602614
+12-03 01:50:35.818  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602616
+12-03 01:50:35.822  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602617
+12-03 01:50:35.868  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602618
+12-03 01:50:35.887  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602619
+12-03 01:50:35.985  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602620
+12-03 01:50:36.073  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602621
+12-03 01:50:36.209  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602622
+12-03 01:50:36.246   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:36.279  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 01:50:36.280  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 01:50:36.301   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 01:50:36.312   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:36.316  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602624
+12-03 01:50:36.323  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602623
+12-03 01:50:36.323   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 01:50:36.392  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602625
+12-03 01:50:36.437  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602626
+12-03 01:50:36.503  2583  9653 E IPCThreadState: Binder transaction failure. id: 494558, BR_*: 29202, error: 0 (Success)
+12-03 01:50:36.503  2583  9653 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 336)
+12-03 01:50:36.511  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602627
+12-03 01:50:36.581   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:36.585   577  1815 E IPCThreadState: Binder transaction failure. id: 494622, BR_*: 29202, error: 0 (Success)
+12-03 01:50:36.636   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-03 01:50:36.656   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-03 01:50:36.667  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602628
+12-03 01:50:36.677  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602629
+12-03 01:50:36.717   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 01:50:36.722  9683  9683 E .apps.wellbeing: Not starting debugger since process cannot load the jdwp agent.
+12-03 01:50:36.725  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602630
+12-03 01:50:36.768  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 01:50:36.774  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 01:50:36.915   577  1980 E AtomicFile: Failed to rename /data/system/cachequota.xml.new to /data/system/cachequota.xml
+12-03 01:50:37.084  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602631
+12-03 01:50:37.090  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602632
+12-03 01:50:37.169   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:37.217  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602634
+12-03 01:50:37.231   577  2710 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 01:50:37.277  9732  9732 E cessService0:12: Not starting debugger since process cannot load the jdwp agent.
+12-03 01:50:37.280  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 01:50:37.283  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 01:50:37.292   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 01:50:37.326   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 01:50:37.370  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602633
+12-03 01:50:37.503   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-03 01:50:37.506   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-03 01:50:37.608  9314  9339 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602635
+12-03 01:50:37.611  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602636
+12-03 01:50:37.926  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602637
+12-03 01:50:37.956  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602638
+12-03 01:50:38.013  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602639
+12-03 01:50:38.072  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602640
+12-03 01:50:38.119  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602641
+12-03 01:50:38.139  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602642
+12-03 01:50:38.232  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602643
+12-03 01:50:38.258  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602644
+12-03 01:50:38.304  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602645
+12-03 01:50:38.400  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602646
+12-03 01:50:38.471  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602647
+12-03 01:50:38.536  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602648
+12-03 01:50:38.585  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602649
+12-03 01:50:38.634  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602650
+12-03 01:50:38.667  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602651
+12-03 01:50:38.719  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602652
+12-03 01:50:38.778  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602653
+12-03 01:50:38.826  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602654
+12-03 01:50:38.853  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602655
+12-03 01:50:38.926  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602656
+12-03 01:50:39.029  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602657
+12-03 01:50:39.094  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602658
+12-03 01:50:39.121  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602659
+12-03 01:50:39.192  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602660
+12-03 01:50:39.280  9314  9362 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602661
+12-03 01:50:39.350  9314  9365 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602662
+12-03 01:50:39.476  9314  9363 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1796262602663

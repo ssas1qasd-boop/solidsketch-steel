@@ -1,12 +1,12 @@
-# Emulator UI run 47010400173 (8be4667)
+# Emulator UI run 47012607129 (33e84a5)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: success
-- connectedDebugAndroidTest exit code: 0 (152 s)
-- job time until this step: 804 s = 13.4 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (235 s)
+- job time until this step: 1053 s = 17.6 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -24,26 +24,27 @@ JUnit (unit + instrumented): 64 tests, 0 failed
 
 | step | ok | ms | message |
 |---|---|---|---|
-| start | ✓ | 1456 |  |
-| steel | ✓ | 2584 |  |
-| grid | ✓ | 4466 |  |
-| orbit | ✓ | 1199 |  |
-| pan | ✓ | 960 |  |
-| zoom | ✓ | 1092 |  |
-| column | ✓ | 2218 |  |
-| properties_apply | ✓ | 4115 |  |
-| beam | ✓ | 2486 |  |
-| properties_modify | ✓ | 3910 |  |
-| catalog | ✓ | 2843 |  |
-| endplate_dialog | ✓ | 2039 |  |
-| endplate_pick | ✓ | 2780 |  |
-| cleat_dialog | ✓ | 5584 |  |
-| save_open | ✓ | 1221 |  |
-| portal_create | ✓ | 13154 |  |
-| portal_modify | ✓ | 18321 |  |
+| start | ✓ | 1499 |  |
+| steel | ✓ | 6062 |  |
+| grid | ✓ | 8171 |  |
+| orbit | ✓ | 1663 |  |
+| pan | ✓ | 1230 |  |
+| zoom | ✓ | 1426 |  |
+| column | ✓ | 2828 |  |
+| properties_apply | ✓ | 6793 |  |
+| beam | ✓ | 2555 |  |
+| properties_modify | ✓ | 4788 |  |
+| catalog | ✓ | 5191 |  |
+| endplate_dialog | ✓ | 2402 |  |
+| endplate_pick | ✓ | 4406 |  |
+| cleat_dialog | ✓ | 6905 |  |
+| save_open | ✓ | 1643 |  |
+| portal_create | ✓ | 23579 |  |
+| portal_modify | ✓ | 32210 |  |
 
 connected.log (end):
 ```
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
 > Task :app:mergeDebugNativeLibs UP-TO-DATE
 > Task :app:stripDebugDebugSymbols UP-TO-DATE
 > Task :app:validateSigningDebug UP-TO-DATE
@@ -73,16 +74,15 @@ connected.log (end):
 > Task :app:packageDebugAndroidTest UP-TO-DATE
 > Task :app:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
 [EmulatorConsole]: Failed to start Emulator console for 5554
-
 > Task :app:connectedDebugAndroidTest
 Starting 2 tests on emulator-5554 - 15
 
 emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796261026567.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796262061996.json
 
-BUILD SUCCESSFUL in 2m 31s
+BUILD SUCCESSFUL in 3m 54s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
