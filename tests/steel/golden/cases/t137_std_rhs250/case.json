@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "RHS250x150x8 columns 0-3000-6000, Column site weld splice (137) with the defaults: gussets 12 x 100 on the faces across the height, 10 apart at the joint, splice plates 6, 3 M20 at 70 (edge 40) each side of the gap.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_std_rhs250",
+ "pageErrors": []
+}

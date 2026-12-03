@@ -238,3 +238,5 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 20:51 | T126 | 3CgJ6LdlP0w | 1:00 2:30 4:00 5:30 7:00 | hd720 | 5 | 6.0 | 0.049 | 611.1 |
 | 2026-12-03 20:58 | T132 | 8ZxAScSxS5U | 2:00 4:00 6:00 8:00 9:45 | hd720 | 5 | 3.8 | 0.031 | 614.9 |
 | 2026-12-03 21:16 | T133 | p_SAHyvisWU | 2:00 4:00 6:00 8:00 10:30 | hd720 | 4 | 44.0 | 0.361 | 658.9 |
+| 2026-12-03 21:17 | T137 | AKEsGHn1eR0 | 1:30 3:00 4:30 5:45 6:50 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung at the 20 min limit and was cancelled: no frames, no ledger row -->
+| 2026-12-03 21:38 | T137 | AKEsGHn1eR0 | 3:00 4:30 6:50 | hd720 | 3 | 11.8 | 0.097 | 622.9 |

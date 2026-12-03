@@ -31,7 +31,7 @@ class T125V1RecordingTest : T142RecordingBase() {
             field("mlt", "14"); field("mlv", "100"); shot("dialog125_bolts")
             tab("Parameters"); field("pv", "64"); shot("dialog125_parameters")
             val cam = { look(Vec3(0.0, 0.0, 4000.0), Vec3(0.15, -1.0, 0.1), 9000.0) }
-            val pairs = listOf(1500.0 to 6500.0, 2200.0 to 5800.0, 1000.0 to 7000.0, 2800.0 to 5200.0).map { (az, bz) -> Vec3(0.0, -200.0, az) to Vec3(0.0, -200.0, bz) }
+            val pairs = listOf(3000.0 to 5000.0, 3400.0 to 4600.0, 2600.0 to 5400.0, 3700.0 to 4300.0).map { (az, bz) -> Vec3(0.0, -200.0, az) to Vec3(0.0, -200.0, bz) }
             pickParts("T125", cam, pairs)
             assertTrue("125 t125 ${q("T125", "t125")}", q("T125", "t125")?.toDoubleOrNull() == 1.0)
             assertTrue("moose plates ${count("MOOSE PLATE")}", count("MOOSE PLATE") == 4)

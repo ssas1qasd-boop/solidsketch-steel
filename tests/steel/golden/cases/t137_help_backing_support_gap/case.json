@@ -1,0 +1,67 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "br7": 16,
+    "bt7": 8,
+    "bw7": 60,
+    "cg7": 6,
+    "ct7": 6,
+    "cw7": 40,
+    "dch7": "convex",
+    "dcs7": 15,
+    "dl17": 200,
+    "dpos7": "up",
+    "dt17": 10
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Columns tab, clearance between the columns 6, upper backing plate 8 x 60 with corner radius 16, lower support plate 6 x 40, convex diaphragm chamfers (upper diaphragm 10 Up at 200).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_help_backing_support_gap",
+ "pageErrors": []
+}

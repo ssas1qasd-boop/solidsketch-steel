@@ -1562,6 +1562,62 @@
     "symbol": "green"
    }
   },
+  "t137_v1": {
+   "k": "T137",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "RHS250x150x8",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       3000
+      ],
+      "rot": "Front"
+     }
+    ],
+    [
+     "COLUMN",
+     {
+      "prof": "RHS250x150x8",
+      "p1": [
+       0,
+       0,
+       3000
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Front"
+     }
+    ]
+   ],
+   "q": {
+    "gt7": 12,
+    "st7": 6
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    3000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t14_v1": {
    "k": "T14",
    "members": [

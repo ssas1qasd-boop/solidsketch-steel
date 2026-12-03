@@ -120,6 +120,10 @@ def role(b, conn, bodies):
     if 'CLEAT' in n and 'STIFF' not in n: return 'CLEAT'
     return n or 'PART'
 
+def _cl(c, k):
+    try: return max(0.0, float((c.get('q') or {}).get(k)))
+    except (TypeError, ValueError): return 0.0
+
 def check(path):
     bodies, conns, form = load(path); fails = []
     kids = defaultdict(list)
@@ -147,7 +151,8 @@ def check(path):
         # 2 floating (component plates: touch or bolted to a part of the connection)
         for x in plates:
             STATS['plates'] += 1
-            ok = any((g is not None and g <= TOUCH) for g in (gap(x, y) for y in everything if y is not x))
+            tch = TOUCH + (_cl(c, 'dcl7') if t == 'T137' and name(x).startswith('DIAPHRAGM') else 0.0)   # Column site weld splice (137): the configured diaphragm clearance (welded across)
+            ok = any((g is not None and g <= tch) for g in (gap(x, y) for y in everything if y is not x))
             if not ok and not any(x['id'] in [str(p) for p in (bb['st'].get('parts') or [])] for bb in bolts):
                 fails.append(dict(check='FLOATING', conn=cid, type=t, part=name(x), value=None))
         # 3 overlap

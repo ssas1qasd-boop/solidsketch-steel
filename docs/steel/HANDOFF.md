@@ -193,6 +193,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T126, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T126s (`t126: 1`). (2) Thread cut depth 2 mm under the
   rod ("1 mm smaller" when not cut). (3) The opening runs through the sleeve. (4) The sleeve is threaded on the thread zone, else 1 mm clear.
   (5) The rod is not legible: D20. (6) Thread type and assembly / single parts stored only.
+- **T137, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T137s (`t137: 1`). (2) Defaults gusset 12 x 100, splice
+  plates 6 (the video's "standard"), clearance 10, 3 M20 at 70, edge 40. (3) Gussets in line with the side walls (the dialog icon). (4)
+  Diaphragms / backing / support plates only when their thickness is set. (5) Keys end in 7 so the shared label table is unchanged. (6) Rule B:
+  a T137 diaphragm may sit at its configured clearance. (7) Bright Data's first T137 run hung (no frames, no ledger row, so its MB are
+  not known); the retry used 3 timestamps.
 - **T132, T135 BLOCKED (no video), 2026-12-03:** T132's only hit (8ZxAScSxS5U) applies Column splice (42) in its frames; T135 has no hit
   after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
 - **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);

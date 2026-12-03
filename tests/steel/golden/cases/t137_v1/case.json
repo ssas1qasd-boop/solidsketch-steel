@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "gt7": 12,
+    "st7": 6
+   }
+  ]
+ ],
+ "description": "Video 1 (AKEsGHn1eR0, MJQ Machinery, \"How To Create RHS Column With Splice(137) Connection\", mm): RHS250*150*8 columns, rotation Front, 0-3000 and 3000-6000 (3:00); Col site weld splice (137) Gussets tab: gusset plate 12, splice plates 6 (4:30); the finished splice, 3 bolts each side of the gap on each splice (6:50).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "RHS250x150x8",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "RHS250x150x8",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_v1",
+ "pageErrors": []
+}

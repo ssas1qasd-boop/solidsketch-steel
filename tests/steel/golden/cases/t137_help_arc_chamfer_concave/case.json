@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "dch7": "concave",
+    "dcs7": 20,
+    "dl27": 150,
+    "dpos7": "below",
+    "dt27": 12,
+    "gch7": "arc",
+    "gcr7": 30,
+    "loose7": "secondary",
+    "sb7": 90,
+    "sh7": 500
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Gussets \"Arc chamfer\" 30, splice plates 6 x 90 x 500, the lower diaphragm 12 Below at 150 with concave chamfers 20, loose parts Secondary.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "RHS250x150x8"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_help_arc_chamfer_concave",
+ "pageErrors": []
+}

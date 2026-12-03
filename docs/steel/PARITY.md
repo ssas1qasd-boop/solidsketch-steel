@@ -609,6 +609,33 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** the turnbuckle as a custom component (Parts "Create as"); RH / LH as rod attributes (stored on the component).
 - **Status:** app = web green; full suite next.
 
+## T137 · Column site weld splice (137): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `AKEsGHn1eR0` (MJQ Machinery, "How To Create RHS Column With Splice(137) Connection", 7:15, mm, Tekla 2021): RHS250*150*8
+  columns 0 - 3000 - 6000, rotation Front; Gussets tab gusset plate 12, splice plates 6; the finished splice, two gussets on each face, a
+  splice plate either side of each, 3 bolts each side of the gap. Bright Data 720p frames 3:00 4:30 6:50 (VIDEO_1.txt; the first run with 5
+  timestamps hung at the 20 min job limit, no frames, no MB logged). The only video naming 137; help page help_137_2025.txt. No Gemini.
+- **Built** (`web/v70/t137.js`, app `FamT137.kt` via FamSP): v69's generic plates kept for old T137s. v70: on two opposite faces (Splice
+  orientation: the faces across the profile height or width) two gussets per face in line with the side walls (Splice plate distance, blank
+  the face width - the wall), each split at the gap (Picture 1 the gap midpoint above the lower column top, 2 the clearance, 3 the width)
+  into an upper gusset (upper column) and a lower gusset (lower column); splice plates either side of each gusset across the gap (width
+  blank = the gusset width, height blank = both bolt groups + edges + the gap), bolted through (Bolts: edge, number, spacing on each side of
+  the gap); gusset Arc chamfer on the far outer corner; Diaphragm tab: upper / lower inner diaphragms (location, Middle / Below / Up,
+  clearance, corner holes + edge, centre hole, line / convex / concave chamfers; no chamfer: corners on the hollow's inner radius); Columns
+  tab: clearance between the columns (each column cut back half), the upper backing plate (a ring inside the hollow across the joint) and
+  the lower support plate (a ring under it), clearances, corner radii (blank: the hollow's inner corner). Keys end in 7 (`gt7`, `so7`, ...) so
+  the shared label table stays as it is for the other components. New components get `t137: 1`.
+- **Cases:** t137_std_rhs250, t137_odd_rhs300_width_faces, t137_sloped_rhs200_raking, t137_v1; help page only, not in the videos:
+  t137_help_diaphragms_line_holes, t137_help_backing_support_gap, t137_help_arc_chamfer_concave. Rule B 0 on all, app = web (S7T144Test;
+  a deliberate 1 mm bolt shift failed all 7, so the cases are compared), video status green.
+- **Rule B (shared, T137 only):** a T137 diaphragm counts as touching within the configured diaphragm clearance (welded across it).
+- **Goldens changed:** `comp/s9_sp_pu.json` t137_standard / odd_profile / skewed (T137's own cases); t135_odd_profile only its body / assembly
+  ids moved (geometry equal); other cases unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T137s; (2) defaults: gusset 12 x 100, splice plates 6 (the video's "standard"),
+  clearance 10, 3 M20 at 70 with edges 40; (3) the gussets in line with the side walls; (4) diaphragms, backing and support plates are made
+  only when their thickness is set (Tekla's defaults not shown); (5) the video's bolt size and spacing are not legible: the defaults.
+- **Not built (recorded):** Loose parts (stored only), slotted holes, the Analysis tab.
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

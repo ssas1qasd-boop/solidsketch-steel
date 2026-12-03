@@ -1,0 +1,70 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T137",
+   [
+    0,
+    1
+   ],
+   {
+    "be7": 45,
+    "bn7": 2,
+    "bolt": 24,
+    "bsp7": "90",
+    "gc7": 20,
+    "gp7": 50,
+    "gt7": 15,
+    "gw7": 120,
+    "sb7": 100,
+    "sd7": 120,
+    "so7": "b",
+    "st7": 8
+   }
+  ]
+ ],
+ "description": "RHS300x200x10 columns, rotated Front: the gussets on the faces across the width (Splice orientation), 15 x 120, splice plates 8 x 100, 120 between them, 2 M24 at 90 (edge 45), the gap 20 and 50 above the lower column top.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     3500
+    ],
+    "prof": "RHS300x200x10",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3500
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "RHS300x200x10",
+    "rot": "Front"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t137_odd_rhs300_width_faces",
+ "pageErrors": []
+}
