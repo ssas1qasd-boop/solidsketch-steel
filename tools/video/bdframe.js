@@ -76,14 +76,17 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
 (async () => {
   const a = args(); const out = a.out || path.join(REPO, 'tests', 'steel', 'videos', a.comp, 'frames'); fs.mkdirSync(out, { recursive: true });
   const used = monthMB(); if (used >= FREE_MB) { console.error('Bright Data: ' + used.toFixed(1) + ' MB used this month (free 1 GB): stop; backups: sdframe.py / Apify'); process.exit(3); }
-  const ep = await endpoint(); let bytes = 0, blocked = 0; const t0 = Date.now(); const saved = [];
-  const browser = await chromium.connectOverCDP(ep.url, { timeout: 120000 });
+  let ep = null, bytes = 0, blocked = 0; const t0 = Date.now(); const saved = [];
+  // watchdog (2026-12-03: three runs hung silently until the job's 20 min limit): stop after 8 min, still writing the ledger row with the MB used
+  const wd = setTimeout(() => { console.log('bdframe: no result after 8 min, stopping'); done(); process.exit(4); }, 480000);
+  ep = await endpoint(); console.log('bdframe: endpoint ready, connecting');
+  const browser = await chromium.connectOverCDP(ep.url, { timeout: 120000 }); console.log('bdframe: connected');
   try {
     const page = await browser.newPage();
     const cdp = await page.context().newCDPSession(page); await cdp.send('Network.enable');
     cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; });
     await page.route('**/*', r => { if (BLOCK.test(r.request().url())) { blocked++; return r.abort(); } return r.continue(); });
-    await page.goto('https://www.youtube.com/watch?v=' + a.video, { waitUntil: 'domcontentloaded', timeout: 120000 });
+    await page.goto('https://www.youtube.com/watch?v=' + a.video, { waitUntil: 'domcontentloaded', timeout: 120000 }); console.log('bdframe: page loaded');
     const grab = (tsec) => page.evaluate(async ({ ts, q }) => {
       const sleep = ms => new Promise(r => setTimeout(r, ms));
       const b = [...document.querySelectorAll('button')].find(x => /Accept all|Reject all/i.test(x.innerText)); if (b) b.click();
@@ -92,7 +95,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       if (!p || !v) return { err: 'no player' };
       try { p.setPlaybackQualityRange(q, q); p.setPlaybackQuality && p.setPlaybackQuality(q); } catch (e) {}
       try { p.unloadModule && p.unloadModule('captions'); } catch (e) {}
-      v.muted = true; try { await v.play(); } catch (e) {} await sleep(1500);
+      v.muted = true; try { await Promise.race([v.play(), sleep(5000)]); } catch (e) {} await sleep(1500);
       for (let i = 0; i < 40 && p.classList.contains('ad-showing'); i++) {
         const s = document.querySelector('.ytp-skip-ad-button,.ytp-ad-skip-button,.ytp-ad-skip-button-modern');
         if (s) s.click(); else if (isFinite(v.duration) && v.duration > 0) v.currentTime = v.duration - 0.1; await sleep(500);
@@ -100,7 +103,7 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       const outF = [], c = document.createElement('canvas');
       for (const t of ts) {
         v.pause(); await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = t; setTimeout(r, 8000); });
-        await v.play().catch(() => {}); await sleep(900); v.pause(); await sleep(300);
+        await Promise.race([v.play().catch(() => {}), sleep(5000)]); await sleep(900); v.pause(); await sleep(300);
         for (let i = 0; i < 20 && v.readyState < 2; i++) await sleep(250);
         c.width = v.videoWidth; c.height = v.videoHeight; let d = '';
         try { c.getContext('2d').drawImage(v, 0, 0); d = c.toDataURL('image/png'); } catch (e) { d = 'ERR ' + e; }
@@ -125,9 +128,9 @@ const BLOCK = /doubleclick\.net|googlesyndication|googleadservices|google-analyt
       fs.writeFileSync(file, Buffer.from(f.d.split(',', 2)[1], 'base64')); saved.push(file);
       console.log('frame', lab, 'at', f.at.toFixed(2), 's', f.w + 'x' + f.h, f.q, '->', path.relative(REPO, file));
     });
-  } finally { await browser.close().catch(() => {}); done(); }
+  } finally { clearTimeout(wd); await browser.close().catch(() => {}); done(); }
   function done() { if (done.k) return; done.k = 1; const mb = bytes / 1048576, usd = mb / 1024 * PRICE_PER_GB;
   ledger(['', new Date().toISOString().slice(0, 16).replace('T', ' '), a.comp, a.video, a.t.join(' '), a.q, saved.length, mb.toFixed(1), usd.toFixed(3), (used + mb).toFixed(1), ''].join(' | ').trim());
   console.log('saved ' + saved.length + ' frame(s) in ' + ((Date.now() - t0) / 1000).toFixed(0) + ' s; ' + mb.toFixed(1) + ' MB (' + (saved.length ? (mb / saved.length).toFixed(1) : '-') +
-    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + ep.zone); }
+    ' MB / frame, ~USD ' + usd.toFixed(3) + ' at list price); ' + blocked + ' requests blocked; this month ' + (used + mb).toFixed(1) + ' of ' + FREE_MB + ' MB; zone ' + (ep ? ep.zone : '?')); }
 })().catch(e => { console.error('bdframe: ' + String(e && e.message || e).replace(/wss:\/\/[^@\s]+@/g, 'wss://***@')); process.exit(1); });

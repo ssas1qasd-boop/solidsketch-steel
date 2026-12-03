@@ -39,8 +39,9 @@ jobs:
           comp=$(node -p "require('./$R').comp"); video=$(node -p "require('./$R').video"); q=$(node -p "require('./$R').q || 'hd720'")
           ts=$(node -p "require('./$R').t.join(' ')")
           cp docs/steel/parity/TIMES.md /tmp/TIMES.before.md
-          node tools/video/bdframe.js --comp "$comp" --video "$video" --q "$q" --out out --t $ts 2>&1 | tee out/log.txt
+          rc=0; node tools/video/bdframe.js --comp "$comp" --video "$video" --q "$q" --out out --t $ts 2>&1 | tee out/log.txt || rc=$?
           diff /tmp/TIMES.before.md docs/steel/parity/TIMES.md | grep '^>' | sed 's/^> //' > out/ledger_row.txt || true
+          exit $rc
       - uses: actions/upload-artifact@v4
         if: always()
         with:
