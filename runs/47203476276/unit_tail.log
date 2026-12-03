@@ -1,0 +1,38 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :core-view:preBuild UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-io:preBuild UP-TO-DATE
+> Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :core-io:preDebugBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :core-view:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :core-view:writeDebugAarMetadata
+> Task :steel:preBuild UP-TO-DATE
+> Task :steel:preDebugBuild UP-TO-DATE
+> Task :core-io:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :core-io:generateDebugResValues
+> Task :core-view:generateDebugResValues
+> Task :steel:writeDebugAarMetadata
+> Task :core-io:generateDebugResources
+> Task :core-view:generateDebugResources
+> Task :core-io:packageDebugResources
+> Task :core-view:packageDebugResources
+> Task :steel:generateDebugResValues
+> Task :core-io:extractDeepLinksDebug
+> Task :steel:generateDebugResources
+> Task :steel:packageDebugResources
+> Task :core-view:extractDeepLinksDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :core-view:processDebugManifest
+> Task :core-io:processDebugManifest
+> Task :core-api:processResources NO-SOURCE
+> Task :app:generateDebugResources
+> Task :steel:extractDeepLinksDebug
+> Task :steel:processDebugManifest
+> Task :core-io:compileDebugLibraryResources
+> Task :core-view:compileDebugLibraryResources
