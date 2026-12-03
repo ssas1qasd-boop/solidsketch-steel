@@ -1,0 +1,221 @@
+
+    Muffe (26) | Trimble Help
+      Skip to main content
+      Help
+        not-allowed-link
+        search
+      menu
+    search
+      close
+            CONTACT SUPPORT
+    closewebEnglish
+        webchevron_leftEnglish      
+      Language
+                                      English
+                                      English (United Kingdom)
+                                      Dansk (Danmark)
+                                      Deutsch (Deutschland)
+                                      Español (España)
+                                      Español (México)
+                                      Français (France)
+                                      Italiano (Italia)
+                                      Nederlands (Nederland)
+                                      Norsk bokmål (Norge)
+                                      Polski (Polska)
+                                      Português (Brasil)
+                                      Suomi (Suomi)
+                                      Svenska (Sverige)
+                                      Čeština (Česká republika)
+                                      Русский (Россия)
+                                      日本語 (日本) / Japanese (Japan)
+                                      简体中文 (中国) / Chinese (Simplified, China)
+                                      繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+                                      한국어 (대한민국) / Korean (South Korea)
+                          Home
+            chevron_right
+                          Trimble documentation
+            chevron_right
+                          Tekla Structures
+            chevron_right
+                          System components
+            chevron_right
+                          Steel components
+            chevron_right
+                          Splice connections
+            chevron_right
+                          Muffe (26)
+            chevron_right
+      Select product version
+                2026
+                    2025
+                    2024
+                    2023
+                    2022
+                    2021
+  Apply
+                  Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Tube splice (6)
+Joining plates (14)
+Muffe (26)
+Tab plate (33)
+Column splice (42)
+Box girder splice (45)
+Diagonal splice (53)
+Splice connection (77)
+Round joining plates (124)
+Moose splice (125)
+Turnbuckle connection (126)
+Column splice (132)
+Stub (133)
+Beam to beam stub connection (135)
+2L Splice (152)
+L splice (175)
+Parallel L profiles (176)
+Column site weld splice (137)
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+        Print page
+        Print page and subpages
+                  Muffe (26)
+  Modified: 9 Mar 2023
+  Tekla Structures 2025
+  2025
+      Tekla Structures
+    Muffe (26) connects
+      two beams with a rectangular plate that has a hole in the middle.
+      Objects created
+            Rectangular plate (muffe)
+      Use for
+                Situation
+                Description
+                  Two beams connected with a
+                    rectangular plate that has a hole in the middle.
+      Selection order
+            Select the main part.
+            Select the secondary part.
+            The connection is created automatically when the secondary part is selected.
+      Part identification key
+                Description
+                  1
+                  Rectangular plate with a hole
+    Picture tab
+    Use the Picture
+      tab to define the connection dimensions.
+      Dimensions
+                Description
+                Default
+                  1
+                  Horizontal dimension of the
+                    hole.
+                  0.5 *
+                    muffe height
+                  2
+                  Vertical dimension of the
+                    hole.
+                  Muffe
+                    thickness - 30 mm
+                  3
+                  Distance between the main part
+                    and the secondary part.
+                  0.5 *
+                    muffe height - 50 mm
+    Parts tab
+    Use the Parts
+      tab to define the plate properties. 
+      Muffe
+        You can use a profile or a custom
+          component to create the plate. If you select a custom component from the Applications & components catalog, define the custom settings, up direction, and rotation.
+                Option
+                Description
+                Default
+                  Muffe
+                  Thickness, width, and height of
+                    the plate.
+                  Thickness and width: 100 mm
+                  Height: 200 mm
+					 Option 
+					 Description 
+					 Default 
+						Pos_No 
+					 Prefix and start number for the part position number. 
+					 Some components have a second row of fields where you can enter the assembly position number. 
+					 The default part start number is defined in the 
+						Components settings in 
+						File menu > Settings > Options. 
+						Material 
+					 Material grade. 
+					 The default material is defined in the 
+						Part material box in the 
+						Components settings in 
+						File menu > Settings > Options. 
+						Name 
+					 Name that is shown in drawings and reports. 
+    Parameters
+      tab
+    Use the
+      Parameters tab to define the bolt hole tolerance.
+      Tolerance
+              Option
+              Description
+                Tolerance of bolt
+                  hole
+                Define the tolerance value. By
+                  default, the tolerance is zero.
+    General tab
+        Click the link below to find out more: 
+        General tab
+    Analysis
+      tab
+        Click the link below to find out more: 
+        Analysis tab
+    Design tab
+        Click the link below to find out more: 
+        Design and Design type tabs
+  Was this helpful?Yes
+No
+      How could we improve the content?
+  Submit
+      Leave this field blank
+        Previous
+        Next
+    Table of Contents

@@ -1,0 +1,262 @@
+
+    Turnbuckle connection (126) | Trimble Help
+      Skip to main content
+      Help
+        not-allowed-link
+        search
+      menu
+    search
+      close
+            CONTACT SUPPORT
+    closewebEnglish
+        webchevron_leftEnglish      
+      Language
+                                      English
+                                      English (United Kingdom)
+                                      Dansk (Danmark)
+                                      Deutsch (Deutschland)
+                                      Español (España)
+                                      Español (México)
+                                      Français (France)
+                                      Italiano (Italia)
+                                      Nederlands (Nederland)
+                                      Norsk bokmål (Norge)
+                                      Polski (Polska)
+                                      Português (Brasil)
+                                      Suomi (Suomi)
+                                      Svenska (Sverige)
+                                      Čeština (Česká republika)
+                                      Русский (Россия)
+                                      日本語 (日本) / Japanese (Japan)
+                                      简体中文 (中国) / Chinese (Simplified, China)
+                                      繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+                                      한국어 (대한민국) / Korean (South Korea)
+                          Home
+            chevron_right
+                          Trimble documentation
+            chevron_right
+                          Tekla Structures
+            chevron_right
+                          System components
+            chevron_right
+                          Steel components
+            chevron_right
+                          Splice connections
+            chevron_right
+                          Turnbuckle connection (126)
+            chevron_right
+      Select product version
+                2026
+                    2025
+                    2024
+                    2023
+                    2022
+                    2021
+  Apply
+                  Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Tube splice (6)
+Joining plates (14)
+Muffe (26)
+Tab plate (33)
+Column splice (42)
+Box girder splice (45)
+Diagonal splice (53)
+Splice connection (77)
+Round joining plates (124)
+Moose splice (125)
+Turnbuckle connection (126)
+Column splice (132)
+Stub (133)
+Beam to beam stub connection (135)
+2L Splice (152)
+L splice (175)
+Parallel L profiles (176)
+Column site weld splice (137)
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+        Print page
+        Print page and subpages
+                  Turnbuckle connection (126)
+  Modified: 6 Dec 2022
+  Tekla Structures 2025
+  2025
+      Tekla Structures
+Turnbuckle connection
+            (126) creates a turnbuckle assembly. The parts that are connected must be
+            parallel. Tekla Structures creates the connection objects symmetrically.
+            Objects created
+                        Turnbuckle
+            Use for
+                                Situation
+                                Description
+                                    Turnbuckle connection
+            Selection order
+                        Select the main part.
+                        Select the secondary part.
+                        Note that the parts must be parallel.
+                        The connection is created automatically when the secondary part is
+                            selected.
+            Part identification key
+                                Description
+                                    1
+                                    Turnbuckle
+        Picture tab
+        Use the Picture tab to define the dimensions of the
+            turnbuckle.
+            Dimensions
+                                Description
+                                Default
+                                    1
+                                    Length of the
+                                        turnbuckle
+                                    50 mm
+                                    2
+                                    Length of the
+                                        turnbuckle opening 
+                                    Length of the turnbuckle – 20 mm
+                                    3
+                                    Outer diameter
+                                        of the turnbuckle
+                                    Diameter of
+                                        the rod + 2 x turnbuckle thickness
+                                    4
+                                    Width of the
+                                        turnbuckle opening
+                                    Rod thickness - 1 
+                                    5
+                                    Length of the
+                                        thread cut
+                                    100 mm
+                                    6
+                                    Distance
+                                        between the thread cuts
+                                    Half of the turnbuckle length
+        Parts tab
+        Use the Parts tab to define whether the turnbuckle is
+            created as a profile or as a custom component.
+            Create as
+                Use this option to select whether to create the turnbuckle as a profile or as a
+                    custom component.
+					 Option 
+					 Description 
+					 Default 
+						Pos_No 
+					 Prefix and start number for the part position number. 
+					 Some components have a second row of fields where you can enter the assembly position number. 
+					 The default part start number is defined in the 
+						Components settings in 
+						File menu > Settings > Options. 
+						Material 
+					 Material grade. 
+					 The default material is defined in the 
+						Part material box in the 
+						Components settings in 
+						File menu > Settings > Options. 
+						Name 
+					 Name that is shown in drawings and reports. 
+                If you select to create the turnbuckle as a custom component, select the custom
+                    component from the Applications & components catalog and define the custom settings, up direction, rotation, and
+                    length.
+        Parameters tab
+        Use the Parameters tab to define the thread type, cuts and
+            size, and whether the turnbuckle is created as an assembly or as single
+            parts.
+            Thread type
+                Define the direction of the threads at the turnbuckle.
+                                Option
+                                Description
+                                    Default
+                                    RH – LH (right hand – left hand)
+                                    Tekla Structures stores RH as a user-defined attribute to the first rod
+                                        and LH as a user-defined attribute to the second rod.
+                                    AutoDefaults can change this option.
+                                    RH – LH (right
+                                        hand – left hand)
+                                    Tekla Structures stores RH as a user-defined attribute to the first rod
+                                        and LH as a user-defined attribute to the second rod.
+                                    LH – RH (left hand – right hand)
+                                    Tekla Structures stores LH as a user-defined attribute to the first rod
+                                        and RH as a user-defined attribute to the second rod.
+            Create thread cuts
+                                Option
+                                Description
+                                    Default
+                                    Threads are cut.
+                                    AutoDefaults can change this option.
+                                    Threads are cut.
+                                    Threads are not cut.
+            Thread size
+                When you have selected that threads are not cut, you can select the size of the
+                    thread and create the thread 1 mm smaller.
+                                Option
+                                Description
+                                    Default
+                                    Thread size is not changed.
+                                    AutoDefaults can change this option.
+                                    Thread size is not changed.
+                                    Thread is created 1 mm smaller.
+            Assembly / single part turnbuckle
+                                Option
+                                Description
+                                    Default
+                                    Assembly
+                                    AutoDefaults can change this option.
+                                    Assembly
+                                    Single parts
+        General tab
+                Click the link below to find out more: 
+                General tab
+        Design tab
+                Click the link below to find out more: 
+                Design tab
+        Analysis tab
+                Click the link below to find out more: 
+                Analysis tab
+  Was this helpful?Yes
+No
+      How could we improve the content?
+  Submit
+      Leave this field blank
+        Previous
+        Next
+    Table of Contents

@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T134",
+   [
+    0,
+    1
+   ],
+   {
+    "dft": 0,
+    "dftl": 8,
+    "dfwl": 150,
+    "scr": "none"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Stiffener creation \"No stiffeners are created\", lower deck fill 8 x 150, upper deck fill 0.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEB300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t134_help_no_stiffeners",
+ "pageErrors": []
+}

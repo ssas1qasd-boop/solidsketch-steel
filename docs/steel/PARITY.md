@@ -447,6 +447,32 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
+- **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
+  into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /
+  Bottom NS / FS 1/4"; Shear Blt 3/4", 3 rows at 3", 2" edges, Middle, 1 1/2" horizontal; Flange Blt 3/4", 2 across at 4", 1 1/2" edges,
+  3 along. Bright Data 720p frames 1:00 ... 10:50 (VIDEO_1.txt). The second candidate XhFD6rrTP5k is Structure3D, not Tekla: one video plus
+  Tekla's help page (`tests/steel/videos/T134/help_134_2025.txt`). No Gemini.
+- **Built** (`web/v70/t134.js`, app `FamT134.kt` via FamMF): v69 built T134 as the MF family's generic moment plate (kept for T134s saved
+  before v70). v70: the shear tab (FAM.ST with 134's Shear Pl / Shear Blt values: rows, pitch, edges, Top / Middle / Bottom position,
+  columns), the upper / lower flange plates over the upper / lower deck fills (width typed or the plate's), inset `fpe` from the beam
+  flange edges, bolted to the beam flanges (`fx` from the beam end, `fnr` along at the `fsp` list, `fng` across at gauge `fg`, `fe` end
+  edge, own bolt size `fbolt`), fillet-welded to the main part; on a sloped or skewed beam the plates, the fill, the tab and the beam end
+  are cut on the column face plane. Stiffeners Top / Bottom NS / FS (C20's 186 stiffeners) level with the plates, thickness blank = the
+  plate's; on a column web only the far side ones. New components get `t134: 1`.
+- **Cases:** t134_std_heb300_ipe400, t134_odd_hea360_web_hea240, t134_sloped_ipe360_10deg, t134_v1; dialog only, not in the videos:
+  t134_help_no_stiffeners, t134_help_shear_top, t134_help_stiffener_sizes. Rule B 0 on all, app = web (S7T144Test), video status green.
+- **Goldens changed:** `comp/s9_mf_ha.json` t134_standard / odd_profile / skewed / bolt27 (T134's own cases); other cases there by body
+  ids only. R13 has no T134.
+- **Decisions (owner may change, HANDOFF):** (1) only new T134s; (2) fillet plate welds of size a (6), not CJP; (3) stiffener gap 2 as
+  R12's 186; (4) deck fill width blank = the plate width (the video typed 6 1/2"); (5) on a column web only the far side stiffeners;
+  (6) profiles not legible: IPE400 into HEB300, imperial values converted (3/4" -> M20); (7) one video + the help page.
+- **Not built (recorded):** doubler plate, loose fills, chamfers, bolt staggering, slotted holes, the Analysis tab.
+- **Status:** app = web green; full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; no regenerated golden changed). Emulator CI 47178017954 on 085346b green,
+  rule B 0 on the emulator's t134_v1.ss, parity PNG t134_v1.png (flange plates 12.7 x 180 x 254, shear tab 10, shim 11.1 x 165.1, stiffeners
+  6.4 (4), M20 3 + 6 + 6). **T134 ✓** (2026-12-03), delivered through PR #37.
+
 ## T106 · Apex haunch (106): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `DowBas-ihFs` (Mohamed Magdi, "Apex haunch (106) in Tekla Structures", Tekla 2026, mm): Parts End Plate 20, Haunch Profile
   IPE300; Bolts M20, 70 from the plate top, "5 | 100" = 5 rows at 100, two across. `73cfMsdikeY` (Mohamed Hamada, 10:05, mm): Picture
