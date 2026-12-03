@@ -27,7 +27,7 @@ class T14jV1RecordingTest : T142RecordingBase() {
             openCatalog("Joining plates (14)")
             tab("Picture"); field("ext", "-50"); shot("dialog14_picture")
             tab("Parts"); field("tp", "8"); field("epb", "200"); field("eph", "220"); shot("dialog14_parts")
-            tab("Bolts"); field("bolt", "12"); field("rows", "3"); field("pitches", "50"); field("cols", "2"); field("pitchH", "150"); shot("dialog14_bolts")
+            tab("Bolts"); pick("bolt", "M12"); field("rows", "3"); field("pitches", "50"); field("cols", "2"); field("pitchH", "150"); shot("dialog14_bolts")
             val cam = { look(Vec3(3000.0, 0.0, 5000.0), Vec3(0.0, -1.0, 0.15), 9000.0) }
             val pairs = listOf(1200.0 to 4800.0, 1800.0 to 4200.0, 900.0 to 5100.0, 2100.0 to 3900.0).map { (ax, bx) -> Vec3(ax, -100.0, 5000.0) to Vec3(bx, -100.0, 5000.0) }
             pickParts("T14j", cam, pairs)

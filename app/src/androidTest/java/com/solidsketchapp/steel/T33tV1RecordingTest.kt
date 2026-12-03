@@ -27,7 +27,7 @@ class T33tV1RecordingTest : T142RecordingBase() {
             openCatalog("Tab plate (33)")
             tab("Picture"); field("w1", "100"); shot("dialog33_picture")
             tab("Parts"); field("tp", "12"); shot("dialog33_parts")
-            tab("Bolts"); field("bolt", "16"); field("tol", "2"); field("rows", "2"); field("pitches", "70"); field("e", "25"); field("eb", "25")
+            tab("Bolts"); pick("bolt", "M16"); field("tol", "2"); field("rows", "2"); field("pitches", "70"); field("e", "25"); field("eb", "25")
             field("cols", "2"); field("pitchH", "60"); field("posH", "45"); field("eh", "35"); shot("dialog33_bolts")
             val cam = { look(Vec3(3000.0, 0.0, 5000.0), Vec3(0.0, -1.0, 0.15), 9000.0) }
             val pairs = listOf(1200.0 to 4800.0, 1800.0 to 4200.0, 900.0 to 5100.0, 2100.0 to 3900.0).map { (ax, bx) -> Vec3(ax, -100.0, 5000.0) to Vec3(bx, -100.0, 5000.0) }

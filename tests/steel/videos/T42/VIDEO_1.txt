@@ -1,0 +1,15 @@
+T42 · Column splice (42) · video 1
+URL: https://www.youtube.com/watch?v=ew1yPX1F9M4 (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT COLUMN SPLICE (42)", 13:54, mm, Tekla 2021 educational)
+Read: Bright Data 720p frames 3:00 5:30 8:00 10:30 13:00 and 1:00 2:15 4:15 6:45 11:45 (TIMES ledger 19:30, 19:37). No Gemini.
+Members (11:45): two columns C2 H-300X150X6.5X9 split at the joint; catalog "Column splice (42)".
+Default (1:00): web plates PLT20x280 on both sides, flange plates, the lifting hole (magenta circle) on the web plate.
+Picture (2:15): gap 20.00, web plate dimension 300.00 on the main part and 300.00 on the secondary; the shim thickness blank.
+Parts (3:00, 4:15): flange plates 10 x 150 then 15.00 / 150.00 / 800.00; web plates 280.00 / 15.00 typed into t / b (the plate tags read
+  PLT280x15 and PLT15x150): read as web plates 15 thick, 280 across the web.
+Web bolts (5:30 M16 4.6CSK; 6:45 M20 UNDEFINED tolerance 5.00, 2 at 150 across, 2 at 200 each part; 10:30 edges 30.00; 13:00 final):
+  2 at 150.00 across, the secondary part 3 at 100.00, the main part 2 at 100.00, the edge fields blank.
+Flange bolts (8:00 2 at 90; 11:45 final): M20 UNDEFINED tolerance 5.00, 2 at 80.00 across, 2 at 300.00 along each part.
+Parameters tab not framed (the lifting hole visible from 1:00 on: its options are built as help page only).
+H-300X150X6.5X9 is not in the catalog, and its root radius leaves 256 clear between the flanges (under the 280 web plate): IPE360 in the
+  case (298.6 clear, b 170).
+Other candidates: 8ZxAScSxS5U, YOBZsbTfUj8, T4q7MABY22g, KKTF2cn5UtU, _XM6_e_L_EU: not framed (one video + Tekla's help page).

@@ -1,0 +1,79 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "bfp": 150,
+    "bolt": 20,
+    "bwp": 280,
+    "fbolt": 20,
+    "fnM": 2,
+    "fnS": 2,
+    "fnc": 2,
+    "fpM": "300",
+    "fpS": "300",
+    "fph": "80",
+    "gap": 20,
+    "hfp": 800,
+    "lw1": 300,
+    "lw2": 300,
+    "tfp": 15,
+    "tol": 5,
+    "twp": 15,
+    "wnM": 2,
+    "wnS": 3,
+    "wnc": 2,
+    "wpM": "100",
+    "wpS": "100",
+    "wph": "150"
+   }
+  ]
+ ],
+ "description": "Video 1 (ew1yPX1F9M4, Tritio Darma, \"TUTORIAL TEKLA STRUCTURE - COMPONENT COLUMN SPLICE (42)\", mm): H-300X150X6.5X9 columns (11:45); Picture gap 20, web plates 300 / 300 (2:15); Parts web plates 15 x 280, flange plates 15 x 150 x 800 (4:15); Web bolts M20 tolerance 5, 2 at 150 across, 2 at 100 on the main part, 3 at 100 on the secondary (13:00); Flange bolts M20, 2 at 80 across, 2 at 300 along each part (11:45). The H-300 section is not in the catalog (and its root radius leaves under 280 clear): IPE360 here.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t42_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,71 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "fnM": 3,
+    "fpM": "80",
+    "fph": "100",
+    "gap": 10,
+    "tfp": 12,
+    "twp": 8,
+    "wnM": 3,
+    "wpM": "70",
+    "wph": "120"
+   }
+  ]
+ ],
+ "description": "Two IPE360 beams end to end (a beam splice): gap 10, web plates 8, 3 rows at 70 x 2 across at 120, flange plates 12 x 170 with 2 x 3 M20 at 80 each side.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t42_odd_ipe360_beam",
+ "pageErrors": []
+}

@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T42",
+   [
+    0,
+    1
+   ],
+   {
+    "gap": 5
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: HEB300 main, HEB260 secondary (centred): shim plates 20 on the secondary flanges under the flange plates (the depth difference).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEB300"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEB260"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t42_help_shims_different_depths",
+ "pageErrors": []
+}
