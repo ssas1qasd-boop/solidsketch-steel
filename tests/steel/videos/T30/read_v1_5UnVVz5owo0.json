@@ -1,0 +1,149 @@
+{
+ "url": "https://www.youtube.com/watch?v=5UnVVz5owo0",
+ "component": "Seating (30)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 3866,
+   "candidatesTokenCount": 1018,
+   "totalTokenCount": 6609,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 395
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 3471
+    }
+   ],
+   "thoughtsTokenCount": 1725,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main part",
+     "profile": "HEB200",
+     "t": "00:02",
+     "how": "property pane",
+     "sure": true
+    },
+    {
+     "role": "secondary part",
+     "profile": "MONORAIL 121X101.7",
+     "t": "00:04",
+     "how": "property pane",
+     "sure": true
+    },
+    {
+     "role": "main part",
+     "profile": "HEB200",
+     "t": "00:19",
+     "how": "picked in model",
+     "sure": true
+    },
+    {
+     "role": "secondary part",
+     "profile": "MONORAIL 121X101.7",
+     "t": "00:20",
+     "how": "picked in model",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "00:31",
+     "end": "00:33",
+     "values": "Seat type: angle; Stiffener: none; Plate: none"
+    },
+    {
+     "tab": "Parts",
+     "start": "00:33",
+     "end": "00:35",
+     "values": "Seat: L100*10, S235JR, SEAT"
+    },
+    {
+     "tab": "Parameters",
+     "start": "00:35",
+     "end": "00:37",
+     "values": "Up direction: auto; Rotation: 0.00"
+    },
+    {
+     "tab": "Bolts",
+     "start": "00:37",
+     "end": "00:41",
+     "values": "Bolt size: 16.0; Bolt standard: 4.6; Tolerance: 2.00; Bolt dist X: 70.00; Bolt dist Y: 2 120.00; Edge dist: 70.00"
+    },
+    {
+     "tab": "Welds",
+     "start": "00:41",
+     "end": "00:42",
+     "values": "Weld 1: 3.0; Weld 2: 3.0"
+    },
+    {
+     "tab": "Design",
+     "start": "00:42",
+     "end": "00:43",
+     "values": "No values entered"
+    },
+    {
+     "tab": "Analysis",
+     "start": "00:43",
+     "end": "00:44",
+     "values": "No values entered"
+    }
+   ],
+   "presses": [
+    {
+     "t": "00:43",
+     "button": "Modify"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "00:18",
+     "text": "Pick main part",
+     "sure": true
+    },
+    {
+     "t": "00:19",
+     "text": "Pick secondary part",
+     "sure": true
+    },
+    {
+     "t": "00:43",
+     "text": "Component modified",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "00:20",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "00:31",
+     "colour": "yellow",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "00:44",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "The video demonstrates the application of the Seating (30) connection between a main HEB200 beam and a secondary monorailed beam."
+  }
+ },
+ "pass2": []
+}
