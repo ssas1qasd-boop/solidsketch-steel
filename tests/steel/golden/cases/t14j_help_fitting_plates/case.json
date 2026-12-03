@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {
+    "ft1": 5,
+    "ft2": 3,
+    "nf1": 2,
+    "sev": 30
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Fitting plate 1 5 mm x 2 and Fitting plate 2 3 mm between the end plates (the bolt group plus 30 up / down).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "IPE400",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14j_help_fitting_plates",
+ "pageErrors": []
+}

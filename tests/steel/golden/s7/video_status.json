@@ -2293,6 +2293,77 @@
     "noWarning": "No warning read"
    }
   },
+  "t14j_v1": {
+   "k": "T14j",
+   "members": [
+    [
+     "BEAM",
+     {
+      "prof": "HEA320",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       3000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "BEAM",
+     {
+      "prof": "HEA320",
+      "p1": [
+       3000,
+       0,
+       5000
+      ],
+      "p2": [
+       6000,
+       0,
+       5000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "tp": 8,
+    "epb": 200,
+    "eph": 220,
+    "ext": -50,
+    "bolt": 12,
+    "rows": 3,
+    "pitches": "50",
+    "cols": 2,
+    "pitchH": "150",
+    "refV": "Middle",
+    "posV": 0,
+    "refH": "Middle",
+    "posH": 0
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    3000,
+    0,
+    5000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t184_v1": {
    "k": "T184",
    "members": [

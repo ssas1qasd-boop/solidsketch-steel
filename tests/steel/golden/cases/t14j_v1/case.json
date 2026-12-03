@@ -1,0 +1,75 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T14j",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 12,
+    "cols": 2,
+    "epb": 200,
+    "eph": 220,
+    "ext": -50,
+    "pitchH": "150",
+    "pitches": "50",
+    "posH": 0,
+    "posV": 0,
+    "refH": "Middle",
+    "refV": "Middle",
+    "rows": 3,
+    "tp": 8
+   }
+  ]
+ ],
+ "description": "Video 1 (QHVImAx8X1k, Tritio Darma, \"Tekla Structure 2021 - Component Joining Plates (14)\", mm): two beams end to end (11:30); Picture the secondary end plate upper edge -50 (3:00); Bolts M12, 3 vertical at 50, 2 horizontal at 150, Middle / Middle (9:00); the end plate single-part drawing 8 x 200 x 220, 6 holes 14 (14:00). Profile not legible (wider than 200): HEA320 here.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     3000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "HEA320",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     3000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5000
+    ],
+    "plane": "Middle",
+    "prof": "HEA320",
+    "rot": "Top"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t14j_v1",
+ "pageErrors": []
+}
