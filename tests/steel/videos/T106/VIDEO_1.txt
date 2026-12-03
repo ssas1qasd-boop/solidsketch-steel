@@ -1,0 +1,14 @@
+T106 · Apex haunch (106) · video 1
+URL: https://www.youtube.com/watch?v=DowBas-ihFs (Mohamed Magdi, Apex haunch (106) in Tekla Structures, Tekla 2026, mm)
+Read: Bright Data 720p frames 1:30 3:00 4:30 6:30 8:30 (TIMES ledger 17:06). No Gemini.
+Members: a portal on grids A-B-C (4:30, view Grid 2): columns to +5000, the rafters from the eaves +5000 to the apex +6500 on grid B.
+Profiles not legible. Here: IPE450 rafters over 10 m (the 5 rows from 70 clear both flanges).
+Picture (1:30): the two rafters 1 and 2 meeting at the end plates, the haunches under them; the dimension boxes blank (defaults).
+Parts (3:00): End Plate t 20; Haunch web / Haunch flange blank; Haunch Profile IPE300 (the haunch cut from a profile).
+Bolts (6:30): bolt size 20, 6914, tolerance 2, Default, Site; 70 at the top of the bolt picture (the plate top to the first row);
+"5 | 100" on the right = 5 rows at 100 (the count / spacing boxes; the 3D shows 5 bolts down each side of the web), two across.
+Tabs: Picture, Parts, Parameters, General, Bolts, Holes, Design, Analysis. 8:30 is a file explorer (saved attributes: "4M Apex haunch 106
+Content.j106"). The catalog at 4:30 shows Fit haunch (51) and Eaves haunch (102) next to Apex haunch (106), Cranked beam (41), Haunch (40).
+Result (t106_v1): 2 END PLATE FLT20*818 (90 above the rafter, 20 under the haunch), haunches cut from IPE300 (web 7.1, flange 10.7 x 150),
+900 horizontal / 250 plumb, 10 M20 (5 rows x 2 at gauge 100).
+Not built: slotted holes (round holes are cut), the Holes and Analysis tabs.

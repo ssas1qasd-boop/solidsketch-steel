@@ -164,7 +164,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
 - **T51 BLOCKED** (2026-12-03): Fit haunch (51): no video names it (vsearch 3 queries; T106 video 1's catalog shows the icon only).
+- **T106** (Group 3): Apex haunch (106), two videos (DowBas-ihFs, 73cfMsdikeY), no help page read (`web/v70/t106.js`, `FamT106.kt`): 106's
+  dialog mapped onto C03's R12 apex. Decisions made here (owner may change): (1) only new T106s (`t106: 1`); explicit ph / rowsAt keep R12;
+  (2) default top 90 so the first row sits 20 above the rafter as R12; (3) haunch default 900 / 250 (v69's apex), although R12 and video 2
+  use 2000; (4) "5 | 100" = count | spacing; (5) blank haunch parts = plates web 8 / flange 10; (6) profiles not legible: IPE450 (v1), IPE500 (v2).
 - **T130 BLOCKED** (2026-12-03): Moment connection (130): no video names it. vsearch 14 named / 99 hits; frames checked: HMGdFGEr_I8 (Shear & Moment Part 4, the dialog title cut off: a 134 / 181 lead), oxE8X925l9A (US "1 Sided Beam to Column Flg MC" macro), lH9ObJAzCLk (hand-modelled AISC drawing exercise). Moved to the end of the HA list; next T134.
+- **T106 ✓** (PR #36, 2026-12-03): Apex haunch (106), two videos; emulator CI 47169751618 green (rerun after the corrupt system image), t106_v1.png. Next: T134, then the Splices (T6 first).
+- **T181 BLOCKED** (2026-12-03): Moment connection (181): no video names it. vsearch 9 generic "moment connection" hits (Jp5LKPvpeoM = 134, oxE8X925l9A macro, custom components, CET design tools), none 181; HMGdFGEr_I8 lists "Moment connection (181)" in its catalog search (15:00) but the dialog it opens (12:00) is Clip angle (141). Moved to the end of the HA list; next the Splices (T6 first) after T106 / T134.
 - **T102 ✓** (PR #35, 2026-12-03) (Group 3): Eaves haunch (102), two videos (wBX6BCwW9bo, yIbbC1_Eiuc), no help page read (`web/v70/t102.js` on T40's generator,
   `FamT40.applies102`). Decisions made here (owner may change): (1) the same generator as T40 (the same joint), only new T102s (`t102: 1`).
   (2) Comp stiffener = the stiffener in the column at the haunch flange (15); top stiffener 0 (the videos show none). (3) The plated haunch

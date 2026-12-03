@@ -1,0 +1,69 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {
+    "ach": 30,
+    "asl": 60,
+    "ast": 1,
+    "att": 10,
+    "du": 60,
+    "nr": 4,
+    "top": 120
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: end plate stiffeners above the rafter (10 x 60, chamfer 30), plate top 120.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     16000,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6800
+    ],
+    "plane": "Middle",
+    "prof": "IPE360",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_help_stiffeners",
+ "pageErrors": []
+}

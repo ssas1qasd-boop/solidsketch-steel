@@ -842,6 +842,138 @@
     "noWarning": "Status bar: \"Material name specified not found in the catalog.\" (5:28, 7:30) only"
    }
   },
+  "t106_v1": {
+   "k": "T106",
+   "members": [
+    [
+     "RAFTER",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6500
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE450",
+      "p1": [
+       20000,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6500
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tol": 2,
+    "tp": 20,
+    "hprof": "IPE300",
+    "du": 70,
+    "nr": 5,
+    "sp": "100"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    10000,
+    0,
+    6500
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
+  "t106_v2": {
+   "k": "T106",
+   "members": [
+    [
+     "RAFTER",
+     {
+      "prof": "IPE500",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       10000,
+       0,
+       7000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE500",
+      "p1": [
+       20000,
+       0,
+       6000
+      ],
+      "p2": [
+       10000,
+       0,
+       7000
+      ],
+      "rot": "Top",
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 16,
+    "grade": "8.8",
+    "tp": 20,
+    "pw": 250,
+    "len": 2000,
+    "du": 50,
+    "nr": 4,
+    "sp": "220",
+    "gauge": 150
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    10000,
+    0,
+    7000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t119_v1": {
    "k": "T119",
    "members": [

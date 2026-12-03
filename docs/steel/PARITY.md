@@ -447,6 +447,29 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T106 · Apex haunch (106): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
+- **Videos:** `DowBas-ihFs` (Mohamed Magdi, "Apex haunch (106) in Tekla Structures", Tekla 2026, mm): Parts End Plate 20, Haunch Profile
+  IPE300; Bolts M20, 70 from the plate top, "5 | 100" = 5 rows at 100, two across. `73cfMsdikeY` (Mohamed Hamada, 10:05, mm): Picture
+  haunch length 2000 / 2000; Parts End Plate 20 x 250; Bolts M16 50 from the plate top, "4 | 220" = 4 rows at 220, "2 | 150" = 2 across
+  at 150. Bright Data 720p frames, 5 + 5 (a first run of video 2 timed out, 0 MB). VIDEO_1.txt, VIDEO_2.txt. No Gemini.
+- **Built** (`web/v70/t106.js`, app `FamT106.kt` via FamHA): v69 built T106 through the classic apex with fixed defaults (kept for T106s
+  saved before v70). v70 maps 106's dialog onto C03's R12-verified Tekla apex (`ClassicV34 apex`): end plates from `top` above the rafter
+  (default 90: the first row 20 above the rafter as R12) to `bot` (20) under the haunch, plate height automatic unless typed; the haunch
+  `len` horizontal x `depth` (900 / 250, v69's apex) plumb (rule "tekla") or square to the rafter (rule v69); haunch web / flange as
+  plates (8 / 10) or cut from a haunch profile; bolt rows from the plate top: `du` then `nr` rows at the `sp` list (or `rowsAt` as R12),
+  gauge; end plate stiffeners above the rafters (Parameters, Created). New components get `t106: 1`; explicit ph / rowsAt keep R12's apex.
+- **Cases:** t106_std_ipe360_10pct, t106_odd_hea300_plates, t106_sloped_ipe400_15deg, t106_v1, t106_v2; dialog only, not in the videos:
+  t106_help_haunch_square, t106_help_stiffeners, t106_help_rows_list. Rule B 0 on all, app = web (S7T144Test).
+- **Goldens changed:** `comp/s9_mf_ha.json` t106_standard / odd_profile / skewed / flat (T106's own cases); `app/s10_conns.json`
+  ha_T106_stgen (own). Nothing else; R12's apex catalog case and R13 (C03 apexes) unchanged.
+- **Decisions (owner may change, HANDOFF):** (1) only new T106s; (2) top 90; (3) haunch default 900 / 250 although R12 and video 2 use
+  2000; (4) "5 | 100" = count | spacing; (5) blank haunch parts = plates 8 / 10; (6) profiles not legible: IPE450 (v1), IPE500 (v2).
+- **Not built (recorded):** slotted holes (round holes are cut), the Holes and Analysis tabs.
+- **Status:** app = web green; full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged; golden files changed 0). Emulator CI 47169751618 on b8dbf12 green (attempt 2; attempt 1 hit the corrupt system image), rule B 0 on
+  the emulator's t106_v1.ss, parity PNG t106_v1.png (apex haunch flange 10.7 x 150 x 889.3, web 7.1 x 250 x 881.1, end plates 20 x 200 x 818,
+  5 x 2 M20 from 70 under the plate top). **T106 ✓** (2026-12-03), delivered through PR #36.
+
 ## T102 · Eaves haunch (102): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `wBX6BCwW9bo` (Mohamed Magdi, "04I Eaves Haunch 102 in Tekla Structures", 12:27, Tekla 2026, mm): Picture end plate 100
   above / 100 under; Parts End plate 20, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10; Vertic/rafter M16, 3 rows x 2; the column runs on

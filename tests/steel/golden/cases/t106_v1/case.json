@@ -1,0 +1,69 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "du": 70,
+    "hprof": "IPE300",
+    "nr": 5,
+    "sp": "100",
+    "tol": 2,
+    "tp": 20
+   }
+  ]
+ ],
+ "description": "Video 1 (DowBas-ihFs, Mohamed Magdi, \"Apex haunch 106 in Tekla Structures\", Tekla 2026, mm): a portal on grids A-B-C, the rafters from the eaves +5000 to the apex +6500 on grid B (4:30); Parts End Plate 20, Haunch Profile IPE300 (3:00); Bolts M20, 6914, tolerance 2, Site, first row 70 under the plate top, 5 rows at 100 (6:30). Rafter profile, plate top and bay not legible: IPE450 rafters over 10 m here (the 5 rows from 70 clear both flanges), the plate top 90 above the rafter (the default).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "plane": "Middle",
+    "prof": "IPE450",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     20000,
+     0,
+     5000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "plane": "Middle",
+    "prof": "IPE450",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_v1",
+ "pageErrors": []
+}

@@ -1,0 +1,698 @@
+{
+ "component": "T181",
+ "names": [
+  "Moment connection",
+  "moment connection (181)"
+ ],
+ "queries": [
+  "Tekla moment connection (181)",
+  "Tekla Structures moment connection 181",
+  "Tekla 181 component",
+  "Tekla moment connection component column flange"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "Tekla moment connection (181)",
+   "status": 200,
+   "hits": 5
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla Structures moment connection 181",
+   "status": 200,
+   "hits": 4
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla 181 component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "Tekla moment connection component column flange",
+   "status": 200,
+   "hits": 20
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lH9ObJAzCLk",
+   "url": "https://www.youtube.com/watch?v=lH9ObJAzCLk",
+   "title": "TEKLA 25 Practice 4 Moment Connection",
+   "by": "Tawatchai Pinpiti",
+   "len": "38:48",
+   "desc": "Create Weld access hole for moment connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e7HeY6zEUOA",
+   "url": "https://www.youtube.com/watch?v=e7HeY6zEUOA",
+   "title": "MOMENT CONNECTION REV 1",
+   "by": "Kannan Nagarajan",
+   "len": "2:35",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6CfwovnAYUs",
+   "url": "https://www.youtube.com/watch?v=6CfwovnAYUs",
+   "title": "Short Information on Shear and Moment Connection",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "0:31",
+   "desc": "Shorts For further training: https://www.tek1.com.au/category/tekla-tutorials/ https://www.tek1.com.au/category/steel-detailing/ ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aJEXbLeZVKI",
+   "url": "https://www.youtube.com/watch?v=aJEXbLeZVKI",
+   "title": "Use CET.SteelConnDesign V1.1 and Tekla to Design a Beam to Column Flange Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:31",
+   "desc": "Download link: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.1 CET.SteelConnDesign is a free, cutting-edge ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tueicHv6FTM",
+   "url": "https://www.youtube.com/watch?v=tueicHv6FTM",
+   "title": "Moment Connection - Tekla Custom Component",
+   "by": "BIMstudio",
+   "len": "8:13",
+   "desc": "Fully intelligent custom component for US moment connection. Visit our websites for more information. Website: ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KpOJx9yZanY",
+   "url": "https://www.youtube.com/watch?v=KpOJx9yZanY",
+   "title": "Use CET.SteelConnDesign V1.2 and Tekla to Design Column Transverse Stiffener in  Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:27",
+   "desc": "Download: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.2 Limitations: Only supports full length transfer ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_OUtDL7TMyY",
+   "url": "https://www.youtube.com/watch?v=_OUtDL7TMyY",
+   "title": "Moment Connection",
+   "by": "3DSteelLtd",
+   "len": "0:21",
+   "desc": "Portal Frame Moment Connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "oxE8X925l9A",
+   "url": "https://www.youtube.com/watch?v=oxE8X925l9A",
+   "title": "Tekla Structures Tutorial 94 | How to create 1 Sided Moment Connection in Tekla",
+   "by": "Gani sk",
+   "len": "15:05",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 94 | How to create ...Okay that's it about how to create one sided beam to column flange moment connection in tecla structures if you like this video ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "Jp5LKPvpeoM",
+   "url": "https://www.youtube.com/watch?v=Jp5LKPvpeoM",
+   "title": "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:16",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 43 | How to Create ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lH9ObJAzCLk",
+   "url": "https://www.youtube.com/watch?v=lH9ObJAzCLk",
+   "title": "TEKLA 25 Practice 4 Moment Connection",
+   "by": "Tawatchai Pinpiti",
+   "len": "38:48",
+   "desc": "Create Weld access hole for moment connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component",
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e7HeY6zEUOA",
+   "url": "https://www.youtube.com/watch?v=e7HeY6zEUOA",
+   "title": "MOMENT CONNECTION REV 1",
+   "by": "Kannan Nagarajan",
+   "len": "2:35",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181",
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vpC15H46HVE",
+   "url": "https://www.youtube.com/watch?v=vpC15H46HVE",
+   "title": "LUSAS Webinar recording: \"Connecting AI agents to LUSAS\"",
+   "by": "LUSAS",
+   "len": "1:01:34",
+   "desc": "Watch the first in our series of webinar recordings about \"Using AI with LUSAS\" to see how the LUSAS MCP Server brings AI ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection (181)",
+    "Tekla Structures moment connection 181"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LFCFnVuzbok",
+   "url": "https://www.youtube.com/watch?v=LFCFnVuzbok",
+   "title": "BAWAL! JUDGMENTAL KA BA? | EAT BULAGA | Sep. 11, 2024",
+   "by": "Eat Bulaga TVJ",
+   "len": "32:23",
+   "desc": "Dabarkads, make sure to follow us on our OFFICIAL Social Media Accounts para connected ka sa Eat Bulaga, 24/7! FACEBOOK: ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection (181)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5qBj-iJra7c",
+   "url": "https://www.youtube.com/watch?v=5qBj-iJra7c",
+   "title": "Tekla Structures explained",
+   "by": "Tekla Software",
+   "len": "14:46",
+   "desc": "Tekla Structures is a Building Information Modeling (BIM) software used in the construction and infrastructure industries. It allows ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lj6I0DY9IOU",
+   "url": "https://www.youtube.com/watch?v=lj6I0DY9IOU",
+   "title": "Tekla Open API (Tekla Structures) — Build Model Object Viewer App V2 | C# Showcase",
+   "by": "M Alvin Maulana",
+   "len": "1:07",
+   "desc": "Experience the upgraded Model Object Viewer App V2 for Tekla Structures — a faster, smarter, and more powerful way to inspect ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AW6vJ3hw7J8",
+   "url": "https://www.youtube.com/watch?v=AW6vJ3hw7J8",
+   "title": "ARE11: Tekla Custom Component Connection",
+   "by": "ARE11 Steel Detailing",
+   "len": "44:21",
+   "desc": "Learn how to create a parametric custom component connection between a Beam and a Column.",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "e-cXZgMK24c",
+   "url": "https://www.youtube.com/watch?v=e-cXZgMK24c",
+   "title": "Custom Components  - Adding Bindings in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:21",
+   "desc": "This month we take our custom components and start to add bindings to the different model objects. In this video, we will cover ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "p-4rEEUQQcA",
+   "url": "https://www.youtube.com/watch?v=p-4rEEUQQcA",
+   "title": "Custom Components in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "12:57",
+   "desc": "In this video we take a beginning look at creating your own custom components in Tekla Structures. There are four \"types\" ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IeJvrAiJEq8",
+   "url": "https://www.youtube.com/watch?v=IeJvrAiJEq8",
+   "title": "Tekla Structures for Steel and Miscellaneous Detailing",
+   "by": "Tekla Software",
+   "len": "48:36",
+   "desc": "Tekla Structures, the most advanced building information modeling (BIM) software on the market, enables highly effective ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GimNc1SLuu0",
+   "url": "https://www.youtube.com/watch?v=GimNc1SLuu0",
+   "title": "Getting Started: The User Interface - Tekla Structures",
+   "by": "Tekla Software",
+   "len": "7:38",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "n_D4oUbPM6A",
+   "url": "https://www.youtube.com/watch?v=n_D4oUbPM6A",
+   "title": "Getting Started: Starting Tekla for the First Time - Tekla Structures",
+   "by": "Tekla Software",
+   "len": "6:32",
+   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AMG6-7VMmIk",
+   "url": "https://www.youtube.com/watch?v=AMG6-7VMmIk",
+   "title": "Custom Components  - Getting Started with Formulas in Tekla Structures",
+   "by": "Tekla Software",
+   "len": "17:28",
+   "desc": "In this month's tips and tricks we continue with discussing ways to make your custom components more intelligent. We look at ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "YOkMbBQCRnQ",
+   "url": "https://www.youtube.com/watch?v=YOkMbBQCRnQ",
+   "title": "Get Your Beam to the Right Height in Tekla Structures - Column Levels, End Offsets, Inquiry",
+   "by": "Tekla Instructor",
+   "len": "6:48",
+   "desc": "Your beam is in the wrong place, and you can already see it: it is lying on the ground between the columns instead of spanning ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tOyY3dZA9po",
+   "url": "https://www.youtube.com/watch?v=tOyY3dZA9po",
+   "title": "Tekla Structures Basic Training (Day 1 AM)",
+   "by": "The How's of Tekla Structures",
+   "len": "1:49:51",
+   "desc": "This video shows how to start using Tekla Structures. This is an actual training session (unedited). 1 of 8 Videos It can be applied ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cAT26xkrpK0",
+   "url": "https://www.youtube.com/watch?v=cAT26xkrpK0",
+   "title": "Tekla Structures US Complete Project 3 with Design drawings",
+   "by": "Gani sk",
+   "len": "3:20:48",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures US ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jOCT5iaps9E",
+   "url": "https://www.youtube.com/watch?v=jOCT5iaps9E",
+   "title": "BIM Publisher для выгрузки модели для работы со смежными отделами или заказчиками",
+   "by": "Tekla Software",
+   "len": "5:08",
+   "desc": "Как организовать регулярную (например, ночью) выгрузку всей модели, чтобы сотрудники оперативно нашли информацию ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "SYlE6LREAI4",
+   "url": "https://www.youtube.com/watch?v=SYlE6LREAI4",
+   "title": "Boobay at tekla nag ka pikon nga ba,  bakit nag mura si tekla??  The boobay and tekla show",
+   "by": "#REGGAE",
+   "len": "1:13",
+   "desc": "Totoong nang yari sa taping,! #GMA#theboobayNteklashow!",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "5W17SXMERxA",
+   "url": "https://www.youtube.com/watch?v=5W17SXMERxA",
+   "title": "THE LEGEND OF ZELDA BREATH OF THE WILD Part 181: Riju - The young, hot queen of the Gerudo",
+   "by": "Domtendo",
+   "len": "31:20",
+   "desc": "THE LEGEND OF ZELDA BREATH OF THE WILD [German ♦ Blind ♦ 100% ♦ Switch Version ♦ 1440p@60FPS] Part 181: Riju - The Young, Hot ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "usL8zy6dUeM",
+   "url": "https://www.youtube.com/watch?v=usL8zy6dUeM",
+   "title": "SOLIDWORKS 2018 Part : M10 WINGNUT | WINGNUT SOLIDWORKS 2018",
+   "by": "Harikrushna Dodiya",
+   "len": "3:13",
+   "desc": "What's New in SOLIDWORKS 2018 Part : M10 WINGNUT | SOLIDWORKS 2018 WINGNUT SOLIDWORKS , WINGNUT in ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FkHft-QRHD0",
+   "url": "https://www.youtube.com/watch?v=FkHft-QRHD0",
+   "title": "How to create grids and elevations in Revit | Beginner level | Part 1 | Steel detailing in Revit BIM",
+   "by": "The Alpha tamil",
+   "len": "4:53",
+   "desc": "Watch our other videos:- How to find the deleted objects between IFA and IFF in tekla structures? | IFC change management ...",
+   "names_component": false,
+   "queries": [
+    "Tekla 181 component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WVLvglahj4g",
+   "url": "https://www.youtube.com/watch?v=WVLvglahj4g",
+   "title": "Haunch Connection in Tekla Structures | Haunch | Column to Beam Connection in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "12:35",
+   "desc": "Haunch Connection in Tekla Structures | HAUNCH CONNECTION IN TEKLA STRUCTURES COLUMN PLACING VIDEO ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GHuBeqzgaI",
+   "url": "https://www.youtube.com/watch?v=-GHuBeqzgaI",
+   "title": "Tekla 2021 Tutorial 11 | Connection with Example",
+   "by": "Gani sk",
+   "len": "11:48",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures 2021 Free Download and ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "Tekla Strucutres How to Create custom Shear Connection componanet in tekla. Creating custom components in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6CfwovnAYUs",
+   "url": "https://www.youtube.com/watch?v=6CfwovnAYUs",
+   "title": "Short Information on Shear and Moment Connection",
+   "by": "Tek1 Pty (Tek1)",
+   "len": "0:31",
+   "desc": "Shorts For further training: https://www.tek1.com.au/category/tekla-tutorials/ https://www.tek1.com.au/category/steel-detailing/ ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u4dHC-IQ6MY",
+   "url": "https://www.youtube.com/watch?v=u4dHC-IQ6MY",
+   "title": "Tekla Structures Tutorial 106 | Column Joint Connection in Tekla",
+   "by": "Gani sk",
+   "len": "8:13",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aJEXbLeZVKI",
+   "url": "https://www.youtube.com/watch?v=aJEXbLeZVKI",
+   "title": "Use CET.SteelConnDesign V1.1 and Tekla to Design a Beam to Column Flange Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:31",
+   "desc": "Download link: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.1 CET.SteelConnDesign is a free, cutting-edge ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zq57tVq8WfA",
+   "url": "https://www.youtube.com/watch?v=zq57tVq8WfA",
+   "title": "create welded column or peb column in Tekla",
+   "by": "RRSM NATURE",
+   "len": "10:16",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7HTtC26SPtM",
+   "url": "https://www.youtube.com/watch?v=7HTtC26SPtM",
+   "title": "Tekla modelling series 3  Clip angles manual",
+   "by": "mohammad madu",
+   "len": "20:01",
+   "desc": "Clip angles beam to column manual design connection.",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mSadxBSb5kM",
+   "url": "https://www.youtube.com/watch?v=mSadxBSb5kM",
+   "title": "Tekla Structures Tutorial 59 | How to Create Stub Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:35",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 59 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KjVq15XQcsA",
+   "url": "https://www.youtube.com/watch?v=KjVq15XQcsA",
+   "title": "Tekla Structure Tutorial-3 How to Create Column, Beam, Circle plate & Bent Plate in Tekla",
+   "by": "#FACE EDUCATION",
+   "len": "13:16",
+   "desc": "How to Create Column, Beam, Circle plate & Bent Plate in Tekla A column is a vertical structural member intended to transfer a ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "P1KZ-OdbZ_w",
+   "url": "https://www.youtube.com/watch?v=P1KZ-OdbZ_w",
+   "title": "02 Baseplate with Anchor Rod (Tekla V.20)",
+   "by": "Designer Ndeso",
+   "len": "11:06",
+   "desc": "Panduan Baseplate with Anchor Rod.",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tueicHv6FTM",
+   "url": "https://www.youtube.com/watch?v=tueicHv6FTM",
+   "title": "Moment Connection - Tekla Custom Component",
+   "by": "BIMstudio",
+   "len": "8:13",
+   "desc": "Fully intelligent custom component for US moment connection. Visit our websites for more information. Website: ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MrhM4X9opLo",
+   "url": "https://www.youtube.com/watch?v=MrhM4X9opLo",
+   "title": "Shear plate (146) connection part 1| column flange to beam connection | fin plate connection |",
+   "by": "#FACE EDUCATION",
+   "len": "20:09",
+   "desc": "My video is about tekla 3d modeling and drawing.Tekla Structures is a building information modeling software able to model ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KpOJx9yZanY",
+   "url": "https://www.youtube.com/watch?v=KpOJx9yZanY",
+   "title": "Use CET.SteelConnDesign V1.2 and Tekla to Design Column Transverse Stiffener in  Moment Connection",
+   "by": "CivilEngrTools",
+   "len": "5:27",
+   "desc": "Download: https://github.com/CivilEngrTools/SteelConnDesign/releases/tag/1.2 Limitations: Only supports full length transfer ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "_OUtDL7TMyY",
+   "url": "https://www.youtube.com/watch?v=_OUtDL7TMyY",
+   "title": "Moment Connection",
+   "by": "3DSteelLtd",
+   "len": "0:21",
+   "desc": "Portal Frame Moment Connection.",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "oxE8X925l9A",
+   "url": "https://www.youtube.com/watch?v=oxE8X925l9A",
+   "title": "Tekla Structures Tutorial 94 | How to create 1 Sided Moment Connection in Tekla",
+   "by": "Gani sk",
+   "len": "15:05",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 94 | How to create ...Okay that's it about how to create one sided beam to column flange moment connection in tecla structures if you like this video ...",
+   "names_component": true,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MYq5aC7giHw",
+   "url": "https://www.youtube.com/watch?v=MYq5aC7giHw",
+   "title": "How to create Beam to Beam #steel Connection in #tekla Structure Two side clip angle #civil #shorts",
+   "by": "Civil Cube",
+   "len": "1:15",
+   "desc": "How to create two side clip angle connection in Tekla structure | Tekla tutorials for beginners | Tekla steel modelling and detailing ...",
+   "names_component": false,
+   "queries": [
+    "Tekla moment connection component column flange"
+   ]
+  }
+ ]
+}

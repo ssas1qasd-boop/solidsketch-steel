@@ -1,0 +1,72 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T106",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "depth": 300,
+    "du": 130,
+    "gauge": 160,
+    "hb": 260,
+    "hf": 15,
+    "hw": 10,
+    "len": 1200,
+    "nr": 5,
+    "sp": "95"
+   }
+  ]
+ ],
+ "description": "HEA300 rafters (5 deg), haunch plates web 10 / flange 15 x 260, haunch 1200 / 300, M24, 5 rows at 95 from 130, gauge 160.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5524.9
+    ],
+    "plane": "Middle",
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     12000,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5524.9
+    ],
+    "plane": "Middle",
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t106_odd_hea300_plates",
+ "pageErrors": []
+}

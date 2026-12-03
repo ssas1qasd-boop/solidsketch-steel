@@ -1,0 +1,11 @@
+T134 · Bolted moment connection (134) · video 1
+URL: https://www.youtube.com/watch?v=Jp5LKPvpeoM (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection in Tekla Structures", 11:16, imperial)
+Read: Bright Data 720p frames 1:00 2:30 4:30 6:30 9:00 and 3:30 5:30 7:30 10:00 10:50 (TIMES ledger 18:0x; a first run timed out loading the page, 0 MB). No Gemini.
+Members (1:00): two W columns on grids A / B (purple), a W beam between them at the column flanges, catalog search "134".
+Picture (2:30): edge boxes blank, "1/2" (the gap / beam cut), "0"" under the lower flange plate; Beam end cut / Beam flange cut defaults.
+Flange Pl (6:30): Upper / Lower flange plate t 1/2"; deck fill / loose fill blank (none).
+Stiffeners (9:00): Top NS, Top FS, Bottom NS, Bottom FS t 1/4" (the column stiffeners at both beam flanges, both sides of the column web).
+Shear Blt (3:30 / 5:30): bolt 3/4", 3 rows at 3", 2" edge top and bottom, position "Middle", horizontal 1 1/2" from the tab edge, 1 column.
+Flange Blt (7:30): bolt 3/4", 2 across at 4" (the gauge), 1 1/2" edges; the 3D shows 3 rows along the beam on each flange plate (6 bolts / flange).
+3D (2:30 / 5:30): flange plates on top of the upper flange and under the lower flange, a shim "PL7/16X6 1/2"; the shear tab with 3 bolts in the web.
+Second candidate XhFD6rrTP5k (SetfordOfficial, 1:02) is Structure3D, not Tekla: one video + Tekla's help page (help_134_2025.txt).
