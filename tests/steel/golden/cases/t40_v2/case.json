@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "ast": 10,
+    "bolt": 20,
+    "cpt": 10,
+    "cst": 10,
+    "ept": 20,
+    "tol": 3
+   }
+  ]
+ ],
+ "description": "Video 2 (-c3tamBHRT4, Civilianoo, \"Column To Rafter Connection ( Haunch 40 )\", mm): the column ending at the eaves (+6.00) under a cap plate, the rafter into its flange, the haunch (cut profile) under the rafter; Parameters End plate 20, Add. stiffener 10, Compr. stiffener 10 (10:00); Bolts M20 8.8XOX, tolerance 3 (22:00). Profiles not legible: HEA400 column, IPE400 rafter (slope 1:10) here; cap plate 10.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA400",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     7000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_v2",
+ "pageErrors": []
+}

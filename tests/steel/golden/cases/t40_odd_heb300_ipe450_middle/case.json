@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "bg": 90,
+    "bolt": 16,
+    "hH2": 250,
+    "hL2": 1200,
+    "hprof": "IPE240"
+   }
+  ]
+ ],
+ "description": "HEB300 column running on above the joint (to +7500: no cut, no cap plate), IPE450 rafter on its depth Middle, haunch from IPE240 (L2 1200, H2 250), M16 bolts at gauge 90.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7500
+    ],
+    "prof": "HEB300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     9000,
+     0,
+     6800
+    ],
+    "prof": "IPE450"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_odd_heb300_ipe450_middle",
+ "pageErrors": []
+}

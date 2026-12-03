@@ -1,0 +1,21 @@
+T40 · Haunch (40) · video 1
+URL: https://www.youtube.com/watch?v=NIm2RdvRTJ0 (Mohamed Magdi, "07I Haunch 40 in Tekla Structures", 30:10, Arabic, Tekla 2026, mm)
+Read: Bright Data 720p frames 3:00 6:00 8:00 10:00 11:30 13:00 14:00 15:30 16:30 18:00 21:00 24:00 25:30 27:00 29:30 (three runs, TIMES
+ledger 15:08 / 15:09 / 15:32). No Gemini read (the free tier's daily quota is spent until about 08:00 UTC).
+Members: 3:00 the frame sketch (a 5-bay portal, the eaves joint circled): IPE600 frame members, haunch IPE200. Views Plan +5000 / +6500;
+16:30 / 29:30 the column (purple) runs on above the rafter (green), which frames into the column flange.
+Here: IPE600 column (flanges facing the rafter) to +6500, IPE600 rafter from the column axis at +5000 rising 1:10 (slope not legible).
+Picture (6:00, 14:00): end plate 50 above the rafter and 50 under the haunch (right-hand boxes); the other boxes blank; Horizontal rafter
+double haunch, rotation point Default.
+Parameters (8:00-16:30, 29:30): End plate t 20; Add. stiffener 10; Rafter bolt stiffener 10; Compr. stiffener 10; Top plate 10 x 80 x 80;
+Cap plate 10 then 0; Diagonal stiffener 0; Beam stiffener 10; Morris stiffener 10; stiffener chamfers b / c 5; clearances 30.
+Haunch (18:00, 21:00): Haunch prof IPE200; closure plate 10; Haunch type Default; L2 1500, H2 200; symmetrical cut for profile haunch;
+tolerance 20.
+Extra plates (24:00): web plate 10, upper / lower bolt plates 10. Bolts (27:00): 20, standard (933?), Site, Slotted / Parallel; upper group
+Top, lower group Below, Middle across; dimensions blank.
+Tabs: Picture, Parameters, General, Haunch, Extra plates, Chamfers, Holes, Bolts, Open beam, Design, Analysis.
+3D (16:30, 29:30): the haunch under the rafter, the end plate on the column flange with bolts above and below, stiffeners across the
+column. Symbol green. Status bar 21:00 / 27:00 "Information: polygon depth value put as zero" (an information line).
+Result (t40_v1): end plate PL20, haunch web PL5.6 / flange PL8.5 (IPE200), 4 column stiffeners PL10, 2 beam stiffeners PL10, 8 M20.
+Not built here: Rafter bolt stiffener, Top plate, Morris stiffener, closure plate, the Extra plates, slotted holes (round holes are cut).
+Parity option in the recording: Diagonal stiffener 10 (video 2's weld picture), Modify.

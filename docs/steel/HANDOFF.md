@@ -163,6 +163,17 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T40 (in progress, Group 3 Haunch and moment first):** Haunch (40), two videos (NIm2RdvRTJ0, -c3tamBHRT4), no help page read
+  (`web/v70/t40.js`, `FamT40.kt`). Decisions made here (owner may change): (1) only new T40s (`t40: 1`) on a vertical I column whose flange
+  faces the rafter (within 2.6 deg in plan); a rafter skewed in plan or onto the column web keeps v69's knee. (2) H2 is plumb under the rafter
+  at the end plate's face and includes the haunch flange; L2 is horizontal from the end plate's face (Tekla's L1-L4 references not legible).
+  (3) The column is cut with a cap plate only where its top is within half the rafter depth of the rafter top at the column face (video 2);
+  where it runs on (video 1) it is kept whole and no cap is made, whatever the Cap plate t says. (4) Stiffener chamfers are at least the
+  column's root radius (the videos' 5 / 5 would overlap the fillets: rule B); the diagonal and beam stiffeners are sniped the same way.
+  (5) The Add. stiffener sits at the rafter top flange, or just under the cap plate when the column ends there. (6) Bolt group blanks: upper
+  rows from the plate top at top extension + rafter flange + 50, lower rows from the plate bottom at bottom extension + haunch flange + 50,
+  2 rows each at 90, gauge 100 (the videos leave them blank; Tekla's design defaults not readable). (7) v69's own T40 goldens (s9 / s10)
+  change where their members fit the gate: they are T40's own cases. Next: T41 Cranked beam, T51, T102, T106, T130, T134, T181.
 - **T60 ✓** (PR #32, Group 2 Seated connections): Seat type 5 (60), one video (ydbu5ZglvpE), help page 404; the seat angle on the main beam's top flange under the secondary web, the secondary cut back, bolts through the seat and the flange (`web/v70/t60.js`, `FamT60.kt`); 6 dialog-only options. **Group 2 done** (BLOCKED: T1004 video, T151 / T190). Next: Group 3 (Haunch and moment, Splices, Bracing), starting with T40 Haunch (two videos found: NIm2RdvRTJ0, -c3tamBHRT4).
 - **T39 ✓** (PR #31, Group 2 Seated connections): Seating (39), one video + conn_39_help; the end plate on the column head bolted through one or two beams' flanges, stiffeners in the column flange planes, washer plates (`web/v70/t39.js`, `FamT39.kt`); 10 help-page-only options; v69's Lp cap (R12 / R13 MBC2001) kept. Next: T60 (help page 404; video ydbu5ZglvpE).
 - **T37 ✓** (PR #30, Group 2 Seated connections): Seating cap (37), one video + conn_37_help; the cap on the column head bolted through the beam flange, the sec end plate down the column flange, stiffeners (`web/v70/t37.js`, `FamT37.kt`); 8 help-page-only options. Next: T39 (Gemini's free daily quota is spent until about 08:00 UTC tomorrow: frames by Bright Data only), T60.

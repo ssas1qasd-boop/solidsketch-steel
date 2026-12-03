@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "bst": 10,
+    "hH2": 300,
+    "hL2": 1500
+   }
+  ]
+ ],
+ "description": "A steep rafter (15 deg, rising 2143 over 8 m), haunch L2 1500 / H2 300: the end plate top follows the rafter top at the plate face, the beam stiffener square to the rafter (Beam stiffener 10).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     8143.6
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_sloped_hea300_ipe360_15deg",
+ "pageErrors": []
+}
