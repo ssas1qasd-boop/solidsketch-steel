@@ -1,6 +1,7 @@
 // v70 C01 / C16 · Base plate 1042 / 1004 as Tekla (docs/steel/PARITY.md "C01 / C16"): anchor rods as parts (hooked rod, washer, nut),
 // grout under the plate with slopes, cast plate under the grout. R12's frame, gable and stair-post bases, then other sizes and a skewed column.
 'use strict';
+const W8X18 = 'BI206.8-5.84-133.4-8.38';
 const member = (set, extra) => ({ set, extra });
 const col = (prof, p, top, rot, rAng) => member('COLUMN', { prof, p1: p, p2: [p[0], p[1], top], rot, rAng: rAng || 0, plane: 'Middle', depth: 'Middle' });
 const R12 = { t: 20, ext: 20, anchors: 4, bolt: 20, anch: 528, awith: 'rods', aL: 600, aup: 50, ahr: 40, ahw: 120, ahdir: 'x', anut: 1, awash: 1, gt: 30, gm: 30, gslope: 'slope', cast: 4, castd: 30, gorder: 'tekla' };
@@ -29,8 +30,8 @@ module.exports = [
     members: [col('BI406.4-7.75-177.8-12.83', [0, 0, 0], 4000, 'Top')],
     conns: [['T1042', [0], { t: 12.7, bolt: 24, tol: 7.9375, awith: 'rods', anut: 1, awash: 1, bnx: 3, bpx: 127, bex: 127, bny: 2, bpy: 127, bey: 50.8, gorder: 'tekla' }]] },
   { name: 't1042_v2', videoFaithful: true,
-    description: 'Video 2 (mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, "Base Plate Connection (1042)", mm, Spanish UI): HEB300 column; Partes plate t 25 (6:01); Anclajes rod ANCLAJE_M12 (11:49): 4 rods M12 at the corners; Tornillos tolerance 4 (9:24). The grid spacings are too small to read in the 720p frames: measured on the plan view at 11:49 against the 300 flange: about 400 along the column depth x 250 across (Gemini read 250), plate about 520 x 360 (edges 60 / 55).',
-    videoStatus: { tekla: [{ t: '11:49', where: 'frame bd_mF6ESX_rJ-A_11-49.png', text: '' }], expect: [], symbol: 'green (8:25, 10:12, 11:49)', noWarning: 'No warning in the frames' },
-    members: [col('HEB300', [0, 0, 0], 4000, 'Top')],
-    conns: [['T1042', [0], { t: 25, bolt: 12, tol: 4, awith: 'rods', anut: 1, awash: 1, bnx: 2, bpx: 400, bex: 60, bny: 2, bpy: 250, bey: 55, gorder: 'tekla' }]] },
+    description: 'Video 2 (mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, "Base Plate Connection (1042)", mm, Spanish UI, US bolts A325N 5/8"): W8X18 column (built-up BI206.8-5.84-133.4-8.38: the plan view at 9:58 / 11:49 shows a 207 x 133 I, not the HEB300 Gemini read at 0:28); Partes plate t 25 (6:01); Anclajes rod ANCLAJE_M12 (11:49): 4 rods M12 at the corners; Tornillos (READ in the 1080p frame at 9:58): 15.88 A325N, tolerance 4, 2 at 250 along the column depth x 2 at 160 across, edge fields blank; plate measured on the 9:58 plan against the read spacings: about 320 x 220 (edges 35 / 30).',
+    videoStatus: { tekla: [{ t: '09:58', where: 'frame bd_mF6ESX_rJ-A_9-58.png (1080p), Tornillos: 2 | 250.00, 2 | 160.00', text: '' }, { t: '11:49', where: 'frame bd_mF6ESX_rJ-A_11-49.png', text: '' }], expect: [], symbol: 'green (8:25, 10:12, 11:49)', noWarning: 'No warning in the frames' },
+    members: [col(W8X18, [0, 0, 0], 4000, 'Top')],
+    conns: [['T1042', [0], { t: 25, bolt: 12, tol: 4, awith: 'rods', anut: 1, awash: 1, bnx: 2, bpx: 250, bex: 35, bny: 2, bpy: 160, bey: 30, gorder: 'tekla' }]] },
 ];

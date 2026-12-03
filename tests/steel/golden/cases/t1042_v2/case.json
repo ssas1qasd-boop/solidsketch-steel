@@ -15,20 +15,20 @@
     "anut": 1,
     "awash": 1,
     "awith": "rods",
-    "bex": 60,
-    "bey": 55,
+    "bex": 35,
+    "bey": 30,
     "bnx": 2,
     "bny": 2,
     "bolt": 12,
-    "bpx": 400,
-    "bpy": 250,
+    "bpx": 250,
+    "bpy": 160,
     "gorder": "tekla",
     "t": 25,
     "tol": 4
    }
   ]
  ],
- "description": "Video 2 (mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, \"Base Plate Connection (1042)\", mm, Spanish UI): HEB300 column; Partes plate t 25 (6:01); Anclajes rod ANCLAJE_M12 (11:49): 4 rods M12 at the corners; Tornillos tolerance 4 (9:24). The grid spacings are too small to read in the 720p frames: measured on the plan view at 11:49 against the 300 flange: about 400 along the column depth x 250 across (Gemini read 250), plate about 520 x 360 (edges 60 / 55).",
+ "description": "Video 2 (mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, \"Base Plate Connection (1042)\", mm, Spanish UI, US bolts A325N 5/8\"): W8X18 column (built-up BI206.8-5.84-133.4-8.38: the plan view at 9:58 / 11:49 shows a 207 x 133 I, not the HEB300 Gemini read at 0:28); Partes plate t 25 (6:01); Anclajes rod ANCLAJE_M12 (11:49): 4 rods M12 at the corners; Tornillos (READ in the 1080p frame at 9:58): 15.88 A325N, tolerance 4, 2 at 250 along the column depth x 2 at 160 across, edge fields blank; plate measured on the 9:58 plan against the read spacings: about 320 x 220 (edges 35 / 30).",
  "members": [
   {
    "extra": {
@@ -44,7 +44,7 @@
      4000
     ],
     "plane": "Middle",
-    "prof": "HEB300",
+    "prof": "BI206.8-5.84-133.4-8.38",
     "rAng": 0,
     "rot": "Top"
    },

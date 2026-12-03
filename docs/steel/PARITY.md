@@ -430,7 +430,8 @@ goldens, the report). Never sit idle waiting for CI.
 
 ## T1042 · Base plate (1042): the two-video test (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `sOIIUmpj7Mo` (Gani sk, inch: W16X40, plate 1/2", ROD1 with nut and washer, Bolts lengthwise 3 at 5" edge 5", widthwise 2 at
-  5" edges 2"), 2 `mF6ESX_rJ-A` (BIM360.CONSTRUCCIONES, mm, Spanish UI: HEB300, plate 25, 4 rods ANCLAJE_M12 at the corners). Bright Data
+  5" edges 2"), 2 `mF6ESX_rJ-A` (BIM360.CONSTRUCCIONES, mm, Spanish UI: W8X18 (Gemini read HEB300; the 1080p plan shows 207 x 133), plate 25, 4 rods
+  ANCLAJE_M12 at the corners, grid READ in the 1080p frame 9:58: 2 at 250 x 2 at 160, plate 320 x 220). Bright Data
   720p frames + Gemini pass 1. VIDEO_1.txt, VIDEO_2.txt.
 - **R13 (C01 / C16) fix kept:** the anchor rods, nuts, washers, grout and cast plate are unchanged. New (both videos use it): Tekla's Bolts
   tab grid, a "Bolt grid" tab on 1042 and 1004 (`bnx` at `bpx` lengthwise x `bny` at `bpy` widthwise, spacing lists; the plate = the grid +

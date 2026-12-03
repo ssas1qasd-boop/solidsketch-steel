@@ -172,3 +172,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 07:13 | T1042 | sOIIUmpj7Mo | 3:56 5:39 6:12 9:08 9:20 11:48 12:10 | hd720 | 6 (3:56 empty) | 16.7 | 0.137 | 145.1 |
 | 2026-12-03 07:34 | T1042 | mF6ESX_rJ-A | 6:01 6:50 8:57 9:24 10:01 11:18 11:49 | hd720 | 0 (the 20 min workflow limit) | ? (not reported) | ? | 145.1 + ? |
 | 2026-12-03 07:36 | T1042 | mF6ESX_rJ-A | 6:01 9:24 11:49 | hd720 | 3 | 12.9 | 0.106 | 158.0 + the failed run (the run's own counter: 141.3, lagging) |
+| 2026-12-03 07:48 | T1042 | mF6ESX_rJ-A | 9:58 (dialog grid fields, cropped) | hd1080 (1920x1080) | 1 | 11.7 | 0.096 | 169.7 |

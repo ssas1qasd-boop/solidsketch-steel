@@ -58,7 +58,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   goldens t1004_r12_str9001) stays and keeps every R13 match. Next in the order: T1014.
 - **T1042, 2026-12-03 (decisions made here):** (1) the Bolts tab grid goes into the shared 1042 / 1004 path (C01 / C16) only when `bnx` is set,
   so R13 and its goldens keep their geometry; the four C01 dumps gain the new blank defaults (bnx, bpx, bny, bpy, bex, bey). (2) Video 2's grid
-  values could not be read at 720p: measured on the plan view (400 x 250, plate 520 x 360). (3) Video 1's PIPE8STD base is not built (round
+  values READ in one 1080p Bright Data frame (9:58): 2 at 250 x 2 at 160 (the 720p measurement 400 x 250 is superseded); the plan view
+  then scales the column to 207 x 133, so the column is W8X18 (built-up BI206.8-5.84-133.4-8.38), not the HEB300 Gemini read (with HEB300
+  the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
 - **T1014, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) the Tekla stiffeners run only when the new Stiffeners tab type

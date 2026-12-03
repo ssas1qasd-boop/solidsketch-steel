@@ -1,13 +1,15 @@
 T1042 · Base plate (1042) · video 2
 URL: https://www.youtube.com/watch?v=mF6ESX_rJ-A ("Tekla Structures /V020.Base Plate Connection (1042)", BIM360.CONSTRUCCIONES, 12:40, mm, Spanish UI)
 Read: Gemini pass 1 (read_v2_mF6ESX_rJ-A.json) + Bright Data 720p frames 6:01 9:24 11:49 (a 7-frame run hit the workflow's 20 min
-limit first), read by Claude.
-Member: HEB300 column (0:28 profile, 1:21 picked).
+limit first) + one 1080p frame 9:58 (11.7 MB, USD 0.096), read by Claude.
+Member: W8X18 column (built-up BI206.8-5.84-133.4-8.38). Gemini read HEB300 at 0:28, but the plan view at 9:58 (1080p) and 11:49 shows an
+I of about 207 x 133 (depth / width 1.56), which fits W8X18 (this is a US setup: A325N, 5/8" bolts), not a square HEB300.
 Partes (6:01): plate t 25 (b 200 at that moment, then changed; Gemini: h 250, h 300).
-Tornillos (9:24): 15.88, A325N, tolerance 4.00, Si, Obra, oval holes; the grid fields are too small to read at 720p (Gemini: 16, 120,
-200, 230 then 160, 250).
+Tornillos (9:24, READ at 1080p 9:58): 15.88, A325N, tolerance 4.00, Si, Obra, oval holes; grid: right field "2 | 250.00" (along the
+column depth), bottom field "2 | 160.00" (across); edge fields and Borrar blank. Rod spacing ratio in the plan 237:153 px = 1.55 (250:160 = 1.56).
 Anclajes (11:49): rod ANCLAJE_M12; washer / nut rows on; 4 rods at the plate corners (plan view).
-Plan view (11:49), measured against the 300 flange (117 px): rods about 405 apart along the depth and 259 across; plate about 518 x 359.
+Plan view (9:58, 1080p), scaled by the read spacings (1.05 mm/px): plate about 322 x 220 (edges 35 / 30), column 210 x 134.
+(Superseded: the 720p measurement against a 300 flange gave 400 x 250 and plate 520 x 360; the 117 px were the depth of a W8X18.)
 Symbol green (8:25, 10:12, 11:49; yellow once at 5:44 while editing). No warning.
-Result (t1042_v2): plate 25 x 520 x 360; 4 rods M12 at x +-200, y +-125, nut and washer; rule B 0.
+Result (t1042_v2): plate 25 x 320 x 220; 4 rods M12 at x +-125, y +-80 (outside the 207 x 133 column), nut and washer; rule B 0.
 Parity option in the recording: plate 30.

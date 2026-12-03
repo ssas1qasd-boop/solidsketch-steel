@@ -10,9 +10,9 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 /**
- * T1042 video 2 (tests/steel/videos/T1042/VIDEO_2.txt: mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, mm): an HEB300 column. Base plate (1042):
- * plate 25; anchor rods ANCLAJE_M12 (4 at the corners), nut and washer; Bolts tolerance 4; Bolt grid 2 along the depth at 400 (edge 60) x
- * 2 across at 250 (edge 55) (measured on the plan view). Pick the column; orbit, orthographic stills, saved (t1042v2/t1042_v2.ss); then the
+ * T1042 video 2 (tests/steel/videos/T1042/VIDEO_2.txt: mF6ESX_rJ-A, BIM360.CONSTRUCCIONES, mm): a W8X18 column (built-up BI206.8-5.84-133.4-8.38). Base plate (1042):
+ * plate 25; anchor rods ANCLAJE_M12 (4 at the corners), nut and washer; Bolts tolerance 4; Bolt grid 2 along the depth at 250 (edge 35) x
+ * 2 across at 160 (edge 30) (read in the 1080p frame at 9:58). Pick the column; orbit, orthographic stills, saved (t1042v2/t1042_v2.ss); then the
  * parity option: plate 30, Modify, orbit again. /sdcard/t1042v2_rec.mp4.
  */
 @RunWith(AndroidJUnit4::class)
@@ -23,12 +23,12 @@ class T1042V2RecordingTest : T142RecordingBase() {
         val rec = ua.executeShellCommand("screenrecord --bit-rate 6000000 --time-limit 175 /sdcard/t1042v2_rec.mp4")
         try {
             pause(1200)
-            member("COLUMN", """{"prof":"HEB300","p1":[0,0,0],"p2":[0,0,4000],"plane":"Middle","depth":"Middle"}"""); pause(1000)
+            member("COLUMN", """{"prof":"BI206.8-5.84-133.4-8.38","p1":[0,0,0],"p2":[0,0,4000],"plane":"Middle","depth":"Middle"}"""); pause(1000)
             shot("members")
             openCatalog("1042")
             tab("Picture"); field("t", "25"); shot("dialog1042_picture")
             tab("Bolts"); pick("bolt", "M12"); field("tol", "4")
-            tab("Bolt grid"); field("bnx", "2"); field("bpx", "400"); field("bex", "60"); field("bny", "2"); field("bpy", "250"); field("bey", "55"); shot("dialog1042_grid")
+            tab("Bolt grid"); field("bnx", "2"); field("bpx", "250"); field("bex", "35"); field("bny", "2"); field("bpy", "160"); field("bey", "30"); shot("dialog1042_grid")
             tab("Anchor rods"); pick("awith", "Anchor rods (parts: rod, nut, washer, as Tekla)"); pick("gorder", "Tekla: grout under the plate, cast plate under the grout"); shot("dialog1042_anchor_rods")
             pickColumn("T1042")
             assertTrue("awith ${q("T1042", "awith")}", q("T1042", "awith") == "rods")
