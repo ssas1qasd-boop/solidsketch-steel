@@ -1,0 +1,57 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Two L100*100*10 end to end (the secondary moved up by 10 into the main angle), Parallel L profiles (176) with the defaults: 1 M20 row 35 from each leg toe, 2 columns at 70 (edges 40 / 40), so a 150 overlap.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 10,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": 10,
+    "prof": "L100*100*10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_std_l100",
+ "pageErrors": []
+}

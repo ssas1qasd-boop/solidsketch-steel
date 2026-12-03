@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {
+    "le76": 40,
+    "lh176": 35,
+    "lhn76": 3,
+    "lhsp76": "60",
+    "ov76": 250,
+    "uh176": 50
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the angles turned (rotation Front), overlap 250 entered (the columns from the secondary end, edge 50), the lower group edge 40 with 3 columns at 60 and edge 35.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L120*120*12",
+    "rot": "Front"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 12,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": -12,
+    "prof": "L120*120*12",
+    "rot": "Front"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_help_overlap_turned",
+ "pageErrors": []
+}

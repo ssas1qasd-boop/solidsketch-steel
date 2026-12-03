@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "st76": 1,
+    "udel76": "3",
+    "ue76": 35,
+    "uhn76": 3,
+    "uhsp76": "60",
+    "un76": 2,
+    "usp76": "50"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: L150*150*15, upper bolts 2 rows at 50 x 3 columns at 60, staggered type 1 (one option for both groups, as in the Tekla bolt basic properties), the upper group also deletes bolt 3, the lower group the same grid (M16).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L150*150*15"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 15,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": 15,
+    "prof": "L150*150*15"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_help_delete_staggered",
+ "pageErrors": []
+}

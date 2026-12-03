@@ -1,0 +1,68 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 12,
+    "le76": 49.2,
+    "tol": 1.6,
+    "ue76": 50.8,
+    "uh176": 50.8,
+    "uh276": 50.8,
+    "uhn76": 2,
+    "uhsp76": "76.2",
+    "un76": 2,
+    "usp76": "76.2"
+   }
+  ]
+ ],
+ "description": "Video 1 (Yi8AR6gH-3A, Gani sk, \"Tekla Structures Tutorial 54 | How to Create Parallel L profiles Connection\", inch): two angles end to end, the second moved up by the thickness (4:00, the end view: L200*200*16 stand-in, the size is not legible); Bolts 1/2\" (M12), tolerance 1/16\", upper group 2 rows at 3\" (edge 2\"), 2 columns at 3\" (edges 2\" / 2\"), so a 7\" overlap (7:00); the lower group edge 1 15/16\" (10:00).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L200*200*16"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 16,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": 16,
+    "prof": "L200*200*16"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_v1",
+ "pageErrors": []
+}

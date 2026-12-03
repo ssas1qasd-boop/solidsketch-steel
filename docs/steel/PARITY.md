@@ -658,6 +658,29 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** bevel / connection fittings and the angle orientation to the symbol (stored), slotted holes, the Analysis tab.
 - **Status:** app = web green; full suite next.
 
+## T176 · Parallel L profiles (176): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `Yi8AR6gH-3A` (Gani sk, "Tekla Structures Tutorial 54 | How to Create Parallel L profiles Connection", 12:26, inch): two angles
+  end to end, the second moved up by the thickness (the help's note); Bolts 1/2", tolerance 1/16", the upper group 2 rows at 3" (edge 2"),
+  2 columns at 3" (edges 2" / 2"), so a 7" overlap; the lower group's edge 1 15/16". Bright Data 720p frames 4:00 7:00 10:00 (VIDEO_1.txt).
+  Help help_176_2025.txt ("Objects created: Bolts"; two bolt groups, the upper and the lower part of the L).
+- **Built** (`web/v70/t176.js`, app `FamT176.kt` via FamSP): v69's generic plates kept for old T176s and for other profiles. v70, between two
+  angles: the parts fitted to the overlap (Picture 1; blank = the upper bolts' edge distances plus their spacings along the profile) by
+  cutting the main angle ov / 2 past the joint and the secondary ov / 2 before it; two bolt groups (upper: the legs whose thickness runs along
+  the main angle's section side, i.e. its vertical leg; lower: the other legs), each with the edge distance from the main angle's leg toe,
+  the number / spacing across the leg, the edge distances / number / spacing along the profile (columns from the secondary end) and Delete
+  (bolt numbers left to right, top to bottom); the lower group's blank fields as the upper group; staggering types 1 / 2 as v69's bolt groups
+  (3 / 4 not staggered, as v69); the leg toes chamfered at both part ends (Picture: horizontal / vertical chamfer). The bolt head on the main
+  angle's side, the grip through both legs; holes in both angles. Keys end in 76. New components get `t176: 1`.
+- **Cases:** t176_std_l100, t176_odd_l150x100_unequal, t176_sloped_l120_10deg, t176_v1 (L200*200*16 stand-in); help page only, not in the
+  videos: t176_help_chamfers, t176_help_delete_staggered, t176_help_overlap_turned (the angles turned, overlap entered, the lower group's own
+  values). Rule B 0 on all, app = web (S7T144Test; a 1 mm bolt shift fails all 7), video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t176_standard / t176_skewed (T176's own angle cases); t176_odd_profile (UPN) keeps v69's plates.
+- **Decisions (owner may change, HANDOFF):** (1) only new T176s, and only between two angles (the help's use); (2) the fitting only cuts: a
+  part that ends short of the overlap is not lengthened; (3) "upper part of the L" read as the main angle's vertical leg (its section's eh
+  leg); (4) rows measured from the main angle's toe, columns from the secondary end; (5) the angle size is not legible: L200*200*16.
+- **Not built (recorded):** lengthening a part to the overlap, slotted holes (round holes are cut), the Analysis tab.
+- **Status:** app = web green; full suite and emulator run with T124 / T125 / T126 / T137 / T152 (one PR).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

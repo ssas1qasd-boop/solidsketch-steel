@@ -1,0 +1,66 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "le76": 40,
+    "ln76": 1,
+    "ue76": 30,
+    "uhn76": 3,
+    "uhsp76": "60",
+    "un76": 2,
+    "usp76": "60"
+   }
+  ]
+ ],
+ "description": "Unequal angles L150*100*12 (the 150 leg up): upper bolts 2 rows at 60 (edge 30), 3 columns at 60, M16; the lower group as the upper apart from 1 row 40 from the toe.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L150*100*12"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 12,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": 12,
+    "prof": "L150*100*12"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_odd_l150x100_unequal",
+ "pageErrors": []
+}

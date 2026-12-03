@@ -207,6 +207,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   after two search rounds. Both on the BLOCKED list (R13-REPORT) with T26 / T45 / T53.
 - **T133, T175, T1054 BLOCKED (no video), 2026-12-03:** T133's hits are Stub connection (119) videos (p_SAHyvisWU framed: the 119 dialog);
   T175 and T1054 have no hit. Splices left with a video: T137, T152, T176.
+- **T176, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T176s (`t176: 1`) and only between two angles (Tekla's
+  use); other profiles keep v69's plates, so S9's UPN case is unchanged. (2) The fitting only cuts the parts to the overlap; a part ending
+  short of it is not lengthened (recorded as not built). (3) The upper bolt group = the main angle's vertical leg (its section's eh leg),
+  rows from its toe, columns from the secondary end. (4) Staggering 1 / 2 as v69's bolt groups, 3 / 4 not staggered (as v69). (5) Angle
+  not legible in the video: L200*200*16. Splices are done after this; Bracing next.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

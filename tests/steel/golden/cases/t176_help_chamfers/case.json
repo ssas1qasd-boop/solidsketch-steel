@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T176",
+   [
+    0,
+    1
+   ],
+   {
+    "chh76": 30,
+    "chv76": 20
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Picture horizontal chamfer 30, vertical chamfer 20 at the leg toes of both part ends (L100*100*10, the defaults).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     3000
+    ],
+    "p2": [
+     3100,
+     0,
+     3000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "dOff": 10,
+    "p1": [
+     2900,
+     0,
+     3000
+    ],
+    "p2": [
+     6000,
+     0,
+     3000
+    ],
+    "pOff": 10,
+    "prof": "L100*100*10"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t176_help_chamfers",
+ "pageErrors": []
+}
