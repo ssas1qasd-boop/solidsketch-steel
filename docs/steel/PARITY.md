@@ -447,6 +447,27 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T6 · Tube splice (6): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `_nhfBUY5IPw` (Structural Arena, "How to Create a Tube Splice in Tekla Structures", 15:26, Tekla 2025, mm): two tubes end to
+  end, the target drawing (sections A / B-B: connection plates 150 into each tube, 10 apart; splice plates 10 over / under, per side 2 along
+  at 100 from 60 off the joint with 55 end edges, 4 across at 100 with 55 edges; 16 M20), the Tube splice (6) Bolts tab and the finished 3D
+  (14:40). Bright Data 720p frames, 5 + 3 (VIDEO_1.txt). The second candidate yPVzHB_yl94 (Telugu) not framed; help page help_6_2025.txt. No Gemini.
+- **Built** (`web/v70/t6.js`, app `FamT6.kt` via FamSP): v69 built T6 as two end plates bolted to each other (kept for T6s saved before v70).
+  v70: each tube ends in an end plate (square from the tube + 15 / 15, or round + 15; round on a round tube), a connection plate runs through
+  it (the end plate cut, or the plate stopping on it) into a slot in the tube (cut depth 150; rectangular or with a round end), the two
+  connection plates 20 apart at the joint, splice plates 10 over / under, 10 clear of the end plates, bolted through both connection plates
+  (Bolts tab: first bolt from the joint, count / spacing along, end edge; count / spacing across, side edge). The plates are as wide as the
+  bolts across plus their edges, at least the tube. New components get `t6: 1`.
+- **Cases:** t6_std_shs200, t6_odd_chs219_column, t6_sloped_rhs250x150_10deg, t6_v1; dialog only, not in the videos: t6_help_round_cut,
+  t6_help_end_plate_not_cut, t6_help_end_plate_round_sizes. Rule B 0 on all, app = web (S7T144Test), video status green.
+- **Goldens changed:** `comp/s9_sp_pu.json` t6_standard / odd_profile / skewed / n6 (T6's own cases); other cases there by body ids only.
+- **Decisions (owner may change, HANDOFF):** (1) only new T6s; (2) connection plate cut and end plate cut on by default (Tekla's help lists
+  "no cut" as the AutoDefaults default, which would leave the plate inside the tube walls); (3) plate thicknesses 10 (splice / connection),
+  end plate 20 as v69; (4) bolt defaults 2 x 2 M20 (50 from the joint, 70 along, 100 across, 40 edges); (5) tube size not legible:
+  SHS400x400x12.5; (6) one video + the help page.
+- **Not built (recorded):** end plate chamfers, bolt staggering, slotted holes, the Analysis tab.
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

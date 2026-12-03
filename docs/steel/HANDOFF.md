@@ -171,6 +171,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T130 BLOCKED** (2026-12-03): Moment connection (130): no video names it. vsearch 14 named / 99 hits; frames checked: HMGdFGEr_I8 (Shear & Moment Part 4, the dialog title cut off: a 134 / 181 lead), oxE8X925l9A (US "1 Sided Beam to Column Flg MC" macro), lH9ObJAzCLk (hand-modelled AISC drawing exercise). Moved to the end of the HA list; next T134.
 - **T106 ✓** (PR #36, 2026-12-03): Apex haunch (106), two videos; emulator CI 47169751618 green (rerun after the corrupt system image), t106_v1.png. Next: T134, then the Splices (T6 first).
 - **T134 ✓** (PR #37, 2026-12-03): Bolted moment connection (134), one video + help page; emulator CI 47178017954 green, t134_v1.png. Next: the Splices (T6, T14j built in a worktree).
+- **T6, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T6s (`t6: 1`). (2) Connection plate cut (rectangular) and
+  end plate cut on by default: Tekla's help lists "does not create a cut" / "not cut" as the AutoDefaults defaults, which would leave the plate
+  inside the tube walls and the end plate. (3) Splice / connection plates 10, end plate 20 (v69). (4) Bolt defaults 2 x 2 M20 (50 from the
+  joint, 70 along, 100 across, 40 edges). (5) Plates as wide as the bolts across plus their edges, at least the tube. (6) Tube not legible:
+  SHS400x400x12.5. (7) One video + the help page. Not built: end plate chamfers, staggering, slotted holes, the Analysis tab.
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").
