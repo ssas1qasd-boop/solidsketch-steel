@@ -89,6 +89,169 @@
    }
   ]
  },
- "pass2": [],
+ "pass2": [
+  {
+   "seconds": [
+    165,
+    248
+   ],
+   "span": [
+    "02:45",
+    "04:08"
+   ],
+   "ask": "the Picture tab of Tapered column base plate (1068): every field (number on the picture or label) and value",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 24389,
+    "candidatesTokenCount": 1074,
+    "totalTokenCount": 26925,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 23987
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 402
+     }
+    ],
+    "thoughtsTokenCount": 1462,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "tapered",
+       "t": "02:45",
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "role": "base plate",
+       "profile": "plate",
+       "t": "02:45",
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "flange stiffener shape (left)",
+       "value": "no stiffener",
+       "t": "03:13",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "flange stiffener shape (right)",
+       "value": "no stiffener",
+       "t": "03:17",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "3 (End plate distance to column flange)",
+       "value": "10.00",
+       "t": "03:22",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "4 (Web stiffener edge distance)",
+       "value": "0.00",
+       "t": "03:25",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "5 (Distance between web stiffeners)",
+       "value": "180.00",
+       "t": "03:28",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "6 (End plate distance to column flange)",
+       "value": "10.00",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "7 (Flange cut from base plate edge)",
+       "value": "0.00",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "8 (End plate offset from main part bottom edge)",
+       "value": "0.00",
+       "t": "03:50",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:13",
+       "button": "flange stiffener shape dropdown (left)"
+      },
+      {
+       "t": "03:17",
+       "button": "flange stiffener shape dropdown (right)"
+      },
+      {
+       "t": "03:22",
+       "button": "input 10.00 in field 3"
+      },
+      {
+       "t": "03:25",
+       "button": "input 0.00 in field 4"
+      },
+      {
+       "t": "03:28",
+       "button": "input 180.00 in field 5"
+      },
+      {
+       "t": "03:33",
+       "button": "input 10.00 in field 6"
+      },
+      {
+       "t": "03:37",
+       "button": "input 0.00 in field 7"
+      },
+      {
+       "t": "03:50",
+       "button": "input 0.00 in field 8"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "02:45",
+       "text": "Pick part (multiple parts with area pick)",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "02:45",
+       "colour": "green",
+       "selected": false,
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a base plate welded to the bottom of a tapered column, secured with anchor rods and reinforced with web stiffeners.",
+     "notes": "The user is configuring the 'Picture' tab of the Tapered column base plate (1068) component to define stiffener shapes and plate dimensions."
+    }
+   ]
+  }
+ ],
  "rotations": []
 }
