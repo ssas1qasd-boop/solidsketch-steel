@@ -8,70 +8,70 @@ Passing custom test runner argument android.testInstrumentationRunnerArguments.n
 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-io:preBuild UP-TO-DATE
 > Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-io:preDebugBuild UP-TO-DATE
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
 > Task :core-view:preDebugBuild UP-TO-DATE
-> Task :core-io:preDebugBuild UP-TO-DATE
-> Task :app:generateDebugBuildConfig UP-TO-DATE
 > Task :core-view:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
 > Task :steel:preBuild UP-TO-DATE
-> Task :core-io:writeDebugAarMetadata UP-TO-DATE
 > Task :steel:preDebugBuild UP-TO-DATE
-> Task :app:generateDebugResValues UP-TO-DATE
-> Task :steel:writeDebugAarMetadata UP-TO-DATE
-> Task :core-view:generateDebugResValues UP-TO-DATE
+> Task :core-io:writeDebugAarMetadata UP-TO-DATE
 > Task :core-io:generateDebugResValues UP-TO-DATE
-> Task :core-view:generateDebugResources UP-TO-DATE
+> Task :steel:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :core-view:generateDebugResValues UP-TO-DATE
 > Task :core-io:generateDebugResources UP-TO-DATE
+> Task :core-view:generateDebugResources UP-TO-DATE
 > Task :core-view:packageDebugResources UP-TO-DATE
 > Task :core-io:packageDebugResources UP-TO-DATE
 > Task :steel:generateDebugResValues UP-TO-DATE
 > Task :core-io:extractDeepLinksDebug UP-TO-DATE
 > Task :steel:generateDebugResources UP-TO-DATE
 > Task :core-io:processDebugManifest UP-TO-DATE
+> Task :core-api:compileKotlin UP-TO-DATE
 > Task :core-view:extractDeepLinksDebug UP-TO-DATE
 > Task :steel:packageDebugResources UP-TO-DATE
-> Task :steel:extractDeepLinksDebug UP-TO-DATE
-> Task :core-view:processDebugManifest UP-TO-DATE
-> Task :core-io:compileDebugLibraryResources UP-TO-DATE
-> Task :steel:processDebugManifest UP-TO-DATE
-> Task :core-view:compileDebugLibraryResources UP-TO-DATE
-> Task :core-api:compileKotlin UP-TO-DATE
 > Task :core-api:compileJava NO-SOURCE
-> Task :core-io:parseDebugLocalResources UP-TO-DATE
 > Task :core-api:processResources NO-SOURCE
 > Task :core-api:classes UP-TO-DATE
-> Task :core-view:parseDebugLocalResources UP-TO-DATE
-> Task :core-io:generateDebugRFile UP-TO-DATE
-> Task :steel:compileDebugLibraryResources UP-TO-DATE
-> Task :core-view:generateDebugRFile UP-TO-DATE
-> Task :core-io:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :steel:extractDeepLinksDebug UP-TO-DATE
+> Task :core-view:processDebugManifest UP-TO-DATE
 > Task :core-api:jar UP-TO-DATE
-> Task :core-io:javaPreCompileDebug UP-TO-DATE
+> Task :core-io:compileDebugLibraryResources UP-TO-DATE
+> Task :core-view:compileDebugLibraryResources UP-TO-DATE
+> Task :steel:processDebugManifest UP-TO-DATE
+> Task :steel:compileDebugLibraryResources UP-TO-DATE
+> Task :core-io:parseDebugLocalResources UP-TO-DATE
+> Task :core-view:parseDebugLocalResources UP-TO-DATE
+> Task :core-view:generateDebugRFile UP-TO-DATE
+> Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :steel:parseDebugLocalResources UP-TO-DATE
+> Task :core-io:generateDebugRFile UP-TO-DATE
+> Task :core-io:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :steel:generateDebugRFile UP-TO-DATE
 > Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :core-io:compileDebugKotlin UP-TO-DATE
 > Task :core-view:compileDebugKotlin UP-TO-DATE
+> Task :core-view:javaPreCompileDebug UP-TO-DATE
+> Task :core-io:compileDebugKotlin UP-TO-DATE
+> Task :core-view:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-io:javaPreCompileDebug UP-TO-DATE
 > Task :core-io:compileDebugJavaWithJavac NO-SOURCE
 > Task :core-io:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :core-view:javaPreCompileDebug UP-TO-DATE
-> Task :core-view:compileDebugJavaWithJavac NO-SOURCE
-> Task :core-io:mergeDebugShaders UP-TO-DATE
 > Task :core-view:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-io:mergeDebugShaders UP-TO-DATE
 > Task :core-io:compileDebugShaders NO-SOURCE
 > Task :core-io:generateDebugAssets UP-TO-DATE
 > Task :core-view:mergeDebugShaders UP-TO-DATE
-> Task :core-io:packageDebugAssets UP-TO-DATE
 > Task :core-view:compileDebugShaders NO-SOURCE
 > Task :core-view:generateDebugAssets UP-TO-DATE
-> Task :core-io:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-io:packageDebugAssets UP-TO-DATE
 > Task :core-view:packageDebugAssets UP-TO-DATE
+> Task :core-io:bundleLibRuntimeToJarDebug UP-TO-DATE
 > Task :core-view:bundleLibRuntimeToJarDebug UP-TO-DATE
 > Task :core-io:processDebugJavaRes UP-TO-DATE
-> Task :core-view:processDebugJavaRes UP-TO-DATE
 > Task :core-io:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core-view:processDebugJavaRes UP-TO-DATE
 > Task :core-view:bundleLibRuntimeToDirDebug UP-TO-DATE
 > Task :core-io:mergeDebugJniLibFolders UP-TO-DATE
 > Task :core-io:mergeDebugNativeLibs NO-SOURCE
@@ -84,11 +84,11 @@ Passing custom test runner argument android.testInstrumentationRunnerArguments.n
 > Task :steel:compileDebugKotlin UP-TO-DATE
 > Task :steel:javaPreCompileDebug UP-TO-DATE
 > Task :steel:compileDebugJavaWithJavac NO-SOURCE
-> Task :app:mergeDebugResources UP-TO-DATE
 > Task :steel:bundleLibCompileToJarDebug UP-TO-DATE
 > Task :steel:mergeDebugShaders UP-TO-DATE
 > Task :steel:compileDebugShaders NO-SOURCE
 > Task :steel:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
 > Task :app:packageDebugResources UP-TO-DATE
 > Task :app:parseDebugLocalResources UP-TO-DATE
 > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
@@ -170,7 +170,6 @@ Passing custom test runner argument android.testInstrumentationRunnerArguments.n
 > Task :app:packageDebugAndroidTest UP-TO-DATE
 > Task :app:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
 [EmulatorConsole]: Failed to start Emulator console for 5554
-
 > Task :app:connectedDebugAndroidTest
 Starting 2 tests on emulator-5554 - 15
 
@@ -178,7 +177,7 @@ emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796318651472.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796321350598.json
 
-BUILD SUCCESSFUL in 3m 19s
+BUILD SUCCESSFUL in 3m 24s
 133 actionable tasks: 6 executed, 127 up-to-date
