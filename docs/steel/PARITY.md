@@ -470,7 +470,7 @@ goldens, the report). Never sit idle waiting for CI.
   `comp/s8_cp_cl_sr_tg.json`: only t37_standard / t37_odd_profile / t37_skewed change (every other case: body ids only).
 - **Not built (recorded):** the Holes tab, bolt staggering, the stiffener angle (square to the beam flange on a sloped beam), the gap limit
   for fitting the beam end, slotted holes (the video: 0" = round), Pos_No / material fields (as the other components).
-- **Status:** (see the PR)
+- **Status:** ✓ (PR #30): full suite on 2adfaa0 (only the parked items: ruleB_cases t20g_r13_gable_vl_lead, R13_app 4 off-baseline lines; R13 unchanged 839 / 3701 + 6 NEAR, 64,014.62 kg; golden files changed: 0), CI 47120045707 on 2adfaa0 (T37V1 to the end, model saved, rule B 0; cap 10 x 180 x 514.6, end plate 12.7 x 148 x 608.9, 5 x 2 + 4 x 2 M20), docs/steel/parity/t37_v1.png; app = web on 12 cases.
 
 ## T30 · Seating (30): one video + the help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** 1 `5UnVVz5owo0` (Basecamp, "Tekla Beam Hangs on Beam - Seating Connection (30)", 1:00, mm): W250X49 main beam, S310X60.7 on it
