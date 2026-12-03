@@ -386,6 +386,10 @@ object Fam {
                     if (hb > j.yTop - 10) x.cut(bmId, f35.box(-BIG, cL, j.yTop - 10, BIG, -BIG, BIG)); if (-hb < j.yBot + 10) x.cut(bmId, f35.box(-BIG, cL, -BIG, j.yBot + 10, -BIG, BIG)) } }
             else if (a103) face103(j, nF103, x.n("gap")).forEach { x.cut(bmId, it) }
             else for (m in j.cutEnd(xF2 + (if (v186 && x.n("gap") < 0) 0.0 else x.n("gap")))) x.cut(bmId, m)
+            // v70 T103 (video 5:38): on a column web, a secondary wider than the clear flange distance gets its flanges cut back fc past the flange tips
+            if (k103 && !j.flange && !mainBeam && bp.b / 2 > j.m.h / 2 - j.m.tf) { val fcv = optNum(x, "fc").let { if (it.isNaN()) 20.0 else it }; val xu = abs(j.x dot j.uDir).let { if (it == 0.0) 1.0 else it }
+                val xTip = ((j.pc - j.e) dot j.x) + j.m.b / 2 / xu + fcv; val hs = bp.h / 2; val ft = bp.tf
+                for (sg in listOf(1, -1)) x.cut(bmId, j.box(-60000.0, xTip, if (sg > 0) hs - ft - 0.5 else -hs - 1, if (sg > 0) hs + 1 else -hs + ft + 0.5, -6000.0, 6000.0)) }
             // v70 C20: a skewed secondary's tab ends on the main part's web face (Tekla welds it there), not square to the beam
             val webClip = if (v186 && !j.flange && abs(j.x dot j.m.es) <= 0.9999) listOf(Joints.Frame3(j.m.c1, j.m.es, j.m.a).box(-j.m.tw / 2, j.m.tw / 2, -BIG, BIG, -BIG, BIG)) else emptyList()
             val back35 = (if (f35 != null) listOf(f35.box(-BIG, 0.0, -BIG, BIG, -BIG, BIG)) else emptyList()) +
