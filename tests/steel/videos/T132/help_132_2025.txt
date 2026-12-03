@@ -1,0 +1,422 @@
+
+    Column splice (132) | Trimble Help
+      Skip to main content
+      Help
+        not-allowed-link
+        search
+      menu
+    search
+      close
+            CONTACT SUPPORT
+    closewebEnglish
+        webchevron_leftEnglish      
+      Language
+                                      English
+                                      English (United Kingdom)
+                                      Dansk (Danmark)
+                                      Deutsch (Deutschland)
+                                      Español (España)
+                                      Español (México)
+                                      Français (France)
+                                      Italiano (Italia)
+                                      Nederlands (Nederland)
+                                      Norsk bokmål (Norge)
+                                      Polski (Polska)
+                                      Português (Brasil)
+                                      Suomi (Suomi)
+                                      Svenska (Sverige)
+                                      Čeština (Česká republika)
+                                      Русский (Россия)
+                                      日本語 (日本) / Japanese (Japan)
+                                      简体中文 (中国) / Chinese (Simplified, China)
+                                      繁體中文 (臺灣) / Chinese (Traditional, Taiwan)
+                                      한국어 (대한민국) / Korean (South Korea)
+                          Home
+            chevron_right
+                          Trimble documentation
+            chevron_right
+                          Tekla Structures
+            chevron_right
+                          System components
+            chevron_right
+                          Steel components
+            chevron_right
+                          Splice connections
+            chevron_right
+                          Column splice (132)
+            chevron_right
+      Select product version
+                2026
+                    2025
+                    2024
+                    2023
+                    2022
+                    2021
+  Apply
+                  Product guides
+Tekla Structures 2025 product guides
+Tekla Structures 2025 release notesExpand
+Installation and licensing workflowExpand
+Get familiar with Tekla StructuresExpand
+Create drawingsExpand
+Share models and filesExpand
+Plan and track projectsExpand
+Analyze modelsExpand
+Manage Tekla StructuresExpand
+Advanced optionsExpand
+Template attributes in drawing and report templatesExpand
+Create modelsExpand
+System componentsExpand
+Steel componentsExpand
+Built-up componentsExpand
+Clip angle connectionsExpand
+Cold rolled connectionsExpand
+End plate connections and detailsExpand
+FramesExpand
+Haunch connectionsExpand
+Joist connectionsExpand
+Moment connectionsExpand
+Notch connections and detailsExpand
+Offshore connectionsExpand
+Opening connectionsExpand
+Other connections, details, and detailing toolsExpand
+Base platesExpand
+Bent plate connectionsExpand
+Bracing componentsExpand
+PlateworkExpand
+Purlin connectionsExpand
+Safety detailsExpand
+Seated connections and detailsExpand
+Shear tab connectionsExpand
+Splice connectionsExpand
+Tube splice (6)
+Joining plates (14)
+Muffe (26)
+Tab plate (33)
+Column splice (42)
+Box girder splice (45)
+Diagonal splice (53)
+Splice connection (77)
+Round joining plates (124)
+Moose splice (125)
+Turnbuckle connection (126)
+Column splice (132)
+Stub (133)
+Beam to beam stub connection (135)
+2L Splice (152)
+L splice (175)
+Parallel L profiles (176)
+Column site weld splice (137)
+Stairs, handrails and laddersExpand
+Stiffeners and gussetsExpand
+Tower componentsExpand
+Tube connectionsExpand
+Welded connections and detailsExpand
+Advanced steel component propertiesExpand
+Concrete componentsExpand
+        Print page
+        Print page and subpages
+                  Column splice (132)
+  Modified: 10 Dec 2024
+  Tekla Structures 2025
+  2025
+      Tekla Structures
+        Column splice (132)
+            creates a splice connection between two columns. 
+                You can create the following
+                    splice connection types:
+                        Two outer flange plates with two web plates
+                        Four inner flange plates with two web plates
+                        Division plate with two
+                            outer flange plates and four web cleats
+                        Two outer flange plates, four inner flange plates, and two web plates
+            Objects created
+                        Web plate
+                        Flange plates
+                        Division plate
+                        Angle profile
+                        Web and flange shim
+                            plates
+                        Bolts
+                        Welds
+            Use for
+                                Situation
+                                Desciption
+                                    Two columns
+                                        connected with web and flange plates.
+                                    Column splice with division plate and connection angles. 
+            Limitations
+                The columns must have a common
+                    center line or coinciding faces. 
+            Selection order
+                        Select the main part.
+                        Select the secondary part.
+                        The connection is created
+                            automatically when you select the secondary part.
+            Part identification key
+                                Description
+                                    1
+                                    Web plate
+                                    2
+                                    Flange
+                                        plate
+                                    3
+                                    Shim plate 
+                                    4
+                                    Division plate
+        Picture tab
+        Use the
+            Picture tab to define the bolting direction of the flange plates
+            and to select whether the plates are bolted or welded.
+            Flange plate bolting
+                Select the bolting direction, or
+                    select to weld the plates to both the main part and the secondary part.
+                                Option
+                                Option
+                                Option
+                                Option
+        Parts tab
+        Use the
+            Parts tab to define the part properties.
+            Parts
+                                Option
+                                Description
+                                Default
+                                    Web
+                                        plate
+                                    Thickness,
+                                        width and height of the web plate.
+                                    Ext
+                                        flange plates
+                                    Thickness,
+                                        width and height of the outer flange plates.
+                                    Int
+                                        flange plates
+                                    Thickness,
+                                        width and height of the inner flange plates.
+                                    Division plate
+                                    Thickness,
+                                        width and height of the division plate.
+                                    The default
+                                        thickness is 25
+                                        mm.
+                                    Angle profile
+                                    Select the
+                                        angle profile from the profile catalog.
+                                    Flange spacers
+                                    Thickness of
+                                        the flange shim plates.
+                                    Web
+                                        spacers
+                                    Thickness of
+                                        the web shim plates.
+                                    The default is
+                                        2 mm. 
+                                    If you enter a
+                                        thickness, the largest number of plates of that thickness
+                                        which fit in the gap will be created.
+					 Option 
+					 Description 
+					 Default 
+					 Pos_No 
+					 Prefix and start number for the part position number. 
+					 Some components have a second row of fields where you can enter the assembly position number. 
+					 The default part start number is defined in the 
+						Components settings in 
+						File menu > Settings > Options. 
+					 Material 
+					 Material grade. 
+					 The default material is defined in the 
+						Part material box in the 
+						Components settings in 
+						File menu > Settings > Options. 
+					 Name 
+					 Name that is shown in drawings and reports. 
+					 Finish 
+					 Describes how the part surface has been treated. 
+        Parameters tab
+        Use the
+            Parameters tab to define the flange plate and web plate edge cut
+            type, tolerance between the columns, and angle profile and web plate
+            creation.
+            Tolerance between columns
+                                Option
+                                Description
+                                    Default
+                                    No gap between
+                                        the columns. Division plate is used.
+                                    AutoDefaults can change this option.
+                                    Automatic
+                                    No gap between
+                                        the columns. Division plate is used.
+                                    Define the gap
+                                        between the columns. Outer flange plate is created on one
+                                        side.
+                                    Define the gap
+                                        between the columns. Inner flange plates are created.
+                                    No gap between
+                                        the columns. Division plate is used.
+                                    Define the gap
+                                        between the columns. Outer and inner flange plates are
+                                        created.
+            Angle profile attachment
+                                Opton
+                                Option
+                                Description
+                                    Default
+                                    Angle profile
+                                        is bolted.
+                                    AutoDefaults can change this option.
+                                    Angle profile
+                                        is bolted.
+                                    Angle profile
+                                        is bolted and welded.
+                                    Angle profile
+                                        is bolted and welded.
+                                    Angle profile
+                                        is welded.
+            Web plate
+                Select how the web plate is
+                    created. The options depend on whether a division plate or a gap is created
+                    between the columns.
+                                Option
+                                Option
+        Flange blt tab
+        Use the Flange
+            blt tab to define the bolt group dimensions and bolt properties of flange
+            bolts. 
+            Bolt group dimensions
+                                Description
+                                    1
+                                    Bolt edge distance. 
+                                    Edge distance is the distance from the center of a bolt to the edge of the part. 
+                                    2
+                                    Number of bolts. 
+                                    Bolt spacing. 
+                                    Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values. 
+            Workshop bolts
+                Select to which part the workshop
+                    bolts are attached. 
+                        None: All bolts are site assembly. 
+                        Primary
+                            member: Any bolts going to the main part are workshop bolts.
+                        Secondary
+                            member: Any bolts going to the secondary part are workshop
+                            bolts. 
+            Staggering
+                Select an appropriate staggering
+                    option.
+                                Option
+            Bolt basic properties
+					 Option 
+					 Description 
+					 Default 
+						Bolt size 
+					 Bolt diameter. 
+					 Available sizes are defined in the bolt assembly catalog. 
+						Bolt standard 
+					 Bolt standard to be used inside the component. 
+					 Available standards are defined in the bolt assembly catalog. 
+						Tolerance 
+					 Gap between the bolt and the hole. 
+						Thread in mat 
+					 Defines whether the thread may be within the bolted parts when bolts are used with a shaft. 
+					 This has no effect when full-threaded bolts are used. 
+						Yes 
+            Slotted holes 
+		You can define slotted, oversized, or tapped holes. 
+					 Option 
+					 Description 
+					 Default 
+						1 
+					 Vertical dimension of slotted hole. 
+					 0, which results in a round hole. 
+						2 
+					 Horizontal dimension of slotted hole, or allowance for oversized holes. 
+					 0, which results in a round hole. 
+						Hole type 
+					 Slotted creates slotted holes. 
+					 Oversized creates oversized holes. 
+								No hole does not create holes.
+								Tapped creates tapped holes.
+						Rotate Slots 
+					 When the hole type is 
+						Slotted, this option rotates the slotted holes. 
+						Slots in 
+					 Part(s) in which slotted holes are created. The options depend on the component in question. 
+            Bolt assembly
+		The selected check boxes define which component objects (bolt, washers, and nuts) are used in the bolt assembly. 
+		If you want to create a hole only, clear all the check boxes. 
+		To modify the bolt assembly in an existing component, select the 
+		  Effect in modify check box and click 
+		  Modify. 
+            Bolt length increase
+		Define how much the bolt length is increased. Use this option when, for example, painting requires the bolt length to be increased. 
+            Staggering of bolts
+					 Option 
+					 Description 
+					 Default 
+					 Not staggered 
+					 AutoDefaults can change this option. 
+					 Not staggered 
+					 Staggered type 1 
+					 Staggered type 2 
+					 Staggered type 3 
+					 Staggered type 4 
+        Web bolts tab
+        Use the Web
+            bolts tab to define the bolt group dimensions and bolt properties of web
+            bolts. 
+            Bolt group dimensions
+                                Description
+                                    1
+                                    Bolt edge distance. 
+                                    Edge distance is the distance from the center of a bolt to the edge of the part. 
+                                    2
+                                    Number of bolts. 
+                                    3
+                                    Bolt spacing. 
+                                    Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values. 
+            Workshop bolts
+                Select to which part the workshop
+                    bolts are attached. 
+                        None: All bolts are site assembly. 
+                        Primary
+                            member: Any bolts going to the main part are workshop bolts.
+                        Secondary
+                            member: Any bolts going to the secondary part are workshop
+                            bolts. 
+            Angle bolts
+                Select where the angle bolts are
+                    attached: site or workshop.
+                                Description
+                                    1
+                                    Number of bolts. 
+                                    2
+                                    Bolt spacing. 
+                                    Use a space to separate bolt spacing values. Enter a value for each space between bolts. For example, if there are 3 bolts, enter 2 values. 
+        General tab
+                Click the link below to find out more:
+                General tab
+        Design tab
+                Click the link below to find out
+                    more:
+                Design and Design type tabs
+                If a division plate is used, the
+                    bearing is always Yes. The bearing is set to
+                    No only if the tolerance between the parts is > 0 mm.
+        Analysis tab
+                Click the link below to find out
+                    more:
+                Analysis tab
+        Welds
+                Click the link below to find out more:
+                Create welds
+  Was this helpful?Yes
+No
+      How could we improve the content?
+  Submit
+      Leave this field blank
+        Previous
+        Next
+    Table of Contents
