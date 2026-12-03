@@ -488,7 +488,7 @@ goldens, the report). Never sit idle waiting for CI.
   t14j_help_fitting_plates, t14j_help_stiffeners_extended, t14j_help_different_depths. Rule B 0 on all, app = web (S7T144Test).
 - **Decisions (owner may change, HANDOFF):** (1) only new T14js; (2) profile not legible: HEA320; (3) one video + the help page.
 - **Not built (recorded):** ear plates, finger shim plates, place plates centred, staggering of bolts.
-- **Status:** app = web green; full suite and emulator run with T33t / T42 / T77 (one PR).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T33t / T42 / T77 (PR #39).
 
 ## T33t · Tab plate (33): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `l-pXMyTGMOc` (MJQ Machinery, "Tekla2021/How to create Tab plate(33) connection", 8:32, mm): two ISMB250 beams end to end;
@@ -504,7 +504,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Decisions (owner may change, HANDOFF):** (1) only new T33ts; (2) ISMB250 not in the catalog: IPE240; (3) plate 12 and main side 100
   from the drawing (Picture / Parts not framed); (4) one video + the help page.
 - **Not built (recorded):** ear bolts, ear plate creation, gap size, galvanizing holes, staggering of bolts.
-- **Status:** app = web green; full suite and emulator run with T14j / T42 / T77 (one PR).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T42 / T77 (PR #39).
 
 ## T42 · Column splice (42): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `ew1yPX1F9M4` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT COLUMN SPLICE (42)", 13:54, mm): two H-300x150 columns
@@ -520,7 +520,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Decisions (owner may change, HANDOFF):** (1) only new T42s; (2) web plate t / b read as 15 x 280 (typed swapped in the video);
   (3) H-300x150 not in the catalog and too tight for the 280 plate: IPE360; (4) one video + the help page.
 - **Not built (recorded):** staggering of bolts, workshop bolts, loose parts / splice plate assemblies.
-- **Status:** app = web green; full suite and emulator run with T14j / T33t / T77 (one PR).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T77 (PR #39).
 
 ## T77 · Splice connection (77): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `QSZ4cPNItjM` (MJQ Machinery, "Tekla2021/How to create 77 splice connection", 10:30, mm): two ISMB300 beams end to end;
@@ -537,7 +537,7 @@ goldens, the report). Never sit idle waiting for CI.
   100 is built as an offset from the web centre line (the model at 9:00 shows the group centred); (4) the video's 75 gauge leaves the internal
   plates' bolts 14 mm from the inner edge on IPE360 (an edge warning; 19.75 on ISMB300): kept as typed; (5) one video + the help page.
 - **Not built (recorded):** deck plates, web connection as profiles, staggering of bolts, bolt offset / bolting direction.
-- **Status:** app = web green; full suite and emulator run with T14j / T33t / T42 (one PR).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on a519684 (only the parked items), emulator run 47208120707 green, parity PNG beside the video frame; delivered with T14j / T33t / T42 (PR #39).
 
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
