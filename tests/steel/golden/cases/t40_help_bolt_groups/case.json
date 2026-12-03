@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "bg": 120,
+    "dl": 70,
+    "du": 60,
+    "hH2": 300,
+    "nl": 1,
+    "nu": 3,
+    "su": "80 100"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the videos (the videos leave the Bolts tab dimensions blank): upper group 3 rows 80 / 100 from 60 under the plate top, lower group 1 row 70 over the plate bottom, gauge 120.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_help_bolt_groups",
+ "pageErrors": []
+}

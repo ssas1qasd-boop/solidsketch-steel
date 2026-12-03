@@ -447,6 +447,35 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T40 · Haunch (40): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
+- **Videos:** `NIm2RdvRTJ0` (Mohamed Magdi, "07I Haunch 40 in Tekla Structures", 30:10, Tekla 2026, mm): IPE600 frame, haunch IPE200,
+  the column running on above the joint; Parameters End plate 20, Add. / Compr. stiffeners 10, Cap plate 0, Diagonal 0, Beam stiffener 10,
+  chamfers 5 / 5; Picture end plate 50 above / 50 under; Haunch L2 1500, H2 200; Bolts M20, upper group Top, lower group Below. 15 Bright
+  Data 720p frames in three runs. `-c3tamBHRT4` (Civilianoo, 32:05): the column ending at the eaves under a cap plate; Parameters End
+  plate 20, Add. / Compr. stiffeners 10; Bolts M20 8.8XOX; the weld pictures (stiffeners, diagonal stiffener). 4 frames. VIDEO_1.txt,
+  VIDEO_2.txt. No Gemini (the free daily quota was spent).
+- **Built** (`web/v70/t40.js`, app `FamT40.kt`, dispatched from FamHA): v69 built T40 as the v34 eaves knee with CONN.knee's fixed
+  defaults whatever the dialog said (that stays for 51, 102 and T40s saved before v70). T40 now, on a vertical I column whose flange faces
+  the rafter: the end plate on the column flange (t, width blank = rafter b + 20, Picture top / bottom extensions blank 10 / 15); the haunch
+  cut from the Haunch prof (blank: the rafter's): its flange on the haunch's lower edge, its web above it, H2 plumb under the rafter at the
+  end plate, L2 horizontal from the end plate (blank: span / 20 as v69); column stiffeners at the rafter top flange (Add.) and at the haunch
+  flange (Compr.), blank 12 as v69, the web-side corners chamfered b x c (at least the column's root radius); the diagonal stiffener in the
+  column web panel; the beam stiffener pair square to the rafter at the haunch tip (sniped clear of the rafter's root radius); bolt groups:
+  the upper rows down from the plate top, the lower rows up from the plate bottom, Middle at the gauge (limited to the flange less 50); the
+  column cut under a cap plate (blank 15) only where it ends at the joint, kept whole where it runs on (video 1). New components get `t40: 1`.
+- **Cases:** t40_std_hea300_ipe360, t40_odd_heb300_ipe450_middle, t40_sloped_hea300_ipe360_15deg, t40_v1, t40_v2; dialog only, not in the
+  videos: t40_help_diagonal, t40_help_no_cap, t40_help_bolt_groups, t40_help_plate_width. Rule B 0 on all 7 gated cases + both video cases
+  (green, no warning). App = web (S7T144Test, 9 cases).
+- **Goldens changed:** the v69 T40 cases `comp/s9_mf_ha.json` (t40_standard / odd_profile / skewed / reversed_rafter / weld_tab) and
+  `comp/s10_conns.json` (ha_T40_*) where their members fit the new gate: T40's own cases, now Tekla's 40 (the T51 / T102 / T106 ones are
+  unchanged). R12 / R13 have no T40.
+- **Not built (recorded):** Rafter bolt stiffener, Top plate, Morris stiffener, the closure plate, the Extra plates / Chamfers / Open beam
+  / Analysis tabs, haunch types other than Default, slotted holes (round holes are cut), a rafter skewed in plan (falls back to v69's knee).
+- **Status:** ✓ (2026-12-03). Full suite: only the parked baseline items fail (ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged); emulator CI run 47148372084 green (T40V1RecordingTest); parity
+  PNG `docs/steel/parity/t40_v1.png` (video 1 16:30 beside the app: the haunch under the rafter, the column running on, rule B 0 on the
+  emulator's model). Merge check: R13 base plates and the T1042 / T1014 / T71 cases unchanged.
+
 ## T60 · Seat type 5 (60): one video, no help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** `ydbu5ZglvpE` (Gani sk, "Seat Type 5 (60)", 5:33, inch): W16X40 main beam, a W16X40 secondary moved up over its top flange;
   Parts seat profile L 5 x 3 15/16 x 3/16; Bolts 7/8" A325N, slotted / parallel, 1 along at 2", 2 across at 4 1/2" with 2" edges. 15 Bright

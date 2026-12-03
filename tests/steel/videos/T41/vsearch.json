@@ -1,0 +1,1259 @@
+{
+ "component": "T41",
+ "names": [
+  "Cranked beam"
+ ],
+ "queries": [
+  "tekla cranked beam 41",
+  "tekla structures cranked beam component",
+  "tekla 41 cranked beam connection"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla cranked beam 41",
+   "status": 200,
+   "hits": 18
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla cranked beam 41",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla structures cranked beam component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla structures cranked beam component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 41 cranked beam connection",
+   "status": 200,
+   "hits": 9
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 41 cranked beam connection",
+   "status": 200,
+   "hits": 20
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "jD-f8uQjg5c",
+   "url": "https://www.youtube.com/watch?v=jD-f8uQjg5c",
+   "title": "03I Cranked Beam 41 in Tekla Structures",
+   "by": "Mohamed Magdi-محمد مجدى",
+   "len": "16:29",
+   "desc": "Steel Connections in Tekla | شرح الوصلات بالعربي الفيديو رقم 03 | Cranked Beam 41 in Tekla Structures في الفيديو ده هنتكلم ...",
+   "names_component": true,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "peuBZNhdPec",
+   "url": "https://www.youtube.com/watch?v=peuBZNhdPec",
+   "title": "Tekla Structures Tutorial 49 | How to Create Cranked Beam in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:04",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 49 | How to Create ...",
+   "names_component": true,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GaLxMgeWJk",
+   "url": "https://www.youtube.com/watch?v=-GaLxMgeWJk",
+   "title": "Create a Perfect Cranked Beam Connection in Tekla Structures",
+   "by": "Structural Arena",
+   "len": "11:58",
+   "desc": "How to Create a Cranked Beam Connection in Tekla Structures | Easy Step-by-Step Tutorial Welcome back to Structural Arena!",
+   "names_component": true,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "l0Ex4zHyXdA",
+   "url": "https://www.youtube.com/watch?v=l0Ex4zHyXdA",
+   "title": "How to Install a Earthquake-Proof Cranked Beam Connection #viral #trending #recommended",
+   "by": "Assembly Room",
+   "len": "1:20",
+   "desc": "Every structure, building or house, is designed differently. This channel does not only aim to show aesthetics in every design but ...",
+   "names_component": true,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "jD-f8uQjg5c",
+   "url": "https://www.youtube.com/watch?v=jD-f8uQjg5c",
+   "title": "03I Cranked Beam 41 in Tekla Structures",
+   "by": "Mohamed Magdi-محمد مجدى",
+   "len": "16:29",
+   "desc": "Steel Connections in Tekla | شرح الوصلات بالعربي الفيديو رقم 03 | Cranked Beam 41 in Tekla Structures في الفيديو ده هنتكلم ...",
+   "names_component": true,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "peuBZNhdPec",
+   "url": "https://www.youtube.com/watch?v=peuBZNhdPec",
+   "title": "Tekla Structures Tutorial 49 | How to Create Cranked Beam in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:04",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 49 | How to Create ...",
+   "names_component": true,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KRm7f25yGwA",
+   "url": "https://www.youtube.com/watch?v=KRm7f25yGwA",
+   "title": "04-Cranked Connection - Advance Steel Tutorial",
+   "by": "TEK1 ADVANCE STEEL TUTORIALS",
+   "len": "2:51",
+   "desc": "In this tutorial, we are covering how to create a mitre connection. Mitre connection is one of the most used connections in structural ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ry2Id7MdxHk",
+   "url": "https://www.youtube.com/watch?v=ry2Id7MdxHk",
+   "title": "Tekla Structures - Opening in Wall (40)",
+   "by": "Construsoft CZ&SK",
+   "len": "1:02",
+   "desc": "Vytvořte otvor do posledního detailu s naším nástrojem Opening in Wall (40). Podívejte se na toto krátké video, jak nástroj použít.",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0IsDNoW4uEQ",
+   "url": "https://www.youtube.com/watch?v=0IsDNoW4uEQ",
+   "title": "Tekla Structures Tutorial #65 - Reinforcement Mesh Splice",
+   "by": "PGN Tutorial",
+   "len": "8:30",
+   "desc": "We're completing the video series on rebar meshes in #teklaStructures. In this tutorial, we'll see how to manage the overlap ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AIfTZy7-058",
+   "url": "https://www.youtube.com/watch?v=AIfTZy7-058",
+   "title": "Miglioramenti concreti dei dettagli delle armature - Tekla Structures 2020",
+   "by": "Harpaceas",
+   "len": "2:28",
+   "desc": "Tekla Structures 2020 offre miglioramenti, potenziamenti e nuove funzionalità che consentono flussi di lavoro efficienti per una ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IdgA_HTY8LM",
+   "url": "https://www.youtube.com/watch?v=IdgA_HTY8LM",
+   "title": "Copy options",
+   "by": "Tekla/ Cad/ Microstation designer",
+   "len": "4:04",
+   "desc": "How to use copy options.",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BXM7T514ZyY",
+   "url": "https://www.youtube.com/watch?v=BXM7T514ZyY",
+   "title": "Comparing of RC Column Effective Stiffness Ratio in Different Standards (ASCE 41 - FEMA - ACI 318)",
+   "by": "Javad Ghodrati Y.",
+   "len": "11:03",
+   "desc": "Last version of PBD handout (Performance - Based Seismic Design - ASCE 41) Free Download (823 pages) ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QK3VtaYpvMA",
+   "url": "https://www.youtube.com/watch?v=QK3VtaYpvMA",
+   "title": "Understanding the Behaviour and Design of Portal Frames with British Standards and Eurocodes",
+   "by": "MasterSeries Software",
+   "len": "50:51",
+   "desc": "Chat to Our Team Here on Microsoft Teams ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "PqlRt-6m6ms",
+   "url": "https://www.youtube.com/watch?v=PqlRt-6m6ms",
+   "title": "Footing Rebar Detailing in Revit Structure | How to create Rebar Detailing in Revit Structure | MDS",
+   "by": "Civil Cube",
+   "len": "6:30",
+   "desc": "Footing Rebar Detailing in Revit Structure | How to create Rebar Detailing in Revit Structure | MDS In engineering, a foundation is ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "B8mAuCY9mAY",
+   "url": "https://www.youtube.com/watch?v=B8mAuCY9mAY",
+   "title": "Sway/No Sway Column | Calculation of Stability Index | IS456:2000 | ETABS | ilustraca | Sandip Deb",
+   "by": "ilustraca",
+   "len": "22:38",
+   "desc": "swaycolumn #etabs #rccdesign #structuralengineering #structural_design Sway/No Sway Column | Calculation of Stability Index ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "u6KqVr6iAY0",
+   "url": "https://www.youtube.com/watch?v=u6KqVr6iAY0",
+   "title": "Construction Sequence Analysis of a RCC Building | Creep Analysis | ETABS | Sandip Deb | ilustraca",
+   "by": "ilustraca",
+   "len": "35:03",
+   "desc": "Construction Sequence Analysis of a RCC Building Join Our Telegram Group- https://t.me/ilustracacivil Download our mobile app- ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FJx8mOXTBek",
+   "url": "https://www.youtube.com/watch?v=FJx8mOXTBek",
+   "title": "Autodesk Advance Steel Escada de Concreto Aula 02",
+   "by": "D Projetos Consultoria",
+   "len": "5:13",
+   "desc": "Nesta série de videoaulas modelamos uma escada de concreto com corrimão metálico. On this series we model a concrete stair ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mXUxHr8_AUg",
+   "url": "https://www.youtube.com/watch?v=mXUxHr8_AUg",
+   "title": "[ENG Remake] SOFiSTiK and Grasshopper - Bridge modelling - Part 2 - Deck plate",
+   "by": "GrassSTiK",
+   "len": "49:47",
+   "desc": "Because you asked for it, I made a remake of the 2nd episode in English. Enjoy :) The second episode of series about modeling ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VCGQjwLnNio",
+   "url": "https://www.youtube.com/watch?v=VCGQjwLnNio",
+   "title": "I Was Reborn As Naruto And Saved Gaara From Akatsuki While Chiyo Gave Her Life! | Part 7",
+   "by": "Don Reverie",
+   "len": "1:02:50",
+   "desc": "Deidara attacks Sunagakure and takes Gaara. Naruto feels it through Shukaku before any message arrives, and the Leaf team ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GLwfF3510Fo",
+   "url": "https://www.youtube.com/watch?v=GLwfF3510Fo",
+   "title": "Flat slab 24",
+   "by": "CIVIL MAHMOUD MEHANY",
+   "len": "5:00",
+   "desc": "التصميم الانشائي بالكود الامريكي, التصميم الانشائي خطوة بخطوة, التصميم الانشائي للطرق, التصميم الانشائي اليدوي, التصميم ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "G9ZMeiU6plg",
+   "url": "https://www.youtube.com/watch?v=G9ZMeiU6plg",
+   "title": "Revit family file download in tamil-civil tamil-library file download",
+   "by": "Civil Tamil",
+   "len": "2:56",
+   "desc": "hi friends, welcome to our channel Civil Tamil Channel :https://www.youtube.com/channel/UCmTyirVEc7yrfsWsIyPOVEw autocad ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FUOtxznZfcM",
+   "url": "https://www.youtube.com/watch?v=FUOtxznZfcM",
+   "title": "I Was Reborn As Naruto And Saved Gaara From Akatsuki While Chiyo Gave Her Life! | Part 9",
+   "by": "Don Reverie",
+   "len": "55:33",
+   "desc": "The masked man names the people behind the Uchiha massacre, and Sasuke's eyes change. Naruto steps between her and a ...",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Tt411L7Sh",
+   "url": "https://www.bilibili.com/video/BV1Tt411L7Sh",
+   "title": "【建伍 Little Jammer Pro】&歌曲《爆裂鼓手》Caravan   13年前的日本黑科技",
+   "by": "方开辞海找不到爱",
+   "len": "3:55",
+   "desc": "2006年产的建伍 Little Jammer pro ，几个小人的乐器被熊孩子弄丢了",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qL411u7qE",
+   "url": "https://www.bilibili.com/video/BV1qL411u7qE",
+   "title": "Catalina Maple-卡特琳娜·枫木系列",
+   "by": "鼓東家",
+   "len": "2:48",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SL411s734",
+   "url": "https://www.bilibili.com/video/BV1SL411s734",
+   "title": "Taiko SGM Extreme, Audionet Stern, Heisenberg, Tidal Camira, Vimberg Tonda D,",
+   "by": "八十五的梦想",
+   "len": "2:0",
+   "desc": "youtube",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13u41137JP",
+   "url": "https://www.bilibili.com/video/BV13u41137JP",
+   "title": "使用 Trimble Connect 与任何人共享您的Tekla Structures 模型",
+   "by": "Tekla软件",
+   "len": "8:57",
+   "desc": "通过将Tekla Structures模型链接到 Trimble Connect 项目，您可以通过公共链接共享数据，轻松与任何人共享您的模型和参考模型。使用此选项可与不属于您的项目且没有 Trimble Connect 帐户的用户共享模型或文件。电子邮件通知将发送给指定用户，以便他们可以访问模型和/或文件，并且知道链接的任何人都可以访问该信息，而无需登录 Trimble 帐户。",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla structures cranked beam component",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19T4y1d7o5",
+   "url": "https://www.bilibili.com/video/BV19T4y1d7o5",
+   "title": "Lavalamp - Trinity London Drum Kit 2020 - 2023",
+   "by": "英杰-drummer",
+   "len": "1:14",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14P4y167hH",
+   "url": "https://www.bilibili.com/video/BV14P4y167hH",
+   "title": "Czarcie Kopyto® Standard Pedal国内（首个？）一镜到底详细开箱视频",
+   "by": "metalmikhail",
+   "len": "28:26",
+   "desc": "今天终于有时间和大家分享一下Czarcie Kopyto的开箱视频！第一次录一镜到底的开箱视频，想到哪儿就聊到哪儿，随便唠唠，个人感觉性价比还算可以，欢迎大家一起友好讨论。",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1454y1B7eV",
+   "url": "https://www.bilibili.com/video/BV1454y1B7eV",
+   "title": "极致悦耳- C&C Player Date II Big Beat 套鼓测评- Walnut Satin Stain",
+   "by": "HeavySpiritFest",
+   "len": "2:11",
+   "desc": "www.youtube.com",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nXHi6FEas",
+   "url": "https://www.bilibili.com/video/BV1nXHi6FEas",
+   "title": "MEGADETH 超难速弹曲目《Tipping Point》-cover by Kevin.L",
+   "by": "杀手KEVIN-L",
+   "len": "4:29",
+   "desc": "电吉他：Jackson KV6Q\n箱头：Engl Powerball II\n箱体：Wall of Sound 箱体模拟\n伴奏制作：Audio Jam 去除吉他音轨\n摄像机：Iphone \n录音软件：Cubase\n剪辑软件：剪映",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UyqgYVE5J",
+   "url": "https://www.bilibili.com/video/BV1UyqgYVE5J",
+   "title": "54 Katapult简介及配置方法",
+   "by": "一起玩儿科技",
+   "len": "1:41",
+   "desc": "Katapult简介及其配置方法",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BvJR6iEg1",
+   "url": "https://www.bilibili.com/video/BV1BvJR6iEg1",
+   "title": "Mariah may tombstone piledriver on Thekla",
+   "by": "womanfunny",
+   "len": "1:18",
+   "desc": "#mariah#tombstone#piledriver#tekla",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1g5UcBkEm4",
+   "url": "https://www.bilibili.com/video/BV1g5UcBkEm4",
+   "title": "【境界搬运】 Petla Rev overdrive pedal 过载单块效果器",
+   "by": "境界乐器种草姬",
+   "len": "2:34",
+   "desc": "https://www.youtube.com/watch?v=NOX-9YQxkNU\nRev配备了Resonance共振与Presence临场度双频段均衡，通过这种均衡调节让用户能够从模拟音箱音色到效果器音色实现无缝切换。\n\n更多新品欢迎咨询",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UDyAYrEoN",
+   "url": "https://www.bilibili.com/video/BV1UDyAYrEoN",
+   "title": "速度递增跟练 Metallica - Damage, Inc. #1-2【Bpm=130~184 + Gt,Ba TAB】",
+   "by": "chuckwang8030",
+   "len": "8:35",
+   "desc": "YOUTUBE",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1p44y1G7BL",
+   "url": "https://www.bilibili.com/video/BV1p44y1G7BL",
+   "title": "90S美系高增益：Krank krankenstein vs Peavy triple xxx 预告片",
+   "by": "湾区猎人",
+   "len": "0:58",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iUisBWEDP",
+   "url": "https://www.bilibili.com/video/BV1iUisBWEDP",
+   "title": "Tekla-入门到精通",
+   "by": "工程从业人员",
+   "len": "225:52",
+   "desc": "Tekla-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41",
+    "tekla structures cranked beam component",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Hq4y1A78a",
+   "url": "https://www.bilibili.com/video/BV1Hq4y1A78a",
+   "title": "B i M-t e k l a钢结构十字柱,学员5点答疑",
+   "by": "知牧科技学院学习中心",
+   "len": "14:14",
+   "desc": "学习q q群：51734100\n 老师微信：Z M K J-L x p",
+   "names_component": false,
+   "queries": [
+    "tekla cranked beam 41"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "-GaLxMgeWJk",
+   "url": "https://www.youtube.com/watch?v=-GaLxMgeWJk",
+   "title": "Create a Perfect Cranked Beam Connection in Tekla Structures",
+   "by": "Structural Arena",
+   "len": "11:58",
+   "desc": "How to Create a Cranked Beam Connection in Tekla Structures | Easy Step-by-Step Tutorial Welcome back to Structural Arena!",
+   "names_component": true,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jMWwwuNLZ0I",
+   "url": "https://www.youtube.com/watch?v=jMWwwuNLZ0I",
+   "title": "Tekla Structures - Chapter 5, Video 1 - Rectangular Beams",
+   "by": "BuildingPoint Australia",
+   "len": "34:53",
+   "desc": "Reinforcement of continuous rectangular beams using rebar sets.",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g6tHKobU3uI",
+   "url": "https://www.youtube.com/watch?v=g6tHKobU3uI",
+   "title": "How to create a Curved rafter Portal frame | Tekla Structures 2017i",
+   "by": "Maurice Dimba",
+   "len": "43:40",
+   "desc": "How to create a Curved rafter Portal frame | Tekla Structures 2017i https://civilmax.com to download the model visit ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HHyNS25hY-Y",
+   "url": "https://www.youtube.com/watch?v=HHyNS25hY-Y",
+   "title": "Beam reinforcement with Cranked bottom bars | Tekla Structures",
+   "by": "Maurice Dimba",
+   "len": "18:42",
+   "desc": "Beam reinforcement with Cranked bottom bars | Tekla Structures https://www.civilmax.com.",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "xpY-DnjWPzc",
+   "url": "https://www.youtube.com/watch?v=xpY-DnjWPzc",
+   "title": "[Tekla] Beam rebar component",
+   "by": "Trọng Hiếu Đinh",
+   "len": "7:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "P7-6TuJJco8",
+   "url": "https://www.youtube.com/watch?v=P7-6TuJJco8",
+   "title": "Detailing of Room Beam in Tekla Structures || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "12:18",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA Tekla Structures is a building information modeling software able to ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "HbYUxOUI2Ss",
+   "url": "https://www.youtube.com/watch?v=HbYUxOUI2Ss",
+   "title": "Tekla Structures | 13 Structural beam creation in Tekla",
+   "by": "GEDCOM",
+   "len": "3:54",
+   "desc": "Tekla #FreeCourse #TeklaStructures Continuing with the course, it shows how to generate concrete beams inside Tekla in order ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QbiAKxxHyfM",
+   "url": "https://www.youtube.com/watch?v=QbiAKxxHyfM",
+   "title": "Tekla Reinforcement",
+   "by": "Ahamed Learning",
+   "len": "2:31",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zVKYDrZKfyQ",
+   "url": "https://www.youtube.com/watch?v=zVKYDrZKfyQ",
+   "title": "How to model Precast panel rebar in Tekla | Concrete Precast Panel reinforcement with Tekla",
+   "by": "IBU Learning",
+   "len": "9:30",
+   "desc": "Tekla Tutorial: Showing the way to create concrete precast panel reinforcement with openings and they way to modify bars dia or ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "6VGnjLzRcN4",
+   "url": "https://www.youtube.com/watch?v=6VGnjLzRcN4",
+   "title": "Detailing of Plinth beam in Tekla Structures || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "8:25",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA We also provide industrial Training to Civil Engineering Students as well ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nTnIbkWitXM",
+   "url": "https://www.youtube.com/watch?v=nTnIbkWitXM",
+   "title": "Tekla Starter Bars Plugin | Automated Wall Starter Reinforcement",
+   "by": "SAPR-ART | Tekla Plugins & BIM Automation",
+   "len": "1:24",
+   "desc": "Tekla Starter Bars Plugin 824 automates wall starter reinforcement from foundations and reinforced concrete elements.",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LcBF5pKCmTE",
+   "url": "https://www.youtube.com/watch?v=LcBF5pKCmTE",
+   "title": "How to Provide Reinforcement in Multiple Beams Part 3 || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "2:58",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA Tekla Structures is a building information modeling software able to ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "OcPTJSBy7YA",
+   "url": "https://www.youtube.com/watch?v=OcPTJSBy7YA",
+   "title": "Don't Be a Tekla Beam-er! Learn How to Build Like a Pro!",
+   "by": "Dimensions",
+   "len": "4:09",
+   "desc": "Struggling to create beams in Tekla Structures? Look no further! In this comprehensive guide, we'll walk you through the entire ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "IlySBqbDDXw",
+   "url": "https://www.youtube.com/watch?v=IlySBqbDDXw",
+   "title": "Panel Reinforcement in Tekla Structures  || RCC Structures || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "17:44",
+   "desc": "INDIA'S MOST HONEST WEBINAR Visit: https://civilcenter.co.in/ Registration link for live classes: ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DOs7EK0ro-w",
+   "url": "https://www.youtube.com/watch?v=DOs7EK0ro-w",
+   "title": "CONTINUOUS BEAM REINFORCEMENT IN TEKLA STRUCTURES 2024",
+   "by": "CIVIL MANIA",
+   "len": "10:02",
+   "desc": "BIKISIR #CIVIL #SSC #ESE #OBJECTIVE #CIVILMANIA #trending #viral #viralvideo #teklastructures #tekla #teklatutorial.",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "o9tKvOdfkac",
+   "url": "https://www.youtube.com/watch?v=o9tKvOdfkac",
+   "title": "Tekla 2023 Tutorial 5 | How to create Poly Beam in Tekla Structures 2023",
+   "by": "Gani sk",
+   "len": "7:36",
+   "desc": "Hi friends, welcome to Gani Sk YouTube channel, In this video I am going to explain you How to create Poly Beam in Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7sAAvE4ZRUk",
+   "url": "https://www.youtube.com/watch?v=7sAAvE4ZRUk",
+   "title": "Steel Reinforcement In Tekla Structures",
+   "by": "Adil Ali",
+   "len": "1:31",
+   "desc": "Steel Reinforcement In This Video Is Just For Viewing Purpose Only.. These Are Not Applied On Any Structure. I Made This In ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "908CDzTrrng",
+   "url": "https://www.youtube.com/watch?v=908CDzTrrng",
+   "title": "How to Use Rebar Set in Tekla Structures || Tekla Structures Tutorial",
+   "by": "Civil Center",
+   "len": "2:40",
+   "desc": "Registration link: https://forms.gle/Yy9j8BH8zZzmFfZMA Tekla Structures is a building information modeling software able to ...",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "l0Ex4zHyXdA",
+   "url": "https://www.youtube.com/watch?v=l0Ex4zHyXdA",
+   "title": "How to Install a Earthquake-Proof Cranked Beam Connection #viral #trending #recommended",
+   "by": "Assembly Room",
+   "len": "1:20",
+   "desc": "Every structure, building or house, is designed differently. This channel does not only aim to show aesthetics in every design but ...",
+   "names_component": true,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KJ-ZqH7vaIE",
+   "url": "https://www.youtube.com/watch?v=KJ-ZqH7vaIE",
+   "title": "Tekla Structures - Chapter 1, Video 4 - Bored Piles",
+   "by": "BuildingPoint Australia",
+   "len": "29:47",
+   "desc": "Reinforcement of cast-in-place piles using components and other rebar tools.",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17y4y1y7kd",
+   "url": "https://www.bilibili.com/video/BV17y4y1y7kd",
+   "title": "一万个小时学桥梁25  抗震小软件XTRACT的简单入门介绍",
+   "by": "桥梁abc",
+   "len": "14:21",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jB4y1L7x1",
+   "url": "https://www.bilibili.com/video/BV1jB4y1L7x1",
+   "title": "Tekla节点插件视频教程-ST011吊耳节点",
+   "by": "Tekla石头哥",
+   "len": "3:48",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1My4y1H7dA",
+   "url": "https://www.bilibili.com/video/BV1My4y1H7dA",
+   "title": "PKPM-DetailWorks:三维钢结构深化设计软件",
+   "by": "PKPM构力学堂",
+   "len": "10:50",
+   "desc": "构力科技\n为了满足日益增长的钢结构深化设计需求，解决深化模型和设计模型直接互联互通的接口需求，提供更加本地化的深化设计服务，提高设计师调图出图的效率，PKPM潜心两年，开发出专为钢结构深化打造的PKPM-DetailWorks 钢结构深化软件。",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1L1PHe4EQC",
+   "url": "https://www.bilibili.com/video/BV1L1PHe4EQC",
+   "title": "Tekla Structures2025最新版免费下载安装教程",
+   "by": "bili_52971855267",
+   "len": "1:31",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12P411y7Ra",
+   "url": "https://www.bilibili.com/video/BV12P411y7Ra",
+   "title": "02钢筋深化",
+   "by": "Big_Dipper2",
+   "len": "9:47",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Kb42177KJ",
+   "url": "https://www.bilibili.com/video/BV1Kb42177KJ",
+   "title": "Tekla二次开发视频-输出DXF设置",
+   "by": "Tekla石头哥",
+   "len": "2:26",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component",
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1WX4y167Fr",
+   "url": "https://www.bilibili.com/video/BV1WX4y167Fr",
+   "title": "Tekla节点插件视频教程-ST818雨棚梁节点",
+   "by": "Tekla石头哥",
+   "len": "6:2",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17o4y117EW",
+   "url": "https://www.bilibili.com/video/BV17o4y117EW",
+   "title": "优构节点视频合集",
+   "by": "Tekla插件商店",
+   "len": "1076:7",
+   "desc": "成长的路上你我结伴而行，推动详图技术发展，你我共同努力",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ZWmkYVEo2",
+   "url": "https://www.bilibili.com/video/BV1ZWmkYVEo2",
+   "title": "Tekla Structures19.0  详细安装教程+安装包下载",
+   "by": "安装教程分享",
+   "len": "0:15",
+   "desc": "安装包下载：www.bangong8.top",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1aWqoY5Eg3",
+   "url": "https://www.bilibili.com/video/BV1aWqoY5Eg3",
+   "title": "Tekla Structures 19.0中文版安装包下载+安装教程",
+   "by": "游戏大王忘",
+   "len": "0:15",
+   "desc": "下载地址：www.aiguo.lol",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JHmkY1EHF",
+   "url": "https://www.bilibili.com/video/BV1JHmkY1EHF",
+   "title": "Tekla Structures21 详细安装教程+安装包下载",
+   "by": "安装教程分享",
+   "len": "0:16",
+   "desc": "安装包下载：www.bangong8.top",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1GP411S7BN",
+   "url": "https://www.bilibili.com/video/BV1GP411S7BN",
+   "title": "一分钟掌握Tekla Structures安装，Tekla Structures软件怎样下载安装(附安装包)",
+   "by": "bili_65847272086",
+   "len": "3:19",
+   "desc": "自取链接：\nhttps://pan.baidu.com/s/15nm8PJAbxHuHF9e5P_gjbQ?pwd=rpyd",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1o1PHexEuc",
+   "url": "https://www.bilibili.com/video/BV1o1PHexEuc",
+   "title": "Tekla Structures2025最新版免费下载安装教程",
+   "by": "bili_10087917631",
+   "len": "1:31",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures cranked beam component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1u7XLYwEfr",
+   "url": "https://www.bilibili.com/video/BV1u7XLYwEfr",
+   "title": "Tekla节点插件视频教程-ST907 中柱竖接",
+   "by": "Tekla石头哥",
+   "len": "3:5",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lz411b79c",
+   "url": "https://www.bilibili.com/video/BV1Lz411b79c",
+   "title": "AWESOME Budget REVERB DELAY | Caline CP-80 Ragnarok | VIDEO REVIEW [NO TALK]",
+   "by": "飞行的虫子",
+   "len": "9:6",
+   "desc": "来源ytb\nAWESOME Budget REVERB DELAY | Caline CP-80 Ragnarok | VIDEO REVIEW [NO TALK]",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hF411D7TE",
+   "url": "https://www.bilibili.com/video/BV1hF411D7TE",
+   "title": "Tekla节点插件视频教程-ST306A梁支撑",
+   "by": "Tekla石头哥",
+   "len": "3:9",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15M4y1K7J5",
+   "url": "https://www.bilibili.com/video/BV15M4y1K7J5",
+   "title": "Tekla节点插件视频教程-ST613女儿墙",
+   "by": "Tekla石头哥",
+   "len": "3:25",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12D4y1h7M9",
+   "url": "https://www.bilibili.com/video/BV12D4y1h7M9",
+   "title": "梁梁铰接184号节点",
+   "by": "tekla文远",
+   "len": "12:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1shNbzpEBu",
+   "url": "https://www.bilibili.com/video/BV1shNbzpEBu",
+   "title": "【中字】TONEX Cab - 力求完美 amp 建模器的秘密",
+   "by": "IKMultimedia中国",
+   "len": "8:31",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11w411p75r",
+   "url": "https://www.bilibili.com/video/BV11w411p75r",
+   "title": "Tekla节点插件视频教程-ST104梁与柱弱轴牛腿连接",
+   "by": "Tekla石头哥",
+   "len": "11:17",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1C14y167gC",
+   "url": "https://www.bilibili.com/video/BV1C14y167gC",
+   "title": "0401软件的捕捉功能介绍",
+   "by": "北京大方数维科技",
+   "len": "2:23",
+   "desc": "本系列视频主要是帮助大家学习和使用Dafang Structures钢结构深化设计软件，视频会持续更新。",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12p4y1d793",
+   "url": "https://www.bilibili.com/video/BV12p4y1d793",
+   "title": "Tekla节点插件视频教程-ST1001A圆柱配筋",
+   "by": "Tekla石头哥",
+   "len": "1:31",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1J7411d7Hx",
+   "url": "https://www.bilibili.com/video/BV1J7411d7Hx",
+   "title": "00166 Impact Soundworks Pearl Concert Grand Kontakt 珍珠大钢琴软音源",
+   "by": "软音源基地",
+   "len": "15:1",
+   "desc": "资源下载就到 软音源基地 www.midi123.vip",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1YD4y1G7n9",
+   "url": "https://www.bilibili.com/video/BV1YD4y1G7n9",
+   "title": "ABAQUS Tutorial_Beam-beam end plate shear connection analysis",
+   "by": "爱科研的辛巴",
+   "len": "37:18",
+   "desc": "https://www.youtube.com/watch?v=bVQ0nw3AG-I&ab_channel=puttattjayarajan",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 41 cranked beam connection"
+   ]
+  }
+ ]
+}

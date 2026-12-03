@@ -1,0 +1,11 @@
+T41 · Cranked beam (41) · screening notes (VIDEO_1.txt follows when the component is built)
+Video 1: jD-f8uQjg5c (Mohamed Magdi, "03I Cranked Beam 41 in Tekla Structures", 16:29, Tekla 2026, mm). Others: peuBZNhdPec (Gani sk,
+"How to Create Cranked Beam", 10:04), -GaLxMgeWJk (Structural Arena, 11:58).
+2:00 Picture: the column (1) top and the rafter (2) end both cut on the knee plane (the bisector), an end plate on each, bolted together;
+plate edges -50 at the outer corner and -50 at the inner corner (blank on the right-hand picture: plate width).
+4:30 Parts: Plate 20, Sec plate 20, Haunch prof (blank), Vert haunch pl 10, Horiz haunch pl 10, Haunch prof 2 / Vert / Horiz 2 (blank),
+Column stiffener, Beam stiffener (blank). 3D: the knee plates with 2 x 4 bolts, a plated haunch inside the column under the knee.
+7:00 / 13:30 Parameters: haunch 1 (on the rafter) 100 then 500 long along the rafter, 250 deep; haunch 2 (in the column) 100 then 500 down
+the column, 250 deep; Default type; the beam stiffener at the haunch end (7:00, in the rafter web).
+10:00 Bolts: M16, 8.8 (6914?), tolerance 2, Site, Slotted / Parallel; Middle / Middle groups, 4 rows x 4 across (picture).
+Tabs: Picture, Parts, Parameters, General, Bolts, Chamfers, Holes, Design, Analysis. Status: "Polygon cannot have less than three points".

@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "dl": 150,
+    "dst": 12,
+    "hH2": 300
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the videos: Parameters Diagonal stiffener 12 (the videos keep 0): a pair in the column web panel from the Add. stiffener at the far flange to the Compr. stiffener at the rafter side.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_help_diagonal",
+ "pageErrors": []
+}

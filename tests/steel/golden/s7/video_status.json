@@ -3290,6 +3290,145 @@
     "noWarning": "Status bar at 3:00-3:45: \"...is too small\" (a part id cut off: not read); none at 4:30-6:00"
    }
   },
+  "t40_v1": {
+   "k": "T40",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "IPE600",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6500
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE600",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "ept": 20,
+    "ext1": 50,
+    "ext2": 50,
+    "ast": 10,
+    "cst": 10,
+    "cpt": 0,
+    "dst": 0,
+    "bst": 10,
+    "chb": 5,
+    "chc": 5,
+    "hprof": "IPE200",
+    "hL2": 1500,
+    "hH2": 200
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    14.93,
+    0,
+    4701.49
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "16:30",
+      "where": "frame bd_NIm2RdvRTJ0_16-30.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green",
+    "noWarning": "Status bar 21:00 / 27:00: \"polygon depth value put as zero\" (an information line, no error)"
+   }
+  },
+  "t40_v2": {
+   "k": "T40",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA400",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       10000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "ept": 20,
+    "ast": 10,
+    "cst": 10,
+    "cpt": 10,
+    "tol": 3
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    9.95,
+    0,
+    5800.99
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "28:00",
+      "where": "frame bd_-c3tamBHRT4_28-00.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [

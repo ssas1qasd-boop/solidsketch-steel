@@ -1,0 +1,71 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T40",
+   [
+    0,
+    1
+   ],
+   {
+    "ast": 10,
+    "bolt": 20,
+    "bst": 10,
+    "chb": 5,
+    "chc": 5,
+    "cpt": 0,
+    "cst": 10,
+    "dst": 0,
+    "ept": 20,
+    "ext1": 50,
+    "ext2": 50,
+    "hH2": 200,
+    "hL2": 1500,
+    "hprof": "IPE200"
+   }
+  ]
+ ],
+ "description": "Video 1 (NIm2RdvRTJ0, Mohamed Magdi, \"07I Haunch 40 in Tekla Structures\", Tekla 2026, mm): IPE600 column running on above the joint (views Plan +5000 / +6500), IPE600 rafter (the sketch at 3:00; slope not legible, 1:10 here), haunch IPE200 (Haunch tab 18:00-21:00: L2 1500, H2 200); Parameters End plate 20, Add. stiffener 10, Compr. stiffener 10, Cap plate 0, Diagonal 0, Beam stiffener 10, chamfers b / c 5 (8:00-16:30); Picture end plate 50 above the rafter / 50 under the haunch (6:00); Bolts M20, upper group Top / lower group Below, Middle, dimensions blank (27:00).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6500
+    ],
+    "prof": "IPE600",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     10000,
+     0,
+     6000
+    ],
+    "prof": "IPE600"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t40_v1",
+ "pageErrors": []
+}
