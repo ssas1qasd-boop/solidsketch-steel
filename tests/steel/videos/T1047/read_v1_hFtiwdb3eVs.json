@@ -1,0 +1,154 @@
+{
+ "url": "https://www.youtube.com/watch?v=hFtiwdb3eVs",
+ "component": "U.S. Base plate (1047)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 46595,
+   "candidatesTokenCount": 1019,
+   "totalTokenCount": 48741,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 46176
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 419
+    }
+   ],
+   "thoughtsTokenCount": 1127,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "Column",
+      "profile": "W10X39",
+      "t": "01:58",
+      "how": "Picked as main part for U.S. Base plate (1047)",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "02:12",
+      "end": "02:58",
+      "values": "Default picture parameters"
+     },
+     {
+      "tab": "Parts",
+      "start": "02:59",
+      "end": "04:14",
+      "values": "Plate thickness: 1\", Width: 16\", Height: 16\", Material: A36"
+     },
+     {
+      "tab": "Bolts",
+      "start": "04:16",
+      "end": "06:16",
+      "values": "Bolt tolerance: 9/16\", Edge distances: 2\""
+     },
+     {
+      "tab": "Anchor rods",
+      "start": "06:17",
+      "end": "12:54",
+      "values": "Rod profile: ROD3/4, Material: ASTM F1554, Washer profile: 3/4_WASHER, Grout thickness: 1.5\", Grout position: Above with slope, Levelling nut/washer: Yes, Projection above plate: 2\", Total projection: 4 1/2\", Rod length: 1'-9 1/4\", Hook length (b): 3\""
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:47",
+      "button": "Modify"
+     },
+     {
+      "t": "05:29",
+      "button": "Modify"
+     },
+     {
+      "t": "05:58",
+      "button": "Modify"
+     },
+     {
+      "t": "06:50",
+      "button": "Modify"
+     },
+     {
+      "t": "07:26",
+      "button": "Modify"
+     },
+     {
+      "t": "08:09",
+      "button": "Modify"
+     },
+     {
+      "t": "08:43",
+      "button": "Modify"
+     },
+     {
+      "t": "10:44",
+      "button": "Modify"
+     },
+     {
+      "t": "11:14",
+      "button": "Modify"
+     },
+     {
+      "t": "12:15",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "02:03",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     },
+     {
+      "t": "03:08",
+      "text": "Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "03:48",
+      "text": "Information: polygon depth value put as zero - Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "05:29",
+      "text": "Information: polygon depth value put as zero",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "02:04",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "02:11",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "13:00",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     }
+    ],
+    "units": "inch",
+    "notes": "Component #1047 US Base Plate detailed according to structural column schedule and anchor rod hole diameter AISC standard tables."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": []
+}
