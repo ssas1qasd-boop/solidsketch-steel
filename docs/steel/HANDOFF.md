@@ -163,6 +163,15 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T41 (in progress, Group 3):** Cranked beam (41), two videos (jD-f8uQjg5c, peuBZNhdPec), no help page read (`web/v70/t41.js`,
+  `FamT41.kt`). Decisions made here (owner may change): (1) only new T41s (`t41: 1`) on two I members whose webs lie in the knee's plane;
+  others keep v69's mitre. (2) The knee plane is v69's bisector; Plate t on the main part (first pick), Sec plate t on the secondary.
+  (3) Parts b is the plate length along the knee and h its width (video 2: 2'-0" x 8"; a 2'-0" width would be wider than both members),
+  centred on the knee; blank: the corners / haunch tips + 10 (the Picture's -50 boxes not decoded). (4) Haunch 1 is on the secondary,
+  haunch 2 on the main part (video 1 Parameters); Haunch prof 2 not built (the first profile is used for both). (5) Bolt rows blank: 4
+  spread evenly between the flanges' inner faces less 40; a spacing list centres the group (Middle); 3/4" read as M20. (6) A stiffener
+  without a haunch on its side sits at the knee's inner corner (video 2's 3D). (7) v69's own T41 goldens (s9_wf_op_tu) change: T41's own
+  cases; later cases there only by body ids. Next: T51 (no video: BLOCKED check), T102, T106, T130, T134, T181.
 - **T40 ✓** (PR #33, Group 3 Haunch and moment first): Haunch (40), two videos (NIm2RdvRTJ0, -c3tamBHRT4), no help page read
   (`web/v70/t40.js`, `FamT40.kt`). Decisions made here (owner may change): (1) only new T40s (`t40: 1`) on a vertical I column whose flange
   faces the rafter (within 2.6 deg in plan); a rafter skewed in plan or onto the column web keeps v69's knee. (2) H2 is plumb under the rafter

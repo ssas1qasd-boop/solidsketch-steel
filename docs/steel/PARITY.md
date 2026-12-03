@@ -447,6 +447,31 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T41 · Cranked beam (41): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
+- **Videos:** `jD-f8uQjg5c` (Mohamed Magdi, "03I Cranked Beam 41 in Tekla Structures", 16:29, Tekla 2026, mm): Parts Plate 20, Sec
+  plate 20, Vert / Horiz haunch pl 10; Parameters haunch 500 x 250 on the rafter and on the column; Bolts M16, Middle / Middle, 4 x 2.
+  `peuBZNhdPec` (Gani sk, "How to Create Cranked Beam", 10:04, inch): Plate / Sec plate 1/2" x 2'-0" x 8", haunch plates and Column /
+  Beam stiffener 1/4", Bolts 3/4" 4 rows at 4" x 2 at 3", Middle / Middle, a column stiffener at the knee's inner corner. 5 + 5 Bright Data
+  720p frames. VIDEO_1.txt, VIDEO_2.txt. No Gemini.
+- **Built** (`web/v70/t41.js`, app `FamT41.kt`, dispatched from FamWF): v69 built T41 as the WF mitre (both members cut on the bisector, a
+  mitre plate only with tp > 0, no bolts; that stays for T41s saved before v70). T41 now, on two I members whose webs lie in the knee's
+  plane: both members cut on the bisector plane with an end plate on each (Plate t on the main part, Sec plate t on the secondary; width
+  blank = the wider flange + 20; length blank = outer corner to inner corner / haunch tip + 10 each side, or Parts b centred on the knee),
+  bolted through both (rows blank: 4 spread evenly between the flanges' inner faces less 40; a spacing list centres the group; Middle
+  across at the gauge, limited to the narrower flange less 50); plated haunches 1 (secondary) and 2 (main part): a web triangle (length
+  along the member's inner face, depth along the knee plate) and a flange plate inside its hypotenuse (or the haunch profile's tw / tf /
+  b); a column / beam stiffener pair square to the member at the haunch tip, or at the knee's inner corner where that side has no haunch
+  (video 2), sniped clear of the root radius. New components get `t41: 1`.
+- **Cases:** t41_std_hea300_ipe360, t41_odd_heb400_ipe450_haunch, t41_sloped_ipe400_crank, t41_v1, t41_v2; dialog only, not in the videos:
+  t41_help_stiffeners (stiffeners at the haunch tips), t41_help_haunch_prof, t41_help_bolt_rows (spacing list, gauge, plate width,
+  extensions). Rule B 0 on all 6 gated cases + both video cases (green). App = web (S7T144Test, 8 cases; a broken default fails it).
+- **Goldens changed:** `comp/s9_wf_op_tu.json`: the v69 T41 cases (t41_standard / odd_profile / skewed / plate), now Tekla's 41; the later
+  cases in the file only by body ids (and the assembly ids that follow them). R12 / R13 have no T41.
+- **Not built (recorded):** the Picture's -50 corner boxes (blank = 10 beyond the corners), Haunch prof 2 (the first profile is used for
+  both), slotted holes (round holes are cut), haunch types other than Default, the Chamfers / Holes / Analysis tabs, members whose webs are
+  not in the knee's plane (fall back to v69's mitre).
+- **Status:** pending the full suite and CI.
+
 ## T40 · Haunch (40): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `NIm2RdvRTJ0` (Mohamed Magdi, "07I Haunch 40 in Tekla Structures", 30:10, Tekla 2026, mm): IPE600 frame, haunch IPE200,
   the column running on above the joint; Parameters End plate 20, Add. / Compr. stiffeners 10, Cap plate 0, Diagonal 0, Beam stiffener 10,
