@@ -471,7 +471,10 @@ goldens, the report). Never sit idle waiting for CI.
   unchanged). R12 / R13 have no T40.
 - **Not built (recorded):** Rafter bolt stiffener, Top plate, Morris stiffener, the closure plate, the Extra plates / Chamfers / Open beam
   / Analysis tabs, haunch types other than Default, slotted holes (round holes are cut), a rafter skewed in plan (falls back to v69's knee).
-- **Status:** pending the full suite and CI.
+- **Status:** ✓ (2026-12-03). Full suite: only the parked baseline items fail (ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4
+  off-baseline lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged); emulator CI run 47148372084 green (T40V1RecordingTest); parity
+  PNG `docs/steel/parity/t40_v1.png` (video 1 16:30 beside the app: the haunch under the rafter, the column running on, rule B 0 on the
+  emulator's model). Merge check: R13 base plates and the T1042 / T1014 / T71 cases unchanged.
 
 ## T60 · Seat type 5 (60): one video, no help page (main session, 2026-12-03; Group 2, Seated connections)
 - **Video:** `ydbu5ZglvpE` (Gani sk, "Seat Type 5 (60)", 5:33, inch): W16X40 main beam, a W16X40 secondary moved up over its top flange;
