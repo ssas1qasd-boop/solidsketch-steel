@@ -182,6 +182,7 @@ def check(path):
             except (TypeError, ValueError): return 0.0
         q_ = c.get('q') or {}
         cgap = _num(q_.get('gap')) + (_num(q_.get('gap2')) if t in ('T142', 'T34') and q_.get('bgrp') == 'one' else 0.0) if t in EP_GAP else 0.0
+        if t == 'T125' and q_.get('t125') is not None: cgap = _num(q_.get('cl1'))   # Moose splice (125): Picture 1, the clearance between the tab and the moose plate
         for pts, ax, d, tol, grip, L, parts in groups:
             if not pts or ax is None: continue
             for bi, (mat, res, span) in enumerate(stack_and_holes(pts, ax, d, tol, parts, L)):

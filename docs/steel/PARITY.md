@@ -562,6 +562,34 @@ goldens, the report). Never sit idle waiting for CI.
   Analysis tab.
 - **Status:** app = web green; full suite next.
 
+## T125 · Moose splice (125): one video + Tekla's help page (main session, 2026-12-03; Splices)
+- **Videos:** `Y8xp-cYg0AI` (Gani sk, "Tekla 2021 Tutorial 20 | Connection with Example", 6:46, mm): a column splice; Picture clearance
+  between the plates 80; the assembly drawing: PL10*180 moose and tab plates, 2 BOLTM16*45 at 70 (edges 30, 40 from the plate edge), the
+  moose plate 250 below the bolt origin, the cope at the column side, the bolt origin 64 above the joint, a D30 lifting hole 100 above the
+  moose plate bottom; Rat holes None. Bright Data 720p frames, 5 (VIDEO_1.txt). The second candidate rpVpAbmW9Dw names the component only
+  in its tags: not framed; help page help_125_2025.txt. No Gemini.
+- **Built** (`web/v70/t125.js`, app `FamT125.kt` via FamSP): v69's 'cover' plates kept for old T125s. v70: on each flange face two plate
+  pairs either side of the web plane (Picture 2 between them), each a moose plate welded to the lower column (coped at the column side from
+  the cope edge below the bolt origin up, its outer strip twice the horizontal edge wide carrying the bolts) and a tab plate welded to the
+  upper column beside it (Picture 1 between them), bolted through both (the grip is the plates; the clearance is a configured gap in rule
+  B); the moose plate lifting hole (bolt + tolerance, blank: the bolt tolerance) on the bolt column; the column web lifting hole below the
+  joint; weld access holes in the webs at the column ends against each flange (None / Both / Top / Bottom; Standard: diameter + height;
+  Drilled: centre, radius, height; Quarter circle: radius); Parameters: the bolt origin above the joint, the bolt column from the flange
+  face. New components get `t125: 1`.
+- **Cases:** t125_std_hea400_column, t125_odd_heb300_rotated, t125_sloped_ipe400_5deg, t125_v1 (IPE400); help page only, not in the
+  videos: t125_help_ratholes_both_standard, t125_help_ratholes_top_quarter (with the tab / moose clearance 3),
+  t125_help_bottom_drilled_web_lifting (with the column web lifting hole, plate heights and the horizontal bolt group location). Rule B 0 on
+  all, app = web (S7T144Test), video status green.
+- **Shared code:** `tools/golden/geom_checks.py`: T125's Picture 1 clearance (`cl1`) is the configured gap the bolts cross (as EP_GAP's
+  gap); only T125 cases read it.
+- **Goldens changed:** `comp/s9_sp_pu.json` t125_standard / odd_profile / skewed (T125's own cases); other cases unchanged (body ids only).
+- **Decisions (owner may change, HANDOFF):** (1) only new T125s; (2) moose plates on the inner side of each pair, tab plates outside; (3)
+  defaults from the video (Tekla's not shown): 10 x 180 plates, 80, edges 40 / 30, 2 at 70, cope 100, length 250, origin 64, lifting hole
+  at 100; (4) tab plate height blank = the bolts + the edges; (5) the column not legible: IPE400; (6) the drilled weld access hole as a
+  half-slot to the column end + the drilled circle.
+- **Not built (recorded):** slotted holes, the Analysis tab, the cope's corner chamfer seen on the drawing.
+- **Status:** app = web green; full suite next.
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

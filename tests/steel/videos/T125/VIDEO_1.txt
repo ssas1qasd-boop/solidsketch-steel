@@ -1,0 +1,15 @@
+T125 · Moose splice (125) · video 1
+URL: https://www.youtube.com/watch?v=Y8xp-cYg0AI (Gani sk, "Tekla 2021 Tutorial 20 | Connection with Example", 6:46, mm, Tekla 2021)
+Read: Bright Data 720p frames 1:00 2:30 4:00 5:15 6:30 (TIMES ledger 20:37). No Gemini.
+Model (1:00): a column on grid A / 1 (purple), split for the splice.
+Dialog (2:30): Moose splice (125), tabs Picture / Parts / Bolts / General / Rat holes / Parameters / Design / Analysis; Picture: the
+  clearance between the tab plate and the moose plate blank, the clearance between the plates 80.00. 3D: on each flange face two plate
+  pairs, each a coped moose plate on the lower column and a tab plate on the upper column, 2 bolts each.
+Drawing (4:00, assembly drawing at 300 %): PL10*180 (both plates in the section, 80 between them); BOLTM16*45; bolts 30 / 70 / 30 from
+  the plate top, 40 from the plate edge; 250 from the bolt origin to the moose plate bottom; the cope at the column side (100 wide: 180 less
+  twice the 40 edge) down to 35 under the joint; 34 between the joint and the tab plate bottom (the bolt origin 64 above the joint);
+  1*D30 lifting hole 100 above the moose plate bottom, 40 from the plate edge (M16 + 14).
+Rat holes (5:15): location None (the list None / Both / Top / Bottom open), types Standard (1) / Drilled hole (2) / Quarter circle (3).
+6:30: the end card.
+The column size is not legible: 400 between the flange faces on the drawing: IPE400 in the case.
+Other candidate: rpVpAbmW9Dw (Mithran Structures; names the component only in the tags): not framed (one video + Tekla's help page help_125_2025.txt).

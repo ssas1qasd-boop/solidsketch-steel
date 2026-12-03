@@ -186,6 +186,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   circle = part + 4 bolt diameters, plate = circle + 4 bolt diameters, stiffener width to the plate edge, height twice the width, chamfers 10,
   4 stiffeners. (3) A part at an angle to the plates stops on the plate (no elliptic hole); its stiffeners follow its outline + 0.3 mm.
   (4) "Parallel with the symbol" built as perpendicular to the main part. (5) Pipe not legible: CHS168.3x8. (6) Ring plates not built.
+- **T125, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T125s (`t125: 1`). (2) The moose plate is the inner
+  plate of each pair, the tab plate outside it (the dialog picture does not say). (3) Defaults are the video's values (Tekla's own not
+  shown). (4) Tab plate height blank = the bolt span + 2 vertical edges, from the bolt origin less the edge. (5) The column is not legible:
+  IPE400. (6) Rule B treats Picture 1 (the tab / moose clearance) as the configured gap the bolts cross (geom_checks, T125 only).
 - **T134, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T134s (`t134: 1`); v69's MF plate kept for old ones.
   (2) Flange plates fillet-welded (size a, default 6) on both faces, not CJP (a 12.7 CJP flagged the weld check on the 1/2" tab). (3) Stiffener
   gap 2 to the column flanges, as R12's Tekla 186. (4) Deck fill width blank = the flange plate width (the video typed 6 1/2").

@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T125",
+   [
+    0,
+    1
+   ],
+   {
+    "cl1": 3,
+    "rh": "top",
+    "rr": 25,
+    "rt": "quarter"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Rat holes \"Top\", Quarter circle (3) radius 25 (the upper column only); clearance between the tab plate and the moose plate 3.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     0,
+     0,
+     8000
+    ],
+    "prof": "HEA400"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t125_help_ratholes_top_quarter",
+ "pageErrors": []
+}
