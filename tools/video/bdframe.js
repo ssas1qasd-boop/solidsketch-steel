@@ -44,7 +44,10 @@ async function bdGet(key, p) {
   return r.json();
 }
 async function endpoint() {
-  const key = apiKey(); const { customer } = await bdGet(key, '/status');
+  const key = apiKey();
+  { const m = key.replace(/^wss:\/\//, '').replace(/@brd\.superproxy\.io(:\d+)?\/?$/, '').match(/^(brd-customer-[^:@\s]+-zone-([^:@\s]+)):([^@\s]+)$/);   // the Browser API's own credential (user:password, or the whole wss URL) works too
+    if (m) return { zone: m[2], url: 'wss://' + m[1] + ':' + m[3] + '@brd.superproxy.io:9222' }; }
+  const { customer } = await bdGet(key, '/status');
   let zone = (process.env.BRIGHTDATA_BROWSER_ZONE || '').trim();
   if (!zone) zone = ((await bdGet(key, '/zone/get_active_zones')) || []).filter(z => z.type === 'browser_api').map(z => z.name)[0];
   if (!zone) throw new Error('no Browser API zone on the account');
