@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T41",
+   [
+    0,
+    1
+   ],
+   {
+    "nr": 3,
+    "tp1": 15,
+    "tp2": 15
+   }
+  ]
+ ],
+ "description": "A cranked beam: two IPE400 in one vertical plane, the first level, the second rising 800 over 6 m (a 7.6 deg crank), plates 15 / 15, M20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -6000,
+     0,
+     5000
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     5000
+    ],
+    "p2": [
+     6000,
+     0,
+     5800
+    ],
+    "prof": "IPE400"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t41_sloped_ipe400_crank",
+ "pageErrors": []
+}

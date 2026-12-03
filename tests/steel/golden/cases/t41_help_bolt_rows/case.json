@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T41",
+   [
+    0,
+    1
+   ],
+   {
+    "cl": 50,
+    "ei": 30,
+    "eo": 0,
+    "gg": 120,
+    "nr": 3,
+    "pwb": 260,
+    "rs": "80 60"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the videos: row spacing \"80 60\" from 50 clearance, gauge 120, plate width 260, outer / inner extensions 0 / 30.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t41_help_bolt_rows",
+ "pageErrors": []
+}

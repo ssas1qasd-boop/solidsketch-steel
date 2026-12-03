@@ -47,6 +47,7 @@ object FamWF {
             x.cut(x.aId, f.box(m.h / 2 * 0.7071 - r, 5000.0, -5000.0, 5000.0, -5000.0, 5000.0)); return
         }
         val b = x.b ?: throw IllegalStateException("not built"); val bId = x.bId!!
+        if (FamT41.applies(x) && FamT41.gen(x)) return   // v70 T41: Tekla's Cranked beam (41) for components saved after v70 (web web/v70/t41.js)
         if (k == "mitre") {
             val ma = Joints.mf(x.a, x.profiles); val mb = Joints.mf(b, x.profiles)
             val w0 = ma.c1 - mb.c1; val bb = ma.a dot mb.a; val dd = ma.a dot w0; val ee = mb.a dot w0; val den = (1 - bb * bb).let { if (it == 0.0) 1e-9 else it }

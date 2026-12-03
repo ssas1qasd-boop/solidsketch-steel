@@ -1,0 +1,69 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T41",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "hD1": 250,
+    "hD2": 250,
+    "hL1": 500,
+    "hL2": 500,
+    "hht": 10,
+    "hvt": 10,
+    "nc": 2,
+    "nr": 4,
+    "tol": 2,
+    "tp1": 20,
+    "tp2": 20
+   }
+  ]
+ ],
+ "description": "Video 1 (jD-f8uQjg5c, Mohamed Magdi, \"03I Cranked Beam 41 in Tekla Structures\", Tekla 2026, mm): the column top and the rafter end cut on the knee plane, an end plate on each, bolted; Parts Plate 20, Sec plate 20, Vert / Horiz haunch pl 10 (4:30); Parameters haunch 500 x 250 on the rafter and on the column (13:30); Bolts M16, tolerance 2, Middle / Middle, 4 rows x 2 (10:00). Profiles not legible: IPE450 column to +6500 and IPE450 rafter rising 1:10 here.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6500
+    ],
+    "prof": "IPE450",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6500
+    ],
+    "p2": [
+     10000,
+     0,
+     7500
+    ],
+    "prof": "IPE450"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t41_v1",
+ "pageErrors": []
+}

@@ -3429,6 +3429,78 @@
     "symbol": "green"
    }
   },
+  "t41_v1": {
+   "k": "T41",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6500
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       6500
+      ],
+      "p2": [
+       10000,
+       0,
+       7500
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 16,
+    "tol": 2,
+    "tp1": 20,
+    "tp2": 20,
+    "hvt": 10,
+    "hht": 10,
+    "nr": 4,
+    "nc": 2,
+    "hL1": 500,
+    "hD1": 250,
+    "hL2": 500,
+    "hD2": 250
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    11.19,
+    0,
+    6276.12
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "13:30",
+      "where": "frame bd_jD-f8uQjg5c_13-30.png",
+      "text": "Polygon cannot have less than three points"
+     }
+    ],
+    "expect": [],
+    "symbol": "green",
+    "noWarning": "Status bar: \"Polygon cannot have less than three points -- Material name specified not found in the catalog\" (Tekla's own message from the blank second haunch profile)"
+   }
+  },
   "t50_v1": {
    "k": "T50",
    "members": [

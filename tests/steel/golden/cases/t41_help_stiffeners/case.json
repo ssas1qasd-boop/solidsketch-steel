@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T41",
+   [
+    0,
+    1
+   ],
+   {
+    "bst": 10,
+    "cst": 10,
+    "hD1": 250,
+    "hD2": 250,
+    "hL1": 600,
+    "hL2": 600
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the videos: Column stiffener 10 and Beam stiffener 10 at the haunch tips (the video leaves them blank).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     7000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t41_help_stiffeners",
+ "pageErrors": []
+}
