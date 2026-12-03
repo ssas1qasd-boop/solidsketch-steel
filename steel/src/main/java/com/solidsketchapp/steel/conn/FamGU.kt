@@ -99,6 +99,7 @@ object FamGU {
 
     /** v69 FAM.GU (L15429): squeeze / fork / rod / strips on the general gusset built as 'welded'; the others go to [gu14]. */
     fun gen(x: FamCtx) {
+        if (FamT11.applies(x)) { FamT11.gen(x); return }   // v70 T11: Tekla's Bolted gusset (web/v70/t11.js)
         val kind = x.s("kind"); if (kind !in listOf("squeeze", "fork", "rod", "strips")) return gu14(x)
         val brId = x.b2Id ?: x.bId ?: throw IllegalStateException("not built"); val br = x.b2 ?: x.b!!
         val nb = max(1, jsInt(x.n("nb"))); val l0 = 2 * x.n("e") + (nb - 1) * x.n("pb"); val lap = or(x, "lap", l0)

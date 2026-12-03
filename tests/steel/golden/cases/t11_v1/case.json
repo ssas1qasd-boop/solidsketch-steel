@@ -1,0 +1,67 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1
+   ],
+   {
+    "be11": 45,
+    "bn11": 2,
+    "bo11": 0,
+    "bolt": 20,
+    "bp11": "middle",
+    "bsp11": "50",
+    "le11": 45,
+    "ln11": 3,
+    "lsp11": "100",
+    "tol": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (ypfHxv6esaE, GEAR Channel, \"Use to Bolted gusset -11 in Tekla Structures\"): a channel brace (UPN160 stand-in, the size is not legible) onto the orange column flange (HEA300 stand-in), the gusset welded to the flange; Brace bolts 1 (3:00, 4:30): M20, 7990, tolerance 2.00, Middle 0.00, 2 across at 50, 3 along at 100, edges 45 / 45 (the sixth bolt, row 2 at the brace end, is behind the component symbol at 4:30).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     5800
+    ],
+    "prof": "UPN160"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_v1",
+ "pageErrors": []
+}

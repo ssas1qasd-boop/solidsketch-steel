@@ -1,0 +1,77 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bn211": 1,
+    "ln211": 4,
+    "lsp211": "80"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: two L100*100*10 braces (up and down) on one gusset on the column flange; Brace bolts 2: 1 across x 4 along at 80.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3300
+    ],
+    "p2": [
+     4150,
+     0,
+     6300
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     2700
+    ],
+    "p2": [
+     4150,
+     0,
+     0
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_help_two_braces",
+ "pageErrors": []
+}

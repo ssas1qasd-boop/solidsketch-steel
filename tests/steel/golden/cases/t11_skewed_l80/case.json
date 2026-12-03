@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1
+   ],
+   {
+    "bn11": 1,
+    "bolt": 16,
+    "le11": 35,
+    "lsp11": "70"
+   }
+  ]
+ ],
+ "description": "An L80*80*8 plan brace skewed in plan (3000 x 2500, level), its horizontal leg on the level gusset on the column flange, 1 bolt across (Middle) x 3 along at 70, M16, edge 35.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     3150,
+     2500,
+     3000
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_skewed_l80",
+ "pageErrors": []
+}

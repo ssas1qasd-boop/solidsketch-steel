@@ -681,6 +681,34 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** lengthening a part to the overlap, slotted holes (round holes are cut), the Analysis tab.
 - **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
+## T11 · Bolted gusset (11): one video + Tekla's help page (main session, 2026-12-03; Bracing)
+- **Videos:** `ypfHxv6esaE` (GEAR Channel, "Use to Bolted gusset -11 in Tekla Structures", 6:44): a channel brace onto a column flange, the
+  gusset welded to the flange; Brace bolts 1: M20 7990, tolerance 2.00, Middle 0.00, 2 across at 50, 3 along at 100, edges 45 / 45.
+  Bright Data 720p frames 3:00 4:30 (VIDEO_1.txt; two earlier runs hung, bdframe.js now has a watchdog). Help help_bolted_gusset_2025.txt
+  (det_bracing_bolted_gusset: 1 to 10 braces, the gusset welded or bolted to the main part, the braces bolted to the gusset). Other videos
+  found (KTS Dtpt2FbxrfE, TCBIN parts 1-3, ...) are not read yet; the ✓ rests on video 1 and the help page.
+- **Built** (`web/v70/t11.js`, app `FamT11.kt`, hooked at the top of FamGU.gen): v69's generic gusset kept for old T11s and hollow braces.
+  v70, open-section braces: the gusset in the plane of the brace and the main part's face normal (v69 stFaceToward), welded to that face;
+  each brace cut back so its corner clears the face by the Picture distance; the brace's flat back (the section side with the longest solid
+  contact: an angle's leg, a channel's web) lapped on the gusset; Brace bolts: across (number, spacing, Middle / Top / Bottom with the edge
+  distance, offset) x along (number, spacing, the edge distance to the brace end), staggering types 1 / 2 as v69's bolt groups, Delete by
+  bolt number; the head on the brace side, the grip through the brace wall and the gusset; holes in both. The gusset is the hull of the
+  lap zones (edge distance beyond the brace) and the welded edge on the face (Picture: beyond the brace on the face). Brace 2 (third pick)
+  on the same gusset with Brace bolts 2 (blank = brace 1's values). Keys end in 11. New components get `t11: 1`.
+- **Cases:** t11_std_l100, t11_odd_upn160_beam (from below onto an IPE400), t11_skewed_l80 (skewed in plan, level gusset), t11_v1 (UPN160
+  on HEA300 stand-ins); help page only, not in the videos: t11_help_two_braces, t11_help_staggered_delete, t11_help_position_gusset (Top
+  position with offset, the brace distance, gusset thickness and edge distances). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of
+  the brace end fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t11_standard / t11_odd_profile / t11_skewed / t11_nb3_side / t11_ibrace / t11_web (T11's own
+  open-section cases); t11_beam_rhs (hollow brace) keeps v69's gusset.
+- **Decisions (owner may change, HANDOFF):** (1) only new T11s and only open-section braces (the help's braces are bolted laps; hollow braces
+  need slots / seal plates, not built); (2) the gusset's mid-plane on brace 1's flat back, brace 2 laps the same side; (3) the gusset outline
+  is the hull of the laps and the face edge (Tekla's default triangle-like shape; its corner-angle / edge-length inputs not built); (4) the
+  cases' column turned (rotation Top) so its flange faces the brace, as in the video; (5) the profile sizes are not legible: UPN160 / HEA300.
+- **Not built (recorded):** clip angles / connection plates and the gap to the main part, gusset bolts, seal plates and slotted hollow
+  braces, notches, stiffeners, gusset chamfers / corner angle, more than two braces (Brace bolts 3), the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

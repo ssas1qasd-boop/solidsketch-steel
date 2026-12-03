@@ -33,6 +33,12 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   ScrapingAnt are the backups. Skill folders (`.agents/`, `.claude/skills/`, `skills-lock.json`) are not committed.
 
 ### Decisions taken without the owner
+- **Bracing BLOCKED (no video names them), 2026-12-03:** T5 Simple bolt connection, T10 Welded gusset, T12d Diag brace connection, T19
+  Bracing cross (vsearch 0 named hits each; tests/steel/videos/<code>/vsearch.json). Ttgx / Ttg are covered by R12 C05 / C06.
+- **T11, 2026-12-03:** only new T11s with open-section braces get Tekla's Bolted gusset; hollow braces keep v69's gusset (slots / seal
+  plates not built). The gusset is the hull of the brace laps and the welded face edge (the help's corner angle / edge length not built).
+  The brace laps with its flat back (the longest solid contact: a channel's web, not its flange tips). Brace 2 laps the same side of the
+  gusset. The video's sizes are not legible: UPN160 brace, HEA300 column turned so the flange faces the brace.
 - **T103, 2026-12-03:** the Bolts tab's 170.50 is read as the first bolt's distance from the main part's (column's) centre line
   (`bxc`), the only reading that fits the dialog picture and Tekla's edge warning (beam end at 125 + 10 = 135, bolt 35.5 from it).
 - **T103, 2026-12-03:** Tekla's edge warning at 14:07 names no part; our check (plates only, 1.5 d = 30) finds 31 / 40 / 45.5 and stays
