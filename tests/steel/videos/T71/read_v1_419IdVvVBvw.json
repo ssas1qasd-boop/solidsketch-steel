@@ -1,0 +1,99 @@
+{
+ "url": "https://www.youtube.com/watch?v=419IdVvVBvw",
+ "component": "U.S. Base plate connection (71)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.7-flash",
+  "model_served": "gemini-3.8-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 3855,
+   "candidatesTokenCount": 558,
+   "totalTokenCount": 7350,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 371
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 3484
+    }
+   ],
+   "thoughtsTokenCount": 2937,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "main part",
+     "profile": "W18X60",
+     "t": "00:09",
+     "how": "picked when prompted 'Pick main part'; profile confirmed in properties pane and model label",
+     "sure": true
+    },
+    {
+     "role": "secondary part",
+     "profile": "W16X40",
+     "t": "00:10",
+     "how": "picked when prompted 'Pick secondary part'; profile confirmed in properties pane at start",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "00:14",
+     "end": "00:23",
+     "values": "Default connection settings displayed"
+    },
+    {
+     "tab": "Stiffeners",
+     "start": "00:23",
+     "end": "00:41",
+     "values": "Stiffener arrangement type selected"
+    },
+    {
+     "tab": "Parts",
+     "start": "00:41",
+     "end": "01:00",
+     "values": "Base plate thickness changed to 1 1/2\""
+    }
+   ],
+   "presses": [
+    {
+     "t": "00:38",
+     "button": "Modify"
+    },
+    {
+     "t": "00:52",
+     "button": "Modify"
+    }
+   ],
+   "status_bar": [],
+   "symbol": [
+    {
+     "t": "00:12",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "00:14",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    }
+   ],
+   "units": "inch",
+   "notes": "Component is U.S. Base plate joint (71), connecting a W18X60 column landing on top of a W16X40 beam. User configures web/flange stiffeners under the base plate and increases base plate thickness from 1 1/4\" to 1 1/2\"."
+  }
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ]
+ ]
+}
