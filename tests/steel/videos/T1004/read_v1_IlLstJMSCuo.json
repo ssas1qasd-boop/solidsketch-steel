@@ -1,0 +1,55 @@
+{
+ "url": "https://www.youtube.com/watch?v=IlLstJMSCuo",
+ "component": "Base plate (1004)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 28119,
+   "candidatesTokenCount": 111,
+   "totalTokenCount": 91145,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 27729
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 390
+    }
+   ],
+   "thoughtsTokenCount": 62915,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [],
+   "tabs": [],
+   "presses": [],
+   "status_bar": [],
+   "symbol": [],
+   "units": "mm",
+   "notes": "The component 'Base plate (1004)' is visible in the side pane at 00:18, but it is never applied in this video. The narrator explicitly chooses 'Base plate (1042)' at 00:23 and uses it throughout the demonstration."
+  }
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ],
+  [
+   "gemini-3.7-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ],
+  [
+   "gemini-3.8-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ],
+  [
+   "gemini-3.5-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ]
+ ]
+}

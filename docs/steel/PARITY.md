@@ -428,6 +428,25 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status after the reopen: ✓ (2026-12-03 03:35)** CI 47026143228 on 8418ab4 (T103V1 to the end, model saved, rule B 0 on it),
   docs/steel/parity/t103_v1.png redone (Bright Data 14:07 frame); full suite: baseline only; R13 unchanged (839 / 3701 + 6 NEAR).
 
+## T1014 · Stiffened base plate (1014) (main session, 2026-12-03; Group 2, Base plates)
+- **Videos:** 1 `qaf63qsjFuU` (HEB450, mm: plate 20, web plates 10, flange plates 4 pcs 10, M24 3 x 3 at 300 / 225 with bolt 5 deleted,
+  both stiffener rows 300 high), 2 `GTEllBic1K8` (Gani sk, inch: W12X53, 1" bolts 4 x 2 at 7", edges 2", plate 1/2", web stiffeners 6" x 4"
+  chamfer 2", chair plates 11" x 6"). Bright Data 720p frames (25 for both) + Gemini pass 1 (video 1's read was generic: frames only).
+  VIDEO_1.txt, VIDEO_2.txt.
+- **v69:** T1014 = the BP family's base plate with v69's 'stiff' choice (flange / web / box: plates with a 25 mm end, no chamfer) and the
+  anchor layout by count. v70 (`web/v70/t1014.js`, app `FamBP.bp1014`), only when the new Stiffeners tab type `s14` is set (web / chair /
+  tips; blank keeps v69, so saved 1014s, s8_bp goldens and R13 are unchanged): Bolts 1014 tab = a grid lengthwise `bnx` at `bpx` x widthwise
+  `bny` at `bpy` (spacing lists), the plate = the grid + 2 x edge (`bex` / `bey`); bolts to delete through the shared Bolts option `bdel`.
+  `web`: web stiffeners on the web line out from each flange (`wsh`, `wsw` blank = to the plate end, top outer corner chamfered `wc1` x `wc2`);
+  `chair`: + plates parallel to the flanges at the stiffeners' outer end (`fsb` blank = plate width, `fsh`, both top corners chamfered `fsc`);
+  `tips`: Tekla's flange plates 4 pcs at the flange tips out to the plate end, and the web plates close the H between the flange tips.
+- **Cases** (`tools/golden/cases/t1014.js`): HEA300 web, HEB160 chair, IPE400 turned 30 deg chair (uneven spacings), HEA200 web with the v69
+  anchor layout, HEB300 tips 3 x 3 less bolt 5, t1014_v1, t1014_v2; rule B 0 each.
+- **Not built (recorded):** the horizontal plates (blank sizes in the video), leveling / fitting plates, additional beam, L profiles,
+  extra plates; the anchor rods (hooked rod, nut, washer) stay 1042 / 1004's (C01 / C16) and are not added to 1014 (the bolts stay v69's anchor bolts).
+- **Status: ✓ (2026-12-03 06:40)** CI 47048771907 on 1773b75 (T1014V1 / T1014V2 to the end, models saved, rule B 0 on both),
+  docs/steel/parity/t1014_v1.png, t1014_v2.png; app = web (7 cases); full suite: baseline only; R13 unchanged.
+
 ## T71 · U.S. Base plate connection (71) (main session, 2026-12-03; Group 2, Base plates first)
 - **Videos:** 1 `419IdVvVBvw` (W8X18 column on a W16X40 beam; plate 3/8" x 1'-1 3/4" x 7"), 2 `SbHbYS1mvSA` (Gani sk: W16X50 on W16X40;
   plate 1/2" x 1'-10" x 8", 2 x 4 bolts 5/8", beam stiffeners, stiffeners 3 / 6). Both in inch; Bright Data 720p frames + Gemini pass 1.

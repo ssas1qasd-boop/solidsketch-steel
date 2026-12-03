@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1014",
+   [
+    0
+   ],
+   {
+    "bdel": "5",
+    "bnx": 3,
+    "bny": 3,
+    "bolt": 24,
+    "bpx": 300,
+    "bpy": 225,
+    "fsh": 300,
+    "fst": 10,
+    "s14": "tips",
+    "t": 20,
+    "tol": 4,
+    "wsh": 300,
+    "wst": 10
+   }
+  ]
+ ],
+ "description": "Video 1 (qaf63qsjFuU, \"Stiffened base plate (1014)\", mm): HEB450 column; Parts: plate 20, web plates 10, flange plates 4 pcs 10; Bolts M24, tolerance 4, 3 lengthwise at 300, 3 widthwise at 225, bolt 5 deleted (the one inside the column); Stiffeners: flange plates 4 pcs and web plates, both 300 high (Bright Data 720p frames 1:12-5:34; the edge distances and chamfers are not shown: 50 / 25 defaults).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Middle",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     4000
+    ],
+    "plane": "Middle",
+    "prof": "HEB450",
+    "rAng": 0
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1014_v1",
+ "pageErrors": []
+}

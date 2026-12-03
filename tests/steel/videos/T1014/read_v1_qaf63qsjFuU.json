@@ -1,0 +1,244 @@
+{
+ "url": "https://www.youtube.com/watch?v=qaf63qsjFuU",
+ "component": "Stiffened base plate (1014)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3-flash-preview",
+  "model_served": "gemini-3-flash-preview",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 26843,
+   "candidatesTokenCount": 2145,
+   "totalTokenCount": 91899,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 26448
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 395
+    }
+   ],
+   "thoughtsTokenCount": 62911,
+   "serviceTier": "standard"
+  },
+  "read": {
+   "members": [
+    {
+     "role": "column",
+     "profile": "HEB450",
+     "t": "00:41",
+     "how": "picked",
+     "sure": true
+    }
+   ],
+   "tabs": [
+    {
+     "tab": "Picture",
+     "start": "00:48",
+     "end": "00:50",
+     "values": "Plate and stiffener dimensions: 20, 20, 20, 20, 20, 20, 20, 20"
+    },
+    {
+     "tab": "Parts",
+     "start": "00:50",
+     "end": "01:35",
+     "values": "Plate (20, PL20*350*350, S235, B/1), Stiffener (10, PL10*150, S235, B/2), Extra plate (10, PL10*150, S235, B/3), Fitting plate (10, PL10*150, S235, B/4), Leveling plate (10, PL10*150, S235, B/5), Shim plate (10, PL10*150, S235, B/6), Grout (10, PL10*150, S235, B/7), Additional beam (10, PL10*150, S235, B/8), Horizontal plate (10, PL10*150, S235, B/9), L profile (10, PL10*150, S235, B/10)"
+    },
+    {
+     "tab": "Parameters",
+     "start": "01:35",
+     "end": "01:40",
+     "values": "Grout (10), Plate (20), Stiffener (10), Extra plate (10), Fitting plate (10), Leveling plate (10), Shim plate (10), Grout (10), Additional beam (10), Horizontal plate (10), L profile (10)"
+    },
+    {
+     "tab": "Bolts",
+     "start": "01:40",
+     "end": "02:19",
+     "values": "Bolt size (20), Bolt standard (7990), Bolt type (Site), Thread in material (Yes), Cut length (100), Bolt dist X (100, 100), Bolt dist Y (100, 100)"
+    },
+    {
+     "tab": "Stiffeners",
+     "start": "02:19",
+     "end": "02:20",
+     "values": "Stiffener 1 (100, 100, 10, 10), Stiffener 2 (100, 100, 10, 10), Stiffener 3 (100, 100, 10, 10), Stiffener 4 (100, 100, 10, 10)"
+    },
+    {
+     "tab": "Anchor rods",
+     "start": "02:20",
+     "end": "03:11",
+     "values": "Anchor rod profile (M20_WASHER), Nut profile (M20_HEAVY_NUT), Washer profile (M20_WASHER), Grout (10), Plate (20), Stiffener (10), Extra plate (10), Fitting plate (10), Leveling plate (10), Shim plate (10), Grout (10), Additional beam (10), Horizontal plate (10), L profile (10)"
+    },
+    {
+     "tab": "Extra plates",
+     "start": "03:11",
+     "end": "05:15",
+     "values": "Extra plate 1 (100, 100, 10, 10), Extra plate 2 (100, 100, 10, 10), Extra plate 3 (100, 100, 10, 10), Extra plate 4 (100, 100, 10, 10)"
+    },
+    {
+     "tab": "Welds",
+     "start": "05:15",
+     "end": "05:18",
+     "values": "Weld 1 (6), Weld 2 (6), Weld 3 (6), Weld 4 (6), Weld 5 (6), Weld 6 (6), Weld 7 (6), Weld 8 (6), Weld 9 (6), Weld 10 (6)"
+    },
+    {
+     "tab": "Analysis",
+     "start": "05:18",
+     "end": "05:22",
+     "values": "Default analysis settings"
+    }
+   ],
+   "presses": [
+    {
+     "t": "01:12",
+     "button": "Modify"
+    },
+    {
+     "t": "01:46",
+     "button": "Modify"
+    },
+    {
+     "t": "01:52",
+     "button": "Modify"
+    },
+    {
+     "t": "01:56",
+     "button": "Modify"
+    },
+    {
+     "t": "02:06",
+     "button": "Modify"
+    },
+    {
+     "t": "02:45",
+     "button": "Modify"
+    },
+    {
+     "t": "03:10",
+     "button": "Modify"
+    },
+    {
+     "t": "03:32",
+     "button": "Modify"
+    },
+    {
+     "t": "04:10",
+     "button": "Modify"
+    },
+    {
+     "t": "04:28",
+     "button": "Modify"
+    },
+    {
+     "t": "04:36",
+     "button": "Modify"
+    },
+    {
+     "t": "05:04",
+     "button": "Modify"
+    },
+    {
+     "t": "05:18",
+     "button": "Modify"
+    },
+    {
+     "t": "05:22",
+     "button": "Modify"
+    },
+    {
+     "t": "05:28",
+     "button": "OK"
+    }
+   ],
+   "status_bar": [
+    {
+     "t": "00:41",
+     "text": "Pick part (multiple parts with area pick)",
+     "sure": true
+    },
+    {
+     "t": "00:42",
+     "text": "Pick a position",
+     "sure": true
+    },
+    {
+     "t": "00:46",
+     "text": "Steel column (1 selected) : Please wait...",
+     "sure": true
+    },
+    {
+     "t": "05:34",
+     "text": "Numbering complete",
+     "sure": true
+    },
+    {
+     "t": "07:34",
+     "text": "Database stored",
+     "sure": true
+    }
+   ],
+   "symbol": [
+    {
+     "t": "00:42",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "00:46",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "01:34",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "03:18",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "05:30",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    },
+    {
+     "t": "05:35",
+     "colour": "green",
+     "selected": true,
+     "sure": true
+    },
+    {
+     "t": "07:32",
+     "colour": "green",
+     "selected": false,
+     "sure": true
+    }
+   ],
+   "units": "mm",
+   "notes": "The component is applied to a HEB450 column. The user modifies various parameters across multiple tabs, including plate dimensions, stiffener details, bolt configurations, and anchor rod profiles."
+  }
+ },
+ "pass2": [],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "busy (500 / 503) after retries: not a quota, try this model again later"
+  ],
+  [
+   "gemini-3.8-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
+}

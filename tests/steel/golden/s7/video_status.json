@@ -125,6 +125,130 @@
     "noWarning": "Tekla shows no warning after the Modify at 02:44 / OK at 02:58."
    }
   },
+  "t1014_v2": {
+   "k": "T1014",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "BI306.3-8.76-253.9-14.6",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       4000
+      ],
+      "rAng": 0,
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "s14": "chair",
+    "t": 12.7,
+    "bolt": 24,
+    "tol": 7.9375,
+    "bnx": 4,
+    "bpx": 177.8,
+    "bny": 2,
+    "bpy": 177.8,
+    "bex": 50.8,
+    "bey": 50.8,
+    "wst": 6.35,
+    "wsh": 152.4,
+    "wsw": 101.6,
+    "wc1": 50.8,
+    "wc2": 50.8,
+    "fst": 6.35,
+    "fsb": 279.4,
+    "fsh": 152.4,
+    "fsc": 50.8
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    0
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "11:40",
+      "where": "frame bd_GTEllBic1K8_11-40.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (2:09, 5:00, 6:58, 11:40)",
+    "noWarning": "No warning in the frames"
+   }
+  },
+  "t1014_v1": {
+   "k": "T1014",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEB450",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       4000
+      ],
+      "rAng": 0,
+      "plane": "Middle",
+      "depth": "Middle"
+     }
+    ]
+   ],
+   "q": {
+    "s14": "tips",
+    "t": 20,
+    "bolt": 24,
+    "tol": 4,
+    "bnx": 3,
+    "bpx": 300,
+    "bny": 3,
+    "bpy": 225,
+    "bdel": "5",
+    "wst": 10,
+    "wsh": 300,
+    "fst": 10,
+    "fsh": 300
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    0,
+    0
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "05:34",
+      "where": "frame bd_qaf63qsjFuU_5-34.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (4:36)",
+    "noWarning": "No warning in the frames"
+   }
+  },
   "t103_v1": {
    "k": "T103",
    "members": [

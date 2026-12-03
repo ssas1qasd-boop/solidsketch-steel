@@ -1,0 +1,12 @@
+T1014 · Stiffened base plate (1014) · video 1
+URL: https://www.youtube.com/watch?v=qaf63qsjFuU (mm)
+Read: Gemini pass 1 (read_v1_qaf63qsjFuU.json: unreliable, the same generic values in every tab) + Bright Data 720p frames 1:12 1:52 2:19
+2:45 3:32 4:36 5:22 5:34 (frames/bd_qaf63qsjFuU_*.png: the ones kept), read by Claude.
+Member: HEB450 column ("Pick part", 0:41), "Pick a position" (0:42).
+Parts (5:22): Plate 20 (PL, S235, PLATE); Web plates 10; Flange plates 4 pcs 10.
+Bolts (4:36): 24, Default, tolerance 4.00, thread in material Yes, Site, slotted; lengthwise 3 at 300, widthwise 3 at 225; Delete 5 (the centre bolt).
+Stiffeners (2:19): row 1 (flange plates 4 pcs) 300 high, row 2 (web plates) 300 high; the other values blank (defaults).
+3D (2:19, 4:36, 5:34): plates at the flange tips out to the plate end, and plates parallel to the web closing the H between the flange
+tips (chamfered top corners); 8 hooked rods. Symbol green (4:36). No warning.
+Result (t1014_v1): plate 20 x 750 x 550 (the edges are not shown: 50 default); 8 anchors M24 (3 x 3, bolt 5 deleted); flange plates 4 pcs
+10 x 75 x 300; web plates 10 x 419 x 300; rule B 0.
