@@ -163,7 +163,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
   Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
   YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
-- **T41 (in progress, Group 3):** Cranked beam (41), two videos (jD-f8uQjg5c, peuBZNhdPec), no help page read (`web/v70/t41.js`,
+- **T41 ✓** (PR #34, Group 3): Cranked beam (41), two videos (jD-f8uQjg5c, peuBZNhdPec), no help page read (`web/v70/t41.js`,
   `FamT41.kt`). Decisions made here (owner may change): (1) only new T41s (`t41: 1`) on two I members whose webs lie in the knee's plane;
   others keep v69's mitre. (2) The knee plane is v69's bisector; Plate t on the main part (first pick), Sec plate t on the secondary.
   (3) Parts b is the plate length along the knee and h its width (video 2: 2'-0" x 8"; a 2'-0" width would be wider than both members),
