@@ -249,6 +249,141 @@
     "noWarning": "No warning in the frames"
    }
   },
+  "t102_v1": {
+   "k": "T102",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6500
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE360",
+      "p1": [
+       0,
+       0,
+       5000
+      ],
+      "p2": [
+       10000,
+       0,
+       6000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 16,
+    "tol": 2,
+    "ept": 20,
+    "ext1": 100,
+    "ext2": 100,
+    "cst": 15,
+    "cpt": 10,
+    "nu": 3
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    8.96,
+    0,
+    4820.89
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "8:00",
+      "where": "frame bd_wBX6BCwW9bo_8-00.png",
+      "text": "Stiffener must lie within flanges of Beam"
+     }
+    ],
+    "expect": [],
+    "symbol": "green",
+    "noWarning": "Status bar 5:30 / 8:00: \"Stiffener must lie within flanges of Beam\" (Tekla's own message for its Morris / rib stiffeners at 0)"
+   }
+  },
+  "t102_v2": {
+   "k": "T102",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "IPE450",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "RAFTER",
+     {
+      "prof": "IPE400",
+      "p1": [
+       0,
+       0,
+       6000
+      ],
+      "p2": [
+       10000,
+       0,
+       7000
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 16,
+    "grade": "8.8",
+    "ext2": 50,
+    "cst": 15,
+    "cpt": 10,
+    "du": 75,
+    "nu": 5
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    9.95,
+    0,
+    5800.99
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "5:30",
+      "where": "frame bd_yIbbC1_Eiuc_5-30.png",
+      "text": "Outdated component was updated to match the current component definition."
+     }
+    ],
+    "expect": [],
+    "symbol": "green",
+    "noWarning": "Status bar: \"Outdated component was updated to match the current component definition.\" (an information line)"
+   }
+  },
   "t103_v1": {
    "k": "T103",
    "members": [

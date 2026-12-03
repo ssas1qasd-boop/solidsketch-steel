@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {
+    "bg": 120,
+    "dl": 60,
+    "du": 160,
+    "hH2": 360,
+    "nl": 3,
+    "nu": 2,
+    "sl": "80 80",
+    "su": "100"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video (its bolt dimensions are blank): rafter group 2 rows at 100 from 160 under the plate top, haunch group 3 rows 80 / 80 from 60 over the plate bottom, gauge 120.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_help_bolt_groups",
+ "pageErrors": []
+}

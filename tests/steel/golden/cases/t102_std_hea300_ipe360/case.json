@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "HEA300 column ending at the eaves (+6000), IPE360 rafter rising 500 over 10 m, Eaves haunch (102) with the v70 defaults: end plate 20, 100 above the rafter and 100 under the haunch, the haunch cut from the rafter profile (span / 20, rafter h), cap plate 10, compression stiffener 15, 3 + 2 bolt rows M16 at gauge 100.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_std_hea300_ipe360",
+ "pageErrors": []
+}

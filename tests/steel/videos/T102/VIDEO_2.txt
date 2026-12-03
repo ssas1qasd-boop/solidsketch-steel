@@ -1,0 +1,11 @@
+T102 · Eaves haunch (102) · video 2
+URL: https://www.youtube.com/watch?v=yIbbC1_Eiuc (Mohamed Hamada, "CH2_4 Column Connections With Rafter (Eaves Haunch 102)", 8:22, mm)
+Read: Bright Data 720p frames 1:00 2:30 4:00 5:30 7:30 (TIMES ledger 16:39). No Gemini.
+Members: a building model; the column (red) ending at the eaves under a cap plate (4:00), the rafter (green) into its flange, the haunch
+(grey) under the rafter, the compression stiffener across the column at the haunch flange (5:30, 7:30). Profiles not legible.
+Here: IPE450 column to +6000, IPE400 rafter rising 1:10.
+Picture (1:00): 50 under the haunch; top blank. Parts (2:30): End plate blank, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10.
+Vertic/rafter (4:00, 5:30): bolt 16, 8.8XOX, Site, Slotted / Parallel; 75 from the plate top, 75 at the bottom; a "5 | 175" pair on the
+right not decoded (read as 5 rows; spacing 90 here); the 3D shows 5 rows on the rafter.
+Status bar: "Outdated component was updated to match the current component definition." (information).
+Result (t102_v2): END PLATE PL20, cap plate PL10, 2 compression stiffeners PL15, 10 + 4 M16.

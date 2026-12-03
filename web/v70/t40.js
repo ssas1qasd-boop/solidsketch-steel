@@ -69,7 +69,8 @@
       const sOff = (V3(r0).clone().sub(V3([top[0], top[1], 0]))).dot(F.h); const zTop = s => r0[2] + (s - sOff) * tanp + (rs.depth === 'Front' ? rhv : rs.depth === 'Middle' ? rhv / 2 : 0), zBot = s => zTop(s) - rhv;
             // the end plate and the haunch (from the haunch profile, blank: the rafter's)
       const tp = num(q.ept, 20) * U, sf = ch / 2, se = sf + tp, e1 = num(q.ext1, 10) * U, e2 = num(q.ext2, 15) * U, pw = num(q.epb, rb / U + 20) * U;
-      const hp = (!blank(q.hprof) && stProf(String(q.hprof).trim())) || rp, hw = hp.tw || rp.tw || 9, hf = hp.tf || rp.tf || 13, hb = (hp.b || rp.b || 180) * U;
+      const hp = (!blank(q.hprof) && stProf(String(q.hprof).trim())) || rp, hpl = blank(q.hprof) && num(q.hvt, 0) > 0;   // v70 T102: vertical / horizontal haunch plates
+      const hw = hpl ? num(q.hvt, 0) : hp.tw || rp.tw || 9, hf = hpl ? num(q.hht, hp.tf || rp.tf || 13) : hp.tf || rp.tf || 13, hb = (hp.b || rp.b || 180) * U;
       const H2 = num(q.hH2, rp.h || 400) * U, L2 = num(q.hL2, Math.round((S.stGen ? S.stGen.span : 20000) / 20)) * U, hx = se + L2;
       if (!(H2 > 0 && L2 > 0)) return null;
       const zb0 = zBot(se), m = (zBot(hx) - (zb0 - H2)) / (hx - se), hfv = hf * U * Math.sqrt(1 + m * m), xi = se + (H2 - hfv) * (hx - se) / H2;
@@ -118,5 +119,6 @@
       if (nbs) weld('Beam stiffeners', a5, nbs * 2 * ((rh - 2 * rtf) + (rb - rtw) / 2) / U);
       return X.out || true;
     };
+    window.v70Gen40 = gen40;   // T102 (Eaves haunch) runs on this generator with its own dialog (web/v70/t102.js)
     FAM.HA = X => { if (X.c && X.c.type === 'T40' && X.c.q && +X.c.q.t40 === 1 && X.B) { const r = gen40(X); if (r !== null) return r === true ? undefined : r; } return ha40(X); };
   }

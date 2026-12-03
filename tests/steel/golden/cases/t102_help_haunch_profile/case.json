@@ -1,0 +1,60 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T102",
+   [
+    0,
+    1
+   ],
+   {
+    "hH2": 260,
+    "hL2": 1200,
+    "hprof": "IPE240"
+   }
+  ]
+ ],
+ "description": "Dialog only, not in the video: Haunch Profile IPE240 (the video leaves it blank).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     10000,
+     0,
+     6500
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  }
+ ],
+ "name": "t102_help_haunch_profile",
+ "pageErrors": []
+}
