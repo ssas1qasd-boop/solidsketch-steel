@@ -29,9 +29,9 @@ module.exports = [
   },
   {
     name: 't102_v2', videoFaithful: true,
-    description: 'Video 2 (yIbbC1_Eiuc, Mohamed Hamada, "CH2_4 Column Connections With Rafter (Eaves Haunch 102)", 8:22, mm): the column ending at the eaves under a cap plate (4:00), the rafter into its flange, the haunch under the rafter, the compression stiffener across the column at the haunch flange; Picture 50 under the haunch, top blank (1:00); Parts End plate blank, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10 (2:30); Vertic/rafter bolts 16, 8.8XOX, 75 from the plate top, 5 rows in the 3D (the "5 / 175" boxes not decoded: 90 here) (4:00, 5:30). Profiles not legible: IPE450 column to +6000, IPE400 rafter rising 1:10 here.',
+    description: 'Video 2 (yIbbC1_Eiuc, Mohamed Hamada, "CH2_4 Column Connections With Rafter (Eaves Haunch 102)", 8:22, mm): the column ending at the eaves under a cap plate (4:00), the rafter into its flange, the haunch under the rafter, the compression stiffener across the column at the haunch flange; Picture 50 under the haunch, top blank (1:00); Parts End plate blank, Comp stiffener 15, Morris 0, Rib 0, Cap plate 10 (2:30); Vertic/rafter bolts 16, 8.8XOX, 75 from the plate top, 5 rows at 175 (the count / spacing boxes, as T106 video 1: "5 | 100" with 5 bolts on its 3D) (4:00, 5:30). Profiles not legible: IPE450 column to +6000, IPE400 rafter rising 1:10 here.',
     videoStatus: { tekla: [{ t: '5:30', where: 'frame bd_yIbbC1_Eiuc_5-30.png', text: 'Outdated component was updated to match the current component definition.' }], expect: [], symbol: 'green', noWarning: 'Status bar: "Outdated component was updated to match the current component definition." (an information line)' },
     members: [COL('IPE450', 6000), RAF('IPE400', [0, 0, 6000], [10000, 0, 7000])],
-    conns: [['T102', [0, 1], { bolt: 16, grade: '8.8', ext2: 50, cst: 15, cpt: 10, du: 75, nu: 5 }]],
+    conns: [['T102', [0, 1], { bolt: 16, grade: '8.8', ext2: 50, cst: 15, cpt: 10, du: 75, nu: 5, su: '175' }]],
   },
 ];
