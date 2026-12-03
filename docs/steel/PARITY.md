@@ -466,7 +466,9 @@ goldens, the report). Never sit idle waiting for CI.
   end plate 20 as v69; (4) bolt defaults 2 x 2 M20 (50 from the joint, 70 along, 100 across, 40 edges); (5) tube size not legible:
   SHS400x400x12.5; (6) one video + the help page.
 - **Not built (recorded):** end plate chamfers, bolt staggering, slotted holes, the Analysis tab.
-- **Status:** app = web green; full suite next.
+- **Emulator:** run 1 (46b1bcf) failed to tap the End plates shape, run 2 (edaf6c5) found no field `epx`: a tab without a picture draws no dims, so
+  the End plates fields moved into a group (5c41dfa). Run 3 47191259198 on 5c41dfa: T6V1RecordingTest to the end (rc 0), parity: round end plates.
+- **Status:** ✓ (PR #38): full suite on 46b1bcf, CI 47191259198, docs/steel/parity/t6_v1.png.
 
 ## T26 / T45 / T53 · Muffe (26), Box girder splice (45), Diagonal splice (53): BLOCKED (main session, 2026-12-03; Splices)
 - **Videos:** none. vsearch (tests/steel/videos/T26|T45|T53/vsearch.json) over YouTube, bilibili and Tekla's site with the English, German

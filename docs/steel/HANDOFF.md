@@ -171,6 +171,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T130 BLOCKED** (2026-12-03): Moment connection (130): no video names it. vsearch 14 named / 99 hits; frames checked: HMGdFGEr_I8 (Shear & Moment Part 4, the dialog title cut off: a 134 / 181 lead), oxE8X925l9A (US "1 Sided Beam to Column Flg MC" macro), lH9ObJAzCLk (hand-modelled AISC drawing exercise). Moved to the end of the HA list; next T134.
 - **T106 ✓** (PR #36, 2026-12-03): Apex haunch (106), two videos; emulator CI 47169751618 green (rerun after the corrupt system image), t106_v1.png. Next: T134, then the Splices (T6 first).
 - **T134 ✓** (PR #37, 2026-12-03): Bolted moment connection (134), one video + help page; emulator CI 47178017954 green, t134_v1.png. Next: the Splices (T6, T14j built in a worktree).
+- **T6 ✓** (PR #38, 2026-12-03): Tube splice (6), one video + help page; emulator CI 47191259198 green (third run, after the End plates dialog fix), t6_v1.png. Next: T14j / T33t / T42 / T77 in one PR, then T124.
 - **T6, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) only new T6s (`t6: 1`). (2) Connection plate cut (rectangular) and
   end plate cut on by default: Tekla's help lists "does not create a cut" / "not cut" as the AutoDefaults defaults, which would leave the plate
   inside the tube walls and the end plate. (3) Splice / connection plates 10, end plate 20 (v69). (4) Bolt defaults 2 x 2 M20 (50 from the
