@@ -560,7 +560,7 @@ goldens, the report). Never sit idle waiting for CI.
   Tekla's not legible; (3) stiffeners 2 follow stiffeners 1 when blank; (4) the pipe not legible: CHS168.3x8; (5) one video + the help page.
 - **Not built (recorded):** ring plates (2025 help; not in the 2021 dialog of the video), plate type, overlap, additional components, the
   Analysis tab.
-- **Status:** app = web green; full suite next.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T125 · Moose splice (125): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `Y8xp-cYg0AI` (Gani sk, "Tekla 2021 Tutorial 20 | Connection with Example", 6:46, mm): a column splice; Picture clearance
@@ -588,7 +588,7 @@ goldens, the report). Never sit idle waiting for CI.
   at 100; (4) tab plate height blank = the bolts + the edges; (5) the column not legible: IPE400; (6) the drilled weld access hole as a
   half-slot to the column end + the drilled circle.
 - **Not built (recorded):** slotted holes, the Analysis tab, the cope's corner chamfer seen on the drawing.
-- **Status:** app = web green; full suite next.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T126 · Turnbuckle connection (126): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `3CgJ6LdlP0w` (HANNA TV1, "TEKLA TURNBUCKLE", 8:17, mm): a diagonal bracing rod with a turnbuckle; Picture: length 300,
@@ -607,7 +607,7 @@ goldens, the report). Never sit idle waiting for CI.
   (3) the opening runs through the sleeve (the open-frame turnbuckle of the 3D view); (4) the sleeve threaded on the thread zone (contact),
   else 1 mm clear; (5) the rod not legible: D20.
 - **Not built (recorded):** the turnbuckle as a custom component (Parts "Create as"); RH / LH as rod attributes (stored on the component).
-- **Status:** app = web green; full suite next.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T137 · Column site weld splice (137): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `AKEsGHn1eR0` (MJQ Machinery, "How To Create RHS Column With Splice(137) Connection", 7:15, mm, Tekla 2021): RHS250*150*8
@@ -634,7 +634,7 @@ goldens, the report). Never sit idle waiting for CI.
   clearance 10, 3 M20 at 70 with edges 40; (3) the gussets in line with the side walls; (4) diaphragms, backing and support plates are made
   only when their thickness is set (Tekla's defaults not shown); (5) the video's bolt size and spacing are not legible: the defaults.
 - **Not built (recorded):** Loose parts (stored only), slotted holes, the Analysis tab.
-- **Status:** app = web green; full suite next.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T152 · 2L Splice (152): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `jAMouaT2uWk` (Tritio Darma, "Component 2L Splice (152) dan 2L Splice (63)", 13:42, mm, Tekla 2021): Picture 50 between the
@@ -656,7 +656,7 @@ goldens, the report). Never sit idle waiting for CI.
   video's 100 on a 500 beam leaves 300 for 5 rows at 60); (3) the bolts across the gap on the secondary rows; (4) no angle welds (the help's
   "welded" read as the flange plates); (5) the beam size is not legible: IPE500.
 - **Not built (recorded):** bevel / connection fittings and the angle orientation to the symbol (stored), slotted holes, the Analysis tab.
-- **Status:** app = web green; full suite next.
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T176 · Parallel L profiles (176): one video + Tekla's help page (main session, 2026-12-03; Splices)
 - **Videos:** `Yi8AR6gH-3A` (Gani sk, "Tekla Structures Tutorial 54 | How to Create Parallel L profiles Connection", 12:26, inch): two angles
@@ -679,7 +679,7 @@ goldens, the report). Never sit idle waiting for CI.
   part that ends short of the overlap is not lengthened; (3) "upper part of the L" read as the main angle's vertical leg (its section's eh
   leg); (4) rows measured from the main angle's toe, columns from the secondary end; (5) the angle size is not legible: L200*200*16.
 - **Not built (recorded):** lengthening a part to the overlap, slotted holes (round holes are cut), the Analysis tab.
-- **Status:** app = web green; full suite and emulator run with T124 / T125 / T126 / T137 / T152 (one PR).
+- **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
