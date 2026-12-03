@@ -87,6 +87,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T187 ✓** (PR #19): Column with stiffeners S (187) = Tekla's 186 with the shaped tab.
 - **T147 ✓** (PR #20): Welded to top flange (147): the ST tab up to the main top flange, chamfered (c147).
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
+- **T71 ✓** (PR #23, Group 2 Base plates first): U.S. Base plate connection (71), two videos; column on a beam (new generator `web/v70/t71.js`, `FamT71.kt`). Next: T1004, then T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T103 ✓** (PR #21, Group 2 first): Shear plate (103): one video, no help page; plate between the beam flanges less the clearances, first bolt from the column centre line. Next: Group 2 Base plates in catalog order.
 - **Group 2 screening (2026-12-03 02:20, vsearch: YouTube + Bilibili + tekla.com, no Scrape.do key here):** with a video naming the
   component: T71 (1), T1014 (5), T1047 (3), T1068 (1), T151 (1), T190 (1), T30 (3), T37 (1), T39 (6), T60 (1); T1004 / T1042 from their R13

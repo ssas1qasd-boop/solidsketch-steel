@@ -441,6 +441,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Cases** (`tools/golden/cases/t71.js`): standard IPE400 / HEA200, odd HEA300 / HEB160 with stiffeners 3 6, column turned, beam skewed
   20 deg, t71_v1, t71_v2; rule B 0 each (the default 15 chamfer cut into IPE400's 21 root radius: chamfer = max(chamfer, r + 0.5)).
 - **Not built (recorded):** stiffeners 1, 2, 4, 5, 7, 8 (no video shows them), Parameters / General / Design tabs (no values in the videos).
+- **Status: ✓ (2026-12-03 04:45)** PR #23: CI 47034878330 on 2f1f819 (T71V1 / T71V2 to the end, models saved, rule B 0 on both),
+  docs/steel/parity/t71_v1.png, t71_v2.png; app = web (6 cases); full suite: baseline only; R13 unchanged.
 
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only
