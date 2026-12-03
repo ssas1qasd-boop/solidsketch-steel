@@ -1,0 +1,300 @@
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kfm.en(PG:15)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at joy.en(PG:3)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at fto.j(PG:9)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at jow.a(PG:13)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at jos.w(PG:141)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at jos.y(PG:7)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at jos.c(PG:49)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:128)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-03 13:29:26.756  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-03 13:29:27.439  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+12-03 13:29:27.443  1448  1448 E InputContextChangeTracker: InputContextChangeTracker.getSubSurroundText():1316 Invalid sub surrounding text: contentLength=1, subStringInContent=[0, 1], selectionInContent=[2, 2]
+12-03 13:29:27.447  1448  1448 E InputContextChangeTracker: InputContextChangeTracker.getSubSurroundText():1316 Invalid sub surrounding text: contentLength=1, subStringInContent=[1, 1], selectionInContent=[2, 2]
+12-03 13:29:27.460  1448  1448 E InputContextChangeTracker: InputContextChangeTracker.getSubSurroundText():1316 Invalid sub surrounding text: contentLength=1, subStringInContent=[1, 1], selectionInContent=[2, 2]
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 158323 nanoseconds delay) for pxi@5e8147b[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@c306298]]]
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kef.e(PG:15)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kfm.A(PG:21)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at joy.A(PG:3)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at fto.g(PG:9)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at jov.a(PG:3)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at joy.I(PG:49)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:59)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-03 13:29:27.610  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 5 milliseconds, 434500 nanoseconds delay) for pxi@1d97d57[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@6151044]]]
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kfm.en(PG:15)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at joy.en(PG:3)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at fto.j(PG:9)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at jow.a(PG:13)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at jos.w(PG:141)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at jos.y(PG:7)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at jos.c(PG:49)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at jos.m(PG:128)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at dia.l(PG:1268)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInputView(PG:364)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3396)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-03 13:29:27.720  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-03 13:29:27.822  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.solidsketchapp.steel>
+12-03 13:29:28.671  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 17 milliseconds, 199912 nanoseconds delay) for pxi@b7cdad4[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@2cdf47d]]]
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kef.i(PG:7)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kef.h(PG:40)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kef.d(PG:38)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at kfm.onStartInput(PG:473)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3390)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.restartInput(InputMethodService.java:875)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:890)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-03 13:29:29.564  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-03 13:29:29.564  1448  1448 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+12-03 13:29:31.381  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1773 Failed to get the input connection call's result.
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 399092 nanoseconds delay) for pxi@2737b94[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], fch@34ae63d]]]
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at pug.get(PG:52)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kbd.g(PG:9)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kbd.f(PG:20)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kbd.t(PG:27)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kef.e(PG:15)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kfm.A(PG:21)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at joy.A(PG:3)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at jhz.g(PG:17)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at jov.a(PG:3)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at joy.af(PG:15)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at joy.I(PG:49)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at jos.k(PG:30)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at dia.q(PG:11)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kfm.onFinishInputView(PG:75)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.finishViews(InputMethodService.java:3245)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.hideWindow(InputMethodService.java:3284)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInput(InputMethodService.java:967)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at kfl.hideSoftInput(PG:67)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.hideSoftInputWithToken(InputMethodService.java:927)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:247)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-03 13:29:31.788  1448  1448 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-03 13:29:36.224  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.solidsketchapp.steel>
+12-03 13:29:42.971  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
+12-03 13:29:52.867  1681  1681 E A       : onError
+12-03 13:29:52.867  1681  1681 E A       : com.google.android.apps.gsa.shared.speech.b.l: errorCode: 65561, engine: 2
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:23)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.ci.g.a.f.e(PG:9)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.p.c(PG:102)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.q.run(PG:1)
+12-03 13:29:52.867  1681  1681 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-03 13:29:52.867  1681  1681 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-03 13:29:52.867  1681  1681 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-03 13:29:52.867  1681  1681 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-03 13:29:52.867  1681  1681 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
+12-03 13:29:52.867  1681  1681 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:6)
+12-03 13:29:52.867  1681  1681 E A       : 	... 14 more
+12-03 13:29:52.867  1681  1681 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.i.b(PG:30)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hs(PG:11)
+12-03 13:29:52.867  1681  1681 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:135)
+12-03 13:29:52.867  1681  1681 E A       : 	... 12 more
+12-03 13:29:53.038   577  7310 E SettingsToPropertiesMapper: key=persist.device_config.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
+12-03 13:29:53.038   577  7310 E SettingsToPropertiesMapper: key=persist.device_config.aconfig_flags.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
+12-03 13:29:53.282   577  8294 E GnssPsdsDownloader: No Long-Term PSDS servers were specified in the GnssConfiguration
+12-03 13:30:01.691   577   577 E DeviceConfig: Parsing int failed for location_mode
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:31:37.242  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-03 13:31:39.176  1448  9147 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:31:47.112  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-03 13:31:48.164  3276  3489 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[Taskbar]#32) as ready
+12-03 13:31:48.166  7578  7617 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#13) as ready
+12-03 13:31:49.039  1448  9147 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-03 13:32:04.768  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.solidsketchapp.steel>
+12-03 13:32:09.683  7578  7578 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.solidsketchapp.steel>
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:33:34.155  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-03 13:33:35.194   985  1509 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[StatusBar]#84) as ready
+12-03 13:33:35.194   985  1509 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[StatusBar]#85) as ready
+12-03 13:33:35.836  1448  9147 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: No service published for: ethernet
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+12-03 13:33:44.071  1119  1147 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-03 13:33:45.707  1448  9144 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-03 13:33:51.483  7566  7566 I AndroidRuntime: VM exiting with result code 0.
+12-03 13:33:51.490   577  1116 E ActivityManager: Unable to freeze binder for 7578: -11
+12-03 13:33:54.456   577  2741 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 13:33:54.470   577  2741 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 13:33:54.493   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 13:33:54.510  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 13:33:54.515  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 13:33:54.525   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 13:33:54.617   577  2741 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 13:33:54.698   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 13:33:54.861   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-03 13:33:54.883   577  2741 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 13:33:54.895   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-03 13:33:54.955   577   912 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 13:33:54.984  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 13:33:55.041   577  2741 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 13:33:55.125  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 13:33:55.279  1175  1175 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 13:33:55.280  1175  1175 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-03 13:33:55.615   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 13:33:55.689   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-03 13:33:55.705   577  1139 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-03 13:33:55.732  9596  9596 E cessService0:11: Not starting debugger since process cannot load the jdwp agent.
