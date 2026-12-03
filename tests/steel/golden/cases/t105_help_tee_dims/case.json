@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T105",
+   [
+    0,
+    1
+   ],
+   {
+    "bd105": 40,
+    "fo105": 20,
+    "gp105": 25,
+    "td105": 180,
+    "tf105": 15,
+    "tl105": 260,
+    "tw105": 12
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: tee length 260 and depth 180 entered, tee web 12 / flange 15 extending 20, gusset 25 short of the tee flange, the tee 40 clear of the column.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     6000
+    ],
+    "prof": "CHS139.7x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t105_help_tee_dims",
+ "pageErrors": []
+}

@@ -709,6 +709,29 @@ goldens, the report). Never sit idle waiting for CI.
   braces, notches, stiffeners, gusset chamfers / corner angle, more than two braces (Brace bolts 3), the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T105 · Portal bracing (105): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `_WuIr0fDUX4` (GEAR Channel, "Use to Portal bracing-105 in Tekla Structures", 5:32): CHS braces onto a column, tees on the tube
+  ends bolted 2 x 2 to the gusset; Bolts 1: M20, tolerance 2.00, across 2 at 60 (edges 40), along 2 at 100 (edge 40). Apify Frameskim
+  frames 2:30 4:00 (640 x 360; Bright Data's account answered "customer_suspended", HANDOFF). Help help_portal_bracing_2025.txt (up to 3
+  hollow braces, a gusset plate and tees; the braces in one plane). 11 more named videos in vsearch.json, not read.
+- **Built** (`web/v70/t105.js`, app `FamT105.kt`, hooked at the top of FamGU.gen): v69's tube gusset kept for old T105s and open braces. v70,
+  hollow braces: the gusset welded to the face in the braces' plane (as T11); each brace cut square behind the tee flange (a plate across
+  the end, beyond the brace by an input, welded round it); the tee web (two plates, the help's default with no tee profile) in the gusset
+  plane on the brace axis, lapped on the gusset (tee position left / right) and bolted through both: across (centred, edge distance,
+  number, spacing) x along (edge distance from the web end, number, spacing), staggering; tee length / depth (blank = from the bolts); the
+  web end clear of the main part by an input; the gusset kept short of the tee flange (Picture 1). Brace 2 with Bolts 2. Keys end in 105.
+- **Cases:** t105_std_chs114, t105_odd_rhs150_beam (from below onto an IPE400, the tee on the right), t105_skewed_shs100 (skewed in plan),
+  t105_v1 (CHS139.7x5 on HEA300 stand-ins); help page only, not in the videos: t105_help_two_braces, t105_help_tee_dims (entered tee length
+  / depth, thicknesses, flange overhang, gusset edge, clearance), t105_help_staggered. Rule B 0 on all, app = web (S7T144Test; a 1 mm shift
+  of the tee fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t105_standard / t105_odd_profile / t105_skewed (T105's own hollow cases); the later cases in that
+  file only by body ids (T105 makes more parts; checked: nothing else differs).
+- **Decisions (owner may change, HANDOFF):** (1) only new T105s and only hollow braces (the help's use); (2) the tee as two plates named TEE
+  (the help's default); (3) the tee web centred on the brace axis, the gusset beside it; (4) the sizes are not legible at 640 x 360.
+- **Not built (recorded):** a tee profile (T or a cut I), minimum cut angle, bolt group alignment, gusset positions other than by distances,
+  gusset chamfers, the third brace (Bolts 3), slotted holes, the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

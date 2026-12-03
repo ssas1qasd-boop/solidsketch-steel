@@ -718,6 +718,67 @@
     "noWarning": "No warning in the frames"
    }
   },
+  "t105_v1": {
+   "k": "T105",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "HEA300",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       7000
+      ],
+      "rot": "Top"
+     }
+    ],
+    [
+     "BRACING",
+     {
+      "prof": "CHS139.7x5",
+      "p1": [
+       150,
+       0,
+       3000
+      ],
+      "p2": [
+       4150,
+       0,
+       5800
+      ]
+     }
+    ]
+   ],
+   "q": {
+    "bolt": 20,
+    "tol": 2,
+    "bn105": 2,
+    "bsp105": "60",
+    "be105": 40,
+    "ln105": 2,
+    "lsp105": "100",
+    "le105": 40
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    75,
+    0,
+    3000
+   ],
+   "video": {
+    "tekla": [],
+    "expect": [],
+    "symbol": "green"
+   }
+  },
   "t1068_v1": {
    "k": "T1068",
    "members": [

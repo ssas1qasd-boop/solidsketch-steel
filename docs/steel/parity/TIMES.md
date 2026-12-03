@@ -111,7 +111,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 0.65 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 1.26 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -123,6 +123,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-11-29 12:38 | T27 | sgBzqi2n2Yg | 4:00-6:10 / 10 s / 14 | hd | 0.70 | 0.6560 | 3.2283 | 2026-11-28 - 2026-12-27 |
 | 2026-11-29 12:44 | T27 | osCPGIaVb_Y | 6:20-8:40 / 10 s / 15 | hd | 0.70 | 0.6000 | 3.8284 | 2026-11-28 - 2026-12-27 |
 | 2026-12-03 00:54 | T103 | HOsDhP9gHtg | 12:55-14:07 / 6 s / 13 | hd | 0.75 | 0.6520 | 0.6520 | 2026-12-03 - 2027-01-02 |
+| 2026-12-03 23:45 | T105 | _WuIr0fDUX4 | 2:30-4:00 / 90 s / 2 | hd | 0.63 | 0.6080 | 1.2601 | 2026-12-03 - 2027-01-02 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
@@ -247,3 +248,4 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 22:41 | T11 | ypfHxv6esaE | 2:00 3:30 5:00 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung before any frame and was cancelled at the 20 min limit -->
 | 2026-12-03 23:01 | T11 | Dtpt2FbxrfE | 5:00 10:00 15:00 | hd720 | 0 | (none logged) | - | - |   <!-- the job hung before any frame and was cancelled at the 20 min limit; bdframe.js now has an 8 min watchdog and progress lines -->
 | 2026-12-03 23:24 | T11 | ypfHxv6esaE | 3:00 4:30 | hd720 | 2 | 7.7 | 0.063 | 743.3 |
+| 2026-12-03 23:43 | T105 | _WuIr0fDUX4 | 2:30 4:00 | hd720 | 0 | (none) | - | 743.3 |   <!-- 403 Auth Failed (customer_suspended): the Bright Data account is suspended; frames taken with Apify Frameskim instead -->

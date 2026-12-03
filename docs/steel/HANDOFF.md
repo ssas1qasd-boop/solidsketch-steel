@@ -35,6 +35,14 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 ### Decisions taken without the owner
 - **Bracing BLOCKED (no video names them), 2026-12-03:** T5 Simple bolt connection, T10 Welded gusset, T12d Diag brace connection, T19
   Bracing cross (vsearch 0 named hits each; tests/steel/videos/<code>/vsearch.json). Ttgx / Ttg are covered by R12 C05 / C06.
+- **Bracing BLOCKED (more), 2026-12-04:** T22 Tube crossing, T52 Traction bar, T61 Wrapped cross, T62 Gusseted cross, T67 Std bracing
+  connection, T140 Bent gusset, T196 Bolted gusset (196) (vsearch: no video names them; T196's one hit is the KTS 11 video). T20 Tube
+  gusset is covered by R12 C05 / C06.
+- **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
+  (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
+  only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T105, 2026-12-04:** only new T105s with hollow braces; the tee as two plates named TEE, the web on the brace axis, the gusset beside it
+  (left / right); sizes not legible at 640 x 360 (CHS139.7x5, HEA300, plates 10).
 - **T11, 2026-12-03:** only new T11s with open-section braces get Tekla's Bolted gusset; hollow braces keep v69's gusset (slots / seal
   plates not built). The gusset is the hull of the brace laps and the welded face edge (the help's corner angle / edge length not built).
   The brace laps with its flat back (the longest solid contact: a channel's web, not its flange tips). Brace 2 laps the same side of the

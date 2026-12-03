@@ -1,0 +1,77 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T105",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bn2105": 1,
+    "ln2105": 3,
+    "lsp2105": "70"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: two CHS88.9x4 braces (up and down) on one gusset on the column flange (the braces in one plane); Bolts 2: 1 across x 3 along at 70.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3300
+    ],
+    "p2": [
+     4150,
+     0,
+     6300
+    ],
+    "prof": "CHS88.9x4"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     2700
+    ],
+    "p2": [
+     4150,
+     0,
+     0
+    ],
+    "prof": "CHS88.9x4"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t105_help_two_braces",
+ "pageErrors": []
+}
