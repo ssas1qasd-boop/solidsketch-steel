@@ -1,12 +1,12 @@
-# Emulator UI run 47134441466 (215eaf0)
+# Emulator UI run 47143218803 (3ef390a)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
-- unit tests incl. UI golden (gate before the APK): success
+- unit tests incl. UI golden (gate before the APK): failure
 - build APK + test APK: success
 - emulator tests step: success
-- connectedDebugAndroidTest exit code: 0 (150 s)
-- job time until this step: 760 s = 12.7 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (200 s)
+- job time until this step: 829 s = 13.8 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -20,31 +20,30 @@ Night mode: yes
 [ ] com.android.internal.systemui.navbar.gestural
 ```
 
-JUnit (unit + instrumented): 64 tests, 0 failed
+JUnit (unit + instrumented): 2 tests, 0 failed
 
 | step | ok | ms | message |
 |---|---|---|---|
-| start | ✓ | 1363 |  |
-| steel | ✓ | 2536 |  |
-| grid | ✓ | 4380 |  |
-| orbit | ✓ | 976 |  |
-| pan | ✓ | 1085 |  |
-| zoom | ✓ | 1111 |  |
-| column | ✓ | 1993 |  |
-| properties_apply | ✓ | 4490 |  |
-| beam | ✓ | 2035 |  |
-| properties_modify | ✓ | 3252 |  |
-| catalog | ✓ | 3208 |  |
-| endplate_dialog | ✓ | 2011 |  |
-| endplate_pick | ✓ | 2612 |  |
-| cleat_dialog | ✓ | 5280 |  |
-| save_open | ✓ | 1339 |  |
-| portal_create | ✓ | 13592 |  |
-| portal_modify | ✓ | 18523 |  |
+| start | ✓ | 2017 |  |
+| steel | ✓ | 5686 |  |
+| grid | ✓ | 6276 |  |
+| orbit | ✓ | 1201 |  |
+| pan | ✓ | 1105 |  |
+| zoom | ✓ | 1223 |  |
+| column | ✓ | 2590 |  |
+| properties_apply | ✓ | 5683 |  |
+| beam | ✓ | 2508 |  |
+| properties_modify | ✓ | 4095 |  |
+| catalog | ✓ | 3750 |  |
+| endplate_dialog | ✓ | 2238 |  |
+| endplate_pick | ✓ | 3308 |  |
+| cleat_dialog | ✓ | 5487 |  |
+| save_open | ✓ | 1333 |  |
+| portal_create | ✓ | 19146 |  |
+| portal_modify | ✓ | 25845 |  |
 
 connected.log (end):
 ```
-> Task :app:mergeDebugNativeLibs UP-TO-DATE
 > Task :app:stripDebugDebugSymbols UP-TO-DATE
 > Task :app:validateSigningDebug UP-TO-DATE
 > Task :app:writeDebugAppMetadata UP-TO-DATE
@@ -79,10 +78,11 @@ Starting 2 tests on emulator-5554 - 15
 
 emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
+emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796310670455.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796313310910.json
 
-BUILD SUCCESSFUL in 2m 29s
+BUILD SUCCESSFUL in 3m 19s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
