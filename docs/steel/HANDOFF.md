@@ -127,6 +127,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
 - **T71 ✓** (PR #23, Group 2 Base plates first): U.S. Base plate connection (71), two videos; column on a beam (new generator `web/v70/t71.js`, `FamT71.kt`). Next: T1004, then T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1042** (Group 2 Base plates): Base plate (1042) two-video test; the Bolts tab grid on 1042 / 1004, rods deleted by number (C01 / C16 kept). Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
+- **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
+  Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
+  YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
 - **T1047 help-page options** (PR #27): 9 options built from detail_1047_help ("help page only, not in the videos"), 9 goldens, rule B 0, app = web; R13 unchanged. T1068 help page: detail_1068_help is 404 (9 URLs tried): its extra options come from v69 and the two videos. Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1047 ✓** (Group 2 Base plates): U.S. Base plate (1047), two videos; levelling nut, stiffeners 3 6 7 8 on the 1042 / 1004 path (`web/v70/t1047.js`, `FamBP.stiff47`). Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1042 ✓** (Group 2 Base plates): Base plate (1042), two videos; Tekla's Bolts tab grid on 1042 / 1004 (only when `bnx` is set: R13 untouched), rods deleted by index; video 2 read at 1080p. Next: T1047, T1068, T151, T190, T30, T37, T39, T60.

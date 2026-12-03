@@ -2,59 +2,110 @@
  "component": "T151",
  "names": [
   "Bent plate",
-  "Bent plate (151)"
+  "Bent plate (151)",
+  "Plate bending"
  ],
  "queries": [
-  "tekla Bent plate 151",
-  "tekla component 151 Bent plate"
+  "tekla bent plate 151",
+  "tekla component 151 bent plate",
+  "tekla structures bent plate connection between two plates",
+  "tekla 151 bent plate detail"
  ],
  "scrapedo_credits": 0,
  "log": [
   {
    "source": "youtube",
-   "query": "tekla Bent plate 151",
+   "query": "tekla bent plate 151",
    "status": 200,
-   "hits": 13
+   "hits": 0
   },
   {
    "source": "bilibili",
-   "query": "tekla Bent plate 151",
+   "query": "tekla bent plate 151",
    "status": 200,
    "hits": 20
   },
   {
    "source": "vimeo",
-   "query": "tekla Bent plate 151",
+   "query": "tekla bent plate 151",
    "status": 0,
    "hits": 0
   },
   {
    "source": "tekla",
-   "query": "tekla Bent plate 151",
+   "query": "tekla bent plate 151",
    "status": 200,
    "hits": 1
   },
   {
    "source": "youtube",
-   "query": "tekla component 151 Bent plate",
+   "query": "tekla component 151 bent plate",
    "status": 200,
-   "hits": 13
+   "hits": 0
   },
   {
    "source": "bilibili",
-   "query": "tekla component 151 Bent plate",
+   "query": "tekla component 151 bent plate",
    "status": 200,
    "hits": 20
   },
   {
    "source": "vimeo",
-   "query": "tekla component 151 Bent plate",
+   "query": "tekla component 151 bent plate",
    "status": 0,
    "hits": 0
   },
   {
    "source": "tekla",
-   "query": "tekla component 151 Bent plate",
+   "query": "tekla component 151 bent plate",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla structures bent plate connection between two plates",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla structures bent plate connection between two plates",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla structures bent plate connection between two plates",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla structures bent plate connection between two plates",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla 151 bent plate detail",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla 151 bent plate detail",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla 151 bent plate detail",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla 151 bent plate detail",
    "status": 200,
    "hits": 1
   }
@@ -70,216 +121,25 @@
    "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
    "names_component": true,
    "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla structures bent plate connection between two plates"
    ]
   }
  ],
  "all": [
   {
-   "src": "youtube",
-   "id": "r1aettTpC84",
-   "url": "https://www.youtube.com/watch?v=r1aettTpC84",
-   "title": "How to Create a Conical plate for Steel Silos | Tekla Structures",
-   "by": "Maurice Dimba",
-   "len": "6:21",
-   "desc": "How to Create a Conical plate for Steel Silos | Tekla Structures https://www.civilmax.com/",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "QZvvN0L7eZY",
-   "url": "https://www.youtube.com/watch?v=QZvvN0L7eZY",
-   "title": "Tekla Structures Tutorial 10- Create Different Types of Plates in Tekla Structures",
-   "by": "Gani sk",
-   "len": "10:01",
-   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "NyDCruLjww4",
-   "url": "https://www.youtube.com/watch?v=NyDCruLjww4",
-   "title": "Tekla Structures Tutorial 69 | How to Create Railings Corner Bend in Tekla Structures",
-   "by": "Gani sk",
-   "len": "12:57",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 69 | How to Create ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "nee0fJC15Rc",
-   "url": "https://www.youtube.com/watch?v=nee0fJC15Rc",
-   "title": "Tekla Structures 2019i Lofted Plate",
-   "by": "Tekla Software",
-   "len": "6:48",
-   "desc": "Tekla Structures 2019i introduces a new part type called Lofted Plate. It allows you to model transitions, rolled plates, warped ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "NE8AvquNW-4",
-   "url": "https://www.youtube.com/watch?v=NE8AvquNW-4",
-   "title": "End Plate Connection in Tekla Structures | Column to Beam End Plate Connection in Tekla Structures",
-   "by": "Make Me Engineer",
-   "len": "9:27",
-   "desc": "End Plate Connection in Tekla Structures End Plate (144) Macro in Tekla Structures Drawing Details ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Dcs21UTF2dY",
-   "url": "https://www.youtube.com/watch?v=Dcs21UTF2dY",
-   "title": "How to Mark and Create Holes on Steel Plate in Tekla Structures",
-   "by": "Maurice Dimba",
-   "len": "14:23",
-   "desc": "How to Mark and Create Holes on Steel Plate in Tekla Structures https://www.civilmax.com.",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "mtCa1jqvVuc",
-   "url": "https://www.youtube.com/watch?v=mtCa1jqvVuc",
-   "title": "New Bolting Method in Tekla Structures v2024",
-   "by": "Tekcon Services - Maximize your Tekla investment",
-   "len": "1:48",
-   "desc": "This video demonstrates the new process to model bolts in Tekla Structures Version 2024.",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "rd1cMOJ_jkE",
-   "url": "https://www.youtube.com/watch?v=rd1cMOJ_jkE",
-   "title": "Shear plate connection | column flange to beam connection | fin plate connection | Tekla Structures",
-   "by": "Make Me Engineer",
-   "len": "7:59",
-   "desc": "Getting Started is a series of videos with new Tekla users in mind. The goal is to help answer the common questions you may ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "g6tHKobU3uI",
-   "url": "https://www.youtube.com/watch?v=g6tHKobU3uI",
-   "title": "How to create a Curved rafter Portal frame | Tekla Structures 2017i",
-   "by": "Maurice Dimba",
-   "len": "43:40",
-   "desc": "How to create a Curved rafter Portal frame | Tekla Structures 2017i https://civilmax.com to download the model visit ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Gs2YYm5UvpI",
-   "url": "https://www.youtube.com/watch?v=Gs2YYm5UvpI",
-   "title": "Tekla 2023 Tutorial 6 | How to create Curved Beam in Tekla Structures 2023",
-   "by": "Gani sk",
-   "len": "13:43",
-   "desc": "Hi friends, welcome to Gani Sk YouTube channel, In this video I am going to explain you How to create Curved Beam in Tekla ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "bvJRlXNrbsE",
-   "url": "https://www.youtube.com/watch?v=bvJRlXNrbsE",
-   "title": "Beam-Column shear connection design using IDEA StatiCa",
-   "by": "Design Engineer",
-   "len": "3:41",
-   "desc": "shear connection design Beam-Column shear connection Beam-Column shear connection design using IDEA StatiCa ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Drf4qHTkazA",
-   "url": "https://www.youtube.com/watch?v=Drf4qHTkazA",
-   "title": "How to Design An Overhead Crane? 1 Min for Your to Know 5 Ton Overhead Crane Calculation & Design",
-   "by": "Yuantai Overhead Crane & Gantry Crane Wikipedia",
-   "len": "1:09",
-   "desc": "How to Design An Overhead Crane? 1 Min for Your to Know 5 Ton Overhead Crane Calculation & Design Crane design ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "Y2pb9dEQ3YM",
-   "url": "https://www.youtube.com/watch?v=Y2pb9dEQ3YM",
-   "title": "AutoCAD Mechanical Modeling - Making 3D and 2D Drawings",
-   "by": "Aprenda Engenharia - Learn Engineering",
-   "len": "18:50",
-   "desc": "Easy model of steel structures. Two angles 3\" x 3\" x 1/4\" and a plate 1/2\". I used the commands line, rotate, rotate3d, extrude, ...",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
    "src": "bilibili",
-   "id": "BV1GY4y1n7Rs",
-   "url": "https://www.bilibili.com/video/BV1GY4y1n7Rs",
-   "title": "Arturia Plate 140 又一款音质超好的模拟EMT140的平板混响 华丽丽的声音",
-   "by": "Alex聊混音",
-   "len": "5:8",
-   "desc": "",
+   "id": "BV1PYcvewEK6",
+   "url": "https://www.bilibili.com/video/BV1PYcvewEK6",
+   "title": "Tekla节点插件视频教程-ST410 多段弯头",
+   "by": "Tekla石头哥",
+   "len": "0:57",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1No4y1F7vS",
-   "url": "https://www.bilibili.com/video/BV1No4y1F7vS",
-   "title": "【家用管箱推荐】主打一个扎实！功能简单品质出众 测评 Carvin Vintage16 Combo",
-   "by": "耳海EarsOcean",
-   "len": "5:45",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate"
    ]
   },
   {
@@ -292,34 +152,36 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla 151 bent plate detail"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1PYcvewEK6",
-   "url": "https://www.bilibili.com/video/BV1PYcvewEK6",
-   "title": "Tekla节点插件视频教程-ST410 多段弯头",
+   "id": "BV1wL411H71q",
+   "url": "https://www.bilibili.com/video/BV1wL411H71q",
+   "title": "TEKLA节点插件视频教程-ST811圆管柱撑",
    "by": "Tekla石头哥",
-   "len": "0:57",
+   "len": "5:42",
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151"
+    "tekla bent plate 151",
+    "tekla 151 bent plate detail"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1Pp4y187Xj",
-   "url": "https://www.bilibili.com/video/BV1Pp4y187Xj",
-   "title": "Tekla Grasshopper bent plate 1",
-   "by": "Softy9035693",
-   "len": "1:18",
-   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
-   "names_component": true,
+   "id": "BV1EL411H75Y",
+   "url": "https://www.bilibili.com/video/BV1EL411H75Y",
+   "title": "tekla建模思路讲解",
+   "by": "知牧科技学院学习中心",
+   "len": "11:54",
+   "desc": "",
+   "names_component": false,
    "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151"
    ]
   },
   {
@@ -332,336 +194,55 @@
    "desc": "",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla structures bent plate connection between two plates",
+    "tekla 151 bent plate detail"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1ss4y1Q77f",
-   "url": "https://www.bilibili.com/video/BV1ss4y1Q77f",
-   "title": "板材加工中的径向和圆锥形弯曲 Radial and Conical Bends in Plate Work",
-   "by": "Big_Dipper2",
-   "len": "2:2",
-   "desc": "",
+   "id": "BV1Mo4y1D77Y",
+   "url": "https://www.bilibili.com/video/BV1Mo4y1D77Y",
+   "title": "Tekla节点插件视频教程-ST601等截面边柱",
+   "by": "Tekla石头哥",
+   "len": "20:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla 151 bent plate detail"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1utbfzgEZz",
-   "url": "https://www.bilibili.com/video/BV1utbfzgEZz",
-   "title": "Martina Høbelar x Promixlive studio (159BPM+)",
-   "by": "敲桶小仙女",
-   "len": "60:8",
-   "desc": "https://m.youtube.com/watch?v=GW-IPbuvJ1s\n首播时间: 23/07/25 21:00\n\n感谢观看^ω^希望你们能够喜欢ʕ·͡ˑ·ཻʔ♥︎\n\n╔═╦╗╔╦╗╔═╦═╦╦╦╦╗╔═╗\n║╚╣║║║╚╣╚╣╔╣╔╣║╚╣═╣ bilibili\n╠╗║╚╝║║╠╗║╚╣║║║║║═╣ 敲桶小仙女\n╚═╩══╩═╩═╩═╩╝╚╩═╩═╝",
+   "id": "BV1gQ4y1m7hA",
+   "url": "https://www.bilibili.com/video/BV1gQ4y1m7hA",
+   "title": "7、Tekla底板建模",
+   "by": "Tekla软件",
+   "len": "6:3",
+   "desc": "在本教程中，您将学习如何使用组件为底板建模。当您为模型创建底板时，您还将学习如何修改组件的属性。",
    "names_component": false,
    "queries": [
-    "tekla Bent plate 151"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla 151 bent plate detail"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1Dg4y1H7xT",
-   "url": "https://www.bilibili.com/video/BV1Dg4y1H7xT",
-   "title": "tekla29号端板节点",
-   "by": "tekla文远",
-   "len": "7:19",
-   "desc": "",
-   "names_component": false,
+   "id": "BV1Pp4y187Xj",
+   "url": "https://www.bilibili.com/video/BV1Pp4y187Xj",
+   "title": "Tekla Grasshopper bent plate 1",
+   "by": "Softy9035693",
+   "len": "1:18",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": true,
    "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1z5411g7Yz",
-   "url": "https://www.bilibili.com/video/BV1z5411g7Yz",
-   "title": "重兽测评-BOSS Katana Artist MK2 吉他音箱",
-   "by": "重兽测评",
-   "len": "21:31",
-   "desc": "BOSS Katana 系列的旗舰产品，一款我超级喜欢的音箱。\n\n感谢朋友们的支持，欢迎三连~\n\n拍摄设备：\n声卡：RME UFX+\n软件：Cubase 10 Pro\n拍摄：佳能 M6 Mark II\n收音：Deity V3 Mic Pro\n          Tascam DR-10L\n灯光：爱图仕 120D II",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1N4SrBSEZa",
-   "url": "https://www.bilibili.com/video/BV1N4SrBSEZa",
-   "title": "Tekla钢节点绘制-（4）板的制作",
-   "by": "设计维修保养资料",
-   "len": "10:59",
-   "desc": "通过网盘分享的文件：Tekla Structures 2025\n下载链接: https://pan.baidu.com/s/1LdZw3Z8qS-EpABPPhODiDQ?pwd=2k4g 提取码: 2k4g \n通过网盘分享的文件：tekla2025安装说明.docx\n下载链接: https://pan.baidu.com/s/1QRyODWKjuB7G0C50Z9o5-Q?pwd=2bf8 提取码: 2bf8 \n操作步骤：\n\n1.资源在“百度网盘App”\n\n2.先用手机下载“百度网盘App”并注册\n\n3",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Qt41157wR",
-   "url": "https://www.bilibili.com/video/BV1Qt41157wR",
-   "title": "tekla structures，版本19.0，适合广大想接触钢构的BIM玩家自学。",
-   "by": "浪不羁笑点低",
-   "len": "533:0",
-   "desc": "tekla19.0",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1UAyCBLEDi",
-   "url": "https://www.bilibili.com/video/BV1UAyCBLEDi",
-   "title": "库存",
-   "by": "黄凯提",
-   "len": "1:8",
-   "desc": "9月初弹的。没视频发了发一下吧。",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1gh1az3EzB",
-   "url": "https://www.bilibili.com/video/BV1gh1az3EzB",
-   "title": "1 Clementine",
-   "by": "mozart1314",
-   "len": "2:14",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV11g4y1c7LX",
-   "url": "https://www.bilibili.com/video/BV11g4y1c7LX",
-   "title": "Pensa MK1 Plus Tiger Eye | Demo by Paul Audia",
-   "by": "囚光乐器",
-   "len": "4:23",
-   "desc": "https://youtu.be/wCV0bEHjAOc",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1DM41137fV",
-   "url": "https://www.bilibili.com/video/BV1DM41137fV",
-   "title": "Create concrete lofted slabs in Tekla Structures",
-   "by": "Big_Dipper2",
-   "len": "4:27",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1JK4y1k7hz",
-   "url": "https://www.bilibili.com/video/BV1JK4y1k7hz",
-   "title": "ALANNA ARRINGTON Model 2020",
-   "by": "手扶拖拉夫斯基",
-   "len": "3:10",
-   "desc": "https://youtu.be/KO2cWrnuCMM\nALANNA ARRINGTON Model 2020 - Fashion Channel",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1HMnt6PEbs",
-   "url": "https://www.bilibili.com/video/BV1HMnt6PEbs",
-   "title": "tekla管行架及网架结构讲解",
-   "by": "学习资源大讲堂",
-   "len": "192:53",
-   "desc": "tekla管行架及网架结构讲解",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1K24y1K7iA",
-   "url": "https://www.bilibili.com/video/BV1K24y1K7iA",
-   "title": "Tekla Structures 2019放样板 Lofted Plate",
-   "by": "Big_Dipper2",
-   "len": "6:48",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1NX4y117KY",
-   "url": "https://www.bilibili.com/video/BV1NX4y117KY",
-   "title": "钢筒仓 圆锥形板How to Create a Conical plate for Steel Silos _ Tekla Structures",
-   "by": "Big_Dipper2",
-   "len": "6:22",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151"
-   ]
-  },
-  {
-   "src": "tekla.com",
-   "id": "https://videos.trimble.com/library/categories/tekla",
-   "url": "https://videos.trimble.com/library/categories/tekla",
-   "title": "Webinars",
-   "by": "Tekla",
-   "len": "",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla Bent plate 151",
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "rf0oBDvnNjE",
-   "url": "https://www.youtube.com/watch?v=rf0oBDvnNjE",
-   "title": "How to create End plate 144 connection between column to beam in Tekla",
-   "by": "Gani sk",
-   "len": "14:45",
-   "desc": "For more Tekla videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create End plate (144) ...",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "youtube",
-   "id": "XFqgSmWs3Xk",
-   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
-   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
-   "by": "Gani sk",
-   "len": "13:31",
-   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV17f4y1E7ZT",
-   "url": "https://www.bilibili.com/video/BV17f4y1E7ZT",
-   "title": "【捡单词】Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法【补档】",
-   "by": "KevinChow0412",
-   "len": "1:43",
-   "desc": "https://fanyi.baidu.com/#en/zh/component\n转载自百度翻译（https://fanyi.baidu.com/#en/zh/component），本期视频由UP主“捡单词”制作，我来补档一下。（转载的也能叫补档？）讲的是关于英语单词Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法。（视频有字幕）",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1kG41157bs",
-   "url": "https://www.bilibili.com/video/BV1kG41157bs",
-   "title": "07-节点计算（内置、外挂）",
-   "by": "乘风破浪喽",
-   "len": "14:50",
-   "desc": "",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Ty4y197ce",
-   "url": "https://www.bilibili.com/video/BV1Ty4y197ce",
-   "title": "【英语专四】近义词辨析：component- composition- factor- ingredient（Test 7）",
-   "by": "莹宝贝想睡个好觉",
-   "len": "0:46",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV17b411A7x9",
-   "url": "https://www.bilibili.com/video/BV17b411A7x9",
-   "title": "Conrad Potain MDT 389 Tower Crane by Cranes Etc TV_高清",
-   "by": "账号已注销",
-   "len": "6:54",
-   "desc": "优酷\ncrane etc",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV14a411d7VC",
-   "url": "https://www.bilibili.com/video/BV14a411d7VC",
-   "title": "Functional Principal Component Analysis（fPCA）- Part 1",
-   "by": "bili_7555968",
-   "len": "47:58",
-   "desc": "https://youtu.be/nUTjNis3kq8",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1Vw411K7z9",
-   "url": "https://www.bilibili.com/video/BV1Vw411K7z9",
-   "title": "LATTICE LCMXO2-256HC-4TG100C QFP-100 1432+ electronic component semiconductor",
-   "by": "智锐宏电子",
-   "len": "1:22",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV19M411S7Un",
-   "url": "https://www.bilibili.com/video/BV19M411S7Un",
-   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
-   "by": "智锐宏电子",
-   "len": "1:17",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1iD4y1U7o3",
-   "url": "https://www.bilibili.com/video/BV1iD4y1U7o3",
-   "title": "TEKLA进阶重钢学习",
-   "by": "记录学习生活",
-   "len": "230:50",
-   "desc": "购买所得，免费分享，如有侵权联系即删\n购买所得，免费分享，如有侵权联系即删",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla structures bent plate connection between two plates"
    ]
   },
   {
@@ -674,20 +255,9 @@
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
-   ]
-  },
-  {
-   "src": "bilibili",
-   "id": "BV1TY411E7M6",
-   "url": "https://www.bilibili.com/video/BV1TY411E7M6",
-   "title": "tekla2020工程界面",
-   "by": "solidworks实习",
-   "len": "1:10",
-   "desc": "-",
-   "names_component": false,
-   "queries": [
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla structures bent plate connection between two plates"
    ]
   },
   {
@@ -700,20 +270,193 @@
    "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1WR1iz3E1M",
-   "url": "https://www.bilibili.com/video/BV1WR1iz3E1M",
-   "title": "《Vue》component is属性，props接收，slot name发送，v-slot:接收，插槽作用域",
-   "by": "地狱极乐屠",
-   "len": "58:49",
+   "id": "BV1ss4y1Q77f",
+   "url": "https://www.bilibili.com/video/BV1ss4y1Q77f",
+   "title": "板材加工中的径向和圆锥形弯曲 Radial and Conical Bends in Plate Work",
+   "by": "Big_Dipper2",
+   "len": "2:2",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cux66SE6v",
+   "url": "https://www.bilibili.com/video/BV1cux66SE6v",
+   "title": "TEKLA圆弧板，包板，喇叭板-5元（代售）",
+   "by": "天津市大橙子",
+   "len": "1:51",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qv4y1c75n",
+   "url": "https://www.bilibili.com/video/BV1qv4y1c75n",
+   "title": "Tekla参数化节点展示-固定管托",
+   "by": "夜流年ゆ",
+   "len": "4:33",
+   "desc": "帮别人解答问题，顺便开发的节点哦。",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lw411W7Yx",
+   "url": "https://www.bilibili.com/video/BV1Lw411W7Yx",
+   "title": "Tekla节点插件视频教程-ST101梁柱腹板节点",
+   "by": "Tekla石头哥",
+   "len": "17:37",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1N4SrBSEZa",
+   "url": "https://www.bilibili.com/video/BV1N4SrBSEZa",
+   "title": "Tekla钢节点绘制-（4）板的制作",
+   "by": "设计维修保养资料",
+   "len": "10:59",
+   "desc": "通过网盘分享的文件：Tekla Structures 2025\n下载链接: https://pan.baidu.com/s/1LdZw3Z8qS-EpABPPhODiDQ?pwd=2k4g 提取码: 2k4g \n通过网盘分享的文件：tekla2025安装说明.docx\n下载链接: https://pan.baidu.com/s/1QRyODWKjuB7G0C50Z9o5-Q?pwd=2bf8 提取码: 2bf8 \n操作步骤：\n\n1.资源在“百度网盘App”\n\n2.先用手机下载“百度网盘App”并注册\n\n3",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UAyCBLEDi",
+   "url": "https://www.bilibili.com/video/BV1UAyCBLEDi",
+   "title": "库存",
+   "by": "黄凯提",
+   "len": "1:8",
+   "desc": "9月初弹的。没视频发了发一下吧。",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh411c7FX",
+   "url": "https://www.bilibili.com/video/BV1qh411c7FX",
+   "title": "Tekla Structures 2016中的燃料存储箱创建第-4部分Fuel Storage Tank Part - 4 in Tekla Structure",
+   "by": "Big_Dipper2",
+   "len": "38:46",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1mu4y1t7uU",
+   "url": "https://www.bilibili.com/video/BV1mu4y1t7uU",
+   "title": "Tekla节点插件视频教程-ST008预埋件",
+   "by": "Tekla石头哥",
+   "len": "3:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151",
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Qt41157wR",
+   "url": "https://www.bilibili.com/video/BV1Qt41157wR",
+   "title": "tekla structures，版本19.0，适合广大想接触钢构的BIM玩家自学。",
+   "by": "浪不羁笑点低",
+   "len": "533:0",
+   "desc": "tekla19.0",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sn4y1X7zV",
+   "url": "https://www.bilibili.com/video/BV1sn4y1X7zV",
+   "title": "500块—全球性价比最高单块平台",
+   "by": "VintagePedal",
+   "len": "1:30",
    "desc": "-",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla bent plate 151"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bent plate 151",
+    "tekla component 151 bent plate",
+    "tekla structures bent plate connection between two plates",
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1j7411i7c2",
+   "url": "https://www.bilibili.com/video/BV1j7411i7c2",
+   "title": "E-learning课程35 | 使用Tekla软件的预埋件功能",
+   "by": "Tekla软件",
+   "len": "11:29",
+   "desc": "您将学习有关Tekla Structures中的预埋件、如何将它们放置到模型中以及如何创建自己的预埋件。",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M411S7Un",
+   "url": "https://www.bilibili.com/video/BV19M411S7Un",
+   "title": "FREESCALE MC9S12XEP100CAG LQFP-144 0830+ electronic component Integrated Circuit",
+   "by": "智锐宏电子",
+   "len": "1:17",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Vw411K7z9",
+   "url": "https://www.bilibili.com/video/BV1Vw411K7z9",
+   "title": "LATTICE LCMXO2-256HC-4TG100C QFP-100 1432+ electronic component semiconductor",
+   "by": "智锐宏电子",
+   "len": "1:22",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
    ]
   },
   {
@@ -726,46 +469,503 @@
    "desc": "-",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla component 151 bent plate"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV168411W7NE",
-   "url": "https://www.bilibili.com/video/BV168411W7NE",
-   "title": "Tekla节点插件视频教程-ST106B箱形柱与钢梁连接",
+   "id": "BV1Ty4y197ce",
+   "url": "https://www.bilibili.com/video/BV1Ty4y197ce",
+   "title": "【英语专四】近义词辨析：component- composition- factor- ingredient（Test 7）",
+   "by": "莹宝贝想睡个好觉",
+   "len": "0:46",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14a411d7VC",
+   "url": "https://www.bilibili.com/video/BV14a411d7VC",
+   "title": "Functional Principal Component Analysis（fPCA）- Part 1",
+   "by": "bili_7555968",
+   "len": "47:58",
+   "desc": "https://youtu.be/nUTjNis3kq8",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17f4y1E7ZT",
+   "url": "https://www.bilibili.com/video/BV17f4y1E7ZT",
+   "title": "【捡单词】Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法【补档】",
+   "by": "KevinChow0412",
+   "len": "1:43",
+   "desc": "https://fanyi.baidu.com/#en/zh/component\n转载自百度翻译（https://fanyi.baidu.com/#en/zh/component），本期视频由UP主“捡单词”制作，我来补档一下。（转载的也能叫补档？）讲的是关于英语单词Component“组成部分；成分”的词根“Pound”（不是“镑”的意思），“Pos”（“能力”）和“Pon”的相关词汇和用法。（视频有字幕）",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15h411B7XF",
+   "url": "https://www.bilibili.com/video/BV15h411B7XF",
+   "title": "Tekla节点插件视频教程-ST703变截面梁",
    "by": "Tekla石头哥",
-   "len": "7:38",
+   "len": "5:38",
    "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla component 151 bent plate"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV11L411i7Vf",
-   "url": "https://www.bilibili.com/video/BV11L411i7Vf",
-   "title": "Tekla建模--彩板排版及包边",
-   "by": "SST钢构人",
-   "len": "1:4",
-   "desc": "钢结构详图设计，TEKLA建模好助手",
+   "id": "BV1WX4y1F7UY",
+   "url": "https://www.bilibili.com/video/BV1WX4y1F7UY",
+   "title": "Tekla节点插件视频教程-ST707螺栓节点",
+   "by": "Tekla石头哥",
+   "len": "3:50",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla component 151 bent plate"
    ]
   },
   {
    "src": "bilibili",
-   "id": "BV1LT411Y7JK",
-   "url": "https://www.bilibili.com/video/BV1LT411Y7JK",
-   "title": "laney cub箱头加箱体咋样？电子管音箱真的好吗？",
-   "by": "小白白是在下",
-   "len": "9:46",
-   "desc": "全是废话，没有试听，第一次买电子管音箱，做个分享！",
+   "id": "BV1Fz4y1V7Y2",
+   "url": "https://www.bilibili.com/video/BV1Fz4y1V7Y2",
+   "title": "STM L7905CV TO-220 10+ electronic component Integrated Curcuit #STM #L7905CV",
+   "by": "智锐宏电子",
+   "len": "1:18",
+   "desc": "-",
    "names_component": false,
    "queries": [
-    "tekla component 151 Bent plate"
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Su4y1F7pR",
+   "url": "https://www.bilibili.com/video/BV1Su4y1F7pR",
+   "title": "STM M74HC4052RM13TR SOP-16 9644+ electronic component semiconductor IC",
+   "by": "智锐宏电子",
+   "len": "1:23",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17b411A7x9",
+   "url": "https://www.bilibili.com/video/BV17b411A7x9",
+   "title": "Conrad Potain MDT 389 Tower Crane by Cranes Etc TV_高清",
+   "by": "账号已注销",
+   "len": "6:54",
+   "desc": "优酷\ncrane etc",
+   "names_component": false,
+   "queries": [
+    "tekla component 151 bent plate"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ak4y1879c",
+   "url": "https://www.bilibili.com/video/BV1Ak4y1879c",
+   "title": "水平支撑节点（下）",
+   "by": "tekla文远",
+   "len": "6:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates",
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1294y1m7Em",
+   "url": "https://www.bilibili.com/video/BV1294y1m7Em",
+   "title": "Tekla二次开发插件---管行架建模",
+   "by": "Tekla石头哥",
+   "len": "9:42",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oD4y1m7Ei",
+   "url": "https://www.bilibili.com/video/BV1oD4y1m7Ei",
+   "title": "Citect 2015学习视频（21集）",
+   "by": "自动化小天地",
+   "len": "233:53",
+   "desc": "https://www.schneider-electric.cn/zh/faqs/index?page=content&id=FA322483\n悉雅特2015 视频教程",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gs4y1Q7r3",
+   "url": "https://www.bilibili.com/video/BV1Gs4y1Q7r3",
+   "title": "使用组件创建楼梯_ Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "16:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1q84y1s7ht",
+   "url": "https://www.bilibili.com/video/BV1q84y1s7ht",
+   "title": "Binary-stiffness Compliant Mechanism that Achieves Two Translations",
+   "by": "南极熊3D打印网",
+   "len": "10:43",
+   "desc": "https://youtu.be/ZQ6kHE380xM?\n实现两个自由度的二元刚度兼容机制详细讲解\n\n 实现两个自由度的二元刚度兼容机制3D打印模型数据分享\nhttps://www.nanjixiong.com/thread-159579-1-1.html\n\n《Compliant mechanisms that achieve binary stiffness along multiple degrees of freedom》论文地址：\nhttps://doi.org/10.1177/00219983",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1K4411g7RK",
+   "url": "https://www.bilibili.com/video/BV1K4411g7RK",
+   "title": "Bentley网络讲座：STAAD Foundation Advanced CE V9.2 新特性介绍_标清",
+   "by": "bentley软件爱好者",
+   "len": "41:26",
+   "desc": "Youku",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fU4y1k7F3",
+   "url": "https://www.bilibili.com/video/BV1fU4y1k7F3",
+   "title": "钢结构-同济大学何敏娟",
+   "by": "学无止境时光",
+   "len": "609:7",
+   "desc": "https://www.baidu.com\n感恩视频中的老师们，视频来源于网络，搬运，侵删。本频道会持续分享各类领域的学习课程、软件技能以及各种资料，请持续关注！",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12P411y7Ra",
+   "url": "https://www.bilibili.com/video/BV12P411y7Ra",
+   "title": "02钢筋深化",
+   "by": "Big_Dipper2",
+   "len": "9:47",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1gV41167Kt",
+   "url": "https://www.bilibili.com/video/BV1gV41167Kt",
+   "title": "CSE 519 - Data Science with Steven Skiena from Stony Brook University",
+   "by": "得吾心",
+   "len": "1977:7",
+   "desc": "CSE 519 - Data Science\r\n讲师：Steven Skiena，著名作品The Algorithm Design Manual，作为google面试算法的参考之一\r\n本课程书籍：https://www.springer.com/gp/book/9783319554433#\r\n数据科学是统计，机器学习，数据可视化和数学建模的交叉领域中的一门新兴学科。 本课程旨在通过让学生团体为即将发生的事件建立预测模型，并针对实际结果验证其模型，为数据科学提供入门动手联系。",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sb4y1D7Vc",
+   "url": "https://www.bilibili.com/video/BV1Sb4y1D7Vc",
+   "title": "Microdurability 2020 Keynote lecture: Prof. Barbara Lothenbach",
+   "by": "MicroDurability",
+   "len": "24:44",
+   "desc": "Microdurability pre-conference Webinar 12-13 October 2020\nKeynote lecture: Prof. Barbara Lothenbach, Empa, Switzerland\nTitle: Durability of cementitious materials, Use of thermodynamic models to understand underlying mechanisms",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ET411A7NK",
+   "url": "https://www.bilibili.com/video/BV1ET411A7NK",
+   "title": "Tekla钢结构建模出图之锅炉框架",
+   "by": "泗水好男儿",
+   "len": "0:35",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DX4y1K7ie",
+   "url": "https://www.bilibili.com/video/BV1DX4y1K7ie",
+   "title": "使用Tekla Structural Designer进行钢筋混凝土RC建筑物设计视频教程",
+   "by": "Jeanson-道士哥哥",
+   "len": "93:51",
+   "desc": "课程项目笔记代码下载地址：  http://dwz.date/dSpT \r\n主要内容简介：\r\n本课程将使用Tekla Structural Designer分析和设计钢筋混凝土建筑，出于学习原因，将选择三种类型的平板，梁板和肋板，该课程是针对初学者的，它将涵盖建模，分析和设计，从工程图网格到生成报告和工程图。\r\n\r\n放在最后：  \r\n  这套教程是由我自己翻译的，有个别单词可能理解有误！ 还请大家多多担待，多多理解！希望能帮助到大家更好的学习；",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates",
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13T41187F3",
+   "url": "https://www.bilibili.com/video/BV13T41187F3",
+   "title": "Unfolding of lofted plates - Tekla Structures 2020",
+   "by": "Big_Dipper2",
+   "len": "2:8",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1rZ4y1J7VZ",
+   "url": "https://www.bilibili.com/video/BV1rZ4y1J7VZ",
+   "title": "钢结构tekla建模详图-通廊",
+   "by": "远帆钢结构详图深化",
+   "len": "1:6",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DM41137fV",
+   "url": "https://www.bilibili.com/video/BV1DM41137fV",
+   "title": "Create concrete lofted slabs in Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "4:27",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cs421u749",
+   "url": "https://www.bilibili.com/video/BV1Cs421u749",
+   "title": "屋面系杆的创建（一）",
+   "by": "tekla钢蛋儿",
+   "len": "20:8",
+   "desc": "链接：https://pan.baidu.com/s/1TrH7KLGo0NjSeUH46eUWtg?pwd=ivwv \n提取码：ivwv \n课程配套图纸下载地址",
+   "names_component": false,
+   "queries": [
+    "tekla structures bent plate connection between two plates"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Aq4y1y7tN",
+   "url": "https://www.bilibili.com/video/BV1Aq4y1y7tN",
+   "title": "tekla参数化节点教程-184号节点",
+   "by": "晴天跑路",
+   "len": "6:37",
+   "desc": "欢迎参加tekla技术交流群：371712980。更多精彩内容，赶快加群",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18L411E7u6",
+   "url": "https://www.bilibili.com/video/BV18L411E7u6",
+   "title": "Tekla节点插件视频教程-ST612门撑节点",
+   "by": "Tekla石头哥",
+   "len": "4:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1EF411x7bi",
+   "url": "https://www.bilibili.com/video/BV1EF411x7bi",
+   "title": "深化技巧之【报表中重量、长度统计方法差别】",
+   "by": "果芯数创",
+   "len": "4:37",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zq4y137Hu",
+   "url": "https://www.bilibili.com/video/BV1Zq4y137Hu",
+   "title": "Tekla-编辑多边形板形状",
+   "by": "梦缘97",
+   "len": "0:30",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1At4y1f7J2",
+   "url": "https://www.bilibili.com/video/BV1At4y1f7J2",
+   "title": "knitting chart使用说明01",
+   "by": "七月的豆沙包",
+   "len": "6:12",
+   "desc": "ios系统里面的编织小工具knitting chart简单介绍",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1h341157Nj",
+   "url": "https://www.bilibili.com/video/BV1h341157Nj",
+   "title": "深化技巧之【tekla材料表超出图框】",
+   "by": "果芯数创",
+   "len": "1:32",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qQ4czDEgJ",
+   "url": "https://www.bilibili.com/video/BV1qQ4czDEgJ",
+   "title": "CATIA如何计算重量",
+   "by": "位达模玩",
+   "len": "10:50",
+   "desc": "CATIA如何计算重量？\nCATIA的质量测算是建立在材质上的，具体操作看视频教程。",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UyqgYVE5J",
+   "url": "https://www.bilibili.com/video/BV1UyqgYVE5J",
+   "title": "54 Katapult简介及配置方法",
+   "by": "一起玩儿科技",
+   "len": "1:41",
+   "desc": "Katapult简介及其配置方法",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11h411z7HD",
+   "url": "https://www.bilibili.com/video/BV11h411z7HD",
+   "title": "Tekla多边形板拆分",
+   "by": "梦缘97",
+   "len": "0:29",
+   "desc": "Tekla建模中多边形板的拆分。",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1cp4y1L7K2",
+   "url": "https://www.bilibili.com/video/BV1cp4y1L7K2",
+   "title": "tekla基础操作：查询重量",
+   "by": "tekla文远",
+   "len": "1:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1PadLYYEFQ",
+   "url": "https://www.bilibili.com/video/BV1PadLYYEFQ",
+   "title": "第20课：板件的套料",
+   "by": "0上下求索9",
+   "len": "7:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Dg4y1H7xT",
+   "url": "https://www.bilibili.com/video/BV1Dg4y1H7xT",
+   "title": "tekla29号端板节点",
+   "by": "tekla文远",
+   "len": "7:19",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla 151 bent plate detail"
    ]
   }
  ]
