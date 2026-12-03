@@ -1,66 +1,66 @@
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
-> Task :core-io:preBuild UP-TO-DATE
-> Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-view:preBuild UP-TO-DATE
 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-io:preBuild UP-TO-DATE
+> Task :core-api:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-io:preDebugBuild UP-TO-DATE
+> Task :core-view:preDebugBuild UP-TO-DATE
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
-> Task :core-view:preDebugBuild UP-TO-DATE
-> Task :core-view:writeDebugAarMetadata
 > Task :app:generateDebugBuildConfig
-> Task :core-io:writeDebugAarMetadata
 > Task :steel:preBuild UP-TO-DATE
 > Task :steel:preDebugBuild UP-TO-DATE
-> Task :app:generateDebugResValues
+> Task :core-view:writeDebugAarMetadata
+> Task :core-io:writeDebugAarMetadata
 > Task :steel:writeDebugAarMetadata
-> Task :core-io:generateDebugResValues
 > Task :core-view:generateDebugResValues
-> Task :core-io:generateDebugResources
+> Task :app:generateDebugResValues
+> Task :core-io:generateDebugResValues
 > Task :core-view:generateDebugResources
+> Task :core-io:generateDebugResources
 > Task :core-io:packageDebugResources
 > Task :core-view:packageDebugResources
 > Task :steel:generateDebugResValues
-> Task :core-io:extractDeepLinksDebug
 > Task :steel:generateDebugResources
+> Task :core-io:extractDeepLinksDebug
 > Task :steel:packageDebugResources
 > Task :core-view:extractDeepLinksDebug
-> Task :core-view:processDebugManifest
 > Task :core-io:processDebugManifest
 > Task :steel:extractDeepLinksDebug
+> Task :core-view:processDebugManifest
 > Task :steel:processDebugManifest
-> Task :app:checkDebugAarMetadata
 > Task :core-io:compileDebugLibraryResources
-> Task :core-api:processResources NO-SOURCE
+> Task :app:checkDebugAarMetadata
 > Task :core-view:compileDebugLibraryResources
+> Task :core-api:processResources NO-SOURCE
 > Task :app:mapDebugSourceSetPaths
 > Task :app:generateDebugResources
-> Task :core-io:parseDebugLocalResources
 > Task :core-view:parseDebugLocalResources
+> Task :core-io:parseDebugLocalResources
 > Task :core-view:generateDebugRFile
 > Task :core-io:generateDebugRFile
 > Task :core-io:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :steel:compileDebugLibraryResources
 > Task :core-io:javaPreCompileDebug
+> Task :steel:compileDebugLibraryResources
 > Task :core-view:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :core-view:javaPreCompileDebug
 > Task :steel:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :steel:javaPreCompileDebug
 > Task :steel:parseDebugLocalResources
+> Task :steel:generateDebugRFile
 > Task :core-io:mergeDebugShaders
 > Task :core-io:compileDebugShaders NO-SOURCE
 > Task :core-io:generateDebugAssets UP-TO-DATE
-> Task :steel:generateDebugRFile
-> Task :core-io:packageDebugAssets
-> Task :steel:mergeDebugShaders
 > Task :core-view:mergeDebugShaders
-> Task :steel:compileDebugShaders NO-SOURCE
-> Task :steel:generateDebugAssets UP-TO-DATE
+> Task :core-io:packageDebugAssets
 > Task :core-view:compileDebugShaders NO-SOURCE
 > Task :core-view:generateDebugAssets UP-TO-DATE
+> Task :steel:mergeDebugShaders
 > Task :core-view:packageDebugAssets
 > Task :core-io:preDebugUnitTestBuild UP-TO-DATE
+> Task :steel:compileDebugShaders NO-SOURCE
+> Task :steel:generateDebugAssets UP-TO-DATE
 > Task :core-io:generateDebugUnitTestStubRFile
 > Task :core-io:javaPreCompileDebugUnitTest
 > Task :core-view:preDebugUnitTestBuild UP-TO-DATE
@@ -79,12 +79,12 @@ Daemon will be stopped at the end of the build
 > Task :app:processDebugManifest
 > Task :app:preDebugUnitTestBuild UP-TO-DATE
 > Task :app:javaPreCompileDebug
-> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebugUnitTest
 > Task :app:mergeDebugShaders
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :app:mergeDebugAssets
+> Task :app:processDebugManifestForPackage
 > Task :app:processDebugResources
 > Task :app:packageDebugUnitTestForUnitTest
 > Task :app:generateDebugUnitTestConfig
@@ -117,33 +117,33 @@ This will become an error in Kotlin 2.1.
 > Task :core-io:processDebugUnitTestJavaRes
 > Task :core-view:compileDebugKotlin
 > Task :core-view:compileDebugJavaWithJavac NO-SOURCE
-> Task :core-view:bundleLibCompileToJarDebug
 > Task :core-view:bundleLibRuntimeToJarDebug
+> Task :core-view:bundleLibCompileToJarDebug
 > Task :core-view:processDebugJavaRes
 > Task :core-view:compileDebugUnitTestKotlin
 > Task :core-view:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :core-view:processDebugUnitTestJavaRes
 > Task :core-view:testDebugUnitTest
-> Task :core-io:testDebugUnitTest
 > Task :steel:compileDebugKotlin
+> Task :core-io:testDebugUnitTest
 > Task :steel:compileDebugJavaWithJavac NO-SOURCE
 > Task :steel:processDebugJavaRes
-> Task :steel:bundleLibRuntimeToJarDebug
 > Task :steel:bundleLibCompileToJarDebug
+> Task :steel:bundleLibRuntimeToJarDebug
 > Task :steel:compileDebugUnitTestKotlin
 > Task :steel:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :steel:processDebugUnitTestJavaRes
 > Task :app:compileDebugKotlin
 > Task :app:compileDebugJavaWithJavac
 > Task :app:processDebugJavaRes
-> Task :app:bundleDebugClassesToCompileJar
 > Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
 > Task :steel:testDebugUnitTest
 > Task :app:compileDebugUnitTestKotlin
 > Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :app:processDebugUnitTestJavaRes
 > Task :app:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/unit-1796278625429.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/unit-1796283604661.json
 
-BUILD SUCCESSFUL in 1m 27s
+BUILD SUCCESSFUL in 2m 4s
 93 actionable tasks: 93 executed
