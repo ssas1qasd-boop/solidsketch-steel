@@ -444,7 +444,8 @@ goldens, the report). Never sit idle waiting for CI.
   anchor layout, HEB300 tips 3 x 3 less bolt 5, t1014_v1, t1014_v2; rule B 0 each.
 - **Not built (recorded):** the horizontal plates (blank sizes in the video), leveling / fitting plates, additional beam, L profiles,
   extra plates; the anchor rods (hooked rod, nut, washer) stay 1042 / 1004's (C01 / C16) and are not added to 1014 (the bolts stay v69's anchor bolts).
-- **Status:** see the owner-status row in R13-REPORT.md.
+- **Status: ✓ (2026-12-03 06:40)** CI 47048771907 on 1773b75 (T1014V1 / T1014V2 to the end, models saved, rule B 0 on both),
+  docs/steel/parity/t1014_v1.png, t1014_v2.png; app = web (7 cases); full suite: baseline only; R13 unchanged.
 
 ## T71 · U.S. Base plate connection (71) (main session, 2026-12-03; Group 2, Base plates first)
 - **Videos:** 1 `419IdVvVBvw` (W8X18 column on a W16X40 beam; plate 3/8" x 1'-1 3/4" x 7"), 2 `SbHbYS1mvSA` (Gani sk: W16X50 on W16X40;
