@@ -1,0 +1,15 @@
+T103 · Shear plate (103) · VIDEO 1 (one video, no help page: Tekla's conn_103_help is "Squeezed tube (103)", a tube connection
+(help_103_2025.txt); the Shear plate reuses the number in Tekla 2023+, as T34; owner 2026-12-03 "one video, no help page")
+URL: https://www.youtube.com/watch?v=HOsDhP9gHtg  (mm)
+Reads: gemini-3-flash-preview (read_v1_HOsDhP9gHtg.json) + Apify HD frames 12:55-14:07 every 6 s (frames/HOsDhP9gHtg_0-12-55..0-14-07.jpg,
+854x480, USD 0.652). Bright Data frames at 720p: see TIMES.md "Bright Data ledger" when added.
+Members: H-250X250X9X14 column (flange facing the beam) and beam. Built: BI250-9-250-14 both (NOT catalog sections).
+Picture: gap 10; clearances 3 / 5 = 20 (plate to the beam's top and bottom flanges); the plate flipped to the other side (05:38: side -1).
+Parts: plate t 12. Notch: BCSA No. Bolts (14:07): M20 8.8XOX, tolerance 2.00, thread in mat Yes, Site; slots 0 / 0 (Slotted, Parallel,
+Default); vertical Middle 0.00, 3 rows at 60; horizontal: first bolt 170.50 from the column centre line, then 2 at 60 (cols 2), edge 40.00.
+Status bar 14:07: "Bolt edge distance of the bolt with id eafc845f-... is too small" (part not named).
+Reading decision (HANDOFF "Decisions taken without the owner"): 170.50 is measured from the main part's centre line (125 + gap 10 = beam
+end at 135; first bolt 35.5 from it), the only reading that fits the dialog picture and the edge warning.
+Result (t103_v1): plate 12 x 145.5 x 182 from the column flange face (125 .. 270.5), between the beam flanges less 20 / 20; 6 x M20 at
+170.5 / 230.5, 3 rows at 60 about the middle; beam cut 10 from the flange; rule B 0; app = web. Our rule check (plates only, 1.5 d = 30)
+finds 31 / 40 / 45.5 and stays green: recorded difference.

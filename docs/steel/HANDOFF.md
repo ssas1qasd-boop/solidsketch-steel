@@ -33,7 +33,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   ScrapingAnt are the backups. Skill folders (`.agents/`, `.claude/skills/`, `skills-lock.json`) are not committed.
 
 ### Decisions taken without the owner
-- (none yet)
+- **T103, 2026-12-03:** the Bolts tab's 170.50 is read as the first bolt's distance from the main part's (column's) centre line
+  (`bxc`), the only reading that fits the dialog picture and Tekla's edge warning (beam end at 125 + 10 = 135, bolt 35.5 from it).
+- **T103, 2026-12-03:** Tekla's edge warning at 14:07 names no part; our check (plates only, 1.5 d = 30) finds 31 / 40 / 45.5 and stays
+  green. Kept as a recorded difference (`t103_v1` expect []), the shared rule check is not changed (it would move other goldens).
+- **T103, 2026-12-03:** the rows asked for are kept when they do not fit the beam (Tekla warns), only for `t103 = 1`; a sloped / skewed
+  secondary ends parallel to the main part's face (v69's square cut ran 2.7 mm into the flange). The odd case uses HEA200, not a channel
+  (the generic ST tab centres on the web line).
 
 ## Where things are
 - **Branch:** `claude/steel-handoff-continuation-vn4lw5`: T32 code `28f2c7a`, CI commit `ea1340d`, T32 ✓ + this handoff on top (see the
