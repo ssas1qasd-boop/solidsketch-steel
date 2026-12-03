@@ -460,6 +460,9 @@ goldens, the report). Never sit idle waiting for CI.
   HEB300 stiffeners 3 6 7 8, t1047_v1, t1047_v2; rule B 0 each. `comp/s8_bp.json` t1047_standard / odd / sloped now get the rods (app = web).
 - **Not built (recorded):** stiffeners 1, 2, 4, 5; key profile, levelling plate, fitting plates (blank in both videos); slotted rod holes
   (video 2) are round.
+- **Status: ✓ (2026-12-03 10:45)** CI 47080977463 on 48ce53f (T1047V1 / T1047V2 to the end, models saved, rule B 0 on both),
+  docs/steel/parity/t1047_v1.png, t1047_v2.png; app = web (6 cases); full suite: baseline only; R13 and the 1042 / 1004 / 1014 / 71 goldens
+  byte-identical (owner check before the merge).
 ## T1014 · Stiffened base plate (1014) (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `qaf63qsjFuU` (HEB450, mm: plate 20, web plates 10, flange plates 4 pcs 10, M24 3 x 3 at 300 / 225 with bolt 5 deleted,
   both stiffener rows 300 high), 2 `GTEllBic1K8` (Gani sk, inch: W12X53, 1" bolts 4 x 2 at 7", edges 2", plate 1/2", web stiffeners 6" x 4"
