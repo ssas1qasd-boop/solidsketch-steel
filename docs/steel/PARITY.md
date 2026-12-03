@@ -425,6 +425,8 @@ goldens, the report). Never sit idle waiting for CI.
   column flanges (222 apart), so in the v70 chain (t103 only, web connections only, only when the beam is wider than the clear distance)
   the secondary's flanges are cut `fc` (Picture tab; blank = 20, as the 20.00 at 5:38) past the main part's flange tips, and the web stays
   at the gap. Rule B on t103_v1: 0 (was 1 OVERLAP before the cut). The other T103 goldens only gain the `fc` field.
+- **Status after the reopen: ✓ (2026-12-03 03:35)** CI 47026143228 on 8418ab4 (T103V1 to the end, model saved, rule B 0 on it),
+  docs/steel/parity/t103_v1.png redone (Bright Data 14:07 frame); full suite: baseline only; R13 unchanged (839 / 3701 + 6 NEAR).
 
 ## T186 · Column with stiffeners (186): the two-video check (main session, 2026-11-30)
 - **Video:** 1 `lYG_CPzBR40` (Keyack Technology Solutions, 20:04, inch: W12X53 column web, W18X35 beam; the saved Stiffeners_NS_only
