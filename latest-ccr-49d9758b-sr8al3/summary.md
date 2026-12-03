@@ -1,12 +1,12 @@
-# Emulator UI run 47008787729 (bf68a49)
+# Emulator UI run 47010400173 (8be4667)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
-- emulator tests step: cancelled
-- connectedDebugAndroidTest exit code: 0 (203 s)
-- job time until this step: 662 s = 11.0 min (billed: whole minutes, rounded up per job)
+- emulator tests step: success
+- connectedDebugAndroidTest exit code: 0 (152 s)
+- job time until this step: 804 s = 13.4 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -20,10 +20,31 @@ Night mode: yes
 [ ] com.android.internal.systemui.navbar.gestural
 ```
 
-JUnit (unit + instrumented): 62 tests, 0 failed
+JUnit (unit + instrumented): 64 tests, 0 failed
+
+| step | ok | ms | message |
+|---|---|---|---|
+| start | ✓ | 1456 |  |
+| steel | ✓ | 2584 |  |
+| grid | ✓ | 4466 |  |
+| orbit | ✓ | 1199 |  |
+| pan | ✓ | 960 |  |
+| zoom | ✓ | 1092 |  |
+| column | ✓ | 2218 |  |
+| properties_apply | ✓ | 4115 |  |
+| beam | ✓ | 2486 |  |
+| properties_modify | ✓ | 3910 |  |
+| catalog | ✓ | 2843 |  |
+| endplate_dialog | ✓ | 2039 |  |
+| endplate_pick | ✓ | 2780 |  |
+| cleat_dialog | ✓ | 5584 |  |
+| save_open | ✓ | 1221 |  |
+| portal_create | ✓ | 13154 |  |
+| portal_modify | ✓ | 18321 |  |
 
 connected.log (end):
 ```
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
 > Task :app:stripDebugDebugSymbols UP-TO-DATE
 > Task :app:validateSigningDebug UP-TO-DATE
 > Task :app:writeDebugAppMetadata UP-TO-DATE
@@ -58,11 +79,10 @@ Starting 2 tests on emulator-5554 - 15
 
 emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
-emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796260395297.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796261026567.json
 
-BUILD SUCCESSFUL in 3m 22s
+BUILD SUCCESSFUL in 2m 31s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
