@@ -1,0 +1,44 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1068",
+   [
+    0
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "Tapered column PHI400-800-8-200-12 (one flange straight, 'Behind'), Tapered column base plate (1068) with the v70 defaults: plate 20, 2 x 2 ROD20 at 100 / 100 (the plate = the column + 10 each side), straight rods L 500, 50 above, nut + washer, grout 50 with slopes.",
+ "members": [
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "plane": "Middle",
+    "prof": "PHI400-800-8-200-12",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1068_std_phi400_defaults",
+ "pageErrors": []
+}

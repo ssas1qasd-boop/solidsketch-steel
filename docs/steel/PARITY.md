@@ -447,6 +447,23 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** see the owner-status row in R13-REPORT.md.
 
 
+## T1068 · Tapered column base plate (1068): the two-video test (main session, 2026-12-03; Group 2, Base plates)
+- **Videos:** 1 `5snS7pxrrEM` (Tekla Learning House, mm: built-up tapered column, plate 40 x 325, M36 rods 3 along at 140 (edges 130) x 2
+  across at 150, grout 40 with slope, web stiffeners 8 / 140 / 140 apart), 2 `4FP8oDzLAKw` (DW, PEB, mm: plate 16 x 185, M20 2 x 2 at
+  100 / 100, edges 120 / 42.5, plate 10 past the column flanges, no stiffeners). Notes: `tests/steel/videos/T1068/VIDEO_1.txt`, `VIDEO_2.txt`.
+- **Help page:** `detail_1068_help` is not on help.trimble.com (404; 9 URLs tried, 2023-2025). The options beyond the videos come from the
+  dialog seen in the two videos (Picture 3-8, Parts rows, Bolts tab); no "help page only" cases for T1068.
+- **Built** (`web/v70/t1068.js`, app `FamBP.gen68` / `tap68` / `stiff68`): v69 sized the plate from the tapered profile's larger end depth
+  and centred it on the member line. T1068 now replaces the tapered column by its bottom section (a welded I 'BI' of the bottom depth,
+  centred on that section, the column's own frame) and runs the v70 1042 / 1004 path: Tekla's Bolts tab grid (the plate = the grid + 2 x
+  edge, at least the column + 10 each side: Picture 3 / 6), Parts end plate b (`pb`), anchor rods as parts (straight by default), grout with
+  slope, web stiffeners (`wst wsb wsh wsd`: a pair `wsd` apart along the column depth, both sides of the web). New components get
+  `t1068: 1`; a T1068 saved before v70 keeps v69's plate. Only T1068 changes: R13 has no T1068.
+- **Cases:** t1068_std_phi400_defaults, t1068_odd_mid_unequal_3x2_stiff (unequal flanges, both flanges sloped), t1068_turned_phi500_25deg
+  (turned in plan, the other flange sloped, hooks), t1068_v1, t1068_v2; rule B 0 each; app = web; `comp/s8_bp.json`: only the 4 T1068 cases change.
+- **Not built (recorded):** flange stiffeners (t 0 in video 2, none seen in video 1's 3D), flange cut (7), end plate offset (8), web
+  stiffener edge distance (4), slotted holes with sizes (both videos: slot 0 = round), bolt standards (8.8FIRE / 8.8S2SC).
+- **Status:** ✓ on 4437b30 (video cases t1068_v1 / t1068_v2: goldens, rule B 0, app = web, CI emulator 47109423531 green, T1068V1 / T1068V2 ran to the end, t1068_v1.ss / t1068_v2.ss saved, t1068_v1.png / t1068_v2.png beside the Bright Data frames 7:30 and 8:10; measured on the emulator model: v1 base plate 40 x 325 x 540 = 3 @ 140 + 2 x 130, 6 rods M36 x 1331, web stiffeners 8 x 140 x 146); full suite on 4437b30 + the docs: R13 839 MATCHED, 3701 + 6 NEAR, 64,014.62 kg (unchanged), rule B on R13_app 4 findings off the baseline (the known ones), rule B cases: only the parked t20g_r13_gable_vl_lead (the run also picked up the T30 work in progress, started while it ran: its t30 lines are not T1068's)
 ## T1047 · U.S. Base plate (1047): the two-video test (main session, 2026-12-03; Group 2, Base plates)
 - **Videos:** 1 `hFtiwdb3eVs` (Detailio, inch: W10X39, plate 1" x 16" x 16", 2 x 2 ROD3/4 at 12", heavy hex nut + USS washer, levelling
   nut and washer, grout 1 1/2" with slope), 2 `evPQnGWCmUc` (Engr Maidul, mm: plate 20 x 500 x 350, 4 x 2 rods D25 at 120 / 220, hooks

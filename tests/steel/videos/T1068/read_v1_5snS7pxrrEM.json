@@ -143,6 +143,1162 @@
    }
   ]
  },
- "pass2": [],
+ "pass2": [
+  {
+   "seconds": [
+    80,
+    147
+   ],
+   "span": [
+    "01:20",
+    "02:27"
+   ],
+   "ask": "the column picked (its profile name / dimensions in any property pane or label), the dialog's Picture and Parts tabs: every field and value",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 19781,
+    "candidatesTokenCount": 1418,
+    "totalTokenCount": 22585,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 418
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 19363
+     }
+    ],
+    "thoughtsTokenCount": 1386,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "tapered",
+       "t": "01:36",
+       "how": "picked",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "1",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "2",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "3",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "4",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "5",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "6",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "7",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "8",
+       "value": "",
+       "t": "01:35",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate t",
+       "value": "40.00",
+       "t": "01:50",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate b",
+       "value": "325.00",
+       "t": "02:03",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate Pos_No (prefix)",
+       "value": "BP",
+       "t": "02:12",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate Pos_No (start number)",
+       "value": "1",
+       "t": "02:13",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate Material",
+       "value": "50",
+       "t": "02:23",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "End plate Name",
+       "value": "BASE PLATE",
+       "t": "02:26",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Web stiffener t",
+       "value": "8.00",
+       "t": "02:18",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Web stiffener Pos_No (prefix)",
+       "value": "ST",
+       "t": "02:21",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Web stiffener Pos_No (start number)",
+       "value": "1",
+       "t": "02:22",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Web stiffener Material",
+       "value": "50",
+       "t": "02:24",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Flange stiffener t",
+       "value": "8",
+       "t": "02:20",
+       "sure": true
+      },
+      {
+       "tab": "Parts",
+       "label": "Flange stiffener Material",
+       "value": "50",
+       "t": "02:25",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "01:34",
+       "button": "Tapered column base plate (1068)"
+      },
+      {
+       "t": "01:47",
+       "button": "Parts"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "01:20",
+       "text": "Pick part (multiple parts with area pick)",
+       "sure": true
+      },
+      {
+       "t": "01:36",
+       "text": "Pick a position.",
+       "sure": true
+      },
+      {
+       "t": "01:40",
+       "text": "Pick part (multiple parts with area pick)",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "01:41",
+       "colour": "green",
+       "selected": false,
+       "how": "created",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a rectangular base plate positioned at the bottom of a tapered column. It includes four anchor bolts and stiffener plates on both the web and the flanges of the column.",
+     "notes": "The user references a PDF drawing at 01:55 to determine the base plate dimensions (475x325x40)."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    148,
+    210
+   ],
+   "span": [
+    "02:28",
+    "03:30"
+   ],
+   "ask": "the Anchor rods tab: every field and value (rod, nut, washer, lengths, projection, grout, hooks)",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 18331,
+    "candidatesTokenCount": 2266,
+    "totalTokenCount": 22498,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 17918
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 413
+     }
+    ],
+    "thoughtsTokenCount": 1901,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "tapered",
+       "t": "02:28",
+       "how": "visual",
+       "sure": true
+      },
+      {
+       "role": "foundation",
+       "profile": "concrete block",
+       "t": "02:28",
+       "how": "visual",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolts",
+       "label": "Bolt size",
+       "value": "36",
+       "t": "02:37",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt standard",
+       "value": "8.8SCSOX",
+       "t": "02:35",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Tolerance",
+       "value": "8.00",
+       "t": "02:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "02:28",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Cut length",
+       "value": "",
+       "t": "02:28",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt group 1 (horizontal count)",
+       "value": "2",
+       "t": "02:50",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt group 1 (horizontal spacing)",
+       "value": "150",
+       "t": "02:51",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt group 2 (vertical count)",
+       "value": "3",
+       "t": "03:02",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt group 2 (vertical spacing)",
+       "value": "140.00",
+       "t": "03:03",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Rod profile",
+       "value": "ROD36",
+       "t": "03:27",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Nut profile",
+       "value": "HEX46",
+       "t": "03:30",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Washer profile",
+       "value": "",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Plate washer",
+       "value": "",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Cast plate",
+       "value": "",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Grout (top)",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Grout (bottom)",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Base plate with Component (top)",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Base plate with Component (bottom)",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Mirror",
+       "value": "unchecked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Custom settings",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Up direction",
+       "value": "Auto",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Rotation",
+       "value": "Auto",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Rotation value",
+       "value": "0.00",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create Anchor rod assembly",
+       "value": "checked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create Nut",
+       "value": "checked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create Washer",
+       "value": "checked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create Plate washer",
+       "value": "unchecked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create Cast plate",
+       "value": "unchecked",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Top projection (image)",
+       "value": "50.00",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Grout thickness (image)",
+       "value": "50.00",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Embedment length (image)",
+       "value": "500.00",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Cast plate holes tolerance",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create hole in washer",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create assembly from all anchors",
+       "value": "Default",
+       "t": "03:12",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:07",
+       "button": "Modify"
+      },
+      {
+       "t": "03:12",
+       "button": "Anchor rods tab"
+      },
+      {
+       "t": "03:15",
+       "button": "Rod profile selection button"
+      },
+      {
+       "t": "03:27",
+       "button": "Apply (Select Profile)"
+      },
+      {
+       "t": "03:27",
+       "button": "OK (Select Profile)"
+      },
+      {
+       "t": "03:28",
+       "button": "Nut profile selection button"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "03:07",
+       "text": "1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "03:07",
+       "colour": "yellow",
+       "selected": true,
+       "how": "magenta highlight",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a base plate welded to a tapered column, secured to a concrete foundation with 6 anchor rods in a 2x3 grid. Stiffeners are present on the column web and flanges.",
+     "notes": "The user modifies bolt parameters and then switches to the Anchor rods tab to define rod and nut profiles."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    210,
+    278
+   ],
+   "span": [
+    "03:30",
+    "04:38"
+   ],
+   "ask": "the Anchor rods / Bolts tab: every field and value (counts, spacings, edge distances), and the Modify result",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 20064,
+    "candidatesTokenCount": 2273,
+    "totalTokenCount": 25795,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 19652
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 412
+     }
+    ],
+    "thoughtsTokenCount": 3458,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "main part",
+       "profile": "TAPERED_COLUMN",
+       "t": "04:30",
+       "how": "implied by video title and geometry",
+       "sure": true
+      },
+      {
+       "role": "secondary part",
+       "profile": "base plate",
+       "t": "04:30",
+       "how": "part of connection 1068",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Anchor rods",
+       "label": "Rod profile",
+       "value": "ROD36",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Nut profile",
+       "value": "HEX46",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Washer profile",
+       "value": "ROD75",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Plate washer",
+       "value": "",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Cast plate",
+       "value": "",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Grout",
+       "value": "40.00",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Grout dropdown",
+       "value": "Above with slope",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Base plate with Component",
+       "value": "Anchor rods",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "30",
+       "value": "30.00",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "10",
+       "value": "10.00",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "500.00",
+       "value": "1331.0",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "50.00",
+       "value": "200",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 1",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 2",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 3",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 4",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 5",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 6",
+       "value": "Yes",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Create 7",
+       "value": "Default",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Anchor rods",
+       "label": "Anchor rod assembly 1-10",
+       "value": "checked",
+       "t": "04:36",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt size",
+       "value": "36",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt standard",
+       "value": "8.8S2SC",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Tolerance",
+       "value": "3.00",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Hole type",
+       "value": "Slotted",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Rotate Slots",
+       "value": "Parallel",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Slots in",
+       "value": "Default",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal spacing count",
+       "value": "2",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal spacing value",
+       "value": "150.00",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Vertical spacing count",
+       "value": "3",
+       "t": "04:34",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Vertical spacing value",
+       "value": "140.00",
+       "t": "04:34",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:39",
+       "button": "Apply (Select Profile)"
+      },
+      {
+       "t": "03:39",
+       "button": "OK (Select Profile)"
+      },
+      {
+       "t": "03:52",
+       "button": "Apply (Select Profile)"
+      },
+      {
+       "t": "03:53",
+       "button": "OK (Select Profile)"
+      },
+      {
+       "t": "04:16",
+       "button": "Modify"
+      },
+      {
+       "t": "04:26",
+       "button": "Modify"
+      },
+      {
+       "t": "04:27",
+       "button": "Apply"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "04:17",
+       "text": "Information: polygon depth value put as zero",
+       "sure": true
+      },
+      {
+       "t": "04:38",
+       "text": "1 objects and 0 handles selected",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "04:16",
+       "colour": "green",
+       "selected": true,
+       "how": "clicked",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a tapered column base plate sitting on a 40mm grout layer. There are 6 anchor rods (2 rows of 3) with nuts and washers visible on top of the base plate.",
+     "notes": "The user manually edits the Nut profile to HEX46 at 03:55. The anchor rod assembly 'Create' dropdowns are set to 'Yes' for the first 6 items to display the nuts and washers in the model."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    279,
+    352
+   ],
+   "span": [
+    "04:39",
+    "05:52"
+   ],
+   "ask": "the Picture tab stiffener fields and the Anchor rods spacing changes (every value), and the 3D result after each Modify",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 21511,
+    "candidatesTokenCount": 1828,
+    "totalTokenCount": 27529,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 21097
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 414
+     }
+    ],
+    "thoughtsTokenCount": 4190,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "tapered column",
+       "profile": "built-up",
+       "t": "04:39",
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "role": "base plate",
+       "profile": "PL30",
+       "t": "04:39",
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "role": "anchor rods",
+       "profile": "36mm",
+       "t": "04:39",
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Bolts",
+       "label": "Bolt size",
+       "value": "36",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Bolt standard",
+       "value": "8.8S2SC",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Tolerance",
+       "value": "3.00",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Thread in mat",
+       "value": "Yes",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Site/Workshop",
+       "value": "Site",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Cut length",
+       "value": "",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal bolt count",
+       "value": "2",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal bolt spacing",
+       "value": "150.00",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal bolt spacing",
+       "value": "125.00 125.00",
+       "t": "05:27",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Horizontal bolt spacing",
+       "value": "130.00 130.00",
+       "t": "05:30",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Vertical bolt count",
+       "value": "3",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Vertical bolt spacing",
+       "value": "140.00",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Hole type",
+       "value": "Slotted",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Rotate Slots",
+       "value": "Parallel",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Slots in",
+       "value": "Default",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Bolts",
+       "label": "Effect in modify",
+       "value": "checked",
+       "t": "04:39",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener height (bottom left)",
+       "value": "",
+       "t": "04:40",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener height (bottom left)",
+       "value": "180.00",
+       "t": "04:47",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener height (bottom left)",
+       "value": "140.00",
+       "t": "05:46",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener width (bottom right)",
+       "value": "",
+       "t": "04:40",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener width (bottom right)",
+       "value": "120.00",
+       "t": "04:47",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "Stiffener width (bottom right)",
+       "value": "140.00",
+       "t": "05:46",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "04:40",
+       "button": "Picture tab"
+      },
+      {
+       "t": "04:47",
+       "button": "Modify"
+      },
+      {
+       "t": "05:04",
+       "button": "Bolts tab"
+      },
+      {
+       "t": "05:33",
+       "button": "Modify"
+      },
+      {
+       "t": "05:43",
+       "button": "Parts tab"
+      },
+      {
+       "t": "05:44",
+       "button": "Picture tab"
+      },
+      {
+       "t": "05:47",
+       "button": "Modify"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "04:39",
+       "text": "Information: polygon depth value put as zero",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "04:39",
+       "colour": "green",
+       "selected": true,
+       "how": "highlighted in 3D view",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a tapered column welded to a base plate. The base plate is secured with anchor rods. Stiffeners are added to the column base. Initially, there are 6 anchor rods (3x2). After the modification at 05:33, the bolt group changes to 9 anchor rods (3x3) due to the spacing input '130.00 130.00'.",
+     "notes": "The user adjusts stiffener dimensions on the Picture tab and anchor rod spacing on the Bolts tab to match project requirements shown in a PDF document."
+    }
+   ]
+  }
+ ],
  "rotations": []
 }

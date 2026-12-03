@@ -1,0 +1,12 @@
+T1068 · Tapered column base plate (1068) · video 2
+URL: https://www.youtube.com/watch?v=4FP8oDzLAKw ("TAPERED COLUMN BASE PLATE", DW, 11:13, PEB tutorial, mm)
+Read: Gemini pass 1 (gemini-3.6-flash, static) + pass 2 (gemini-3-flash-preview, static, 2:45-6:52, 7:30-8:40) (read_v2_4FP8oDzLAKw.json) + Bright Data 720p frames 3:22 4:41 6:38 8:10.
+Member: a PEB tapered column (sizes not shown). PHI320-600-6-165-10 here, 'Behind' (the plate 340 = the bolt grid 120 + 100 + 120 = the column + 10 each side).
+Picture (3:13-3:50): flange stiffener shapes "no stiffener"; 3 / 6 end plate distance to the column flange 10; 4 web stiffener edge distance 0;
+5 distance between web stiffeners 180; 7 flange cut 0; 8 end plate offset 0.
+Parts (4:08-4:41): end plate t 16, b 185, BASE PLATE (Q345B); web stiffener t 0 (none), b 100; flange stiffener t 0.
+Bolts (5:28-6:38): M20 8.8FIRE, tolerance 2 -> 6, Site, Slotted (no slot sizes: round here), Parallel; across (vertical) edges 42.5 / 42.5, 2 at 100;
+along (horizontal) edges 120 / 120, 2 at 100. The Anchor rods tab is not opened: the defaults (straight rods 500, 50 above, grout 50 with slope).
+Symbol green (2:45, 5:28, 8:09, 8:13). Status bar: "Material name specified not found in the catalog." (5:28, 7:30) only.
+Result (t1068_v2): plate 16 x 340 x 185; 4 straight rods M20; grout 50 with slopes; no stiffeners; rule B 0.
+Parity option in the recording: the dialog's web stiffeners (180 apart, b 100) given a thickness (8).

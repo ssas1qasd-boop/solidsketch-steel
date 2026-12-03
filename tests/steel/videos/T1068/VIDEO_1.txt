@@ -1,0 +1,13 @@
+T1068 · Tapered column base plate (1068) · video 1
+URL: https://www.youtube.com/watch?v=5snS7pxrrEM ("Tekla Structure Create Tapered Column with Base plate Connection & Anchor Bolt (connection:1068)", Tekla Learning House, 8:03, mm)
+Read: Gemini pass 1 (gemini-3.6-flash, static) + pass 2 (gemini-3-flash-preview, static, 1:20-5:52) (read_v1_5snS7pxrrEM.json) + Bright Data 720p frames 2:03 4:36 5:30 5:46 7:30, read by Claude.
+Member: a built-up tapered column (sizes not shown; one flange straight, the other sloped: 7:30). PHI520-900-8-300-16 here, 'Behind' (the plate = 540 = the column + 10 each side).
+Parts (1:50-2:27): end plate t 40, b 325, BP / BASE PLATE; web stiffener t 8 (ST); flange stiffener t 8 (no flange stiffener seen in the 3D).
+Bolts (5:30 frame): M36 8.8S2SC, tolerance 8 -> 3 (4:34), Site, hole type Slotted with slot 0 / 0 (round here), Rotate slots Parallel;
+along the plate (horizontal) 3 at 140 with edges 125 -> 130 / 130; across (vertical) 2 at 150, edges blank (the plate b 325).
+Anchor rods (4:36): ROD36, nut HEX46, washer ROD75, grout 40 Above with slope, Base plate with Anchor rods, rod length 1331, 200 above the plate.
+Picture (5:46 frame): web stiffeners 140 apart (the two 140 fields under the column), height 180 -> 140, width 120 -> 140.
+Symbol green (1:41, 3:06, 7:30). Status bar: "Information: polygon depth value put as zero" (4:39) only.
+Result (t1068_v1): plate 40 x 540 x 325 under the bottom section; 6 straight rods M36 1331 long, nut + washer; grout 40 with slopes; 4 web
+stiffeners 8 x 140 high (a pair 140 apart, both sides of the web, out to the flange tips); rule B 0.
+Parity option in the recording: the 4:47 stiffeners (180 high).

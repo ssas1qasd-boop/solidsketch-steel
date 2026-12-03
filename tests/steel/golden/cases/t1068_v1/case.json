@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1068",
+   [
+    0
+   ],
+   {
+    "aL": 1331,
+    "ahdir": "none",
+    "anut": 1,
+    "aup": 200,
+    "awash": 1,
+    "bex": 130,
+    "bnx": 3,
+    "bny": 2,
+    "bolt": 36,
+    "bpx": 140,
+    "bpy": 150,
+    "gslope": "slope",
+    "gt": 40,
+    "pb": 325,
+    "t": 40,
+    "tol": 3,
+    "wsd": 140,
+    "wsh": 140,
+    "wst": 8
+   }
+  ]
+ ],
+ "description": "Video 1 (5snS7pxrrEM, Tekla Learning House, \"Create Tapered Column with Base plate Connection & Anchor Bolt (connection:1068)\", mm): a built-up tapered column (sizes not shown: PHI520-900-8-300-16 here, one flange straight, the plate = the grid + edges 540 long = the column + 10 each side); Parts end plate 40 x 325, web stiffeners 8 (1:50 2:03); Bolts M36 8.8, tolerance 3 (final; 8 at 2:39), slotted with no slot (round), 3 along at 140 with edges 130 / 130 (5:30), 2 across at 150 (5:30); Anchor rods ROD36, nut HEX46, washer, grout 40 Above with slope, 200 above the plate (4:36); Picture web stiffeners 140 high, 140 apart (5:46); rod length 1331 (4:36) (Bright Data 720p frames 2:03 4:36 5:30 5:46 7:30).",
+ "members": [
+  {
+   "extra": {
+    "depth": "Behind",
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "plane": "Middle",
+    "prof": "PHI520-900-8-300-16",
+    "rAng": 0,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t1068_v1",
+ "pageErrors": []
+}

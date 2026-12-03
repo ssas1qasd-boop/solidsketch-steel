@@ -89,6 +89,717 @@
    }
   ]
  },
- "pass2": [],
- "rotations": []
+ "pass2": [
+  {
+   "seconds": [
+    165,
+    248
+   ],
+   "span": [
+    "02:45",
+    "04:08"
+   ],
+   "ask": "the Picture tab of Tapered column base plate (1068): every field (number on the picture or label) and value",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 24389,
+    "candidatesTokenCount": 1074,
+    "totalTokenCount": 26925,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 23987
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 402
+     }
+    ],
+    "thoughtsTokenCount": 1462,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": [
+    {
+     "members": [
+      {
+       "role": "column",
+       "profile": "tapered",
+       "t": "02:45",
+       "how": "visible in 3D view",
+       "sure": true
+      },
+      {
+       "role": "base plate",
+       "profile": "plate",
+       "t": "02:45",
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "fields": [
+      {
+       "tab": "Picture",
+       "label": "flange stiffener shape (left)",
+       "value": "no stiffener",
+       "t": "03:13",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "flange stiffener shape (right)",
+       "value": "no stiffener",
+       "t": "03:17",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "3 (End plate distance to column flange)",
+       "value": "10.00",
+       "t": "03:22",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "4 (Web stiffener edge distance)",
+       "value": "0.00",
+       "t": "03:25",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "5 (Distance between web stiffeners)",
+       "value": "180.00",
+       "t": "03:28",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "6 (End plate distance to column flange)",
+       "value": "10.00",
+       "t": "03:33",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "7 (Flange cut from base plate edge)",
+       "value": "0.00",
+       "t": "03:37",
+       "sure": true
+      },
+      {
+       "tab": "Picture",
+       "label": "8 (End plate offset from main part bottom edge)",
+       "value": "0.00",
+       "t": "03:50",
+       "sure": true
+      }
+     ],
+     "presses": [
+      {
+       "t": "03:13",
+       "button": "flange stiffener shape dropdown (left)"
+      },
+      {
+       "t": "03:17",
+       "button": "flange stiffener shape dropdown (right)"
+      },
+      {
+       "t": "03:22",
+       "button": "input 10.00 in field 3"
+      },
+      {
+       "t": "03:25",
+       "button": "input 0.00 in field 4"
+      },
+      {
+       "t": "03:28",
+       "button": "input 180.00 in field 5"
+      },
+      {
+       "t": "03:33",
+       "button": "input 10.00 in field 6"
+      },
+      {
+       "t": "03:37",
+       "button": "input 0.00 in field 7"
+      },
+      {
+       "t": "03:50",
+       "button": "input 0.00 in field 8"
+      }
+     ],
+     "status_bar": [
+      {
+       "t": "02:45",
+       "text": "Pick part (multiple parts with area pick)",
+       "sure": true
+      }
+     ],
+     "symbol": [
+      {
+       "t": "02:45",
+       "colour": "green",
+       "selected": false,
+       "how": "visible in 3D view",
+       "sure": true
+      }
+     ],
+     "geometry": "The joint consists of a base plate welded to the bottom of a tapered column, secured with anchor rods and reinforced with web stiffeners.",
+     "notes": "The user is configuring the 'Picture' tab of the Tapered column base plate (1068) component to define stiffener shapes and plate dimensions."
+    }
+   ]
+  },
+  {
+   "seconds": [
+    248,
+    328
+   ],
+   "span": [
+    "04:08",
+    "05:28"
+   ],
+   "ask": "the Parts tab: every row (end / base plate, web stiffener, flange stiffener...) with t, b, h, material, name, and values",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 23527,
+    "candidatesTokenCount": 2428,
+    "totalTokenCount": 28338,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 23120
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 407
+     }
+    ],
+    "thoughtsTokenCount": 2383,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "raw": "[\n  {\n    \"members\": [\n      {\n        \"role\": \"column\",\n        \"profile\": \"sure\": false,\n        \"t\": \"04:08\",\n        \"how\": \"already present\",\n        \"sure\": true\n      },\n      {\n        \"role\": \"base plate\",\n        \"profile\": \"Tapered column base plate (1068)\",\n        \"t\": \"04:08\",\n        \"how\": \"dialog open\",\n        \"sure\": true\n      }\n    ],\n    \"fields\": [\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate t checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate t\",\n        \"value\": \"16.00\",\n        \"t\": \"04:17\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener t checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener t\",\n        \"value\": \"0.00\",\n        \"t\": \"04:20\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener t checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener t\",\n        \"value\": \"0.00\",\n        \"t\": \"04:23\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate b checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate b\",\n        \"value\": \"185.00\",\n        \"t\": \"04:30\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener b checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener b\",\n        \"value\": \"100.00\",\n        \"t\": \"04:41\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Pos_No prefix checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Pos_No prefix\",\n        \"value\": \"C\",\n        \"t\": \"04:53\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Pos_No prefix checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Pos_No prefix\",\n        \"value\": \"K\",\n        \"t\": \"04:56\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Pos_No prefix checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Pos_No prefix\",\n        \"value\": \"K\",\n        \"t\": \"04:58\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Pos_No start checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Pos_No start\",\n        \"value\": \"1\",\n        \"t\": \"05:01\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Pos_No start checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Pos_No start\",\n        \"value\": \"1\",\n        \"t\": \"05:01\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Pos_No start checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Pos_No start\",\n        \"value\": \"1\",\n        \"t\": \"05:01\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Material checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Material\",\n        \"value\": \"Q345B\",\n        \"t\": \"05:09\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Material checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Material\",\n        \"value\": \"Q345B\",\n        \"t\": \"05:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Material checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Material\",\n        \"value\": \"Q345B\",\n        \"t\": \"05:12\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Name checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"End plate Name\",\n        \"value\": \"BASE PLATE\",\n        \"t\": \"05:18\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Name checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Web stiffener Name\",\n        \"value\": \"STIFF\",\n        \"t\": \"05:21\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Name checkbox\",\n        \"value\": \"checked\",\n        \"t\": \"04:11\",\n        \"sure\": true\n      },\n      {\n        \"tab\": \"Parts\",\n        \"label\": \"Flange stiffener Name\",\n        \"value\": \"STIFF\",\n        \"t\": \"05:24\",\n        \"sure\": true\n      }\n    ],\n    \"presses\": [\n      {\n        \"t\": \"04:11\",\n        \"button\": \"Parts tab\"\n      },\n      {\n        \"t\": \"05:04\",\n        \"button\": \"End plate Material selection button (...)\"\n      },\n      {\n        \"t\": \"05:09\",\n        \"button\": \"OK in Select Material dialog\"\n      }\n    ],\n    \"status_bar\": [\n      {\n        \"t\": \"04:08\",\n        \"text\": \"Pick part (multiple parts with area pick)\",\n        \"sure\": true\n      },\n      {\n        \"t\": \"05:04\",\n        \"text\": \"Material name specified not found in the catalog.\",\n        \"sure\": true\n      }\n    ],\n    \"symbol\": [\n      {\n        \"t\": \"04:08\",\n        \"colour\": \"green\",\n        \"selected\": false,\n        \"how\": \"visible in background\",\n        \"sure\": true\n      }\n    ],\n    \"geometry\": \"A base plate is being configured for a tapered column connection. The Parts tab defines the thickness, width, height, numbering, material, and name for the end plate and stiffeners.\",\n    \"notes\": \"The user corrects typing errors for width values at 04:28 and 04:35.\"\n  }\n]"
+   }
+  },
+  {
+   "seconds": [
+    328,
+    412
+   ],
+   "span": [
+    "05:28",
+    "06:52"
+   ],
+   "ask": "the Bolts tab: bolt size, standard, tolerance, every edge distance and spacing (horizontal and vertical), hole type, anchor or bolt options",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 24678,
+    "candidatesTokenCount": 1707,
+    "totalTokenCount": 83398,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 24276
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 402
+     }
+    ],
+    "thoughtsTokenCount": 57013,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "tapered PEB column",
+      "t": "05:28",
+      "how": "visible in background",
+      "sure": true
+     },
+     {
+      "role": "base plate",
+      "profile": "created by component 1068",
+      "t": "05:28",
+      "how": "visible in background",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "Default",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "20",
+      "t": "05:38",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "Default",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "8.8FIRE",
+      "t": "05:42",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "2.00",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "6.00",
+      "t": "05:48",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Hole type",
+      "value": "Slotted",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Rotate slots",
+      "value": "Parallel",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Slots in",
+      "value": "Default",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Effect in modify",
+      "value": "checked",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top vertical edge distance",
+      "value": "42.50",
+      "t": "06:13",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical spacing (number)",
+      "value": "2",
+      "t": "06:21",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical spacing (distance)",
+      "value": "100.00",
+      "t": "06:21",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bottom vertical edge distance",
+      "value": "42.50",
+      "t": "06:25",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Left horizontal edge distance",
+      "value": "120.00",
+      "t": "06:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Right horizontal edge distance",
+      "value": "120.00",
+      "t": "06:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Horizontal spacing (number)",
+      "value": "2",
+      "t": "06:38",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Horizontal spacing (distance)",
+      "value": "100.00",
+      "t": "06:38",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt/Anchor rod type",
+      "value": "Bolt icon",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top nut/washer",
+      "value": "Nut and washer icon",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bottom nut/washer",
+      "value": "Nut and washer icon",
+      "t": "05:33",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Extra nut/washer",
+      "value": "Nut and washer icon",
+      "t": "05:33",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "05:33",
+      "button": "Bolts tab"
+     },
+     {
+      "t": "05:37",
+      "button": "Bolt size dropdown"
+     },
+     {
+      "t": "05:40",
+      "button": "Bolt standard dropdown"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "05:28",
+      "text": "Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "06:05",
+      "text": "standard",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "05:28",
+      "colour": "green",
+      "selected": false,
+      "how": "visible in model view",
+      "sure": true
+     }
+    ],
+    "geometry": "A base plate is attached to the bottom of a tapered column. A 2x2 bolt group is being defined.",
+    "notes": "The video focuses on setting bolt properties and group dimensions in the Tapered column base plate (1068) component."
+   }
+  },
+  {
+   "seconds": [
+    450,
+    520
+   ],
+   "span": [
+    "07:30",
+    "08:40"
+   ],
+   "ask": "the column picked (profile), the finished joint in 3D: plate size vs the column, bolts (count), stiffeners, grout; the symbol colour",
+   "model_asked": "gemini-3-flash-preview",
+   "model_served": "gemini-3-flash-preview",
+   "usage": {
+    "api": "generateContent",
+    "promptTokenCount": 20636,
+    "candidatesTokenCount": 1626,
+    "totalTokenCount": 27367,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 20230
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 406
+     }
+    ],
+    "thoughtsTokenCount": 5105,
+    "serviceTier": "standard"
+   },
+   "mode": "static",
+   "read": {
+    "members": [
+     {
+      "role": "column",
+      "profile": "unknown",
+      "t": "07:37",
+      "how": "picked in view",
+      "sure": true
+     }
+    ],
+    "fields": [
+     {
+      "tab": "Bolts",
+      "label": "Bolt size",
+      "value": "20",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bolt standard",
+      "value": "8.8FREE",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Tolerance",
+      "value": "6.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Thread in mat",
+      "value": "Yes",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Site/Workshop",
+      "value": "Site",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Hole type",
+      "value": "Slotted",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Rotate Slots",
+      "value": "Parallel",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Slots in",
+      "value": "Default",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Effect in modify",
+      "value": "0.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Horizontal bolt count",
+      "value": "2",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Horizontal bolt spacing",
+      "value": "100.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical bolt count",
+      "value": "2",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Vertical bolt spacing",
+      "value": "100.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Left edge distance",
+      "value": "120.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Right edge distance",
+      "value": "120.00",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Top edge distance",
+      "value": "42.50",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Bolts",
+      "label": "Bottom edge distance",
+      "value": "42.50",
+      "t": "07:30",
+      "sure": true
+     },
+     {
+      "tab": "Enter a Numeric Location",
+      "label": "Location:",
+      "value": "16",
+      "t": "08:08",
+      "sure": true
+     }
+    ],
+    "presses": [
+     {
+      "t": "07:36",
+      "button": "OK"
+     },
+     {
+      "t": "07:41",
+      "button": "Select objects in components"
+     },
+     {
+      "t": "07:44",
+      "button": "Tapered column base plate (1068)"
+     },
+     {
+      "t": "07:51",
+      "button": "Pick web of column"
+     },
+     {
+      "t": "07:59",
+      "button": "Pick grid intersection point"
+     },
+     {
+      "t": "08:09",
+      "button": "OK (numeric location dialog)"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "07:30",
+      "text": "Material name specified not found in the catalog.",
+      "sure": true
+     },
+     {
+      "t": "07:37",
+      "text": "Pick part (multiple parts with area pick)",
+      "sure": true
+     },
+     {
+      "t": "07:44",
+      "text": "Pick part (multiple parts with area pick)",
+      "sure": true
+     },
+     {
+      "t": "07:51",
+      "text": "Pick part (multiple parts with area pick)",
+      "sure": true
+     },
+     {
+      "t": "07:57",
+      "text": "Pick position",
+      "sure": true
+     },
+     {
+      "t": "08:09",
+      "text": "Pick part (multiple parts with area pick)",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "08:09",
+      "colour": "green",
+      "selected": false,
+      "how": "component created",
+      "sure": true
+     },
+     {
+      "t": "08:13",
+      "colour": "green",
+      "selected": true,
+      "how": "clicked in view",
+      "sure": true
+     }
+    ],
+    "geometry": "Base plate at the bottom of a tapered column, 4 bolts in a 2x2 pattern, grout layer visible.",
+    "notes": "The user creates a base plate (1068) for a tapered column, using a numeric offset of 16mm from a grid intersection."
+   }
+  }
+ ],
+ "rotations": [
+  [
+   "gemini-3.6-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ],
+  [
+   "gemini-3.7-flash",
+   "daily quota used up (GenerateRequestsPerDayPerProjectPerModel-FreeTier)"
+  ]
+ ]
 }

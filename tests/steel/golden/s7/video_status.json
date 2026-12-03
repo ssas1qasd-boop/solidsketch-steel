@@ -581,6 +581,130 @@
     "noWarning": "No warning in the frames"
    }
   },
+  "t1068_v1": {
+   "k": "T1068",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "PHI520-900-8-300-16",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top",
+      "rAng": 0,
+      "plane": "Middle",
+      "depth": "Behind"
+     }
+    ]
+   ],
+   "q": {
+    "t": 40,
+    "bolt": 36,
+    "tol": 3,
+    "bnx": 3,
+    "bpx": 140,
+    "bex": 130,
+    "bny": 2,
+    "bpy": 150,
+    "pb": 325,
+    "aL": 1331,
+    "aup": 200,
+    "ahdir": "none",
+    "anut": 1,
+    "awash": 1,
+    "gt": 40,
+    "gslope": "slope",
+    "wst": 8,
+    "wsh": 140,
+    "wsd": 140
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    -150,
+    0
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "07:30",
+      "where": "frame bd_5snS7pxrrEM_7-30.png",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (1:41, 3:06, 7:30)",
+    "noWarning": "Status bar: \"Information: polygon depth value put as zero\" only (4:39)"
+   }
+  },
+  "t1068_v2": {
+   "k": "T1068",
+   "members": [
+    [
+     "COLUMN",
+     {
+      "prof": "PHI320-600-6-165-10",
+      "p1": [
+       0,
+       0,
+       0
+      ],
+      "p2": [
+       0,
+       0,
+       6000
+      ],
+      "rot": "Top",
+      "rAng": 0,
+      "plane": "Middle",
+      "depth": "Behind"
+     }
+    ]
+   ],
+   "q": {
+    "t": 16,
+    "bolt": 20,
+    "tol": 6,
+    "bnx": 2,
+    "bpx": 100,
+    "bex": 120,
+    "bny": 2,
+    "bpy": 100,
+    "bey": 42.5,
+    "pb": 185,
+    "ahdir": "none"
+   },
+   "ok": true,
+   "status": 1,
+   "msgs": [],
+   "symPos": [
+    0,
+    -82.5,
+    0
+   ],
+   "video": {
+    "tekla": [
+     {
+      "t": "08:10",
+      "where": "pass 2 07:30-08:40",
+      "text": ""
+     }
+    ],
+    "expect": [],
+    "symbol": "green (2:45, 5:28, 8:09, 8:13)",
+    "noWarning": "Status bar: \"Material name specified not found in the catalog.\" (5:28, 7:30) only"
+   }
+  },
   "t119_v1": {
    "k": "T119",
    "members": [

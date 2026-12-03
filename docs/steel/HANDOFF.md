@@ -63,6 +63,14 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   the read rods would sit inside the flanges); plate 320 x 220 measured (edge fields blank). (3) Video 1's PIPE8STD base is not built (round
   columns keep v69's plate). (4) The Tekla-order grout stays undrilled: drilling it for anchor bolts would change the R13 grout; recorded,
   not fixed (anchor BOLTS + Tekla grout is red in rule B; rods are fine). (5) ROD1 (1") -> 24.
+- **T1068, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1068 runs on the v70 1042 / 1004 path with the tapered
+  column replaced by its bottom section (BI of the bottom depth, centred there); only T1068 changes (R13 has none). (2) Bolts tab
+  "horizontal" = along the column depth, "vertical" = across (video 2: 42.5 + 100 + 42.5 = the plate b 185; 120 + 100 + 120 = 340 = the
+  column + 10 each side). (3) Neither video shows the column size: PHI520-900-8-300-16 (video 1) and PHI320-600-6-165-10 (video 2), one flange
+  straight ('Behind'), sized so the plate = the column + 10 each side. (4) Web stiffeners: a pair 140 apart along the depth, both sides of the
+  web, out to the flange tips (video 1 5:30 / 5:46). (5) The rods are straight (no hook in either video); video 2's rods take the 1042
+  defaults (500, 50 above) since its Anchor rods tab is never opened; grout 50 with slope likewise. (6) Slotted holes with no slot size are
+  round. (7) M36 / M20 from the bolt list. (8) Help page 404: no help-page-only cases.
 - **T1047, 2026-12-03 (decisions made here, owner rule "never stop"):** (1) T1047 reuses the v70 1042 / 1004 path; the new levelling
   nut and washer (`alev`) and stiffeners (`spos`) run only for T1047, so R13 / C01 / C16 / T1042 / T1014 / T71 stay byte-identical (checked
   before the merge, owner request). (2) New components get Tekla's defaults (rods, levelling nut, grout 1 1/2" with slope, 12" grid); the
@@ -119,6 +127,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **T186 ✓** (PR #20): two-video check of the R13 C20 fix (one video + help); a stiffener t 0 is now not created (it threw).
 - **T71 ✓** (PR #23, Group 2 Base plates first): U.S. Base plate connection (71), two videos; column on a beam (new generator `web/v70/t71.js`, `FamT71.kt`). Next: T1004, then T1014, T1042, T1047, T1068, T151, T190, T30, T37, T39, T60.
 - **T1042** (Group 2 Base plates): Base plate (1042) two-video test; the Bolts tab grid on 1042 / 1004, rods deleted by number (C01 / C16 kept). Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
+- **Bent plates BLOCKED (2026-12-03):** T151 and T190 (both "Bent plate"): the only hit naming either is a 1:18 Bilibili clip "Tekla
+  Grasshopper bent plate 1" (BV1Pp4y187Xj, the Grasshopper link's bent plate, not the 151 / 190 component); a wider search (4 more queries,
+  YouTube / Bilibili / tekla.com / Vimeo) found nothing more. Both join the BLOCKED list. Next: the Seated connections T30, T37, T39, T60.
+- **T1068 ✓** (PR #28, Group 2 Base plates): Tapered column base plate (1068), two videos, no help page (404); the plate under the bottom section on the 1042 / 1004 path, web stiffeners (`web/v70/t1068.js`, `FamBP.gen68`). Next: T30 (one video + conn_30_help), T37, T39, T60.
 - **T1047 help-page options** (PR #27): 9 options built from detail_1047_help ("help page only, not in the videos"), 9 goldens, rule B 0, app = web; R13 unchanged. T1068 help page: detail_1068_help is 404 (9 URLs tried): its extra options come from v69 and the two videos. Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1047 ✓** (Group 2 Base plates): U.S. Base plate (1047), two videos; levelling nut, stiffeners 3 6 7 8 on the 1042 / 1004 path (`web/v70/t1047.js`, `FamBP.stiff47`). Next: T1068, T151, T190, T30, T37, T39, T60.
 - **T1042 ✓** (Group 2 Base plates): Base plate (1042), two videos; Tekla's Bolts tab grid on 1042 / 1004 (only when `bnx` is set: R13 untouched), rods deleted by index; video 2 read at 1080p. Next: T1047, T1068, T151, T190, T30, T37, T39, T60.
