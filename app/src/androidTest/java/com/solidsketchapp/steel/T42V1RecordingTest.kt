@@ -31,7 +31,7 @@ class T42V1RecordingTest : T142RecordingBase() {
             tab("Web bolts"); pick("bolt", "M20"); field("tol", "5"); field("wnc", "2"); field("wph", "150"); field("wnM", "2"); field("wpM", "100"); field("wnS", "3"); field("wpS", "100"); shot("dialog42_web_bolts")
             tab("Flange bolts"); field("fbolt", "20"); field("fnc", "2"); field("fph", "80"); field("fnM", "2"); field("fpM", "300"); field("fnS", "2"); field("fpS", "300"); shot("dialog42_flange_bolts")
             val cam = { look(Vec3(0.0, 0.0, 4000.0), Vec3(0.15, -1.0, 0.1), 9000.0) }
-            val pairs = listOf(1500.0 to 6500.0, 2200.0 to 5800.0, 1000.0 to 7000.0, 2800.0 to 5200.0).map { (az, bz) -> Vec3(0.0, -180.0, az) to Vec3(0.0, -180.0, bz) }
+            val pairs = listOf(3000.0 to 5000.0, 3400.0 to 4600.0, 2600.0 to 5400.0, 3700.0 to 4300.0).map { (az, bz) -> Vec3(0.0, -180.0, az) to Vec3(0.0, -180.0, bz) }
             pickParts("T42", cam, pairs)
             assertTrue("42 t42 ${q("T42", "t42")}", q("T42", "t42")?.toDoubleOrNull() == 1.0)
             assertTrue("web plates ${count("WEB PLATE")}", count("WEB PLATE") == 2)
