@@ -1,0 +1,148 @@
+{
+ "url": "https://www.youtube.com/watch?v=5snS7pxrrEM",
+ "component": "Tapered column base plate (1068)",
+ "model_asked": "gemini-3.6-flash",
+ "pass1": {
+  "model_asked": "gemini-3.6-flash",
+  "model_served": "gemini-3.6-flash",
+  "usage": {
+   "api": "generateContent",
+   "promptTokenCount": 28400,
+   "candidatesTokenCount": 990,
+   "totalTokenCount": 30920,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 416
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 27984
+    }
+   ],
+   "thoughtsTokenCount": 1530,
+   "serviceTier": "standard"
+  },
+  "read": [
+   {
+    "members": [
+     {
+      "role": "Main part (Tapered column)",
+      "profile": "Built-up tapered I-section",
+      "t": "01:36",
+      "how": "Picked in graphics window as main part for component 1068",
+      "sure": true
+     },
+     {
+      "role": "Pedestal / Base foundation",
+      "profile": "Concrete RCC Column (475x850)",
+      "t": "01:03",
+      "how": "Visible in reference 2D PDF drawing and 3D model under column",
+      "sure": true
+     }
+    ],
+    "tabs": [
+     {
+      "tab": "Picture",
+      "start": "01:34",
+      "end": "01:45",
+      "values": "Connection selection and main overview schema"
+     },
+     {
+      "tab": "Parts",
+      "start": "01:46",
+      "end": "02:27",
+      "values": "End plate thickness: 40mm, Width: 450mm, Stiffener thickness: 8mm, Base plate prefix: BP"
+     },
+     {
+      "tab": "Anchor rods",
+      "start": "02:28",
+      "end": "04:38",
+      "values": "Bolt size: 36mm (M36), Rod profile: ROD36, Hex nut profile: HEX46, Washer profile: ROD75, Grout thickness: 40mm, Projection: 200mm"
+     },
+     {
+      "tab": "Picture",
+      "start": "04:39",
+      "end": "05:03",
+      "values": "Stiffener dimensions and placement adjustment"
+     },
+     {
+      "tab": "Anchor rods",
+      "start": "05:04",
+      "end": "05:42",
+      "values": "Anchor bolt spacing adjustments (140mm spacing)"
+     },
+     {
+      "tab": "Picture",
+      "start": "05:43",
+      "end": "05:52",
+      "values": "Final stiffener height verification"
+     }
+    ],
+    "presses": [
+     {
+      "t": "03:05",
+      "button": "Modify"
+     },
+     {
+      "t": "04:25",
+      "button": "Modify"
+     },
+     {
+      "t": "04:47",
+      "button": "Modify"
+     },
+     {
+      "t": "05:31",
+      "button": "Modify"
+     },
+     {
+      "t": "05:46",
+      "button": "Modify"
+     }
+    ],
+    "status_bar": [
+     {
+      "t": "01:23",
+      "text": "Pick main part (column)",
+      "sure": true
+     },
+     {
+      "t": "01:36",
+      "text": "Pick point",
+      "sure": true
+     },
+     {
+      "t": "06:52",
+      "text": "Pick the first point for the cutting line",
+      "sure": true
+     }
+    ],
+    "symbol": [
+     {
+      "t": "01:40",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     },
+     {
+      "t": "03:06",
+      "colour": "green",
+      "selected": false,
+      "sure": true
+     },
+     {
+      "t": "07:30",
+      "colour": "green",
+      "selected": true,
+      "sure": true
+     }
+    ],
+    "units": "mm",
+    "notes": "Demonstrates creating a tapered column base plate with anchor bolts and custom cut stiffeners using Tekla Structures component 1068 (Tapered column base plate)."
+   }
+  ]
+ },
+ "pass2": [],
+ "rotations": []
+}

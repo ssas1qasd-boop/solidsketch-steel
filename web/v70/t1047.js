@@ -110,7 +110,7 @@
           for (const [x, y] of pts) { sm = sm.subtract(bpHole70(at(x, y), n, hr, U));
             if (shp === 'fingerh') { const s = Math.sign(x) || 1; sm = sm.subtract(box(Math.min(x, s * 2 * sb), Math.max(x, s * 2 * sb), y - hr, y + hr, z0 - 1, z1 + 1)); }
             if (shp === 'fingerv') { const s = Math.sign(y) || 1; sm = sm.subtract(box(x - hr, x + hr, Math.min(y, s * 2 * sh), Math.max(y, s * 2 * sh), z0 - 1, z1 + 1)); } }
-          X.out.parts.push({ name: 'SHIM PLATE', man: sm, prof: 'PL' + st }); grCut.push(sm0); }   // the grout stops at the shim's outline (no grout in its holes / slots) }
+          X.out.parts.push({ name: 'SHIM PLATE', man: sm, prof: 'PL' + st }); grCut.push(sm0); } }   // the grout stops at the shim's outline (no grout in its holes / slots)
       sub(gr, grCut);
     };
     FAM.BP = X => { if (X.c && X.c.type === 'T1047' && !(X.q && +X.q.t1047 === 1)) return bp47(Object.assign({}, X, { q: Object.assign({}, X.q, { awith: '', gorder: '' }) }));
