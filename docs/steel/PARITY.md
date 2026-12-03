@@ -467,7 +467,10 @@ goldens, the report). Never sit idle waiting for CI.
   t40_weld_tab and t106_* only by body ids. `app/s10_conns.json`: ha_T102_* (own). T40's own cases unchanged (hvt / hht are not in T40's
   def). R12 / R13 have no T102.
 - **Not built (recorded):** Morris and rib stiffeners, slotted holes (round holes are cut), the Analysis tab.
-- **Status:** see R13-REPORT.md.
+- **Status:** full suite passed (only the parked baseline items fail: ruleB_cases t20g_r13_gable_vl_lead, ruleB_r13_app 4 off-baseline
+  lines; R13 839 / 3701 + 6 NEAR, 64,014.62 kg unchanged). The suite's rule check found t102_v2's rafter rows (5 at 175) 27 from the
+  haunch rows (a rafter-deep haunch): the case's haunch depth, not legible in the video, is now 500 (rows 73.5 apart, rule B 0, green).
+  Pending the emulator CI.
 
 ## T41 · Cranked beam (41): two videos, no help page read (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `jD-f8uQjg5c` (Mohamed Magdi, "03I Cranked Beam 41 in Tekla Structures", 16:29, Tekla 2026, mm): Parts Plate 20, Sec
