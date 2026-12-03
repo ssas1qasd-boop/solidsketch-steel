@@ -1,0 +1,70 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bdv": 76.2,
+    "bng": 2,
+    "bnh": 5,
+    "bnv": 4,
+    "bolt": 20,
+    "brh": "middle",
+    "bsh": "3*76.2 177.8",
+    "bsv": "76.2",
+    "c4": -101.6,
+    "e2": -12.7,
+    "e5": -330.2,
+    "te": 12.7,
+    "ts": 9.525
+   }
+  ]
+ ],
+ "description": "Video 1 (nvHJyAEayok, \"Seating cap (37)\", inch): W16X50 column (built-up BI413-9.7-180-16) with a W10X30 beam (BI266-7.6-148-13, the profile read at 0:05, uncertain) on its head; Picture: sec end plate 1/2\" above the beam top (-1/2\"), 1'-1\" below its bottom (-1'-1\"), the cap 4\" past the column's inner edge (-4\"); Parts sec stiffeners 3/8\", sec end plate 1/2\", cap blank (d / 2); Bolts 3/4\" (M20 here), 5 along at 3*3 7 Middle, 2 across, the end plate 4 rows at 3\" from 3\" below the beam (Bright Data 720p frames 0:02 0:05 0:12 0:22 0:25 0:30 0:38 0:42 0:45 0:52).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "BI413-9.7-180-16",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -206.5,
+     0,
+     7276
+    ],
+    "p2": [
+     6000,
+     0,
+     7276
+    ],
+    "prof": "BI266-7.6-148-13"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_v1",
+ "pageErrors": []
+}

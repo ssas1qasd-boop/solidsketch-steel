@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20,
+    "chs": 20,
+    "chty": "convex",
+    "so": 40
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: stiffeners offset 40 toward the span (Parameters 2) with convex chamfers 20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -145,
+     0,
+     7310
+    ],
+    "p2": [
+     6000,
+     0,
+     7310
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_help_stiff_offset",
+ "pageErrors": []
+}

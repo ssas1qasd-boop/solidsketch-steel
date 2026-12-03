@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "The standard joint turned 30 deg in plan (the column rAng 30, the beam along it): the cap, the end plate and the stiffeners follow the beam.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rAng": 30,
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -125.57368354874362,
+     -72.49999999999999,
+     7310
+    ],
+    "p2": [
+     5196.152422706632,
+     2999.9999999999995,
+     7310
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_skew_hea300_ipe300_30deg",
+ "pageErrors": []
+}

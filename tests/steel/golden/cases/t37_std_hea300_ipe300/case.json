@@ -1,0 +1,58 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T37",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 20
+   }
+  ]
+ ],
+ "description": "HEA300 column, IPE300 beam on its head (end at the column's outer edge), Seating cap (37) with the v70 defaults: cap 10 (d / 2) over the column, 2 x 2 bolts M20 through the beam flange, sec end plate 12 from 10 above the beam to under 2 rows at 75 bolted to the column flange, sec stiffeners 12 over the inner flange.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -145,
+     0,
+     7310
+    ],
+    "p2": [
+     6000,
+     0,
+     7310
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t37_std_hea300_ipe300",
+ "pageErrors": []
+}

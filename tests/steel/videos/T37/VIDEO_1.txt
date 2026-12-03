@@ -1,0 +1,19 @@
+T37 · Seating cap (37) · video 1
+URL: https://www.youtube.com/watch?v=nvHJyAEayok ("Seating cap (37)", Basecamp style, 0:53, inch dialog values)
+Read: Gemini pass 1 (gemini-3-flash-preview, static) (read_v1_nvHJyAEayok.json; pass 2 hit the free-tier daily limit) + Bright Data 720p
+frames 0:02 0:05 0:12 0:22 0:25 0:30 0:38 0:42 0:45 0:52 (two runs, TIMES ledger 13:25 / 13:28).
+Pass 1's values ("Offsets 10, 10, 10, 10", "PL10*207", "1/2 in bolts, X 50, Y 100") are not in the frames: the frames are used.
+Members (property pane 0:02): column W16X50; the beam W10X30 (pass 1; the frames do not show it clearly: uncertain). The beam's end sits on the
+column head, flush with the column's outer face; the column web runs along the beam.
+Here: W16X50 = BI413-9.7-180-16, W10X30 = BI266-7.6-148-13 (no catalog W shapes).
+Picture (0:22): sec end plate top -1/2" (1/2" above the beam top), bottom -1'-1" (13" below the beam bottom); the cap's inner edge -4" (4" past
+the column's inner edge toward the span); the cap's outer edge blank (0, flush with the column's outer face).
+Parts (0:25-0:30): Prim end plate (cap) t blank (d / 2 here); Sec stiffeners 3/8"; Sec end plate 1/2".
+Bolts (0:42-0:45): Default size / standard (3/4" A325N here: M20), Yes, Site; hole type Slotted with slots 0" (round holes here); horizontal
+group (cap) 5 at 3*3" 7" Middle; vertical group (sec end plate) reference Below 3", rows at 3" (4 bolts seen edge-on in the 3D view at 0:45).
+3D (0:45, 0:52): 5 bolts along the beam on the cap (4 close, 1 further toward the span), 4 bolts in a column in the end plate on the column's
+outer flange, the stiffeners in the beam web over the column's inner flange. Symbol green (0:45). Status bar "1 objects and 0 handles selected".
+Not read from the frames (HANDOFF decision): the second bolt line in the sec end plate (one line seen edge-on; 2 lines at the cap gauge here).
+Result (t37_v1): cap 10 x 180 x 514.6 (the column 413 + 101.6), 10 bolts M20 (5 x 2) through the beam flange and the cap; sec end plate 12.7 x
+148 from 12.7 above the beam to 330.2 below it, 8 bolts M20 (4 x 2) into the column flange; 2 stiffeners 9.525 each side of the beam web.
+Parity option in the recording: Sec stiffeners 12, Modify.
