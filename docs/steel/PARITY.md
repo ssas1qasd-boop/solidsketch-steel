@@ -777,6 +777,34 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T13b · Tensioner brace (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `IvpRSlrMMfU` (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21). **Not read yet:** Apify is
+  capped for this cycle, Bright Data is suspended (frames.yml run 47242191743 retried once by mistake: "Account is suspended"), the
+  Scrape.do key is not set in this container and Gemini's daily quota was used up (429) at 01:40 UTC. The video case (t13b_v1) waits for a
+  Gemini read after the 08:00 UTC reset. Help: Tensioner brace (13) 2025 (tests/steel/videos/T13b/help_13_2025.txt): "creates one or two
+  bracing crosses between two columns or beams. It is also possible to add connections between columns or beams and the bracing crosses";
+  picks: the first main part, the second main part.
+- **Built** (`web/v70/t13b.js` wrapping stGenRun, app `GenRun.kt` T13b branch): v69's rodcross (one cross of two rods in the plane of the
+  column axes, 300 from the column ends, the rods through each other, T1w at every end) kept for old T13bs (`t13b: 0`) and for T13c / TS3.
+  v70 (`t13b: 1`): one or two crosses (Picture tab: levels 1-4, measured along each main part from its lower end, level 4 from the upper
+  end; level 2 empty = halfway, level 3 empty = level 2), the bracing offset perpendicular to the bracing; Parts tab: the windbracing
+  profile, the translation (first Forwards / second Backwards or reversed: each rod (d + gap) / 2 off the plane, so the rods pass beside
+  each other with the clear gap = distance between windbracings), the splitting of the diagonals at their crossing (none / first / second /
+  both); Joints tab: creation of joints (yes / no), Tensioner (7) (`web/v70/t7t.js`) at every rod end.
+- **Cases:** t13b_std_d20, t13b_odd_heb240_d24 (D24, gap 12, levels 400 / 350), t13b_skewed_cols (columns of different heights, 1500 off
+  the line); help page only, not in the video: t13b_help_two_crosses, t13b_help_split_both (four rods, translation reversed),
+  t13b_help_no_joints_offset (no joints, offset 60, the first diagonal split). Rule B 0 on all, app = web (S9GenTest, gen/t13b.json; a 1 mm
+  move of the rods in the app fails all 6). New GEN harness: `gen: [key, [member indexes], q]` cases run by c09_cases.js (rule B),
+  run_cases.js and gen_cases.js (an array file is read as GEN cases; the suite's gen step also writes gen/t13b.json).
+- **Goldens changed:** gen/s9_gen.json T13b_std / _odd / _skew now say `t13b: 0` (v69's cross, bodies unchanged).
+- **Decisions (owner may change, HANDOFF):** (1) Tensioner (7) at the rod ends: v69's Windbracing (1) fails rule B on its own (its bearing
+  plate inside the column flange, also in v69's cross) and Bolted gusset (11) makes a bare gusset with no bolts on a round bar; Tekla's
+  default per the help page is Bolted gusset (11); (2) levels from the lower end of each main part; (3) the rod ends on the main part axes.
+- **Not built (recorded):** the connection in the bracing cross (Seating (30) / Bolted gusset (11) / Central gusset (169) on split diagonals),
+  connected crosses, the Levels tab (non-parallel main parts), the windbracing rotation, Shorten windbracings (a drawing UDA), Tensioner
+  position (the turnbuckle of Tensioner (7) is not built), Joints dir, the Analysis tab.
+- **Status:** in progress (help-page cases done; the video case, emulator recording and parity PNG wait for the video read).
+
 ## T7t · Tensioner (7): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Video:** `En0dtRVaPmE` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7", 12:36): a rod brace into a column flange; the
   gusset welded to the flange, the forked plate (Part 1, circular end) on the rod lapped on it, one bolt (3:47 - 6:17), two along the rod

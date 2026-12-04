@@ -41,6 +41,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T13b, 2026-12-04:** new T13bs (`t13b: 1`) put Tensioner (7) at every rod end (Tekla's default is Bolted gusset (11), which makes no bolts
+  on a round bar in SolidSketch; v69's Windbracing (1) fails rule B on its own: its bearing plate inside the column flange). Levels are
+  measured along each main part from its lower end. Old T13bs keep v69's cross (`t13b: 0`).
+- **Frame tools, 2026-12-04 01:40 UTC:** none left this cycle: Apify capped (USD 3.99 of 4.00), Bright Data suspended (retried once by
+  mistake, run 47242191743), `SCRAPEDO_API_KEY` not set in this container (owner: please add it to the environment again if Scrape.do should
+  be used), Gemini's daily quota used up (429). Video reads (T13b, T13c) wait for the Gemini reset (08:00 UTC); the help-page options are
+  built meanwhile.
 - **T7t, 2026-12-04:** only new T7ts with a round bar (D / RD / ROD); the rod slotted onto the forked plate; face distance 70 and rod end
   distance 110 as defaults; stand-ins D20 / M16. s10_hw's T7t option cases keep v69 (`t7t: 0`). Apify cap reached for this cycle (USD
   3.99 of 4.00): the next frames go through Scrape.do / Bright Data per PARITY.md.

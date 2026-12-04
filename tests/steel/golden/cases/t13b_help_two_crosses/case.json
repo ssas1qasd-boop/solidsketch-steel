@@ -1,0 +1,56 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Help page only, not in the video: two crosses between columns 9000 high, level 2 at 4500 and level 3 at 4700 from the column feet.",
+ "gen": [
+  "T13b",
+  [
+   0,
+   1
+  ],
+  {
+   "l213b": 4500,
+   "l313b": 4700,
+   "nc13b": 2,
+   "t13b": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     9000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     9000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13b_help_two_crosses",
+ "pageErrors": []
+}

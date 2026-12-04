@@ -4,10 +4,11 @@ const col = (x, y, h, o) => ['COLUMN', Object.assign({ p1: [x, y, 0], p2: [x, y,
 const raf = (y, z0, z1, o) => ['RAFTER', Object.assign({ p1: [0, y, z0], p2: [10000, y, z1] }, o || {})];
 const pur = (x, y0, y1, z, o) => ['PURLIN', Object.assign({ p1: [x, y0, z], p2: [x, y1, z] }, o || {})];
 const C = {};
-for (const k of ['T13b', 'T13c', 'TS3']) {   // rodcross: T1w on both columns
-  C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)] };
-  C[k + '_odd'] = { k, members: [col(0, 0, 5000, { prof: 'HEB240', rot: 'Top' }), col(5000, 0, 5000, { prof: 'HEB240', rot: 'Top' })], q: { prof: 'D24' } };
-  C[k + '_skew'] = { k, members: [col(0, 0, 6000), col(5500, 1500, 7500)] };
+for (const k of ['T13b', 'T13c', 'TS3']) {   // rodcross: T1w on both columns (T13b: v69's cross, t13b: 0; the Tekla T13b is in t13b.js)
+  const o = k === 'T13b' ? { t13b: 0 } : {};
+  C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)], q: k === 'T13b' ? o : undefined };
+  C[k + '_odd'] = { k, members: [col(0, 0, 5000, { prof: 'HEB240', rot: 'Top' }), col(5000, 0, 5000, { prof: 'HEB240', rot: 'Top' })], q: Object.assign({ prof: 'D24' }, o) };
+  C[k + '_skew'] = { k, members: [col(0, 0, 6000), col(5500, 1500, 7500)], q: k === 'T13b' ? o : undefined };
 }
 C.TS56_std = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)] };
 C.TS56_odd = { k: 'TS56', members: [col(0, 0, 6000, { prof: 'HEB300' }), col(6000, 0, 6000, { prof: 'HEB300' })], q: { prof: 'L80x8' } };

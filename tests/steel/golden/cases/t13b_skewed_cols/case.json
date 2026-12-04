@@ -1,0 +1,53 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEA300 columns of different heights, the second 1500 off the line (6000 / 7500 high): levels measured along each column.",
+ "gen": [
+  "T13b",
+  [
+   0,
+   1
+  ],
+  {
+   "t13b": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     5500,
+     1500,
+     0
+    ],
+    "p2": [
+     5500,
+     1500,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13b_skewed_cols",
+ "pageErrors": []
+}

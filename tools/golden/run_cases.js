@@ -23,7 +23,9 @@ const cases = fs.readdirSync(path.join(__dirname, 'cases')).filter(f => f.endsWi
         const specs = c.members.map(m => Object.assign({ kind: 'member' }, st.ST_SETS[m.set], m.extra));
         const add = st.addMany(specs, c.name);
         if (add.errs.length) return { error: 'addMany: ' + JSON.stringify(add.errs) };
-        const conn = st.connectMany(c.conns.map(([k, ix, q]) => [k, ix.map(i => add.ids[i]), Object.assign({}, st.CONN[k] && st.CONN[k].def, q)]));
+        if (c.gen) { const [gk, gp, gq] = c.gen; localStorage.removeItem('ss.connDef'); if (gq) localStorage.setItem('ss.connDef', JSON.stringify({ [gk]: gq }));   // GEN cases
+          try { st.genRun(gk, gp.map(i => add.ids[i]), c.pts || []); } finally { localStorage.removeItem('ss.connDef'); } }
+        const conn = st.connectMany((c.conns || []).map(([k, ix, q]) => [k, ix.map(i => add.ids[i]), Object.assign({}, st.CONN[k] && st.CONN[k].def, q)]));
         st.number();
         const dump = (0, eval)('(' + dumpSrc + ')')({ drawingData: true });
         return { add, conn, dump };
@@ -36,7 +38,7 @@ const cases = fs.readdirSync(path.join(__dirname, 'cases')).filter(f => f.endsWi
         for (const f of nc) { const p = path.join(GOLDEN, 'cases', c.name, 'nc', f.path); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, f.text); }
         delete d.nc.files;
       }
-      writeGolden(path.join('cases', c.name, 'case.json'), { name: c.name, description: c.description, members: c.members, conns: c.conns, connResult: res.conn || null, pageErrors: errors.slice() });
+      writeGolden(path.join('cases', c.name, 'case.json'), { name: c.name, description: c.description, members: c.members, conns: c.conns, gen: c.gen, connResult: res.conn || null, pageErrors: errors.slice() });
       writeGolden(path.join('cases', c.name, 'dump.json'), d);
       console.log(`${res.error ? 'FAIL' : 'ok  '} ${c.name}: ${d.counts ? JSON.stringify(d.counts) : ''} drawings ${d.drawings ? d.drawings.length : 0} nc ${nc.length}`);
     } finally {

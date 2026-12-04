@@ -43,7 +43,9 @@ if (require.main === module) {
   (async () => {
     const [src, dst] = process.argv.slice(2);
     if (!src || !dst) { console.error('usage: node tools/golden/gen_cases.js <cases.js> <out.json>'); process.exit(2); }
-    const out = await run(require(path.resolve(src)));
+    let cs = require(path.resolve(src));   // an array of c09-style cases with gen: [key, [member indexes], q] is read as GEN cases
+    if (Array.isArray(cs)) cs = Object.fromEntries(cs.filter(c => c.gen).map(c => [c.name, { k: c.gen[0], members: c.members.map(m => [m.set, m.extra]), q: c.gen[2], pts: c.pts }]));
+    const out = await run(cs);
     fs.mkdirSync(path.dirname(path.resolve(dst)), { recursive: true });
     fs.writeFileSync(path.resolve(dst), JSON.stringify({ source: `web v69: tools/golden/gen_cases.js ${src}`, cases: out }) + '\n');
     let n = 0, bad = 0; for (const [k, v] of Object.entries(out)) { n++; if (v.error) { bad++; console.log(`${k}: ${v.error}`); } else console.log(`${k}: ${v.bodies.length - v.nMembers} new bodies, ${v.conns.length} conns, toast ${JSON.stringify(v.toast)}`); }

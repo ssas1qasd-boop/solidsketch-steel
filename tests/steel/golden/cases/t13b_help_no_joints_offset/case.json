@@ -1,0 +1,56 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Help page only, not in the video: Creation of joints No (the rods only), bracing offset 60, the first diagonal split.",
+ "gen": [
+  "T13b",
+  [
+   0,
+   1
+  ],
+  {
+   "jn13b": 0,
+   "of13b": 60,
+   "sp13b": "first",
+   "t13b": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13b_help_no_joints_offset",
+ "pageErrors": []
+}
