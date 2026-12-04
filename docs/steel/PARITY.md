@@ -777,6 +777,32 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T1c · Cold rolled overlap (1): two videos + Tekla's help page (main session, 2026-12-04; Purlins and cold rolled, PU)
+- **Videos:** `CbOBUXL_4EI` (Z20020 purlins, overlap 600 each side, bolts 50 from the centre) and `froi0jRFbCM` (a 6" x 1/4" plate cleat
+  welded to the rafter flange, 2 x 2 1/2" bolts through the purlin web, the first 1 1/2" above the rafter, 3" apart, optional L2X2X1/4
+  stays), both **read without frames** (Gemini, gemini-3-flash-preview; tests/steel/videos/T1c/). Help: conn_cold_rolled_overlap_1_help
+  2025 (help_1_2025.txt): picks the rafter, one or two purlins, middle button; the purlins modelled to the rafter, Tekla sets the overlap;
+  defaults: the cleat welded to the rafter, on the front of the purlin, overlap bolts created, overlap created; "These settings cause
+  purlins to clash".
+- **Built** (`web/v70/t1c.js` wrapping FAM.PU, app `FamT1c.kt` from FamPU): new T1cs (`t1c: 1`) with cold-formed C / Z purlins. Picks: the
+  rafter, the first purlin, the second purlin (CONN.T1c.parts). A plate cleat (thickness 6, height 150, width (n - 1) x spacing + 2 x edge)
+  welded to the rafter's top face (weld a, both sides), its centre on the rafter centre line, against the web pair on the front (the side
+  without the bottom flange; Back option); bolts through the cleat and the web(s): rows (2, 75 apart, the first 40 above the rafter) x
+  columns (2, 100 apart: video 1's 50 from the centre), M12 (CONN default, video 2's 1/2"). Two purlins: each trimmed to the overlap
+  length (600) past the cleat centre (Overlap creation: automatic / not created), overlap web bolts (the same rows) 40 from both purlin
+  ends through both webs (on / off). Old T1cs keep v69's (`t1c: 0`).
+- **Cases:** t1c_std_z200, t1c_odd_c250 (overlap 900, M16, rows 100, cleat 200 x 8), t1c_skewed (purlins 9.5 degrees skew in plan), t1c_v1
+  (video values); help page only, not in the videos: t1c_help_one_purlin (gable end), t1c_help_overlap_not_created (no trimming, no
+  overlap bolts), t1c_help_bolts_3x2. Rule B: 0 except the purlin / purlin clash in the overlap (both purlins in the same position, as
+  Tekla's help says), listed in tools/ci/ruleB_known.txt as known geometry **pending the owner's OK** (HANDOFF "T1c purlin clash"); the
+  cleat, bolts and holes are clean (the one-purlin case 0). App = web (S7T144Test, 7 cases; a 1 mm move of the bolts in the app fails all 7).
+- **Goldens changed:** comp/s9_sp_pu.json T1c cases and app/s10_hw.json say `t1c: 0` (v69's overlap, geometry unchanged).
+- **Recording:** T1cV1RecordingTest (the video case through the dialog; the parity option: overlap 900, Modify).
+- **Not built (recorded):** extending purlins shorter than the overlap (the component only trims), finishing the pick after one purlin
+  (middle button), the cleat bolted to the rafter and its bolts, angle cleats, stiffeners, vertical orientation, the stays (video 2 shows
+  them as optional), overlap flange bolts, holes in the gable end, slotted holes.
+- **Status:** in progress: goldens, rule B (pending the owner's OK on the clash), app = web, video status done; the parity PNG needs a frame.
+
 ## TS56 · Vertical bracing (S56): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
 - **Video:** `aO1bhghbPRg` (Lucián Lesňák, "Tekla structures - wind bracing easy", 2:21, Czech UI), found while searching TS55 and identified
   by Gemini as Vertical bracing (S56); **read without frames** (VIDEO_1.txt): two parts and the bay's corners picked; Parts tab: diagonals

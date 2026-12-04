@@ -44,6 +44,13 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **TS56, 2026-12-04:** new TS56s (`ts56: 1`): the two taps are the bay's opposite corners (Tekla picks four corner points; the app's pick
   is two parts with their taps); X diagonals beside each other; v69's joints (Tube gusset (20) on round bars / tubes, Bolted gusset (11)
   otherwise). TS55 (Windbracing) has no video: BLOCKED (the only candidate shows S56).
+- **T1c purlin clash, 2026-12-04 (decision for the owner; best choice applied):** Cold rolled overlap (1) puts both purlins in the same
+  place over the overlap (Tekla's help: "These settings cause purlins to clash"). Rule B flags that one PURLIN / PURLIN overlap in each
+  two-purlin case. Best choice: list it as known Tekla geometry (tools/ci/ruleB_known.txt, 5 cases, marked PENDING the owner's OK, since
+  integration rule 7 needs the owner's OK for entries). If you say no, I will remove the entries and shift the second purlin out of the
+  first purlin's flanges in the cases (no longer Tekla's arrangement).
+- **T1c, 2026-12-04:** built from two videos (no frames) and the help page (PARITY.md "T1c"). Picks: the rafter and two purlins (three
+  taps); finishing after one purlin is not built. Overlap bolts: web bolts (help default: flange bolts; not built).
 - **T13c help page, 2026-12-04:** read (modtool_13_help 2025). Built "up to three compression bars" (`cb13c`). Best choice kept, not the
   help defaults: the bar and diagonal joints stay Tensioner (7) / Bolted gusset (11) by profile (help: End plate (144) on the bar, Seating
   (30) at the crossing; 144 needs an I or plate-ended bar, the video uses D50 with 2 bolts). The 2018 compression bar page answered 403.

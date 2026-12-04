@@ -1,0 +1,79 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1c",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 16,
+    "ch1c": 200,
+    "ct1c": 8,
+    "ol1c": 900,
+    "pv1c": 100
+   }
+  ]
+ ],
+ "description": "Two C250-3 purlins: overlap 900, M16, rows 100 apart, cleat 200 high and 8 thick.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -6000,
+     6000
+    ],
+    "p2": [
+     4000,
+     1000,
+     6000
+    ],
+    "prof": "C250-3-25-80"
+   },
+   "set": "PURLIN"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -1000,
+     6000
+    ],
+    "p2": [
+     4000,
+     6000,
+     6000
+    ],
+    "pOff": 3,
+    "prof": "C250-3-25-80"
+   },
+   "set": "PURLIN"
+  }
+ ],
+ "name": "t1c_odd_c250",
+ "pageErrors": []
+}

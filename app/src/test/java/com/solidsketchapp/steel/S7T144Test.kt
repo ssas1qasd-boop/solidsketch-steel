@@ -45,7 +45,8 @@ class S7T144Test {
             "t57_std_l80", "t57_odd_upn120_base", "t57_skewed_rafter", "t57_help_weld_main_gap", "t57_help_staggered", "t57_help_position_gusset", "t57_v1",
             "t59_std_shs100", "t59_odd_chs89_base", "t59_skewed_rafter", "t59_help_gaps_slot", "t59_help_conn2_bolts", "t59_v1",
             "t60w_std_l100", "t60w_odd_upn160_base", "t60w_skewed_rafter", "t60w_help_upper_only_gaps", "t60w_help_lower_conn2", "t60w_v1",
-            "t7t_std_d24", "t7t_odd_d30_beam", "t7t_skewed_d20", "t7t_help_part2_side2", "t7t_help_gusset_fork_dims", "t7t_v1")) {
+            "t7t_std_d24", "t7t_odd_d30_beam", "t7t_skewed_d20", "t7t_help_part2_side2", "t7t_help_gusset_fork_dims", "t7t_v1",
+            "t1c_std_z200", "t1c_odd_c250", "t1c_skewed", "t1c_help_one_purlin", "t1c_help_overlap_not_created", "t1c_help_bolts_3x2", "t1c_v1")) {
             val gold = Json.parseToJsonElement(File(root, "tests/steel/golden/cases/$case/dump.json").readText()).jsonObject
             val input = Json.parseToJsonElement(File(root, "tests/steel/golden/cases/$case/case.json").readText()).jsonObject
             val doc = MemoryDocument(); val build = StBuild(data.profiles, union = { engine.union(it) })

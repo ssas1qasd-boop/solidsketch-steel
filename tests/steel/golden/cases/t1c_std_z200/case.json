@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1c",
+   [
+    0,
+    1,
+    2
+   ],
+   {}
+  ]
+ ],
+ "description": "Two Z200-2.5 purlins lapped over an IPE360 rafter, Cold rolled overlap (1) with the defaults: overlap 600 each side of the cleat centre, a 150 x 180 x 6 cleat welded to the rafter, 2 x 2 M12 (40 above the rafter, 75 / 100 apart), overlap bolts 40 from the purlin ends.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -6000,
+     6000
+    ],
+    "p2": [
+     4000,
+     1000,
+     6000
+    ],
+    "prof": "Z200-2.5-20-70"
+   },
+   "set": "PURLIN"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -1000,
+     6000
+    ],
+    "p2": [
+     4000,
+     6000,
+     6000
+    ],
+    "pOff": 2.5,
+    "prof": "Z200-2.5-20-70"
+   },
+   "set": "PURLIN"
+  }
+ ],
+ "name": "t1c_std_z200",
+ "pageErrors": []
+}

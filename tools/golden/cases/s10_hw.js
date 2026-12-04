@@ -9,7 +9,7 @@ const VARY = {
 };
 const FAM = { T102t: 'GU', T103t: 'GU', T7t: 'GU', T1w: 'GU', T16: 'GU', T52: 'GU', T1c: 'PU', T2c: 'PU', T133: 'SP', T135: 'SP' };
 // v70 replaced these with Tekla's geometry for new components (web/v70/t7t.js: 't7t: 1'); the options here are v69's, so they stay on the v69 build
-const OLD = { T7t: { t7t: 0 } };
+const OLD = { T7t: { t7t: 0 }, T1c: { t1c: 0 } };
 const out = {};
 for (const [k, fam] of Object.entries(FAM)) {
   const base = Object.entries(s9).find(([n, c]) => c.k === k && /standard/.test(n)) || Object.entries(s9).find(([, c]) => c.k === k);

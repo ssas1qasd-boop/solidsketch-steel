@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1c",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bv1c": 35,
+    "ce1c": 45,
+    "ch1c": 160,
+    "ct1c": 8,
+    "nv1c": 3,
+    "ph1c": 120,
+    "pv1c": 50
+   }
+  ]
+ ],
+ "description": "Help page only, not in the videos: 3 rows 50 apart from 35 above the rafter, 2 bolts 120 apart, cleat 160 x 8, edge 45.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -6000,
+     6000
+    ],
+    "p2": [
+     4000,
+     1000,
+     6000
+    ],
+    "prof": "Z200-2.5-20-70"
+   },
+   "set": "PURLIN"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -1000,
+     6000
+    ],
+    "p2": [
+     4000,
+     6000,
+     6000
+    ],
+    "pOff": 2.5,
+    "prof": "Z200-2.5-20-70"
+   },
+   "set": "PURLIN"
+  }
+ ],
+ "name": "t1c_help_bolts_3x2",
+ "pageErrors": []
+}

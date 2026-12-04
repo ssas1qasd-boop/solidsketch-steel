@@ -55,8 +55,8 @@ add('t70_leg', 'T70', pStd('C250-3-25-80'), { leg: 100, h: 160 });
 add('t2c_ts0', 'T2c', pStd('C200-2.5-20-70'), { ts: 0, lap: 400 });
 // overlap (1c): two purlins lapped over the rafter (third member = second purlin)
 const ovl = (raf, x, z, prof, o2) => [raf, ['PURLIN', { prof, p1: [x, -6000, z], p2: [x, 600, z] }], ['PURLIN', Object.assign({ prof, p1: [x, -600, z], p2: [x, 6000, z] }, o2 || {})]];
-add('t1c_standard', 'T1c', ovl(RAF, 4000, 6000, 'C200-2.5-20-70', { pOff: 2.5 }));
-add('t1c_odd_profile', 'T1c', ovl(RAF, 4000, 6000, 'Z200-2.5-20-70', { pOff: 3 }));
-add('t1c_skewed', 'T1c', [RAFS, ['PURLIN', { prof: 'C250-3-25-80', p1: [3500, -3000, 6400], p2: [4060, 600, 6400] }], ['PURLIN', { prof: 'C250-3-25-80', p1: [3906, -600, 6400], p2: [4500, 3000, 6400], pOff: 3 }]]);
-add('t1c_two_parts', 'T1c', pStd('C200-2.5-20-70'), { lap: 400 });
+add('t1c_standard', 'T1c', ovl(RAF, 4000, 6000, 'C200-2.5-20-70', { pOff: 2.5 }), { t1c: 0 });   // v69's overlap (v70 T1c: tools/golden/cases/t1c.js)
+add('t1c_odd_profile', 'T1c', ovl(RAF, 4000, 6000, 'Z200-2.5-20-70', { pOff: 3 }), { t1c: 0 });
+add('t1c_skewed', 'T1c', [RAFS, ['PURLIN', { prof: 'C250-3-25-80', p1: [3500, -3000, 6400], p2: [4060, 600, 6400] }], ['PURLIN', { prof: 'C250-3-25-80', p1: [3906, -600, 6400], p2: [4500, 3000, 6400], pOff: 3 }]], { t1c: 0 });
+add('t1c_two_parts', 'T1c', pStd('C200-2.5-20-70'), { lap: 400, t1c: 0 });
 module.exports = cases;
