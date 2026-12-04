@@ -1,0 +1,1050 @@
+{
+ "component": "T1c",
+ "names": [
+  "Cold rolled overlap"
+ ],
+ "queries": [
+  "tekla cold rolled overlap",
+  "tekla purlin overlap connection"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla cold rolled overlap",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla cold rolled overlap",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla cold rolled overlap",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla cold rolled overlap",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla purlin overlap connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla purlin overlap connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla purlin overlap connection",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla purlin overlap connection",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "Bc-VSf20VUw",
+   "url": "https://www.youtube.com/watch?v=Bc-VSf20VUw",
+   "title": "Cold rolled overlap",
+   "by": "TEKLA-GRASSHOPPER OPEN API",
+   "len": "2:49",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tTNhRjwu6GI",
+   "url": "https://www.youtube.com/watch?v=tTNhRjwu6GI",
+   "title": "Tekla Structures: Day 9 - Installing Screen Controller in Tekla and Cold Rolled Overlap Techniques",
+   "by": "Aan Kurniawan",
+   "len": "8:49",
+   "desc": "Selamat datang di \"Day 9\" dari seri tutorial Tekla Structures kami! Dalam video ini, kami akan membahas cara menginstal Screen ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "CbOBUXL_4EI",
+   "url": "https://www.youtube.com/watch?v=CbOBUXL_4EI",
+   "title": "Tekla Structures - Correctly modelling Cold Rolled Overlap",
+   "by": "BuildingPoint Australia",
+   "len": "1:41",
+   "desc": "This video shows you how to correctly use and model the Cold Rolled Overlap component in the basic default installation of Tekla ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "froi0jRFbCM",
+   "url": "https://www.youtube.com/watch?v=froi0jRFbCM",
+   "title": "How to create C Purlins connection to rafter in tekla cold rolled overlap macro",
+   "by": "Gani sk",
+   "len": "18:09",
+   "desc": "For more videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create C Purlins connection ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GktbsuuQs9k",
+   "url": "https://www.youtube.com/watch?v=GktbsuuQs9k",
+   "title": "how to create Z purlin with connection in Tekla",
+   "by": "Gani sk",
+   "len": "22:19",
+   "desc": "... Girts in Tekla, PEB purlin, PEB Girts, tekla videos, tekla peb videos, tekla peb tutorials, tekla, tekla structure, cold rolled overlap.",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "anvu3jqT0TQ",
+   "url": "https://www.youtube.com/watch?v=anvu3jqT0TQ",
+   "title": "TEKLA STRUCTURES CREATE Z PURLIN AND CONNECTION WITH RAFTER",
+   "by": "Tekla Learning House",
+   "len": "16:07",
+   "desc": "... Create Purlin Connection in Tekla Structures How to create C Purlins connection to rafter in tekla cold rolled overlap Modeling ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "a5N_x5zrTYk",
+   "url": "https://www.youtube.com/watch?v=a5N_x5zrTYk",
+   "title": "Tekla Structures Create C Purlin & Connected with Rafter",
+   "by": "Tekla Learning House",
+   "len": "10:16",
+   "desc": "... Create Purlin Connection in Tekla Structures How to create C Purlins connection to rafter in tekla cold rolled overlap Modeling ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nyXLfEbCm9k",
+   "url": "https://www.youtube.com/watch?v=nyXLfEbCm9k",
+   "title": "Steel Structure Project-15 Create PEB Structure without PEB Extension tool in Tekla",
+   "by": "Gani sk",
+   "len": "54:39",
+   "desc": "... Work plane in tekla, Cold rolled overlap in Tekla, purlin connection in Tekla, S94 component in Tekla, S93 Component in Tekla, ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "Bc-VSf20VUw",
+   "url": "https://www.youtube.com/watch?v=Bc-VSf20VUw",
+   "title": "Cold rolled overlap",
+   "by": "TEKLA-GRASSHOPPER OPEN API",
+   "len": "2:49",
+   "desc": "",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "tTNhRjwu6GI",
+   "url": "https://www.youtube.com/watch?v=tTNhRjwu6GI",
+   "title": "Tekla Structures: Day 9 - Installing Screen Controller in Tekla and Cold Rolled Overlap Techniques",
+   "by": "Aan Kurniawan",
+   "len": "8:49",
+   "desc": "Selamat datang di \"Day 9\" dari seri tutorial Tekla Structures kami! Dalam video ini, kami akan membahas cara menginstal Screen ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "CbOBUXL_4EI",
+   "url": "https://www.youtube.com/watch?v=CbOBUXL_4EI",
+   "title": "Tekla Structures - Correctly modelling Cold Rolled Overlap",
+   "by": "BuildingPoint Australia",
+   "len": "1:41",
+   "desc": "This video shows you how to correctly use and model the Cold Rolled Overlap component in the basic default installation of Tekla ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "froi0jRFbCM",
+   "url": "https://www.youtube.com/watch?v=froi0jRFbCM",
+   "title": "How to create C Purlins connection to rafter in tekla cold rolled overlap macro",
+   "by": "Gani sk",
+   "len": "18:09",
+   "desc": "For more videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create C Purlins connection ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aduU8CEmRW4",
+   "url": "https://www.youtube.com/watch?v=aduU8CEmRW4",
+   "title": "Purlin Generation (50) Component makes adding Purlins and Girts a breeze",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "0:42",
+   "desc": "The Purlin Generation (50) Component makes it really easy to add Purlins and Girts to your building and they are fully connected ...",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GktbsuuQs9k",
+   "url": "https://www.youtube.com/watch?v=GktbsuuQs9k",
+   "title": "how to create Z purlin with connection in Tekla",
+   "by": "Gani sk",
+   "len": "22:19",
+   "desc": "... Girts in Tekla, PEB purlin, PEB Girts, tekla videos, tekla peb videos, tekla peb tutorials, tekla, tekla structure, cold rolled overlap.",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F0T5aZgibP8",
+   "url": "https://www.youtube.com/watch?v=F0T5aZgibP8",
+   "title": "Tekla structure - purlin connection plate with stiffener",
+   "by": "Engineer pshtewan",
+   "len": "14:24",
+   "desc": "Step by step tutorial my courses : https://t.me/+oh7BUIAijkgyOWVi My patreon page down load files there ...",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NhkF8nMb5qo",
+   "url": "https://www.youtube.com/watch?v=NhkF8nMb5qo",
+   "title": "Tekla Structures macro - VAP Cold rolled Metsec systems",
+   "by": "voestalpine Profilform s.r.o.",
+   "len": "7:17",
+   "desc": "Help for Tekla Structures macro - VAP Cold rolled Metsec systems.",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q0GrETjrnVs",
+   "url": "https://www.youtube.com/watch?v=Q0GrETjrnVs",
+   "title": "TEKLA STRUCTURE CC BOLT OF PURLIN",
+   "by": "Nguyễn Viết Bến",
+   "len": "1:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "anvu3jqT0TQ",
+   "url": "https://www.youtube.com/watch?v=anvu3jqT0TQ",
+   "title": "TEKLA STRUCTURES CREATE Z PURLIN AND CONNECTION WITH RAFTER",
+   "by": "Tekla Learning House",
+   "len": "16:07",
+   "desc": "... Create Purlin Connection in Tekla Structures How to create C Purlins connection to rafter in tekla cold rolled overlap Modeling ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FbiCqgu7X5Q",
+   "url": "https://www.youtube.com/watch?v=FbiCqgu7X5Q",
+   "title": "PEB Portal Frame from Tekla Warehouse",
+   "by": "The How's of Tekla Structures",
+   "len": "1:41",
+   "desc": "This video shows how create PEB Portal Frame from Tekla Warehouse if you have a video tutorial request on HOW to do it in ...",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DHLDwH_P1Lc",
+   "url": "https://www.youtube.com/watch?v=DHLDwH_P1Lc",
+   "title": "Tekla structures - Cold formed purlins  EASY",
+   "by": "Lucián Lesňák",
+   "len": "3:58",
+   "desc": "Purlins area step by step.",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XhNVPzuRjp4",
+   "url": "https://www.youtube.com/watch?v=XhNVPzuRjp4",
+   "title": "How to Create Roof and Wall Purlins and Purlin connections in Tekla structures",
+   "by": "TechSolveHub",
+   "len": "20:32",
+   "desc": "How to Create Roof and Wall Purlins in Tekla structures.",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XCe7Il3LUrw",
+   "url": "https://www.youtube.com/watch?v=XCe7Il3LUrw",
+   "title": "Knee bracing in tekla _amr abdelnabi",
+   "by": "Amr Abdelnabi",
+   "len": "9:10",
+   "desc": "Flange bracing or knee bracing in tekla.",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "nyXLfEbCm9k",
+   "url": "https://www.youtube.com/watch?v=nyXLfEbCm9k",
+   "title": "Steel Structure Project-15 Create PEB Structure without PEB Extension tool in Tekla",
+   "by": "Gani sk",
+   "len": "54:39",
+   "desc": "... Work plane in tekla, Cold rolled overlap in Tekla, purlin connection in Tekla, S94 component in Tekla, S93 Component in Tekla, ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "a5N_x5zrTYk",
+   "url": "https://www.youtube.com/watch?v=a5N_x5zrTYk",
+   "title": "Tekla Structures Create C Purlin & Connected with Rafter",
+   "by": "Tekla Learning House",
+   "len": "10:16",
+   "desc": "... Create Purlin Connection in Tekla Structures How to create C Purlins connection to rafter in tekla cold rolled overlap Modeling ...",
+   "names_component": true,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "hVDCX_trXVE",
+   "url": "https://www.youtube.com/watch?v=hVDCX_trXVE",
+   "title": "Tekla Structure | Rafter to Rafter | Ridge Connection",
+   "by": "Tekla Learning House",
+   "len": "10:04",
+   "desc": "Tekla Structures tutorial Tekla Structure Rafter to Rafter Ridge Connection. rafter Ridge Connection in tekla Structure rafter ridge ...",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "D_e3joZ41ek",
+   "url": "https://www.youtube.com/watch?v=D_e3joZ41ek",
+   "title": "Tekla 007  3D XSTEEL  PURLIN",
+   "by": "edwin t",
+   "len": "2:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "BjtGrWG_8LI",
+   "url": "https://www.youtube.com/watch?v=BjtGrWG_8LI",
+   "title": "VTO Brickwork Support System - a Tekla Custom Component",
+   "by": "Construsoft Nordics",
+   "len": "2:50",
+   "desc": "READ MORE HERE and link to DOWNLOAD: ...",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "TBhM0uTQZSE",
+   "url": "https://www.youtube.com/watch?v=TBhM0uTQZSE",
+   "title": "How to rearrange eavestrough(yağmur oluğu)  by using move linear command in Tekla 20",
+   "by": "allinengineering",
+   "len": "1:52",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sk4y1z7XH",
+   "url": "https://www.bilibili.com/video/BV1sk4y1z7XH",
+   "title": "功能丰富的免费压缩效果器-TDR Kotelnikov",
+   "by": "Chsy_混音坊",
+   "len": "8:44",
+   "desc": "软件名称：TDR Kotelnikov",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FZ4y1M7zv",
+   "url": "https://www.bilibili.com/video/BV1FZ4y1M7zv",
+   "title": "FORTIN AMPLIFICATION CALI HEAD COMPLETE PLAY THROUGH",
+   "by": "元乐器",
+   "len": "13:14",
+   "desc": "https://www.youtube.com/watch?v=9ybmsZEUztk\n淘宝现货中",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yzmeYcE6e",
+   "url": "https://www.bilibili.com/video/BV1yzmeYcE6e",
+   "title": "MST 导入 GRida 和Tekla",
+   "by": "攻城狮是枪迷",
+   "len": "10:27",
+   "desc": "本视频介绍MST模型文件，导入GRida和Tekla的一些方法和注意事项，以供各位工程师参考，欢迎大家交流。",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vU4y1t7Ev",
+   "url": "https://www.bilibili.com/video/BV1vU4y1t7Ev",
+   "title": "【音色对比】Klon Centaur VS Klon KTR crunch 音色对比",
+   "by": "AnotherSideAudio",
+   "len": "9:3",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16i4y1E7C9",
+   "url": "https://www.bilibili.com/video/BV16i4y1E7C9",
+   "title": "Klon Centaur VS KTR  VS Archer VS ceriatone",
+   "by": "AnotherSideAudio",
+   "len": "6:21",
+   "desc": "youtube",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gt4y1W7T6",
+   "url": "https://www.bilibili.com/video/BV1Gt4y1W7T6",
+   "title": "Tekla二次开发插件---网架建模螺栓球焊接球",
+   "by": "Tekla石头哥",
+   "len": "6:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lu411474e",
+   "url": "https://www.bilibili.com/video/BV1Lu411474e",
+   "title": "[Kelela/Music Video/TMA Era]LMK",
+   "by": "WildWolf野狼",
+   "len": "3:38",
+   "desc": "https://youtu.be/ePi5BLJogyA\n1080p/mp4\nKelela - LMK(= Let Me Know)\nOfficial Music Video\n字幕是上传自带的机翻，建议关闭",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1KkmABMEZF",
+   "url": "https://www.bilibili.com/video/BV1KkmABMEZF",
+   "title": "Tekla 曲板展开  SSTekla",
+   "by": "SST钢构人",
+   "len": "6:12",
+   "desc": "Tekla曲板展开节点应用   SSTekla",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1HG411U7hC",
+   "url": "https://www.bilibili.com/video/BV1HG411U7hC",
+   "title": "tekla与CAD结合",
+   "by": "山城小泥鳅111",
+   "len": "0:25",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SZ4y1v7rs",
+   "url": "https://www.bilibili.com/video/BV1SZ4y1v7rs",
+   "title": "Tatsuya Amano-Crossfaith--Leviathan- (Drum Cam from Graspop Metal Meeting 2020",
+   "by": "黑之读姬Dalian",
+   "len": "7:14",
+   "desc": "youtub",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wr4y1w7J3",
+   "url": "https://www.bilibili.com/video/BV1wr4y1w7J3",
+   "title": "BabyMetal御用吉他手Leda限量签名款失真单块效果器！KarDiaN Titania Leda Signature 测评 by ユキ",
+   "by": "樱韵乐器SakuraMelody",
+   "len": "7:41",
+   "desc": "⾃2017年创社以来，以独创性著称的KarDiaN推出了\n全新的系列——⾼增益失真效果器“titania”。\n\n“titania”是作为⾦属到流⾏各类⻛格的录⾳室/现场演奏中都⼗分\n活跃的吉他⼿——Leda的签名款效果器⽽开发的。从Leda所喜爱的\nDjent⻛格，到经典⽼派的摇滚，这款单块中饱含了呈现各类⾳⾊\n的可能性。\n\n作为Leda的签名款效果器，根据不同演奏技术及需求，其⾳⾊\n可调性仿佛贯穿了Leda作为吉他⼿的演奏⽣涯。从2年前启动项⽬\n⾄今制作了超过⼗余台原型机，是⼀款凝聚了KarDiaN的制",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VL3qemErA",
+   "url": "https://www.bilibili.com/video/BV1VL3qemErA",
+   "title": "tekla模型组合",
+   "by": "钢结构tekla教学黄老师",
+   "len": "0:55",
+   "desc": "tekla软件如何把两个模型组合到一起",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Pm4y1x7wv",
+   "url": "https://www.bilibili.com/video/BV1Pm4y1x7wv",
+   "title": "Tekla节点插件视频教程-ST012安全挂钩",
+   "by": "Tekla石头哥",
+   "len": "2:36",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1uy4y1t7Gf",
+   "url": "https://www.bilibili.com/video/BV1uy4y1t7Gf",
+   "title": "Tekla Grasshopper PlaneCut",
+   "by": "Softy9035693",
+   "len": "1:15",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SM41117RJ",
+   "url": "https://www.bilibili.com/video/BV1SM41117RJ",
+   "title": "tekla插件_梁组合",
+   "by": "张志远钢结构技术服务",
+   "len": "1:21",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18x411k7jz",
+   "url": "https://www.bilibili.com/video/BV18x411k7jz",
+   "title": "【架子鼓】Kaz Rodriguez - \"Thoughts\"全曲演示+教学（附无损伴奏音频）",
+   "by": "Deeeeeeemo",
+   "len": "29:4",
+   "desc": "YouTube\nKaz Rodriguez - &quot;Thoughts&quot;, 来自专辑Thoughts Vol 3\n需要伴奏的可私信～",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JY411B7gt",
+   "url": "https://www.bilibili.com/video/BV1JY411B7gt",
+   "title": "CAD、Tekla、RADAN插件套料排版教学 1.nc文件排版",
+   "by": "明天你好11111111",
+   "len": "3:17",
+   "desc": "不想配文字说明，懒就完事了",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla cold rolled overlap",
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "ZxFteedi13Y",
+   "url": "https://www.youtube.com/watch?v=ZxFteedi13Y",
+   "title": "Purlins/How to be created by Tekla Structures",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "11:26",
+   "desc": "How to create roof purlins using Tekla Structures and how to create the connections between purlins and rafters. The video ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Kqxj3bTUT9Q",
+   "url": "https://www.youtube.com/watch?v=Kqxj3bTUT9Q",
+   "title": "TEKLA PURLIN CONNECTION NO 74",
+   "by": "Mariam Ahmad",
+   "len": "2:00",
+   "desc": "TEKLA #Purlin #Connection.",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "cpxa53PmQVU",
+   "url": "https://www.youtube.com/watch?v=cpxa53PmQVU",
+   "title": "Purlin Connection - Sag Rods",
+   "by": "Engineering HUB PRO",
+   "len": "22:30",
+   "desc": "This video illustrates how to add purlin connection at roof and the connection of side girts and sag rods between purlins at the ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "PXGi5kGm5yo",
+   "url": "https://www.youtube.com/watch?v=PXGi5kGm5yo",
+   "title": "TEKLA STRUCTURE EPISODE 9 PURLIN CONNECTION",
+   "by": "MD. NAZMUL HASAN",
+   "len": "42:09",
+   "desc": "HOW TO MAKE PURLIN CONNECTION IN TEKLA?",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "zvqpuaipT5A",
+   "url": "https://www.youtube.com/watch?v=zvqpuaipT5A",
+   "title": "Tekla 013  3D XSTEEL  PURLIN CHECKING",
+   "by": "edwin t",
+   "len": "0:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "LorNov7kja0",
+   "url": "https://www.youtube.com/watch?v=LorNov7kja0",
+   "title": "side purlins/How to be created by Tekla Structures",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "4:30",
+   "desc": "video showing how to create side purlins using Tekla Structures Software and how to create connection with the columns.",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "KSzqXAXd-vM",
+   "url": "https://www.youtube.com/watch?v=KSzqXAXd-vM",
+   "title": "How to create Purlins and Girts in Tekla",
+   "by": "Gani sk",
+   "len": "18:45",
+   "desc": "For more videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Purlins and Girts in ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iazxVohPstk",
+   "url": "https://www.youtube.com/watch?v=iazxVohPstk",
+   "title": "Tekla Structures Training   022  3D XSTEEL  PURLIN CONNECTION",
+   "by": "Banzai _Vlog",
+   "len": "1:29",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14E41187DW",
+   "url": "https://www.bilibili.com/video/BV14E41187DW",
+   "title": "没市场的键盘即兴korg pa1000&kingkorg",
+   "by": "draculajove",
+   "len": "2:21",
+   "desc": "没市场的一段即兴演奏\n用琴korg编曲键盘pa1000\n合成器kingkorg",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1MA411v72n",
+   "url": "https://www.bilibili.com/video/BV1MA411v72n",
+   "title": "【电吉他】Fortin Hexdrive - Pedal Demo 过载金属推子效果器",
+   "by": "Lydian-兽爪",
+   "len": "6:9",
+   "desc": "https://www.youtube.com/watch?v=kytFarmXfh8",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Bc5DzREPa",
+   "url": "https://www.bilibili.com/video/BV1Bc5DzREPa",
+   "title": "【elfinpsyop】Porta 400",
+   "by": "空想水晶诅咒绯红锁链",
+   "len": "2:57",
+   "desc": "https://www.youtube.com/watch?v=P9dIA6OXWcE\nI'm gosling all over the place\nmy mixing isnt the best but i hope you like it!!! im bad at singing !! thank you for watching and supporting me agents !\n\nCarrd: https://elfinpsyop.carrd.co/\n\nDonate: https://strea",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sc411d7N5",
+   "url": "https://www.bilibili.com/video/BV1Sc411d7N5",
+   "title": "[FINRG031] FINRG Recordings – FINRG Hakkapeliitta - Volume 1 (2007)",
+   "by": "绯想梦月乡",
+   "len": "69:22",
+   "desc": "https://www.youtube.com/playlist?list=OLAK5uy_kxUjzg0JOeKsD09-uOXzZ-_uKCd4jEznU\nFINRG Hakkapeliitta - Volume 1 (CD,Complication)\r\nCatalog Number: FINRG031\r\nRelease date: Dec 24, 2007\r\nPublisher: FINRG Recordings\r\nFINRG,FREEFORM",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hw41197n4",
+   "url": "https://www.bilibili.com/video/BV1hw41197n4",
+   "title": "Takamine CTP-3 CoolTube™ Preamplifier",
+   "by": "北京天音琴行skymusic",
+   "len": "10:22",
+   "desc": "https://www.youtube.com/watch?v=aHDlNBObAUA\r\nTakamine 日产 CTP-3 CoolTube™ Preamplifier 拾音器使用说明",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1TvyqBcEqV",
+   "url": "https://www.bilibili.com/video/BV1TvyqBcEqV",
+   "title": "新品：Intrepid Audio Crossflow效果器",
+   "by": "破音俱乐部",
+   "len": "10:59",
+   "desc": "https://www.youtube.com/watch?v=aJh5IF-q3E8",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1R44y1P7iE",
+   "url": "https://www.bilibili.com/video/BV1R44y1P7iE",
+   "title": "深化技巧之【自动连接设置】",
+   "by": "果芯数创",
+   "len": "4:15",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15y4y1t75d",
+   "url": "https://www.bilibili.com/video/BV15y4y1t75d",
+   "title": "Tekla Grasshopper Connection Application",
+   "by": "Softy9035693",
+   "len": "3:26",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1wt4y1Q7ef",
+   "url": "https://www.bilibili.com/video/BV1wt4y1Q7ef",
+   "title": "KPA接各种箱体的对比 FRFR Cabinet Shootout!",
+   "by": "deaddogeye",
+   "len": "16:6",
+   "desc": "by ytb\nWhat do you do when you don't know which FRFR is the best? You have a good old fashioned shootout! So HW and the Tone Junkies got together with 5 different cabinets and tried them all out. We used the Mission Engineering Gemini 2, Alto 312, Line 6 ",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oV411i72W",
+   "url": "https://www.bilibili.com/video/BV1oV411i72W",
+   "title": "TeklaGH-钢结构Tekla图纸视图自动对齐工具",
+   "by": "钢构之芯",
+   "len": "0:55",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1QN4y1x7hq",
+   "url": "https://www.bilibili.com/video/BV1QN4y1x7hq",
+   "title": "CrossRoadsStudio INVERTER Reamp Box-Metal Test",
+   "by": "刨坑埋了ppk",
+   "len": "1:0",
+   "desc": "AMP：Bugrea 333XL",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XX4y1B71n",
+   "url": "https://www.bilibili.com/video/BV1XX4y1B71n",
+   "title": "[bert、t5、gpt] 04 构建 TransformerEncoderLayer（FFN 与 Layer Norm、skip connection）",
+   "by": "五道口纳什",
+   "len": "17:18",
+   "desc": "本期code：https://github.com/chunhuizhang/bert_t5_gpt/blob/main/tutorials/04_ffn_layer_norm_skip_conn.ipynb",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Co4y1B7AG",
+   "url": "https://www.bilibili.com/video/BV1Co4y1B7AG",
+   "title": "Tekla2022 最新版本讲解片段",
+   "by": "Tekla插件商店",
+   "len": "32:36",
+   "desc": "联系我们 小鱼老师：18920129397   小V老师：18920159397",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14v421k7Lc",
+   "url": "https://www.bilibili.com/video/BV14v421k7Lc",
+   "title": "Tekla节点插件视频教程-ST003A 端板节点",
+   "by": "Tekla石头哥",
+   "len": "3:44",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1et411r7xU",
+   "url": "https://www.bilibili.com/video/BV1et411r7xU",
+   "title": "Boss katana 箱头卡塔娜固件更新教程",
+   "by": "艾鲲仁波切",
+   "len": "3:22",
+   "desc": "本视频教程由愤怒的麻旦乐队制作并分享",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13u41137JP",
+   "url": "https://www.bilibili.com/video/BV13u41137JP",
+   "title": "使用 Trimble Connect 与任何人共享您的Tekla Structures 模型",
+   "by": "Tekla软件",
+   "len": "8:57",
+   "desc": "通过将Tekla Structures模型链接到 Trimble Connect 项目，您可以通过公共链接共享数据，轻松与任何人共享您的模型和参考模型。使用此选项可与不属于您的项目且没有 Trimble Connect 帐户的用户共享模型或文件。电子邮件通知将发送给指定用户，以便他们可以访问模型和/或文件，并且知道链接的任何人都可以访问该信息，而无需登录 Trimble 帐户。",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1C34y1K742",
+   "url": "https://www.bilibili.com/video/BV1C34y1K742",
+   "title": "[Aurora Tech] Creality K1 K1 Max根访问使用Prusa Slicer，Klipper，Fluidd，Moonraker Li",
+   "by": "wdygggh",
+   "len": "5:54",
+   "desc": "https://youtu.be/l2JCWSBQczg\nAurora Tech_l2JCWSBQczg-Creality K1 K1 Max root access Use Prusa slicer, Klipper, Fluidd, Moonraker like a normal 3D printer-欢迎关注 更多有趣项目 请看UP收藏夹",
+   "names_component": false,
+   "queries": [
+    "tekla purlin overlap connection"
+   ]
+  }
+ ]
+}

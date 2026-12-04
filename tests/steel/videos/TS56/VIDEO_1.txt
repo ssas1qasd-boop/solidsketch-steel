@@ -1,0 +1,12 @@
+TS56 · Vertical bracing (S56) · video 1
+URL: https://www.youtube.com/watch?v=aO1bhghbPRg (Lucián Lesňák, "Tekla structures - wind bracing easy", 2:21; Czech user interface: the
+  catalog item "Vertikální ztužení" (S56)). Found by tools/video/vsearch.py for TS55 (windbracing); Gemini identified the component as S56
+  (gemini_id.json), then read it (gemini_read1.json): READ WITHOUT FRAMES (no frame tool this cycle). Tekla's help page is not reachable.
+0:06: Vertical bracing (S56) from the catalog; two beams picked, then the four corners of the braced bay.
+1:14: Parts tab (Prvky): diagonals ROD50.
+1:24: Parameters tab (Parametry): bracing type X (first icon; offered: X, single diagonal left / right, K, V); offset 40.
+1:28-1:41: the connection component 20 (Styčník pro trubku) at the diagonal ends; Gemini: a gusset welded to the member, a plate on the rod
+  end and one M20 (to check with frames: SolidSketch's Tube gusset (20) welds a round bar to the gusset).
+Final model: X bracing of round bars with gussets at the four corners.
+Case ts56_v1: X of D50, offset 40, Tube gusset (20); HEA300 column stand-ins 6000 apart, 6000 high, corners 300 from the column ends.
+To confirm with frames: 0:55, 1:14, 1:24, 1:41, 2:15.

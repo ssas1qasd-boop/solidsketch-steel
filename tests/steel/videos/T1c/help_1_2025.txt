@@ -1,0 +1,24 @@
+Cold rolled overlap (1), Tekla Structures 2025 help (conn_cold_rolled_overlap_1_help; support.tekla.com 301 -> help.trimble.com),
+read by the web-fetch agent 2026-12-04. Paraphrased notes (option names and defaults as the page gives them).
+
+Connects one or two purlins or rails to a rafter or stanchion (overlap.dat holds some properties). Creates: angle cleat, stiffener, stays,
+bolts, welds. For overlaps, butt connections, double span purlins / rails, gable ends; not for hip rafters.
+Before you start: two purlins at the same depth with parallel centre lines, alternating rotations (top, bottom, ...), positioned to the
+rafter centre line (Tekla extends them to form the overlap); the purlins clash by design.
+Picks: the main part (rafter or stanchion), the secondary parts (one or two purlins), middle button.
+Picture tab: cleat height (cleat centre line above the rafter centre line), cleat centre line to purlin edge (gable ends only, default 0),
+cleat width; cleat centre to rafter centre; cleat centre to the purlin end (two purlins).
+Cleat tab: cleat profile, stiffener thickness, part attributes; rafter bolts (standard, tolerance, assembly type; only when bolted to the
+rafter), bolt assembly check boxes; cleat-rafter bolt group (horizontal spacing, diameter, cleat offset from rafter centre line, number,
+spacing, edge distance); cleat orientation: default centre line parallel to the rafter (or vertical; parallel + line stiffener; vertical +
+square stiffener with cut dimensions); cleat location: default front of the purlin (or back); cleat attachment: default welded to the
+rafter (or bolted).
+Stays tab: stay profile, stay plate (t / w / h), stay angle thickness; bolt standards / tolerances; stay rotation; location: default no
+stays (both sides with plates, right, left, holes only); attachment: default purlin web bottom (top, centre); one hole merged within d;
+stay plates to haunches (default) or rafters; stay bolt dimensions; chamfer: default line (none, convex, concave).
+Bolts tab (cleat to purlins): vertical / horizontal bolt group position, edge distance, number, spacing; size, standard, tolerance, thread
+in material (default Yes), site / workshop (default Site); slotted holes (both 0 = round), hole type (slotted / oversized / no hole /
+tapped), rotate slots, slots in; bolt assembly; length increase; orientation: default square to the main part (or secondary); holes in the
+gable end of the rafter flanges: default not created; overlap bolts: default flange bolts (or web bolts); overlap creation: default
+automatic (created / not created).
+General, Analysis, Welds: links only.

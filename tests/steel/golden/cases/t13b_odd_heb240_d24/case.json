@@ -1,0 +1,57 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEB240 columns 5000 apart, 5000 high: D24 rods, 12 clear gap, levels 400 / 350.",
+ "gen": [
+  "T13b",
+  [
+   0,
+   1
+  ],
+  {
+   "dw13b": 12,
+   "l113b": 400,
+   "l413b": 350,
+   "prof": "D24",
+   "t13b": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     5000,
+     0,
+     0
+    ],
+    "p2": [
+     5000,
+     0,
+     5000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13b_odd_heb240_d24",
+ "pageErrors": []
+}

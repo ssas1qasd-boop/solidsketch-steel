@@ -1,0 +1,82 @@
+{
+ "url": "https://www.youtube.com/watch?v=IvpRSlrMMfU",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "default_profile_after_first_apply": "L70*70*7 angle profile",
+   "picture_tab_values": [
+    {
+     "field": "Top distance",
+     "value": "200",
+     "t": "1:40"
+    },
+    {
+     "field": "Bottom distance",
+     "value": "200",
+     "t": "1:40"
+    },
+    {
+     "field": "Top distance",
+     "value": "4500",
+     "t": "1:59"
+    },
+    {
+     "field": "Top distance",
+     "value": "2500",
+     "t": "2:18"
+    },
+    {
+     "field": "Top distance",
+     "value": "5000",
+     "t": "3:50"
+    },
+    {
+     "field": "Bottom distance",
+     "value": "2500",
+     "t": "6:33"
+    }
+   ],
+   "parts_tab_values": [
+    {
+     "field": "Bracing profile",
+     "value": "L70*70*7",
+     "t": "5:02"
+    },
+    {
+     "field": "Bracing profile",
+     "value": "RD20",
+     "t": "5:10"
+    },
+    {
+     "field": "Bracing profile",
+     "value": "RD30",
+     "t": "9:16"
+    }
+   ],
+   "joints_tab_values": [
+    {
+     "field": "Connection by top",
+     "value": "Yes",
+     "t": "8:10"
+    },
+    {
+     "field": "Connection by bottom",
+     "value": "Yes",
+     "t": "8:10"
+    }
+   ],
+   "end_connection_detail": "A gusset plate is welded to the column. There are 2 bolts connecting the bracing to the gusset plate. For the round bar profile, the rod end is flattened or has a small plate welded to it to accommodate the bolts.",
+   "rods_relative_position": "The diagonals cross each other. The user toggles between 'continuous' and 'separated' windbracing options. In the continuous mode, they cross at the same plane. No central plate or ring is used at the crossing point.",
+   "levels": "Initially set at 200mm from both top and bottom. The final configuration uses 5000mm for the top level and 2500mm for the bottom level.",
+   "final_state": "The final model consists of a single X-brace between two columns using RD30 round bar profiles. Each end is connected via a gusset plate with 2 bolts.",
+   "frames_to_check": [
+    "1:40",
+    "5:02",
+    "6:38",
+    "6:55",
+    "8:10",
+    "9:23"
+   ]
+  }
+ ]
+}

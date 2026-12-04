@@ -1,0 +1,59 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "fw7t": 70
+   }
+  ]
+ ],
+ "description": "A D20 rod into the column flange skewed out of the column plane (1500 across), 1 M16.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     4000
+    ],
+    "p2": [
+     3500,
+     1500,
+     800
+    ],
+    "prof": "D20"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_skewed_d20",
+ "pageErrors": []
+}

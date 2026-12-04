@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1
+   ],
+   {
+    "bd11": 40,
+    "be11": 35,
+    "bn11": 1,
+    "bo11": -5,
+    "bp11": "top",
+    "ge11": 30,
+    "gf11": 25,
+    "gt11": 15
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: 1 bolt across at Top (edge 35, offset -5), the brace 40 clear, the gusset 15 thick, edge 30 beyond the brace and 25 beyond on the column face.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     6000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_help_position_gusset",
+ "pageErrors": []
+}

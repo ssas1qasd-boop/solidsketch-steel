@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bn57": 2,
+    "bolt": 16,
+    "bsp57": "60",
+    "gt57": 10,
+    "gw57": "both",
+    "ln57": 2,
+    "lsp57": "80"
+   }
+  ]
+ ],
+ "description": "A UPN120 brace into the corner of the column foot and an HEB200 floor beam (the web back on the gusset): 2 across at 60, 2 along at 80, M16, gusset 10, welded to both parts.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1000,
+     0,
+     -100
+    ],
+    "p2": [
+     3500,
+     0,
+     -100
+    ],
+    "prof": "HEB200"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     0
+    ],
+    "p2": [
+     3000,
+     0,
+     2500
+    ],
+    "prof": "UPN120"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_odd_upn120_base",
+ "pageErrors": []
+}

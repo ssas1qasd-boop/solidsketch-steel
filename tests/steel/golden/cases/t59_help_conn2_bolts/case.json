@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T59",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "ae59": 35,
+    "af59": 50,
+    "ag59": 60,
+    "an259": 2,
+    "an59": 3,
+    "as259": "90",
+    "as59": "70"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: Gusset conn 1 with 3 bolts at 70, Gusset conn 2 with 2 at 90, edge 35, gauges 60 / 50.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5400
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "SHS100x100x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t59_help_conn2_bolts",
+ "pageErrors": []
+}

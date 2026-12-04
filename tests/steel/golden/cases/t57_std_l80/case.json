@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "An L80*80*8 brace into the corner of an HEA300 column flange and the IPE300 beam on it (x-z plane), Corner bolted gusset (57) with the defaults: gusset 12, M20 1 x 2 at 70 (edge 40), the brace 10 clear of both parts, the gusset 10 beyond the brace, welded to the beam.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5700
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_std_l80",
+ "pageErrors": []
+}

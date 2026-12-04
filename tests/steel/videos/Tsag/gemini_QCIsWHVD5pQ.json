@@ -1,0 +1,59 @@
+{
+ "url": "https://www.youtube.com/watch?v=QCIsWHVD5pQ",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "component_title": "Windbracing (1)",
+   "selection": "1. First purlin, 2. Second purlin",
+   "tabs": [
+    {
+     "tab": "Parts",
+     "fields": [
+      {
+       "field": "Hole size",
+       "value": "14",
+       "t": "mm"
+      }
+     ]
+    },
+    {
+     "tab": "Bolts",
+     "fields": [
+      {
+       "field": "Bolt size",
+       "value": "12",
+       "t": "mm"
+      },
+      {
+       "field": "Bolt standard",
+       "value": "8.8",
+       "t": null
+      },
+      {
+       "field": "Tolerance",
+       "value": "2.0",
+       "t": "mm"
+      },
+      {
+       "field": "Extension",
+       "value": "75",
+       "t": "mm"
+      }
+     ]
+    }
+   ],
+   "geometry": "The sag rod is a 12mm diameter circular rod (D12 profile). It passes through the webs of the purlins, secured with nuts and washers on both sides. Holes are 14mm in diameter. The rod extends 75mm beyond the purlin webs. Rods are spaced according to the purlin bolt hole locations and copied linearly across the structure.",
+   "final_state": "A series of sag rods are installed between the purlins to provide lateral support and prevent sagging.",
+   "frames_to_check": [
+    "00:40",
+    "01:12",
+    "01:26",
+    "05:40",
+    "05:52",
+    "06:08",
+    "06:21",
+    "06:31"
+   ]
+  }
+ ]
+}

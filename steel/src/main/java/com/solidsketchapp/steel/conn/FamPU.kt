@@ -31,6 +31,7 @@ object FamPU {
     }
 
     fun gen(x: FamCtx) {
+        if (FamT1c.applies(x)) { FamT1c.gen(x); return }   // v70 T1c: Tekla's Cold rolled overlap (web/v70/t1c.js)
         val k = x.s("kind")
         if (k != "overlap" && k != "sleeve") { base(x, k, listOfNotNull(x.b?.let { it to x.bId!! }, x.b2?.let { it to x.b2Id!! })); return }
         // v69 L15497: the cleat first (kind 'cleat', the first purlin only), then the lap / sleeve

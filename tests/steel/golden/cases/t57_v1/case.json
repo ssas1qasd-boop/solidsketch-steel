@@ -1,0 +1,80 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bd257": 10,
+    "bd57": 10,
+    "bn57": 1,
+    "bolt": 20,
+    "ge57": 10,
+    "ln57": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (r9Gx0rVV23Q, \"Tekla Angle Bracing - Corner Bolted Gusset connection\", 0:59): an angle brace into the corner of the purple column and its base (the base plate as an HEB200 floor beam stand-in; the sizes are not legible at 640 x 338); Picture tab (0:20): 10.00 for the brace distances and the gusset edge; 2 bolts along the leg (0:52); the gusset welded to the base.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1000,
+     0,
+     -100
+    ],
+    "p2": [
+     3500,
+     0,
+     -100
+    ],
+    "prof": "HEB200"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     0
+    ],
+    "p2": [
+     5000,
+     0,
+     2500
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_v1",
+ "pageErrors": []
+}

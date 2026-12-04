@@ -1,0 +1,78 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T169",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 16,
+    "gh169": 500,
+    "gt169": 10,
+    "gw169": 400,
+    "sp169": "60"
+   }
+  ]
+ ],
+ "description": "L80*80*8 diagonals crossing in a 3000 x 6000 bay (steep, the arms 63 deg from level), 2 bolts at 60, M16, gusset 10 x 400 x 500.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     3000,
+     0,
+     6000
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     1500,
+     0,
+     3000
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     1500,
+     0,
+     3000
+    ],
+    "p2": [
+     3000,
+     0,
+     0
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t169_skewed_steep",
+ "pageErrors": []
+}

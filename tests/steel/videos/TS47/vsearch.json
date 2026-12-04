@@ -1,0 +1,851 @@
+{
+ "component": "TS47",
+ "names": [
+  "Gusset tube in points",
+  "Crushed tube in points",
+  "Gusset tube in bolts",
+  "Crushed tube in bolts"
+ ],
+ "queries": [
+  "tekla gusset tube in points S47",
+  "tekla crushed tube S46",
+  "tekla tube bracing S48 S49"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla gusset tube in points S47",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla gusset tube in points S47",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla gusset tube in points S47",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla gusset tube in points S47",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla crushed tube S46",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla crushed tube S46",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla crushed tube S46",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla crushed tube S46",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla tube bracing S48 S49",
+   "status": 200,
+   "hits": 0
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla tube bracing S48 S49",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla tube bracing S48 S49",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla tube bracing S48 S49",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "bilibili",
+   "id": "BV1J54y1E7ae",
+   "url": "https://www.bilibili.com/video/BV1J54y1E7ae",
+   "title": "Tekla节点插件视频教程-ST803A角钢柱撑",
+   "by": "Tekla石头哥",
+   "len": "5:30",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47",
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ak4y1879c",
+   "url": "https://www.bilibili.com/video/BV1Ak4y1879c",
+   "title": "水平支撑节点（下）",
+   "by": "tekla文远",
+   "len": "6:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eg411L7fw",
+   "url": "https://www.bilibili.com/video/BV1eg411L7fw",
+   "title": "Tekla节点插件视频教程-ST805&805A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "11:6",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47",
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1K4411e7oP",
+   "url": "https://www.bilibili.com/video/BV1K4411e7oP",
+   "title": "有限元网格划分工具Trelis的使用说明",
+   "by": "剪云者゜",
+   "len": "72:37",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Nt4y1W7ET",
+   "url": "https://www.bilibili.com/video/BV1Nt4y1W7ET",
+   "title": "KORG TRITON SCSI接口扩展设备应用及维修测试～2022/06/05",
+   "by": "hdchina88",
+   "len": "5:17",
+   "desc": "KORG EXB-SCSI 应用教程之一",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1da411N7mc",
+   "url": "https://www.bilibili.com/video/BV1da411N7mc",
+   "title": "Tekla参数化节点展示-水平隅撑（普通版）",
+   "by": "夜流年ゆ",
+   "len": "2:27",
+   "desc": "重新剪辑发布了B站的第一个视频哦。必剪BUG导致这个不到3分钟的视频减了3遍，花了4个多小时。囧",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1BF4m177J6",
+   "url": "https://www.bilibili.com/video/BV1BF4m177J6",
+   "title": "管桁架CAD前处理---桁架高度和杆件角度确定",
+   "by": "IamCookieB",
+   "len": "6:6",
+   "desc": "钢结构设计：门刚、网架、平面或空间桁架、钢框架\n+VX 就业指导和设计指导:Cookie15777385297",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Bf4QeBEfD",
+   "url": "https://www.bilibili.com/video/BV1Bf4QeBEfD",
+   "title": "tekla 工程量输出程序使用教程",
+   "by": "物理幻觉",
+   "len": "1:15",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yA4y1R7HN",
+   "url": "https://www.bilibili.com/video/BV1yA4y1R7HN",
+   "title": "tekla建模新手经常犯的错误",
+   "by": "晴天跑路",
+   "len": "35:28",
+   "desc": "本视频是我结合本人实际工作，结合公司一些要求提出的一些经验，不代表本人观点是正确的。或者适合其他公司。仅仅起到抛砖引玉，想一起讨论交流tekla技术的，可以加QQ群：371712980交流。",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16Z421g7zu",
+   "url": "https://www.bilibili.com/video/BV16Z421g7zu",
+   "title": "Tekla节点插件视频教程-ST05G511&515梯形屋架",
+   "by": "Tekla石头哥",
+   "len": "2:51",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47",
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wm4y1F7gP",
+   "url": "https://www.bilibili.com/video/BV1Wm4y1F7gP",
+   "title": "tekla屋面隅撑",
+   "by": "bili_48422927619",
+   "len": "105:13",
+   "desc": "BIM钢结构tekla软件实训",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ND421u7go",
+   "url": "https://www.bilibili.com/video/BV1ND421u7go",
+   "title": "吊车梁的创建（一）",
+   "by": "tekla钢蛋儿",
+   "len": "24:23",
+   "desc": "链接：https://pan.baidu.com/s/1TrH7KLGo0NjSeUH46eUWtg?pwd=ivwv \n提取码：ivwv \n课程配套图纸下载地址",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1U64y1i7K6",
+   "url": "https://www.bilibili.com/video/BV1U64y1i7K6",
+   "title": "Tekla节点插件视频教程-ST804&804A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "10:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iY4y1U7rC",
+   "url": "https://www.bilibili.com/video/BV1iY4y1U7rC",
+   "title": "tekla预制凸窗建模，三点视图平面模型",
+   "by": "元一年级",
+   "len": "43:59",
+   "desc": "装配式建筑中凸窗建模",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11M4y1r7x9",
+   "url": "https://www.bilibili.com/video/BV11M4y1r7x9",
+   "title": "水平支撑节点（上）mp4",
+   "by": "tekla文远",
+   "len": "11:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1R94y1Y7sw",
+   "url": "https://www.bilibili.com/video/BV1R94y1Y7sw",
+   "title": "Tekla节点插件视频教程-ST614通风气楼",
+   "by": "Tekla石头哥",
+   "len": "2:46",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla gusset tube in points S47",
+    "tekla crushed tube S46",
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV17b411A7x9",
+   "url": "https://www.bilibili.com/video/BV17b411A7x9",
+   "title": "Conrad Potain MDT 389 Tower Crane by Cranes Etc TV_高清",
+   "by": "账号已注销",
+   "len": "6:54",
+   "desc": "优酷\ncrane etc",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1SY4y167Ga",
+   "url": "https://www.bilibili.com/video/BV1SY4y167Ga",
+   "title": "深化技巧之【如何用tekla输出网页模型】",
+   "by": "果芯数创",
+   "len": "2:16",
+   "desc": "微信扫描视频最后的二维码，添加果芯引擎官方微信，享出图产品优先试用哦！",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hZ4y1g7Tk",
+   "url": "https://www.bilibili.com/video/BV1hZ4y1g7Tk",
+   "title": "Tekla节点插件视频教程---ST802A拉条节点",
+   "by": "Tekla石头哥",
+   "len": "7:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1z8411p7i5",
+   "url": "https://www.bilibili.com/video/BV1z8411p7i5",
+   "title": "CamelCrusher失真效果器免费下载附百度网盘链接",
+   "by": "SQWRT_Official",
+   "len": "2:43",
+   "desc": "链接：https://pan.baidu.com/s/1oovu_0ZxGjGwqeDJxx1c7w?pwd=SQRT \n提取码：SQRT",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Wt41117wo",
+   "url": "https://www.bilibili.com/video/BV1Wt41117wo",
+   "title": "重兽测评-Ceriatone King Kong 高增益电子管箱头, 一个全能的英式Plexi失真怪兽",
+   "by": "重兽测评",
+   "len": "20:15",
+   "desc": "来自马来西亚的失真大猩猩",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1TE41187vm",
+   "url": "https://www.bilibili.com/video/BV1TE41187vm",
+   "title": "吉他手必玩的经典过载效果器：TUBE DRIVER",
+   "by": "Niko烨",
+   "len": "9:4",
+   "desc": "吉他手必玩的经典过载效果器：TUBE DRIVER",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xE411t777",
+   "url": "https://www.bilibili.com/video/BV1xE411t777",
+   "title": "Ceriatone SSS——年轻人的第一台Dumble音箱？[引力波测评19-第109期]",
+   "by": "我叫农夕力",
+   "len": "15:18",
+   "desc": "Ceriatone SSS——年轻人的第一台Dumble音箱？[引力波测评19-第109期]",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1m54mzaEjH",
+   "url": "https://www.bilibili.com/video/BV1m54mzaEjH",
+   "title": "【电吉他/评测】BOSS最新入门吉他音箱KATANA MINI X音色到底怎么样？",
+   "by": "Aya-啊呀呀",
+   "len": "7:5",
+   "desc": "BOSS最新入门吉他音箱KATANA MINI X音色到底怎么样？",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18u411S7ZT",
+   "url": "https://www.bilibili.com/video/BV18u411S7ZT",
+   "title": "tekla怎么创建QQ355B和花纹板材质",
+   "by": "晴天跑路",
+   "len": "8:52",
+   "desc": "欢迎加入tekla学习交流群：371712980。进行交流学习",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1264y1X7N1",
+   "url": "https://www.bilibili.com/video/BV1264y1X7N1",
+   "title": "链锯一般的狂暴失真音色-Randall RD45高增益电子管箱头",
+   "by": "刨坑埋了ppk",
+   "len": "0:41",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1CzaFzBE84",
+   "url": "https://www.bilibili.com/video/BV1CzaFzBE84",
+   "title": "重兽测评-Boss Katana Mini X 吉他音箱",
+   "by": "重兽测评",
+   "len": "11:23",
+   "desc": "G.L.S欢迎您\n专业乐器代购: 北京土特产批发 【闲鱼】\n金属吉他教学私信\n感谢朋友们的支持，欢迎三连~",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vb421H74C",
+   "url": "https://www.bilibili.com/video/BV1vb421H74C",
+   "title": "randall 晶体管箱头rh100 G2 音色十分金属 完全不虚电子管",
+   "by": "Metal-Studies",
+   "len": "5:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DDgM6iEZb",
+   "url": "https://www.bilibili.com/video/BV1DDgM6iEZb",
+   "title": "TEKLA 19.0  ·  钢结构深化实战体系-从建模、节点到出图一套课程打通钢结构深化工作流-覆盖：桁架 · 门式刚架 · 网架结构 · 异形结构 · 节点",
+   "by": "1620谷爱凌",
+   "len": "2613:52",
+   "desc": "TEKLA 19.0  ·  钢结构深化实战体系-从建模、节点到出图一套课程打通钢结构深化工作流-覆盖：桁架 · 门式刚架 · 网架结构 · 异形结构 · 节点开发 · 图纸报表",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Yb411p7nv",
+   "url": "https://www.bilibili.com/video/BV1Yb411p7nv",
+   "title": "自然而纯粹的电子管音色，外媒评测Peavey Valveking 50电子管吉他音箱",
+   "by": "黑星音乐",
+   "len": "34:25",
+   "desc": "ValveKing配有3个12AX7前级电子管，两个6L6GC后级电子管，脚踏可切换通道，Vari-Class™的可变CLASS A/AB模拟控制，它们带来了为客户体验而定制的全电子管音箱。50w，12w和2w，功率切换开关，\nValveKing系列具有摇滚，爵士或者金属等多种音色，它们具有几乎所有你可以想象的到的声音。ValveKing有着新的TSI™电子管监测，能判断电子管状态。",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DhNmeREnt",
+   "url": "https://www.bilibili.com/video/BV1DhNmeREnt",
+   "title": "【手机直录】技术一般勿喷！最顶的小箱子？2025新品 VOX 手焊版全能小管箱初体验AC4HWR1",
+   "by": "GuitarKid",
+   "len": "2:13",
+   "desc": "@KORGCHINA",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1aN4y1b7BU",
+   "url": "https://www.bilibili.com/video/BV1aN4y1b7BU",
+   "title": "用自带浏览器或360浏览器打开TEKLA网页模型",
+   "by": "钢结构-冯美炫",
+   "len": "4:13",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ku4y1q7NY",
+   "url": "https://www.bilibili.com/video/BV1Ku4y1q7NY",
+   "title": "300收的捷安特speeder-x老钢架，自己做了大保养，换了campagnolo 700c 轮组，其他没变。昨天56公里来回，体验很棒",
+   "by": "双桂巷资深梅花",
+   "len": "1:55",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1FBERzDEzL",
+   "url": "https://www.bilibili.com/video/BV1FBERzDEzL",
+   "title": "很好的单块平台但国内貌似只有1台",
+   "by": "VintagePedal",
+   "len": "1:8",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla crushed tube S46"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12A4y1o7AG",
+   "url": "https://www.bilibili.com/video/BV12A4y1o7AG",
+   "title": "国外RC大神Cyconxc自制RC短卡赛车 - BJ baldwin - BJ 鲍德温 - 管架底盘更新2",
+   "by": "只有-三分热度",
+   "len": "13:21",
+   "desc": "https://www.youtube.com/watch?v=IHbEEnBGAA0&t=30s&ab_channel=Cyconxc\n大神Cyconxc关于他自制短卡、奖杯卡车防滚架、底盘的讲解",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1eE411r7KX",
+   "url": "https://www.bilibili.com/video/BV1eE411r7KX",
+   "title": "[搬] RCSparks Studio 先用一个巨大的卡车！海妖kv5tt 29cc汽油动力RTR TSCO大型赛车_ RC冒险",
+   "by": "wdygggh",
+   "len": "19:51",
+   "desc": "https://www.youtube.com/watch?v=4pPVEbHiPTs\nRCSparks Studio_4pPVEbHiPTs-FIRST USE of a HUGE TRUCK! KRAKEN KV5TT 29cc GAS POWERED RTR TSCO LARGE SCALE RACER _ RC ADVENTURES-欢迎关注 更多有趣项目 请看收藏夹，同油管往期视频 av70373794 av70722880 av70930908 av71152647 av713815",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oi4y1E7YE",
+   "url": "https://www.bilibili.com/video/BV1oi4y1E7YE",
+   "title": "Tegeler Audio Manufaktur VTRC声音开关对比测试",
+   "by": "毒蛙和他的朋友们",
+   "len": "6:26",
+   "desc": "转自Youtube Tegeler Audio Manufaktur频道",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15K411n7pU",
+   "url": "https://www.bilibili.com/video/BV15K411n7pU",
+   "title": "(转载)怪兽大脚车 Primal RC 1/5 Raminator RC Max 80cc",
+   "by": "我爱Sworks",
+   "len": "3:13",
+   "desc": "https://youtu.be/Zp_cr3XPXiw\n转载油管:Leon RC",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1C3411r7uk",
+   "url": "https://www.bilibili.com/video/BV1C3411r7uk",
+   "title": "Tekla节点插件视频教程-ST701吊车梁",
+   "by": "Tekla石头哥",
+   "len": "7:2",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NsXLY4EeR",
+   "url": "https://www.bilibili.com/video/BV1NsXLY4EeR",
+   "title": "Tekla节点插件视频教程-ST905 边柱竖接/座接",
+   "by": "Tekla石头哥",
+   "len": "3:40",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cq4y127i5",
+   "url": "https://www.bilibili.com/video/BV1Cq4y127i5",
+   "title": "开箱比利时Team Corally SKETER XL4S无刷大脚车C-00191看看这款10车尺寸8车用料的大脚车到底有多舍得给料",
+   "by": "RC小李-改装维修代工",
+   "len": "15:49",
+   "desc": "开箱比利时Team Corally SKETER XL4S无刷大脚车C-00191看看这款10车尺寸8车用料的大脚车到底有多舍得给料",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DhW56DEcx",
+   "url": "https://www.bilibili.com/video/BV1DhW56DEcx",
+   "title": "Hephase 1/8硬桥怪兽卡车\"Squall\"开发预览",
+   "by": "Hephase",
+   "len": "2:34",
+   "desc": "项目正在开发中，后续将陆续公开样件制造、装配与实测进展。本片为数字模型展示，结构与配置仍可能随验证结果调整。",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Fh41197Nm",
+   "url": "https://www.bilibili.com/video/BV1Fh41197Nm",
+   "title": "Tekla-17.0-门钢特训视频",
+   "by": "我一直想改个名字",
+   "len": "491:12",
+   "desc": "适合钢结构里面一般的门钢详图设计人员拆图用",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bg4y1q7oW",
+   "url": "https://www.bilibili.com/video/BV1bg4y1q7oW",
+   "title": "【Mega Machines Channel】卡特彼勒Caterpillar 990装载机铲煤装车",
+   "by": "帐号没注销_5522537396",
+   "len": "11:56",
+   "desc": "转自https://youtu.be/DfKICSaR73c\n.\n视频原作者》Mega Machines Channel\nYouTube频道连结》https://www.youtube.com/channel/UCeEjzibJG6myFaFJ0stfKUg\n原标题：Caterpillar 990 Series 2 Wheel Loader Loading Coal On Trucks\n发布时间：2020年6月23日",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV177411c7Ni",
+   "url": "https://www.bilibili.com/video/BV177411c7Ni",
+   "title": "[Kevin Talbot]  世界最大的遥控大脚车 （生肉）",
+   "by": "Haoqi0504",
+   "len": "13:58",
+   "desc": "https://youtu.be/wn2UD2nBHP0",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ey4y1276f",
+   "url": "https://www.bilibili.com/video/BV1Ey4y1276f",
+   "title": "Turbo Racing1:76精彩赛事",
+   "by": "RC遥控世界",
+   "len": "6:48",
+   "desc": "https://www.facebook.com/573766112701030/videos/871688183597958/",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mc1ez6EVb",
+   "url": "https://www.bilibili.com/video/BV1Mc1ez6EVb",
+   "title": "Upgrade RC Lighting Mcqueen Eater, Thomas Train Laba Laba, Tank Transformer",
+   "by": "ThomasTrainWoww",
+   "len": "14:54",
+   "desc": "Playing Toys Together guys..",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sf4y1D7ej",
+   "url": "https://www.bilibili.com/video/BV1Sf4y1D7ej",
+   "title": "如何利用pronest从tekla中获取1：1的零件图形",
+   "by": "智钰赢技术咨询服务",
+   "len": "2:48",
+   "desc": "本视频介绍如何快速的利用pronest从tekla中导出1：1的异型零件",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ds4h66E94",
+   "url": "https://www.bilibili.com/video/BV1Ds4h66E94",
+   "title": "Matteo's RC Movies-Tamiya 6x6 KONGHEAD Fighting Ahead!",
+   "by": "77猫哆哩",
+   "len": "4:35",
+   "desc": "https://www.youtube.com/watch?v=tQQ69n5jpFM&t=53s",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12h411q7Yr",
+   "url": "https://www.bilibili.com/video/BV12h411q7Yr",
+   "title": "TEKLA节点插件视频教程-ST810角钢檩托",
+   "by": "Tekla石头哥",
+   "len": "2:13",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1m9ypz6EQQ",
+   "url": "https://www.bilibili.com/video/BV1m9ypz6EQQ",
+   "title": "1/24 GMA T50 Torque workshop 打印改件基础款。大货前测评。发动机满配 刹车轮毂也就绪。",
+   "by": "俾人张麻子",
+   "len": "7:5",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cv421r7KX",
+   "url": "https://www.bilibili.com/video/BV1Cv421r7KX",
+   "title": "【东知】TLV 丰田卡罗拉 LEVIN 1985款 tomica 304a 304b COROLLA LEVIN 2door GT-APEX 23年12月NEW",
+   "by": "东知知",
+   "len": "3:36",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla tube bracing S48 S49"
+   ]
+  }
+ ]
+}

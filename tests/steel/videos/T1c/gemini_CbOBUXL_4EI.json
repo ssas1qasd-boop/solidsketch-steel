@@ -1,0 +1,51 @@
+{
+ "url": "https://www.youtube.com/watch?v=CbOBUXL_4EI",
+ "model": "gemini-3-flash-preview",
+ "answer": [
+  {
+   "component_title": "Cold rolled overlap (1)",
+   "selection": "1. Pick main part (rafter), 2. Pick secondary parts (two purlins), 3. Middle mouse button to finish.",
+   "tabs": [
+    {
+     "tab": "Picture",
+     "fields": [
+      {
+       "field": "Overlap length (left)",
+       "value": "600",
+       "t": "1:09"
+      },
+      {
+       "field": "Overlap length (right)",
+       "value": "600",
+       "t": "1:09"
+      },
+      {
+       "field": "Bolt distance from center",
+       "value": "50",
+       "t": "1:09"
+      }
+     ]
+    },
+    {
+     "tab": "Help",
+     "fields": [
+      {
+       "field": "Requirements",
+       "value": "Purlins must be of the same depth and have parallel centerlines. Create the purlins using alternate rotations, e.g. Top then Bottom.",
+       "t": "1:18"
+      }
+     ]
+    }
+   ],
+   "geometry": "The connection uses Z20020 purlin profiles. To model the overlap correctly, the purlins must have alternating rotations (one set to 'Top', the other to 'Bottom') so they can nest. The purlins overlap over a rafter and are bolted through a standard purlin cleat. The default overlap length is 600mm on each side of the rafter centerline.",
+   "final_state": "A green component symbol indicates the Z-purlins are correctly nested and bolted to the rafter cleat with the specified overlap length.",
+   "frames_to_check": [
+    "0:10",
+    "0:32",
+    "0:44",
+    "1:09",
+    "1:18"
+   ]
+  }
+ ]
+}

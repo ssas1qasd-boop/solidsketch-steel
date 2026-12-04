@@ -88,6 +88,7 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
         }
         fun lo(m: MemberFrame) = if (m.c1.z <= m.c2.z) m.c1 to m.c2 else m.c2 to m.c1
         val made = ArrayList<Pair<JsonObject, Mesh>>(); val conns = ArrayList<Pair<String, List<String>>>(); var err: String? = null
+        val connQ = HashMap<Int, Map<String, JsonElement>>()   // extra q per entry of conns (v70 T13b: the bolts of each Tensioner (7))
         // v69 mem: Object.assign({kind:'member'}, ST_SETS.BRACING, {name, prof, p1, p2, depth:'Middle', rot:'Top'}, extra); the index in made, or null
         fun mem(name: String, prof: String, a: D3, b: D3, extra: Map<String, JsonElement> = emptyMap()): Int? {
             val m = LinkedHashMap<String, JsonElement>(); m["kind"] = JsonPrimitive("member"); m.putAll(data.propertySet("BRACING")!!.raw)
@@ -106,7 +107,65 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
                 val r = mem(if (br) "BRIDGING" else "PURLIN", qs("prof", if (br) "D16" else "IPE160"), pa.add(D3.Z, if (br) 0.0 else MA.h / 2), pb.add(D3.Z, if (br) 0.0 else MB.h / 2), extra)
                 if (r != null && !br) { conns += "Tpc" to listOf(A, "$ref$r"); conns += "Tpc" to listOf(B, "$ref$r") }
                 x += if (br) L else s } }
-        when (kind) {
+        if (k == "TS56" && kind == "xbrace" && Js.num(q["ts56"]) == 1.0) {
+            // v70 TS56 (web/v70/ts56.js): Tekla's Vertical bracing (S56): X or one diagonal in the bay between the picked points, beside each other, joints at the ends
+            val prof = qs("prof", "PL80*10"); val pp = data.profiles.lookup(prof) ?: return "Unknown profile $prof"
+            fun proj(m: MemberFrame, x: D3): D3 { val t = (x - m.c1) dot m.a; return m.c1.add(m.a, t) }
+            val LA = MA.c1.distanceTo(MA.c2); val ins = q["in56"].let { e -> if (e == null || e is kotlinx.serialization.json.JsonNull || (e is JsonPrimitive && e.isString && e.content == "") || Js.num(e).isNaN()) 300.0 else Js.num(e) }
+            val p0 = pts.getOrNull(0); val p1 = pts.getOrNull(1)
+            val P1: D3; val P1b: D3
+            if (p0 != null && p1 != null) { P1 = proj(MA, D3(p0[0], p0[1], p0[2])); val P2t = proj(MB, D3(p1[0], p1[1], p1[2])); P1b = proj(MA, P2t) }
+            else { P1 = MA.c1.add(MA.a, ins); P1b = MA.c1.add(MA.a, LA - ins) }
+            val P2 = proj(MB, P1b); val P2b = proj(MB, P1)
+            var n = MA.a cross (P2 - P1); if (n.length() < 1e-6) n = D3.Z cross (P2 - P1); n = n.normalize()
+            val dR = listOf(pp.d, pp.b, pp.h).firstOrNull { it != null && it != 0.0 && !it.isNaN() } ?: 20.0
+            val x = Js.str(q["ty56"]) != "single"; val dw = if (Js.truthy(q["dw56"])) Js.num(q["dw56"]) else 0.0; val off = if (x) (dR + dw) / 2 else 0.0
+            val sg = if (Js.str(q["tr56"]) == "bf") -1.0 else 1.0; val o0 = if (Js.truthy(q["of56"])) Js.num(q["of56"]) else 0.0
+            val sh = listOf(n * (o0 + sg * off), n * (o0 - sg * off))
+            val gk = if (pp.kind == "O" || pp.kind == "R" || Regex("^(?:D|RD|ROD)\\s*\\d+(\\.\\d+)?$", RegexOption.IGNORE_CASE).matches(prof)) "T20" else "T11"
+            val ds = mutableListOf(Triple(P1, P2, 0)); if (x) ds += Triple(P2b, P1b, 1)
+            for ((a1, a2, i) in ds) { val r = mem("BRACING", prof, a1 + sh[i], a2 + sh[i])
+                if (r != null && Js.num(q["jn56"]) == 1.0) { val ms = if (i == 0) listOf(A, B) else listOf(B, A); conns += gk to listOf(ms[0], "$ref$r"); conns += gk to listOf(ms[1], "$ref$r") } }
+        } else         if (kind == "rodcross" && ((k == "T13b" && Js.num(q["t13b"]) == 1.0) || (k == "T13c" && Js.num(q["t13c"]) == 1.0))) {
+            // v70 T13b (web/v70/t13b.js): Tekla's Tensioner brace (13): one or two crosses, the rods Forwards / Backwards of the plane, Tensioner (7) at the rod ends
+            val (a0, a1) = lo(MA); val (b0, b1) = lo(MB); val La = a0.distanceTo(a1); val Lb = b0.distanceTo(b1)
+            val prof = qs("prof", "L70*70*7"); val pp = data.profiles.lookup(prof) ?: return "Unknown profile $prof"
+            val dR = listOf(pp.d, pp.b, pp.h).firstOrNull { it != null && it != 0.0 && !it.isNaN() } ?: 20.0
+            fun num(key: String, d: Double): Double { val e = q[key] ?: return d; if (e is kotlinx.serialization.json.JsonNull) return d
+                if (e is JsonPrimitive && e.isString && e.content == "") return d; val x = Js.num(e); return if (x.isNaN()) d else x }
+            val s1 = num("l113b", 200.0); val s4 = num("l413b", 200.0); val two = Js.num(q["nc13b"]) == 2.0
+            fun lv(L: Double): List<Pair<Double, Double>> { val e1 = s1; val e4 = L - s4; if (!two) return listOf(e1 to e4)
+                val e2 = num("l213b", (e1 + e4) / 2); val e3 = num("l313b", e2); return listOf(e1 to e2, e3 to e4) }
+            fun at(c0: D3, c1: D3, L: Double, s: Double) = c0.lerp(c1, s / L)
+            val ax = (a1 - a0).normalize(); val uu = b0 - a0; var n = ax cross uu
+            if (n.length() < 1e-6) n = D3.Z cross uu; n = n.normalize()
+            val dw = if (Js.truthy(q["dw13b"])) Js.num(q["dw13b"]) else 0.0; val off = (dR + dw) / 2
+            val sg = if (Js.str(q["tr13b"]) == "bf") -1.0 else 1.0; val o0 = if (Js.truthy(q["of13b"])) Js.num(q["of13b"]) else 0.0
+            val sh = listOf(n * (o0 + sg * off), n * (o0 - sg * off))
+            val LA = lv(La); val LB = lv(Lb); val split = qs("sp13b", "none")
+            // Tensioner (7) on round bars, Bolted gusset (11) otherwise; nb13b = the bolts of each Tensioner (7)
+            fun jk(pr: String) = if (Regex("^(?:D|RD|ROD)\\s*\\d+(\\.\\d+)?$", RegexOption.IGNORE_CASE).matches(pr)) "T7t" else "T11"
+            fun jq(g: String): Map<String, JsonElement> = if (g == "T7t" && Js.num(q["nb13b"]) > 0) mapOf("nb7t" to jsNum(Js.num(q["nb13b"]))) else emptyMap()
+            val gk = jk(prof); val cqx = jq(gk)
+            for (i in LA.indices) {
+                val pa = at(a0, a1, La, LA[i].first); val pb = at(b0, b1, Lb, LB[i].second); val qa = at(b0, b1, Lb, LB[i].first); val qb = at(a0, a1, La, LA[i].second)
+                val u = pb - pa; val v = qb - qa; val w0 = pa - qa; val a = u dot u; val b = u dot v; val c = v dot v; val d = u dot w0; val e = v dot w0; val den = a * c - b * b
+                val t = if (Math.abs(den) < 1e-9) 0.5 else (b * e - c * d) / den; val s = if (Math.abs(den) < 1e-9) 0.5 else (a * e - b * d) / den
+                fun diag(p1: D3, p2: D3, f: Double, k2: Int, cut: Boolean): Pair<Int?, Int?> { val o = sh[k2]; val x1 = p1 + o; val x2 = p2 + o
+                    if (!cut) { val r = mem("BRACING", prof, x1, x2); return r to r }
+                    val xm = x1.lerp(x2, f); return mem("BRACING", prof, x1, xm) to mem("BRACING", prof, xm, x2) }
+                val r1 = diag(pa, pb, t, 0, split == "first" || split == "both"); val r2 = diag(qa, qb, s, 1, split == "second" || split == "both")
+                if (Js.num(q["jn13b"]) == 1.0) for ((lowM, r, highM) in listOf(Triple(A, r1, B), Triple(B, r2, A))) {
+                    r.first?.let { conns += gk to listOf(lowM, "$ref$it"); connQ[conns.size - 1] = cqx }; r.second?.let { conns += gk to listOf(highM, "$ref$it"); connQ[conns.size - 1] = cqx } }
+                if (k == "T13c") {   // v70 T13c: the compression bar at the top level of the cross (+ its rise), in the plane (+ the bracing offset)
+                    val cz = num("cz13b", 0.0); val cp = qs("cp13b", prof); if (data.profiles.lookup(cp) == null) return "Unknown profile $cp"
+                    val o = n * o0; val zs = mutableListOf(LA[i].second + cz to LB[i].second + cz)
+                    if (i == 0 && qs("cb13c", "top") == "all") zs += (LA[0].first - cz) to (LB[0].first - cz)   // help page: up to three bars
+                    for ((za, zb) in zs) { val bar = mem("BRACING", cp, at(a0, a1, La, za) + o, at(b0, b1, Lb, zb) + o)
+                        if (bar != null && Js.num(q["jn13b"]) == 1.0) { val g = jk(cp); conns += g to listOf(A, "$ref$bar"); connQ[conns.size - 1] = jq(g); conns += g to listOf(B, "$ref$bar"); connQ[conns.size - 1] = jq(g) } }
+                }
+            }
+        } else when (kind) {
             "xbrace", "rodcross", "tube" -> { val (a0, a1) = lo(MA); val (b0, b1) = lo(MB)
                 val prof = qs("prof", if (kind == "rodcross") "D20" else if (kind == "tube") "CHS88.9x3.2" else "PL80*10"); val z0 = 300.0
                 val p = listOf(a0.lerp(a1, z0 / a0.distanceTo(a1)), a1.lerp(a0, z0 / a0.distanceTo(a1)), b0.lerp(b1, z0 / b0.distanceTo(b1)), b1.lerp(b0, z0 / b0.distanceTo(b1)))
@@ -148,8 +207,8 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
             val ids = made.map { (st, m) -> addBody(st, m).value }
             parts.ensureFolder("stBrace")
             val touched = LinkedHashSet<String>()
-            for ((ck, ps0) in conns) { if (comps.ui.conn[ck] == null) continue
-                val ps = ps0.map { if (it.startsWith(ref)) ids[it.substring(1).toInt()] else it }; connAdd(ck, ps, comps.cq(ck)); touched += ps }
+            for ((ci, cp) in conns.withIndex()) { val (ck, ps0) = cp; if (comps.ui.conn[ck] == null) continue
+                val ps = ps0.map { if (it.startsWith(ref)) ids[it.substring(1).toInt()] else it }; connAdd(ck, ps, JsonObject(LinkedHashMap(comps.cq(ck)).apply { connQ[ci]?.let { putAll(it) } })); touched += ps }
             if (touched.isNotEmpty()) regen?.regen(doc, touched.map(::BodyId)); Unit
         }
         undo?.group(cn.label, run) ?: run()

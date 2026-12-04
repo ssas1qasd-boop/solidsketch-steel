@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T105",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "A CHS114.3x5 brace onto an HEA300 column flange (x-z plane, 37 deg), Portal bracing (105) with the defaults: gusset 10, tee web / flange 10, M20 2 across at 60 x 2 along at 100, edges 40.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     6000
+    ],
+    "prof": "CHS114.3x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t105_std_chs114",
+ "pageErrors": []
+}

@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60w",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "ae60w": 35,
+    "af60w": 50,
+    "ag60w": 60,
+    "an260w": 2,
+    "an60w": 3,
+    "as260w": "90",
+    "as60w": "70",
+    "bn60w": 1,
+    "cs60w": "lower"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the lower clip angles only (the brace side), Gusset conn 1 with 3 bolts at 70, Gusset conn 2 with 2 at 90, edge 35, gauges 60 / 50.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     56,
+     5400
+    ],
+    "p2": [
+     4000,
+     56,
+     1500
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t60w_help_lower_conn2",
+ "pageErrors": []
+}

@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {
+    "fe7t": 45,
+    "fs7t": "part2",
+    "ft7t": 15,
+    "sd7t": -1
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the forked plate Part 2 (a simple plate, 45 end distance), 15 thick, the gusset on side 2.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     4000
+    ],
+    "p2": [
+     4000,
+     0,
+     500
+    ],
+    "prof": "D24"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_help_part2_side2",
+ "pageErrors": []
+}

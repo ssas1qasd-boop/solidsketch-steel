@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T105",
+   [
+    0,
+    1
+   ],
+   {
+    "be105": 40,
+    "bn105": 2,
+    "bolt": 20,
+    "bsp105": "60",
+    "le105": 40,
+    "ln105": 2,
+    "lsp105": "100",
+    "tol": 2
+   }
+  ]
+ ],
+ "description": "Video 1 (_WuIr0fDUX4, GEAR Channel, \"Use to Portal bracing-105 in Tekla Structures\"): a CHS brace (CHS139.7x5 stand-in, the size is not legible) onto the purple column flange (HEA300 stand-in), the tee on the brace end bolted to the gusset; Bolts 1 (2:30, 4:00): M20, tolerance 2.00, across 2 at 60 (edges 40 / 40), along 2 at 100 (edge 40).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     5800
+    ],
+    "prof": "CHS139.7x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t105_v1",
+ "pageErrors": []
+}

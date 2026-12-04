@@ -1,0 +1,638 @@
+{
+ "component": "T80b",
+ "names": [
+  "Bridging"
+ ],
+ "queries": [
+  "tekla bridging purlin sag rod component"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla bridging purlin sag rod component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla bridging purlin sag rod component",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla bridging purlin sag rod component",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla bridging purlin sag rod component",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "wVg2FQNLBoM",
+   "url": "https://www.youtube.com/watch?v=wVg2FQNLBoM",
+   "title": "Advance Steel 2017 - Bridging tool for purlins and side rails",
+   "by": "Neilsoft Solutions",
+   "len": "2:04",
+   "desc": "Advance Steel 2017 provides a new automatic joint to create bridging for Purlins and Side rails.",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iUhj6pjAILQ",
+   "url": "https://www.youtube.com/watch?v=iUhj6pjAILQ",
+   "title": "Fitting HookLok Bridging",
+   "by": "PodRoof Australia",
+   "len": "2:15",
+   "desc": "PodRoof use HookLok bridging between purlins to stabilize and prevent rotation of the purlin under load. This shows the different ...",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DCt0GDOvl44",
+   "url": "https://www.youtube.com/watch?v=DCt0GDOvl44",
+   "title": "BRIDGING 2",
+   "by": "Ezeplan Steel Services",
+   "len": "2:23",
+   "desc": "Ezeplan Estimating Steel Fabrication- www.ezeplan.com.au.",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0u3jNvqQ7b4",
+   "url": "https://www.youtube.com/watch?v=0u3jNvqQ7b4",
+   "title": "Stramit Bridging - Part 3: Installing Down The Slope",
+   "by": "Stramit",
+   "len": "5:51",
+   "desc": "In this video, we'll show you how to install Stramit Bridging on a roof, in one possible way called \"down-the-slope\".",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8eiwI5bfWIQ",
+   "url": "https://www.youtube.com/watch?v=8eiwI5bfWIQ",
+   "title": "Bridging Macro Modeling",
+   "by": "Celfrey Salamanes",
+   "len": "10:01",
+   "desc": "Hello so I'm here to present my idea on modeling of bridging for Gert and purlins so Tecla has a component default components ...",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "QCIsWHVD5pQ",
+   "url": "https://www.youtube.com/watch?v=QCIsWHVD5pQ",
+   "title": "Tekla structures | How to Create sag rod in tekla structure easily",
+   "by": "Tekla Learning House",
+   "len": "7:17",
+   "desc": "Tekla structures | How to Create sag rod in tekla structure easily Create sag rod in tekla structure sag rod create in tekla structure ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DNHQGoDsygk",
+   "url": "https://www.youtube.com/watch?v=DNHQGoDsygk",
+   "title": "How to Crate PEB Anti Sag Rod in Tekla Structure",
+   "by": "Tekla Learning House",
+   "len": "3:12",
+   "desc": "How to Crate PEB Anti Sag Rod in Tekla Structure How to Create Sag Rod in Tekla Structure Quickly. sag rod in tekla structure.",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "wVg2FQNLBoM",
+   "url": "https://www.youtube.com/watch?v=wVg2FQNLBoM",
+   "title": "Advance Steel 2017 - Bridging tool for purlins and side rails",
+   "by": "Neilsoft Solutions",
+   "len": "2:04",
+   "desc": "Advance Steel 2017 provides a new automatic joint to create bridging for Purlins and Side rails.",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aduU8CEmRW4",
+   "url": "https://www.youtube.com/watch?v=aduU8CEmRW4",
+   "title": "Purlin Generation (50) Component makes adding Purlins and Girts a breeze",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "0:42",
+   "desc": "The Purlin Generation (50) Component makes it really easy to add Purlins and Girts to your building and they are fully connected ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GktbsuuQs9k",
+   "url": "https://www.youtube.com/watch?v=GktbsuuQs9k",
+   "title": "how to create Z purlin with connection in Tekla",
+   "by": "Gani sk",
+   "len": "22:19",
+   "desc": "For more videos go to my channel, click on the following link https://www.youtube.com/ganisk how to create Z purlin with ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0a-YRSPVcCo",
+   "url": "https://www.youtube.com/watch?v=0a-YRSPVcCo",
+   "title": "Sag Rod : What is Sag Rod and Why it is used in Purlin/Girt",
+   "by": "Civil Engineer Tonmoy Maity",
+   "len": "10:45",
+   "desc": "Steel Design Masterclass (Complete 38-Video Course) Master in-depth structural engineering concepts through 38 ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "iUhj6pjAILQ",
+   "url": "https://www.youtube.com/watch?v=iUhj6pjAILQ",
+   "title": "Fitting HookLok Bridging",
+   "by": "PodRoof Australia",
+   "len": "2:15",
+   "desc": "PodRoof use HookLok bridging between purlins to stabilize and prevent rotation of the purlin under load. This shows the different ...",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "anvu3jqT0TQ",
+   "url": "https://www.youtube.com/watch?v=anvu3jqT0TQ",
+   "title": "TEKLA STRUCTURES CREATE Z PURLIN AND CONNECTION WITH RAFTER",
+   "by": "Tekla Learning House",
+   "len": "16:07",
+   "desc": "It is the best design, analysis and drafting software. Every famous and intelligent steel designer like this software in the world.",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "RVQCsC2KxSM",
+   "url": "https://www.youtube.com/watch?v=RVQCsC2KxSM",
+   "title": "Sag Rod and Tie Pipe (Tie Rod) Connection – Full Description",
+   "by": "strucad and Tekal Trick video ",
+   "len": "6:02",
+   "desc": "n structural steel detailing (especially portal frames, pre-engineered metal buildings/PEB, and systems like StruCAD), sag rods ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "jUzkryxmRyo",
+   "url": "https://www.youtube.com/watch?v=jUzkryxmRyo",
+   "title": "TEKLA STRUCTURE SAG ROD AUTOMATIC INSERTION AND IT CONNECTION DESIGN",
+   "by": "Soft-Reason Academy",
+   "len": "6:37",
+   "desc": "TEKLA STRUCTURE SAG ROD AUTOMATIC INSERT AND IT CONNECTION DESIGN Structurally detailed of all types of ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8oVbm4UtMf0",
+   "url": "https://www.youtube.com/watch?v=8oVbm4UtMf0",
+   "title": "Z Profile Galvanized Section Roof Purlin Connection Detail",
+   "by": "structuraldetails store",
+   "len": "0:29",
+   "desc": "https://structuraldetails.com/products/z-profile-galvanized-section-roof-purlin-connection-detail Looking for a CAD detailed ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "DCt0GDOvl44",
+   "url": "https://www.youtube.com/watch?v=DCt0GDOvl44",
+   "title": "BRIDGING 2",
+   "by": "Ezeplan Steel Services",
+   "len": "2:23",
+   "desc": "Ezeplan Estimating Steel Fabrication- www.ezeplan.com.au.",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "D_e3joZ41ek",
+   "url": "https://www.youtube.com/watch?v=D_e3joZ41ek",
+   "title": "Tekla 007  3D XSTEEL  PURLIN",
+   "by": "edwin t",
+   "len": "2:28",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AkSSBF9a7As",
+   "url": "https://www.youtube.com/watch?v=AkSSBF9a7As",
+   "title": "Tekla Structures Tutorial 57 | How to Create Purlin Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:11",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 57 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "rrzFqcZxtZU",
+   "url": "https://www.youtube.com/watch?v=rrzFqcZxtZU",
+   "title": "Girts!",
+   "by": "Timberdoodles",
+   "len": "3:03",
+   "desc": "Girts just Girts.",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AeKdMmqUTls",
+   "url": "https://www.youtube.com/watch?v=AeKdMmqUTls",
+   "title": "Create Wall Bracing In Tekla (Tekla Part 7)",
+   "by": "Dizar Smart",
+   "len": "10:22",
+   "desc": "Create Wall Bracing In Tekla 2016 - 2017. cara membuat wall brashing yang mudah diikuti oleh parah pemula yang baru belajar ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "0u3jNvqQ7b4",
+   "url": "https://www.youtube.com/watch?v=0u3jNvqQ7b4",
+   "title": "Stramit Bridging - Part 3: Installing Down The Slope",
+   "by": "Stramit",
+   "len": "5:51",
+   "desc": "In this video, we'll show you how to install Stramit Bridging on a roof, in one possible way called \"down-the-slope\".",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8eiwI5bfWIQ",
+   "url": "https://www.youtube.com/watch?v=8eiwI5bfWIQ",
+   "title": "Bridging Macro Modeling",
+   "by": "Celfrey Salamanes",
+   "len": "10:01",
+   "desc": "Hello so I'm here to present my idea on modeling of bridging for Gert and purlins so Tecla has a component default components ...",
+   "names_component": true,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QhLvO5kJckQ",
+   "url": "https://www.youtube.com/watch?v=QhLvO5kJckQ",
+   "title": "3.22 Purlin Design | Channel Section without Sag Rod | Roof truss | Numerical Problem | PART - 2",
+   "by": "Interesting Engineering",
+   "len": "19:01",
+   "desc": "3.22 Purlin Design | Channel Section without Sag Rod | Roof truss | Numerical Problem | PART -",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "qQmrAV6XtnA",
+   "url": "https://www.youtube.com/watch?v=qQmrAV6XtnA",
+   "title": "How to create Pre Engineered Buildings PEB in Tekla structures",
+   "by": "Gani sk",
+   "len": "1:26:10",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Pre ...",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Lx411b7fo",
+   "url": "https://www.bilibili.com/video/BV1Lx411b7fo",
+   "title": "Crawk - Tir na nOg",
+   "by": "Elegant_Sister",
+   "len": "4:2",
+   "desc": "♫ Composer: Crawk\n\n♫ Illustrator: -匙-\n\n♫ Track: Tir na nOg\n\nIf any artist, producer, circle or studio have any issue with this upload, please contact: EschatologicalGene@gmail.com",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oK4y1x788",
+   "url": "https://www.bilibili.com/video/BV1oK4y1x788",
+   "title": "Parov Stelar & Georgia Gibbs - Tango Del Fuego (Official Video)",
+   "by": "看见音乐Music",
+   "len": "3:5",
+   "desc": "youtube",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UA411L71T",
+   "url": "https://www.bilibili.com/video/BV1UA411L71T",
+   "title": "Tayla Parx - Residue (Official Lyric Video)",
+   "by": "优美城市",
+   "len": "2:27",
+   "desc": "油管",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1so4y147ps",
+   "url": "https://www.bilibili.com/video/BV1so4y147ps",
+   "title": "Tekla联动GH画胎架",
+   "by": "明天你好11111111",
+   "len": "1:5",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15S4y1Y7tX",
+   "url": "https://www.bilibili.com/video/BV15S4y1Y7tX",
+   "title": "Thoat Goat-Kimpetras（和谐版）",
+   "by": "猫东十一号",
+   "len": "2:21",
+   "desc": "YouTube\nKimpetras\n让祖国未来的花朵生活在纯洁中",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ff4y1f7Vw",
+   "url": "https://www.bilibili.com/video/BV1Ff4y1f7Vw",
+   "title": "中国制作人RENOLD联手瑞典歌手Scarlett新作《Tinkerbell》",
+   "by": "今天你EMO了玛",
+   "len": "2:52",
+   "desc": "www.google.com",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18y4y1K7p6",
+   "url": "https://www.bilibili.com/video/BV18y4y1K7p6",
+   "title": "Jan-Michael Peters (IMP) 1: Cohesin: Roles Beyond Sister Chromatid Cohesion?",
+   "by": "草莓收割机-_-",
+   "len": "33:18",
+   "desc": "https://www.youtube.com/watch?v=ckFS9Wr32Ic",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1yzmeYcE6e",
+   "url": "https://www.bilibili.com/video/BV1yzmeYcE6e",
+   "title": "MST 导入 GRida 和Tekla",
+   "by": "攻城狮是枪迷",
+   "len": "10:27",
+   "desc": "本视频介绍MST模型文件，导入GRida和Tekla的一些方法和注意事项，以供各位工程师参考，欢迎大家交流。",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sa411A7gV",
+   "url": "https://www.bilibili.com/video/BV1sa411A7gV",
+   "title": "【经典MV】Missing You - Brandy, Tamia, Gladys Knight and Chaka Khan（1996）",
+   "by": "节奏布鲁斯沉迷者",
+   "len": "4:23",
+   "desc": "油管",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sb411n741",
+   "url": "https://www.bilibili.com/video/BV1Sb411n741",
+   "title": "Maryanne Thrope||Women's Magazine Tango",
+   "by": "Peanutbug",
+   "len": "1:40",
+   "desc": "Cybill好看到我一周看完87集 忍不住摸个鱼\nCB真的Steal  the show!",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ah4y157XF",
+   "url": "https://www.bilibili.com/video/BV1Ah4y157XF",
+   "title": "tekla软件安装tekla软件插件",
+   "by": "账号已注销",
+   "len": "0:49",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RNPMejEPA",
+   "url": "https://www.bilibili.com/video/BV1RNPMejEPA",
+   "title": "KRAMER 1983 Baretta Reissue",
+   "by": "GM啥啥啥啥啥",
+   "len": "0:48",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Gs4y1Q7r3",
+   "url": "https://www.bilibili.com/video/BV1Gs4y1Q7r3",
+   "title": "使用组件创建楼梯_ Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "16:17",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV14V4y1472G",
+   "url": "https://www.bilibili.com/video/BV14V4y1472G",
+   "title": "德州乐队 | Texas - Prayer For You 1989年单曲MV | HQ",
+   "by": "Ethanhill",
+   "len": "4:45",
+   "desc": "收录专辑：Southside (1989)\r\n流派：流行摇滚, 另类摇滚, 乡村摇滚",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18N411Q7Mq",
+   "url": "https://www.bilibili.com/video/BV18N411Q7Mq",
+   "title": "Gladys Knight & The Pips - 'Bourgie, Bourgie' (TOTP 1980)",
+   "by": "bili_171381296",
+   "len": "3:4",
+   "desc": "YouTube",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1j94y1k72m",
+   "url": "https://www.bilibili.com/video/BV1j94y1k72m",
+   "title": "【中柬双字】  新老金边人都爱听的柬埔寨摇滚Rom Jongvak Twist(扭扭舞）— — Pan Ron（宾兰）",
+   "by": "麦田里有波尔卡",
+   "len": "2:34",
+   "desc": "1996年，Parallel World唱片公司发行了LP“柬埔寨摇滚”，这是60年代和70年代初的柬埔寨心理音乐和车库音乐的合集，由一位名叫Paul Wheeler的美国游客从他在金边买的一些磁带中编辑而成。没有提供任何关于歌曲的信息，没有歌手的名字，没有歌名，也没有录制日期。四年后，平行世界在CD上重新发行了这张合辑，其中增加了一些曲目，但仍然没有任何识别信息。不幸的是，更有可能的是，许多有特色的音乐家，在他们的音乐中表现出明显的西方影响，被1975年掌权的杀害\n翻译来自sputnikxxx",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NX4y117KY",
+   "url": "https://www.bilibili.com/video/BV1NX4y117KY",
+   "title": "钢筒仓 圆锥形板How to Create a Conical plate for Steel Silos _ Tekla Structures",
+   "by": "Big_Dipper2",
+   "len": "6:22",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1zt4y1i7gx",
+   "url": "https://www.bilibili.com/video/BV1zt4y1i7gx",
+   "title": "INDIFFERENT (Visualizer) - Willaris. K&Gordi",
+   "by": "环球音乐中国",
+   "len": "3:57",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla bridging purlin sag rod component"
+   ]
+  }
+ ]
+}

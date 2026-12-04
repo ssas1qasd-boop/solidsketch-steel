@@ -1,0 +1,62 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1
+   ],
+   {
+    "bsp11": "60",
+    "del11": "1",
+    "ln11": 4,
+    "lsp11": "80",
+    "st11": 1
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: L120*120*12, 2 across at 60 x 4 along at 80, staggered type 1, bolt 1 deleted as well.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     4150,
+     0,
+     6000
+    ],
+    "prof": "L120*120*12"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_help_staggered_delete",
+ "pageErrors": []
+}

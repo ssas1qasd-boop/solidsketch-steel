@@ -26,7 +26,7 @@
         ['Stiffeners 3,6,7,8 (help page)', [TKF('c3w', 'Top chamfer width'), TKF('c3h', 'Top chamfer height'), TKF('c3k', 'Weld gap (bottom corner clip)')]],
         ['Stiffener offsets (help page)', [1, 2, 3, 4, 5, 6, 7, 8].map(i => TKF('so' + i, 'Stiffener ' + i + ' offset', { dv: 0 }))]];
       const par = tabs.find(t => t.name === 'Parameters'); if (par) par.groups = (par.groups || []).concat([
-        ['Shear key (help page)', [TKF('kprof', 'Key profile', { ph: 'e.g. HEA100' }), TKF('kL', 'Shear key length', { ph: '150' }), TKF('kdz', 'Shear key vertical offset', { dv: 0 }), TKF('kdx', 'Shear key horizontal offset X', { dv: 0 }), TKF('kdy', 'Shear key horizontal offset Y', { dv: 0 }), TKF('krot', 'Shear key rotation (deg)', { dv: 0 })]],
+        ['Shear key (help page)', [TKF('kprof', 'Key profile', { type: 'text', ph: 'e.g. HEA100' }), TKF('kL', 'Shear key length', { ph: '150' }), TKF('kdz', 'Shear key vertical offset', { dv: 0 }), TKF('kdx', 'Shear key horizontal offset X', { dv: 0 }), TKF('kdy', 'Shear key horizontal offset Y', { dv: 0 }), TKF('krot', 'Shear key rotation (deg)', { dv: 0 })]],
         ['Leveling plate (help page)', [TKF('lpd', 'Leveling plate hole diameter', { dv: 0 })]],
         ['Shim plates (help page)', [TKF('shn', 'Number of shim plates', { dv: 0 }), TKF('shs', 'Shim plate shape', { type: 'sel', dv: '', opts: [tkOpt('', 'Holes from the bolt group'), tkOpt('fingerh', 'Finger plate, horizontal slots'), tkOpt('fingerv', 'Finger plate, vertical slots')] })]],
         ['Base plate (help page)', [1, 2, 3, 4].map(i => TKF('cc' + i, 'Chamfer ' + i + ' (w or w*h)')).concat([TKF('ghd', 'Grout hole diameter', { dv: 0 }), TKF('ghx', 'Grout hole offset X', { dv: 0 }), TKF('ghy', 'Grout hole offset Y', { dv: 0 })])],

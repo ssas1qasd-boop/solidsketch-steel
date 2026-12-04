@@ -1,0 +1,55 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEA300 columns of different heights, the second 1000 off the line: L70*70*7 diagonals, corners 400 from the first column's ends.",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "in56": 400,
+   "prof": "L70*70*7",
+   "ts56": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     1000,
+     0
+    ],
+    "p2": [
+     6000,
+     1000,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_skewed_cols",
+ "pageErrors": []
+}

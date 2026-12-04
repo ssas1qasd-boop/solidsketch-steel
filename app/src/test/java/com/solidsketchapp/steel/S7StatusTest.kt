@@ -54,7 +54,8 @@ class S7StatusTest {
             val ids = g.getValue("members").jsonArray.map { m -> val (set, o) = m.jsonArray
                 parts.add(JsonObject(LinkedHashMap<String, JsonElement>().apply { put("kind", JsonPrimitive("member")); putAll(data.propertySet(set.jsonPrimitive.content)!!.raw); putAll(o.jsonObject) }), "m") }
             val comps = Components(ui, doc, null, MemoryStore(), regen); val k = g.getValue("k").jsonPrimitive.content
-            val c = comps.add(k, ids, JsonObject(LinkedHashMap(comps.cq(k)).apply { putAll(g.getValue("q").jsonObject) }))
+            val picks = g["ix"]?.jsonArray?.map { ids[it.jsonPrimitive.int] } ?: ids   // the pick order (main part, brace, secondary part for T57 / T59 / T60w)
+            val c = comps.add(k, picks, JsonObject(LinkedHashMap(comps.cq(k)).apply { putAll(g.getValue("q").jsonObject) }))
             val chk = TkCheck(comps, doc, engine, data.profiles); val r = chk.status(c)
             val gs = g.getValue("status").jsonPrimitive.int; val gm = g.getValue("msgs").jsonArray.map { it.jsonPrimitive.content }
             if (r.s != gs) bad += "$name: status ${r.s} vs $gs"

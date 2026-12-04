@@ -1,0 +1,55 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T1c",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "Help page only, not in the videos: one purlin (a gable end or butt connection): the cleat and its bolts only.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6000
+    ],
+    "prof": "IPE360"
+   },
+   "set": "RAFTER"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     -6000,
+     6000
+    ],
+    "p2": [
+     4000,
+     0,
+     6000
+    ],
+    "prof": "Z200-2.5-20-70"
+   },
+   "set": "PURLIN"
+  }
+ ],
+ "name": "t1c_help_one_purlin",
+ "pageErrors": []
+}

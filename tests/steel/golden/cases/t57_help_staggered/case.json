@@ -1,0 +1,78 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bn57": 2,
+    "bsp57": "50",
+    "ln57": 3,
+    "st57": 1
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: an L120*120*12 brace, 2 across at 50 x 3 along at 70, staggered type 1.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5700
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "L120*120*12"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_help_staggered",
+ "pageErrors": []
+}

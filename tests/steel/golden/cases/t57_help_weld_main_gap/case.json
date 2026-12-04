@@ -1,0 +1,78 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bd257": 40,
+    "bd57": 30,
+    "gc57": 15,
+    "gw57": "main"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the gusset welded to the main part, 15 clear of the secondary part (Picture 5), the brace 30 / 40 clear of the parts (Picture 4 / 2).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5700
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "L80*80*8"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_help_weld_main_gap",
+ "pageErrors": []
+}

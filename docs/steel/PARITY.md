@@ -681,6 +681,287 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** lengthening a part to the overlap, slotted holes (round holes are cut), the Analysis tab.
 - **Status:** ✓ (2026-12-03): goldens 0.1 mm, rule B 0 on every case, app = web, full suite on 0d01762 (only the parked items), emulator run 47219487880 green, parity PNG beside the video frame; delivered with the Splices batch (PR #40).
 
+## T11 · Bolted gusset (11): one video + Tekla's help page (main session, 2026-12-03; Bracing)
+- **Videos:** `ypfHxv6esaE` (GEAR Channel, "Use to Bolted gusset -11 in Tekla Structures", 6:44): a channel brace onto a column flange, the
+  gusset welded to the flange; Brace bolts 1: M20 7990, tolerance 2.00, Middle 0.00, 2 across at 50, 3 along at 100, edges 45 / 45.
+  Bright Data 720p frames 3:00 4:30 (VIDEO_1.txt; two earlier runs hung, bdframe.js now has a watchdog). Help help_bolted_gusset_2025.txt
+  (det_bracing_bolted_gusset: 1 to 10 braces, the gusset welded or bolted to the main part, the braces bolted to the gusset). Other videos
+  found (KTS Dtpt2FbxrfE, TCBIN parts 1-3, ...) are not read yet; the ✓ rests on video 1 and the help page.
+- **Built** (`web/v70/t11.js`, app `FamT11.kt`, hooked at the top of FamGU.gen): v69's generic gusset kept for old T11s and hollow braces.
+  v70, open-section braces: the gusset in the plane of the brace and the main part's face normal (v69 stFaceToward), welded to that face;
+  each brace cut back so its corner clears the face by the Picture distance; the brace's flat back (the section side with the longest solid
+  contact: an angle's leg, a channel's web) lapped on the gusset; Brace bolts: across (number, spacing, Middle / Top / Bottom with the edge
+  distance, offset) x along (number, spacing, the edge distance to the brace end), staggering types 1 / 2 as v69's bolt groups, Delete by
+  bolt number; the head on the brace side, the grip through the brace wall and the gusset; holes in both. The gusset is the hull of the
+  lap zones (edge distance beyond the brace) and the welded edge on the face (Picture: beyond the brace on the face). Brace 2 (third pick)
+  on the same gusset with Brace bolts 2 (blank = brace 1's values). Keys end in 11. New components get `t11: 1`.
+- **Cases:** t11_std_l100, t11_odd_upn160_beam (from below onto an IPE400), t11_skewed_l80 (skewed in plan, level gusset), t11_v1 (UPN160
+  on HEA300 stand-ins); help page only, not in the videos: t11_help_two_braces, t11_help_staggered_delete, t11_help_position_gusset (Top
+  position with offset, the brace distance, gusset thickness and edge distances). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of
+  the brace end fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t11_standard / t11_odd_profile / t11_skewed / t11_nb3_side / t11_ibrace / t11_web (T11's own
+  open-section cases); t11_beam_rhs (hollow brace) keeps v69's gusset.
+- **Decisions (owner may change, HANDOFF):** (1) only new T11s and only open-section braces (the help's braces are bolted laps; hollow braces
+  need slots / seal plates, not built); (2) the gusset's mid-plane on brace 1's flat back, brace 2 laps the same side; (3) the gusset outline
+  is the hull of the laps and the face edge (Tekla's default triangle-like shape; its corner-angle / edge-length inputs not built); (4) the
+  cases' column turned (rotation Top) so its flange faces the brace, as in the video; (5) the profile sizes are not legible: UPN160 / HEA300.
+- **Not built (recorded):** clip angles / connection plates and the gap to the main part, gusset bolts, seal plates and slotted hollow
+  braces, notches, stiffeners, gusset chamfers / corner angle, more than two braces (Brace bolts 3), the Analysis tab.
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T11V1 to the end, the model saved), docs/steel/parity/t11_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
+
+## T105 · Portal bracing (105): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `_WuIr0fDUX4` (GEAR Channel, "Use to Portal bracing-105 in Tekla Structures", 5:32): CHS braces onto a column, tees on the tube
+  ends bolted 2 x 2 to the gusset; Bolts 1: M20, tolerance 2.00, across 2 at 60 (edges 40), along 2 at 100 (edge 40). Apify Frameskim
+  frames 2:30 4:00 (640 x 360; Bright Data's account answered "customer_suspended", HANDOFF). Help help_portal_bracing_2025.txt (up to 3
+  hollow braces, a gusset plate and tees; the braces in one plane). 11 more named videos in vsearch.json, not read.
+- **Built** (`web/v70/t105.js`, app `FamT105.kt`, hooked at the top of FamGU.gen): v69's tube gusset kept for old T105s and open braces. v70,
+  hollow braces: the gusset welded to the face in the braces' plane (as T11); each brace cut square behind the tee flange (a plate across
+  the end, beyond the brace by an input, welded round it); the tee web (two plates, the help's default with no tee profile) in the gusset
+  plane on the brace axis, lapped on the gusset (tee position left / right) and bolted through both: across (centred, edge distance,
+  number, spacing) x along (edge distance from the web end, number, spacing), staggering; tee length / depth (blank = from the bolts); the
+  web end clear of the main part by an input; the gusset kept short of the tee flange (Picture 1). Brace 2 with Bolts 2. Keys end in 105.
+- **Cases:** t105_std_chs114, t105_odd_rhs150_beam (from below onto an IPE400, the tee on the right), t105_skewed_shs100 (skewed in plan),
+  t105_v1 (CHS139.7x5 on HEA300 stand-ins); help page only, not in the videos: t105_help_two_braces, t105_help_tee_dims (entered tee length
+  / depth, thicknesses, flange overhang, gusset edge, clearance), t105_help_staggered. Rule B 0 on all, app = web (S7T144Test; a 1 mm shift
+  of the tee fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t105_standard / t105_odd_profile / t105_skewed (T105's own hollow cases); the later cases in that
+  file only by body ids (T105 makes more parts; checked: nothing else differs).
+- **Decisions (owner may change, HANDOFF):** (1) only new T105s and only hollow braces (the help's use); (2) the tee as two plates named TEE
+  (the help's default); (3) the tee web centred on the brace axis, the gusset beside it; (4) the sizes are not legible at 640 x 360.
+- **Not built (recorded):** a tee profile (T or a cut I), minimum cut angle, bolt group alignment, gusset positions other than by distances,
+  gusset chamfers, the third brace (Bolts 3), slotted holes, the Analysis tab.
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T105V1 to the end, the model saved), docs/steel/parity/t105_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
+
+## T169 · Central gusset (169): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `Mm-1xoz3NHY` (TeklaBD, "Connection- Central Gusset (169) Tekla structure sotware"): two green diagonals crossing, the
+  second in two halves; Gusset tab: gusset 16 x 450 x 450 with cut corners, seal plate 12; Connection type Bolted; 2 bolts on each of the
+  4 arms. Apify Frameskim frames 1:30 (pick order: the continuous diagonal, then the halves) and 2:40 (640 x 360). Help help_169_2025.txt
+  ("connects 1 to 4 braces to a beam or column using a gusset plate, which is bolted or welded to the beam or column"). Other named videos
+  in vsearch.json, not read.
+- **Built** (`web/v70/t169.js`, app `FamT169.kt`, hooked at the top of FamGU.gen): v69's generic face gusset kept for old T169s. v70: one
+  gusset (thickness, width, height, corner cut) centred where brace 1 meets the main part's axis, in the braces' plane, edges level /
+  plumb; the main part lapped on it (its flat back) and bolted on both sides at the brace bolts' distances, or welded (Connection type
+  Welded); each brace cut back clear of the main part (distance between the braces and the main part) and lapped on the gusset, bolted
+  along (number, spacing, edge distance from the brace end). Pick order 'mss' (main part, brace 1, brace 2) as the video. Keys end in 169.
+- **Cases:** t169_std_l100, t169_odd_l120_l90 (L120 main, L90 braces), t169_skewed_steep, t169_v1 (L100*100*10 stand-ins); help page
+  only, not in the videos: t169_help_welded_one_brace (Connection type Welded, one brace), t169_help_bolts_per_part (main part bolts and
+  Brace bolts 2 entered apart). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of the gusset fails all 6), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t169_standard / t169_odd_profile / t169_skewed (T169's own cases); the later cases only by body
+  ids (checked: nothing else differs). The catalog pick order of T169 'ms' -> 'mss' (tk_catalog / tk_ui).
+- **Decisions (owner may change, HANDOFF):** (1) only new T169s; (2) the gusset centred on brace 1's meeting point with the main axis;
+  (3) seal plates not built (open braces in the video case); (4) sizes not legible at 640 x 360 (L100*100*10 stand-ins, M20 at 70, edge 40).
+- **Not built (recorded):** seal plates and slotted hollow braces, brace notches, the gusset on a flange / moved in z / y, braces 3 and 4,
+  the Analysis tab.
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T169V1 to the end, the model saved), docs/steel/parity/t169_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
+
+## T57 · Corner bolted gusset (57): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `r9Gx0rVV23Q` ("Tekla Angle Bracing - Corner Bolted Gusset connection", 0:59 short; the catalog shows "Corner bolted gusset
+  (57)"): an angle brace into the corner of a column and its base plate; Picture tab 10.00 for the brace distances and the gusset edge, the
+  gaps blank; no stiffeners; 2 bolts along the leg. Apify HD frames 0:04-0:52 every 8 s (640 x 338). Help help_57_2025.txt
+  (det_bracing_corner_bolted_gusset). The only named video (vsearch.json).
+- **Built** (`web/v70/t57.js`, app `FamT57.kt`, hooked at the top of FamGU.gen): v69's generic corner gusset kept for old T57s (and their
+  pick order main 1 / main 2 / brace). v70: Tekla's pick order (main part, brace, secondary part of the corner; the catalog prompts change);
+  one gusset in the corner plane (the plane of both corner faces' normals), its edges on both faces with the gaps (Picture 1 / 5), welded to
+  the secondary part (default) / the main part / both; the brace cut clear of both parts (Picture 4 / 2) and lapped with its flat back,
+  bolted through both (across: number, spacing, Middle / Top / Bottom, edge, offset; along: number, spacing, edge to the brace end;
+  staggering 1 / 2); the gusset around the lap (edge distance beyond the brace) and along each face, clipped to the faces. Keys end in 57.
+- **Cases:** t57_std_l80 (column + beam on it), t57_odd_upn120_base (UPN120, column foot + floor beam, welded to both), t57_skewed_rafter
+  (sloped rafter), t57_v1; help page only, not in the videos: t57_help_weld_main_gap (welded to the main part, 15 clear of the secondary
+  part, brace distances 30 / 40), t57_help_staggered, t57_help_position_gusset (Top, offset, thickness, edge / face extents, gap to the main
+  part). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of the gusset fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t57_standard / t57_odd_profile / t57_skewed (now built in Tekla's pick order); nothing else.
+  Catalog: T57's pick prompts (tk_ui).
+- **Decisions (owner may change, HANDOFF):** (1) only new T57s; (2) one brace (the app's three picks); (3) welded to the secondary part by
+  default (the Gusset tab default; the help intro says "the first selected part": both options are there); (4) sizes not legible.
+- **Not built (recorded):** clip angles (Angle bolts tab), stiffeners, notches, round cuts, chamfers, corner angle / edge length, weight
+  optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
+## T1c · Cold rolled overlap (1): two videos + Tekla's help page (main session, 2026-12-04; Purlins and cold rolled, PU)
+- **Videos:** `CbOBUXL_4EI` (Z20020 purlins, overlap 600 each side, bolts 50 from the centre) and `froi0jRFbCM` (a 6" x 1/4" plate cleat
+  welded to the rafter flange, 2 x 2 1/2" bolts through the purlin web, the first 1 1/2" above the rafter, 3" apart, optional L2X2X1/4
+  stays), both **read without frames** (Gemini, gemini-3-flash-preview; tests/steel/videos/T1c/). Help: conn_cold_rolled_overlap_1_help
+  2025 (help_1_2025.txt): picks the rafter, one or two purlins, middle button; the purlins modelled to the rafter, Tekla sets the overlap;
+  defaults: the cleat welded to the rafter, on the front of the purlin, overlap bolts created, overlap created; "These settings cause
+  purlins to clash".
+- **Built** (`web/v70/t1c.js` wrapping FAM.PU, app `FamT1c.kt` from FamPU): new T1cs (`t1c: 1`) with cold-formed C / Z purlins. Picks: the
+  rafter, the first purlin, the second purlin (CONN.T1c.parts). A plate cleat (thickness 6, height 150, width (n - 1) x spacing + 2 x edge)
+  welded to the rafter's top face (weld a, both sides), its centre on the rafter centre line, against the web pair on the front (the side
+  without the bottom flange; Back option); bolts through the cleat and the web(s): rows (2, 75 apart, the first 40 above the rafter) x
+  columns (2, 100 apart: video 1's 50 from the centre), M12 (CONN default, video 2's 1/2"). Two purlins: each trimmed to the overlap
+  length (600) past the cleat centre (Overlap creation: automatic / not created), overlap web bolts (the same rows) 40 from both purlin
+  ends through both webs (on / off). Old T1cs keep v69's (`t1c: 0`).
+- **Cases:** t1c_std_z200, t1c_odd_c250 (overlap 900, M16, rows 100, cleat 200 x 8), t1c_skewed (purlins 9.5 degrees skew in plan), t1c_v1
+  (video values); help page only, not in the videos: t1c_help_one_purlin (gable end), t1c_help_overlap_not_created (no trimming, no
+  overlap bolts), t1c_help_bolts_3x2. Rule B: 0 except the purlin / purlin clash in the overlap (both purlins in the same position, as
+  Tekla's help says), listed in tools/ci/ruleB_known.txt as known geometry **pending the owner's OK** (HANDOFF "T1c purlin clash"); the
+  cleat, bolts and holes are clean (the one-purlin case 0). App = web (S7T144Test, 7 cases; a 1 mm move of the bolts in the app fails all 7).
+- **Goldens changed:** comp/s9_sp_pu.json T1c cases and app/s10_hw.json say `t1c: 0` (v69's overlap, geometry unchanged).
+- **Recording:** T1cV1RecordingTest (the video case through the dialog; the parity option: overlap 900, Modify).
+- **Not built (recorded):** extending purlins shorter than the overlap (the component only trims), finishing the pick after one purlin
+  (middle button), the cleat bolted to the rafter and its bolts, angle cleats, stiffeners, vertical orientation, the stays (video 2 shows
+  them as optional), overlap flange bolts, holes in the gable end, slotted holes.
+- **Status:** in progress: goldens, rule B (pending the owner's OK on the clash), app = web, video status done; the parity PNG needs a frame.
+
+## TS56 · Vertical bracing (S56): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `aO1bhghbPRg` (Lucián Lesňák, "Tekla structures - wind bracing easy", 2:21, Czech UI), found while searching TS55 and identified
+  by Gemini as Vertical bracing (S56); **read without frames** (VIDEO_1.txt): two parts and the bay's corners picked; Parts tab: diagonals
+  ROD50; Parameters tab: bracing type X (X / single / K / V offered), offset 40, connection component 20 at the diagonal ends.
+- **Built** (`web/v70/ts56.js` wrapping stGenRun, app `GenRun.kt` TS56 branch): v69's xbrace kept for old TS56s (`ts56: 0`). v70 (`ts56: 1`):
+  the corners from the two picked points (opposite corners; the other two are their projections on the other part; no points: 300 from the
+  first part's ends), X (the diagonals beside each other with a clear gap, translation first Forwards / Backwards) or a single diagonal, the
+  offset from the frame plane, Tube gusset (20) at round bar / tube ends, Bolted gusset (11) otherwise (v69's choice of joint).
+- **Cases:** ts56_std_pl80 (no points: v69's profile and corners), ts56_odd_heb240_d24 (D24, offset 40, T20), ts56_skewed_cols (L70, corner
+  distance 400), ts56_v1 (D50, offset 40, T20; video status green); dialog only, not in the video (no help page): ts56_help_single_points
+  (one diagonal from the picked points), ts56_help_bf_gap (X from the picked points, translation reversed, gap 20). Rule B 0 on all, no two
+  bodies intersect, app = web (S9GenTest, gen/ts56.json; a 1 mm offset in the app fails all 6).
+- **Goldens changed:** gen/s9_gen.json TS56_* now say `ts56: 0` (v69's bracing, bodies unchanged).
+- **Recording:** TS56V1RecordingTest (the taps on the columns are the corners; the parity option, a single diagonal, on bay 2).
+- **To check with frames:** Gemini describes component 20 as a gusset plus a plate on the rod end with one M20; SolidSketch's Tube gusset
+  (20) welds a round bar to the gusset (no bolt).
+- **Not built (recorded):** the K and V types, the Bolts tab (the joints' own bolts are used), picking four corner points (two taps).
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
+
+## T13c · Tensioner brace and compression bar (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `NQmfdzY8RMU` (Tritio Darma, 17:09), **read without frames** (one Gemini read, gemini-3-flash-preview; VIDEO_1.txt): the diagonals
+  pass beside each other, a gusset welded to each column with the diagonal and the compression bar bolted to it (2 bolts each), the final
+  model one cross of D50 with a D50 compression bar at the top level. Tekla's help page: 404 on every URL tried, and help.trimble.com answers
+  a headless browser with a bot check (not worked around).
+- **Built** (`web/v70/t13b.js`, app `GenRun.kt`, the T13b path): new T13cs (`t13c: 1`) are T13b (every option and default) plus a compression
+  bar at the top level of each cross, between the main part axes (+ the bracing offset), with its own profile (empty = the windbracing
+  profile) and a rise above the top level, joined to both main parts as the diagonals are (Tensioner (7) on a round bar, Bolted gusset (11)
+  otherwise). Old T13cs keep v69's cross (`t13c: 0`).
+- **Cases:** t13c_std_l70 (defaults: L70 diagonals and bar, Bolted gusset (11)), t13c_odd_heb240_d24 (D24 diagonals, a D30 bar 300 above the
+  top level, levels 400 / 500), t13c_skewed_cols (D20, a sloped bar), t13c_v1 (D50, 2 bolts, levels 300; video status: all 6 Tensioner (7)
+  green); dialog only, not in the video (no help page): t13c_help_two_crosses (a bar at the top of each cross). Rule B 0 on all (and no two
+  bodies intersect), app = web (S9GenTest, gen/t13c.json; a 1 mm move of the bar in the app fails all 5).
+- **Goldens changed:** gen/s9_gen.json T13c_std / _odd / _skew now say `t13c: 0, prof: ''` (v69's cross, bodies unchanged).
+- **Recording:** T13cV1RecordingTest (bay 1: the video case through the dialog; the parity option, the bar 300 above the top level, on bay 2).
+- **Not built (recorded):** as T13b; a horizontal angle bar with Bolted gusset (11) misses its bolt holes for small angles (L60: v70 T11's
+  gauges on a horizontal leg), so the cases use L70 / round bars.
+- **Help page (read later, 2026-12-04):** modtool_13_help 2025 (tests/steel/videos/T13c/help_13_2025.txt, via support.tekla.com, which
+  redirects to help.trimble.com). Added from it: **Create bars, up to three** (`cb13c: 'all'`: also a bar at the bottom of the lowest cross,
+  the rise taken downwards); case t13c_help_three_bars (two crosses, three bars): rule B 0, no two bodies intersect, app = web (T13c 9/9;
+  a 1 mm move of the bottom bar in the app fails it). Kept against the help page (HANDOFF): the joints (help defaults: Bolted gusset (11)
+  for the bracing, Seating (30) at the crossing, End plate (144) for the bar; ours: Tensioner (7) on round bars, Bolted gusset (11)
+  otherwise, the video's choice, End plate (144) does not fit a rod or angle bar); level 1 empty = no top bracing (ours: level 1 is a
+  distance and needs a value).
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
+
+## T13b · Tensioner brace (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `IvpRSlrMMfU` (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21), **read without frames**: two
+  Gemini reads (gemini-3-flash-preview, free tier; gemini-flash-latest's daily quota was used up) in tests/steel/videos/T13b/. No frame tool
+  is left this cycle: Apify capped (USD 3.99 of 4.00), Bright Data suspended (frames.yml run 47242191743 retried once by mistake: "Account is
+  suspended"), `SCRAPEDO_API_KEY` not set in this container. Both reads: the default profile L70*70*7, levels 200, RD20 / RD30 rods later,
+  a gusset welded to the column and a plate on the rod end with 2 bolts. Help: Tensioner brace (13) 2025 (help_13_2025.txt): "creates one or
+  two bracing crosses between two columns or beams [...] connections between columns or beams and the bracing crosses"; picks: the first
+  main part, the second main part.
+- **Built** (`web/v70/t13b.js` wrapping stGenRun, app `GenRun.kt` T13b branch): v69's rodcross (one cross of two rods in the plane of the
+  column axes, 300 from the column ends, the rods through each other, T1w at every end) kept for old T13bs (`t13b: 0`) and for T13c / TS3.
+  v70 (`t13b: 1`): one or two crosses (Picture tab: levels 1-4, measured along each main part from its lower end, level 4 from the upper
+  end; level 2 empty = halfway, level 3 empty = level 2), the bracing offset perpendicular to the bracing; Parts tab: the profile (default
+  L70*70*7), the translation (first Forwards / second Backwards or reversed: each diagonal (d + gap) / 2 off the plane, so they pass beside
+  each other with the clear gap = distance between windbracings), the splitting of the diagonals at their crossing (none / first / second /
+  both); Joints tab: creation of joints (yes / no); Tensioner (7) (`web/v70/t7t.js`) at round bar ends (bolts per joint), Bolted gusset
+  (11) (`web/v70/t11.js`) at other profiles' ends.
+- **Cases:** t13b_std_l70 (defaults), t13b_odd_heb240_d24 (D24, gap 12, levels 400 / 350), t13b_skewed_cols (D20, columns of different
+  heights, 1500 off the line), t13b_v1 (D30, 2 bolts; video status: all 4 Tensioner (7) green); help page only, not in the video:
+  t13b_help_two_crosses, t13b_help_split_both (four rods, translation reversed), t13b_help_no_joints_offset (no joints, offset 60, the first
+  diagonal split; with no joints the bare diagonals run to the main part axes, as Tekla's would). Rule B 0 on all, app = web (S9GenTest,
+  gen/t13b.json; a 1 mm move of the diagonals in the app fails all 7). New GEN
+  harness: `gen: [key, [member indexes], q]` cases run by c09_cases.js (rule B), run_cases.js, gen_cases.js (an array file is read as GEN
+  cases; the suite's gen step also writes gen/t13b.json) and video_status.js (every added component must be green).
+- **Goldens changed:** gen/s9_gen.json T13b_std / _odd / _skew now say `t13b: 0, prof: ''` (v69's D20 cross, bodies unchanged).
+- **Recording:** T13bV1RecordingTest (bay 1: the video case through the dialog; a generator keeps no component to Modify, so the parity
+  option, two crosses, is applied to bay 2).
+- **Decisions (owner may change, HANDOFF):** (1) Tensioner (7) at round bar ends (the video: a plate on the rod end, 2 bolts; v69's
+  Windbracing (1) fails rule B on its own: its bearing plate inside the column flange; Bolted gusset (11) makes no bolts on a round bar);
+  (2) levels from the lower end of each main part; (3) the diagonal ends on the main part axes.
+- **Not built (recorded):** the connection in the bracing cross (Seating (30) / Bolted gusset (11) / Central gusset (169) on split
+  diagonals), connected crosses (two crosses meeting at one level with angle diagonals clash at the shared level: keep levels 2 / 3 apart),
+  the Levels tab (non-parallel main parts), the windbracing rotation, Shorten windbracings (a drawing UDA), Tensioner position (the
+  turnbuckle of Tensioner (7) is not built), Joints dir, the Analysis tab.
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame (none can be taken this cycle),
+  the recording runs on the emulator.
+
+## T7t · Tensioner (7): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Video:** `En0dtRVaPmE` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7", 12:36): a rod brace into a column flange; the
+  gusset welded to the flange, the forked plate (Part 1, circular end) on the rod lapped on it, one bolt (3:47 - 6:17), two along the rod
+  (7:57 - 8:47). Apify storyboard skim, then HD frames 3:47-8:47 (640 x 360). Help: det_bracing_tensioner (help_7_2025.txt): "Forked plate
+  is welded to a bracing rod and bolted to a gusset plate. The gusset plate is welded to the main part."; picks: main part, brace.
+- **Built** (`web/v70/t7t.js`, app `FamT7t.kt`, hooked in FamGU.gen after T60w): v69's fork (two lugs straddling the gusset, a pin, a fork
+  body) kept for old T7ts and every non-rod brace. v70, round bars (D / RD / ROD): the gusset in the plane of the face normal and the rod,
+  welded to the main part's face, around the bolts with its bolt edge distance and clipped to the face and just beyond the last bolt; the
+  forked plate in the rod's plane beside it (Part 1: a circular end around the first bolt; Part 2: a simple plate with an end distance), the
+  rod cut back past the last bolt (Fork tab: the rod end distance) and slotted onto the plate (weld length), the bolts along the rod from the
+  face distance, through the forked plate and the gusset; the gusset on side 1 or side 2.
+- **Cases:** t7t_std_d24, t7t_odd_d30_beam (a rod up into a beam's bottom flange, Part 2, 2 M24), t7t_skewed_d20 (out of the column plane),
+  t7t_v1; help page only, not in the video: t7t_help_part2_side2 (Part 2, 15 thick, side 2), t7t_help_gusset_fork_dims (gusset 15, bolt
+  edges 60, face distance 90, plate 100 wide, rod 130 / 100, weld 8). Rule B 0 on all, app = web (a 1 mm shift of the gusset fails all 6),
+  video status green.
+- **Goldens changed:** `comp/s9_gu.json` t7t_standard / t7t_skewed / t7t_nb3 (D rods: Tekla's geometry; t7t_odd_profile keeps v69 with its
+  CHS brace); `comp/s10_hw.json`: the T7t option cases (v69's fork options) now say `t7t: 0` (old components) and keep their v69 bodies
+  exactly; its source line now names tools/golden/cases/s10_hw.js, so the suite's comp step regenerates it with the others.
+- **Decisions (owner may change, HANDOFF):** (1) only new T7ts with a round bar; (2) the rod slotted onto the forked plate (the plate in the
+  rod's plane); (3) the face-to-first-bolt distance (70) and the rod end distance (110, help Plate tab item 7) as the plate's positions;
+  (4) stand-ins D20 / M16 for the video's illegible sizes.
+- **Not built (recorded):** the tensioner (turnbuckle) and extra tensioners, the end plate option (Parameters), the gusset shapes / chamfers /
+  width / height overrides, the UDA and Analysis tabs.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
+## T60w · Wraparound gusset cross (60): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Video:** `R_RklR-f7EY` ("Tekla Bracing - Wraparound Gusset Cross Connection (60)", 0:59 short, imperial): a plan bracing, WT6X15 braces
+  into the corners of a W beam and C8X11.5 channels; each corner gusset PL1/2 held to both beams by upper and lower L3X3X3/8 clip angles,
+  2 x 2 bolts in each brace. Apify frames 0:00-0:56 every 4 s (640 x 338, USD 0.12). Help page det_bracing_wraparound_gusset_cross (2025):
+  1-10 braces to a gusset where 2 or 3 parts form a corner; clip angles or connection plates; the gusset may wrap a third part (a column);
+  selection order main part, braces, the secondary part of the corner, then (if needed) the column to wrap.
+- **Built** (`web/v70/t60w.js`, app `FamT60w.kt`, hooked in FamGU.gen after T59): v69's corner gusset kept for old T60ws (and their pick
+  order). v70, open braces (L, I, channel): Tekla's pick order (main part, brace, secondary part); the corner frame as T57 / T59; the gusset
+  lapped on the brace's flat back, clear of both parts (gaps), held to each part by clip angles (upper and lower, or one side only: Gusset
+  plate connection), bolted through the angle(s) and the gusset (Gusset conn 1 / 2: number, spacing, edge, gauges on both legs) and through
+  each part leg and the part; the brace cut clear of the clip angles (the brace distances measured from the angle legs) and bolted through its
+  back and the gusset (Brace bolts 1: number / spacing across and along, edge distance to the brace end).
+- **Cases:** t60w_std_l100, t60w_odd_upn160_base (UPN brace on its web back, column foot on a floor beam, L80 angles, M16, 3 bolts),
+  t60w_skewed_rafter (L120, sloped rafter, 1 x 3), t60w_v1 (the plan); help page only, not in the video: t60w_help_upper_only_gaps (upper
+  angles only, gaps, brace distances, gusset edge), t60w_help_lower_conn2 (lower angles only, conn 1 / conn 2 bolts, gauges, edge). Rule B
+  0 on all, app = web (a 1 mm shift of the gusset fails all 6), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t60w_standard / t60w_odd_profile / t60w_skewed (Tekla's pick order; the other s9_gu cases only
+  shifted body ids); `s7/video_status.json` gains each case's pick order (`ix`, used by S7StatusTest: the T57 / T59 corner cases pick in
+  Tekla's order). Catalog: T60w's pick prompts and dialog.
+- **Case setup (Tekla's work plane):** the brace is set off the parts' web planes by the gusset's position on its back, so the gusset lies
+  on the column / beam web line (otherwise the lower angle's bolts land on the column web: rule B caught it).
+- **Decisions (owner may change, HANDOFF):** (1) only new T60ws with an open brace; (2) stand-ins IPE220 for the C8X11.5 (v69's face finder
+  takes a channel's web as centred) and L150*150*15 for the WT6X15 (no tees in the catalog); (3) the brace distances from the clip angle legs;
+  (4) the gusset lapped on the brace back (Tekla's default "middle of brace" not built for tees).
+- **Not built (recorded):** connection plates, the wrapped column (sixth pick) and notches, seal plates, brace notches, round cuts, gusset
+  shape / corner angle / edge length, chamfers, more than one brace, clip angle orientation and attachment type (welded legs), erection
+  clearance, slotted holes, staggering, Angle bolts tab, the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
+## T59 · Hollow brace wraparound gusset (59): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `k3SkZuodwIg` (Gani sk, "Tekla Structures Tutorial 104 | Bracing Connection in Tekla", 10:42, imperial): an HSS brace into the
+  corner of a column and a beam; the gusset held to each part by a pair of clip angles (L4X4X3/8), Gusset conn 1 / 2: 1/2" bolts at
+  2 1/2" with 1 1/2" edges; the brace slotted on the gusset and welded 3/16". Apify storyboard skim, then HD frames 3:36-9:36 (640 x 360).
+  The only named video (vsearch.json). Help: the corner bracing family page (det_bracing_corner_bracing_conns) lists it beside 57.
+- **Built** (`web/v70/t59.js`, app `FamT59.kt`, hooked at the top of FamGU.gen): v69's corner tube gusset kept for old T59s (and their pick
+  order). v70, hollow braces: Tekla's pick order (main part, brace, secondary part of the corner); the corner frame as T57; the gusset in the
+  corner plane through the brace axis, clear of both parts (gaps), held to each by a clip angle pair (profile, gauges on both legs, number /
+  spacing / edge of the bolts; conn 2 may differ), bolted through both angles and the gusset and through each part leg and the part's
+  flange; the brace cut clear of the angles (the brace distances measured from the angle legs), slotted through both walls and welded
+  along the slot (slot length, weld size); the gusset around the slot (edge beyond the brace) and long enough on each face for the angles.
+- **Cases:** t59_std_shs100, t59_odd_chs89_base (CHS, the column foot on a floor beam, L80 angles, M16, 3 bolts), t59_skewed_rafter (RHS,
+  sloped rafter), t59_v1; help page only, not in the videos: t59_help_gaps_slot (gaps, brace distances, slot, weld, gusset edge),
+  t59_help_conn2_bolts (conn 2 with its own bolts, gauges, edges). Rule B 0 on all, app = web (a 1 mm shift of the gusset fails all 6),
+  video status green.
+- **Goldens changed:** `comp/s9_gu.json` t59_standard / t59_odd_profile / t59_skewed (now in Tekla's pick order); nothing else. Catalog: T59's
+  pick prompts.
+- **Decisions (owner may change, HANDOFF):** (1) only new T59s with a hollow brace; (2) the brace distances from the clip angle legs (the
+  brace would hit the angles otherwise; the video's brace stops beyond them); (3) the 3 bolts near the brace end in the video not built;
+  (4) metric stand-ins for the imperial sizes.
+- **Not built (recorded):** bolts in the slot / seal plates, gusset shape options, notches, chamfers, braces 2-10, stiffeners, slotted holes,
+  the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

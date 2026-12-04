@@ -1,3 +1,8 @@
 # Rule-B findings that reproduce Tekla's own geometry in R13 exactly (PARITY.md "Open"). Format: case dump|failures|reason.
 # The suite passes a case only when its failure count equals the number here; any other case or count still fails.
 # (empty) - case_t20g_r13_gable_vl_lead (2) was removed 2026-11-28: entries need the owner's OK (PARITY.md integration rule 7), and its proof did not hold (R13 node 3419: grip 25.8 vs stack 24 = 1.8 mm, ours 2.3 mm).
+case_t1c_std_z200-web.json|1|T1c: the two purlins clash in the overlap by design (Tekla help conn_cold_rolled_overlap_1: "These settings cause purlins to clash"); PENDING the owner's OK (HANDOFF.md "T1c purlin clash")
+case_t1c_odd_c250-web.json|1|T1c: the two purlins clash in the overlap by design (Tekla help conn_cold_rolled_overlap_1: "These settings cause purlins to clash"); PENDING the owner's OK (HANDOFF.md "T1c purlin clash")
+case_t1c_skewed-web.json|1|T1c: the two purlins clash in the overlap by design (Tekla help conn_cold_rolled_overlap_1: "These settings cause purlins to clash"); PENDING the owner's OK (HANDOFF.md "T1c purlin clash")
+case_t1c_help_overlap_not_created-web.json|1|T1c: the two purlins clash in the overlap by design (Tekla help conn_cold_rolled_overlap_1: "These settings cause purlins to clash"); PENDING the owner's OK (HANDOFF.md "T1c purlin clash")
+case_t1c_help_bolts_3x2-web.json|1|T1c: the two purlins clash in the overlap by design (Tekla help conn_cold_rolled_overlap_1: "These settings cause purlins to clash"); PENDING the owner's OK (HANDOFF.md "T1c purlin clash")

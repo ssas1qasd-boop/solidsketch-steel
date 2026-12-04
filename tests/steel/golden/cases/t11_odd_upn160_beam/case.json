@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T11",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "bsp11": "70",
+    "gt11": 10,
+    "ln11": 2,
+    "lsp11": "80"
+   }
+  ]
+ ],
+ "description": "A UPN160 brace from below onto an IPE400 beam (the web back on the gusset): 2 across at 70, 2 along at 80, M16, gusset 10.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     6000
+    ],
+    "p2": [
+     8000,
+     0,
+     6000
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     4000,
+     0,
+     5600
+    ],
+    "p2": [
+     1000,
+     0,
+     2600
+    ],
+    "prof": "UPN160"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t11_odd_upn160_beam",
+ "pageErrors": []
+}

@@ -1,0 +1,64 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {
+    "a7t": 8,
+    "bh7t": 90,
+    "fl7t": 130,
+    "fw7t": 100,
+    "ge7t": 60,
+    "gt7t": 15,
+    "lw7t": 100
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: gusset 15 with 60 bolt edges, the first bolt 90 from the flange, the forked plate 100 wide, the rod 130 beyond the bolt and 100 on the plate, weld 8.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     4000
+    ],
+    "p2": [
+     4000,
+     0,
+     500
+    ],
+    "prof": "D24"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_help_gusset_fork_dims",
+ "pageErrors": []
+}

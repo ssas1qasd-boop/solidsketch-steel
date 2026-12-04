@@ -4,15 +4,16 @@ const col = (x, y, h, o) => ['COLUMN', Object.assign({ p1: [x, y, 0], p2: [x, y,
 const raf = (y, z0, z1, o) => ['RAFTER', Object.assign({ p1: [0, y, z0], p2: [10000, y, z1] }, o || {})];
 const pur = (x, y0, y1, z, o) => ['PURLIN', Object.assign({ p1: [x, y0, z], p2: [x, y1, z] }, o || {})];
 const C = {};
-for (const k of ['T13b', 'T13c', 'TS3']) {   // rodcross: T1w on both columns
-  C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)] };
-  C[k + '_odd'] = { k, members: [col(0, 0, 5000, { prof: 'HEB240', rot: 'Top' }), col(5000, 0, 5000, { prof: 'HEB240', rot: 'Top' })], q: { prof: 'D24' } };
-  C[k + '_skew'] = { k, members: [col(0, 0, 6000), col(5500, 1500, 7500)] };
+for (const k of ['T13b', 'T13c', 'TS3']) {   // rodcross: T1w on both columns (T13b: v69's cross, t13b: 0; the Tekla T13b is in t13b.js)
+  const o = k === 'T13b' ? { t13b: 0, prof: '' } : k === 'T13c' ? { t13c: 0, prof: '' } : {};   // prof '': v69's D20 (the v70 default profile is L70*70*7)
+  C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)], q: k === 'TS3' ? undefined : o };
+  C[k + '_odd'] = { k, members: [col(0, 0, 5000, { prof: 'HEB240', rot: 'Top' }), col(5000, 0, 5000, { prof: 'HEB240', rot: 'Top' })], q: Object.assign({}, o, { prof: 'D24' }) };
+  C[k + '_skew'] = { k, members: [col(0, 0, 6000), col(5500, 1500, 7500)], q: k === 'TS3' ? undefined : o };
 }
-C.TS56_std = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)] };
-C.TS56_odd = { k: 'TS56', members: [col(0, 0, 6000, { prof: 'HEB300' }), col(6000, 0, 6000, { prof: 'HEB300' })], q: { prof: 'L80x8' } };
-C.TS56_skew = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 800, 7000)] };
-C.TS56_tube = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { prof: 'SHS100x5' } };
+C.TS56_std = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { ts56: 0 } };   // v69's cross (ts56: 0; the Tekla TS56 is in ts56.js)
+C.TS56_odd = { k: 'TS56', members: [col(0, 0, 6000, { prof: 'HEB300' }), col(6000, 0, 6000, { prof: 'HEB300' })], q: { prof: 'L80x8', ts56: 0 } };
+C.TS56_skew = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 800, 7000)], q: { ts56: 0 } };
+C.TS56_tube = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { prof: 'SHS100x5', ts56: 0 } };
 for (const k of ['TS46', 'TS47', 'TS48', 'TS49']) {   // tube: one brace, T20
   C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)] };
   C[k + '_odd'] = { k, members: [col(0, 0, 6000, { prof: 'HEB260' }), col(5000, 0, 6000, { prof: 'HEB260' })], q: { prof: 'RHS120x80x5' } };

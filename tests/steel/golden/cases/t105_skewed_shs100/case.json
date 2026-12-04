@@ -1,0 +1,63 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T105",
+   [
+    0,
+    1
+   ],
+   {
+    "be105": 35,
+    "bn105": 1,
+    "bolt": 16,
+    "le105": 35,
+    "ln105": 3,
+    "lsp105": "70"
+   }
+  ]
+ ],
+ "description": "An SHS100x100x5 plan brace skewed in plan (3000 x 2500, level), 1 bolt across x 3 along at 70, M16, edge 35.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     7000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     3000
+    ],
+    "p2": [
+     3150,
+     2500,
+     3000
+    ],
+    "prof": "SHS100x100x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t105_skewed_shs100",
+ "pageErrors": []
+}

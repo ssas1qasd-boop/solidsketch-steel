@@ -1,0 +1,53 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEA300 columns 6000 apart, 6000 high, no picked points: X bracing of PL80*10 (the v69 profile), corners 300 from the column ends, the diagonals beside each other with a 10 clear gap, Bolted gusset (11) at every end.",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "ts56": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_std_pl80",
+ "pageErrors": []
+}

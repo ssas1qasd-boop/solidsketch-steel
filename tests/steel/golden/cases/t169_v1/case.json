@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T169",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 20,
+    "ct169": "bolted",
+    "gh169": 450,
+    "gt169": 16,
+    "gw169": 450,
+    "le169": 40,
+    "n169": 2,
+    "sp169": "70"
+   }
+  ]
+ ],
+ "description": "Video 1 (Mm-1xoz3NHY, TeklaBD, \"Connection- Central Gusset (169) Tekla structure sotware\"): two green diagonals crossing, the second in two halves (L100*100*10 stand-in, the size is not legible at 640 x 360); Gusset tab (2:40): gusset 16 x 450 x 450 with cut corners, seal plate 12 (not built, open braces), Connection type Bolted; 2 bolts on each of the 4 arms (M20 at 70, edge 40 assumed: the Brace bolts tabs are not shown).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     2000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     2000
+    ],
+    "p2": [
+     6000,
+     0,
+     0
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t169_v1",
+ "pageErrors": []
+}

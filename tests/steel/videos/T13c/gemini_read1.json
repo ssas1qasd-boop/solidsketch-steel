@@ -1,0 +1,86 @@
+{
+ "url": "https://www.youtube.com/watch?v=NQmfdzY8RMU",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "default_profile_after_first_apply": "I-200X100X7X10, angle",
+  "picture_tab_values": [
+   {
+    "field": "Levels",
+    "value": "3500, 0",
+    "t": "2:20"
+   },
+   {
+    "field": "Calculation of levels",
+    "value": "1st option (from bottom/top)",
+    "t": "2:05"
+   }
+  ],
+  "parts_tab_values": [
+   {
+    "field": "Windbracing 1-4 profile",
+    "value": "I-200X100X7X10",
+    "t": "3:22"
+   }
+  ],
+  "joints_tab_values": [
+   {
+    "field": "Connect to",
+    "value": "Columns",
+    "t": "6:21"
+   },
+   {
+    "field": "Gusset connection",
+    "value": "Welded plate",
+    "t": "6:21"
+   },
+   {
+    "field": "Windbracing connection",
+    "value": "Bolted",
+    "t": "6:21"
+   }
+  ],
+  "end_connection_detail": "A gusset plate is welded to the column. Both the diagonal and the compression bar are bolted to this plate with 2 bolts each. The rod ends are flattened into plates. Component 13 is shown.",
+  "rods_relative_position": "The diagonals are offset so that one passes in front of the other. There is no plate or ring at the crossing point.",
+  "levels": "Initially, the levels are set to 3500 and 0. Later in the video, they are modified to 300 and 3200.",
+  "final_state": "The final model consists of one X-brace with a top horizontal compression bar. The diagonals and the bar are round profiles (D50). Connections are bolted to gusset plates welded to the columns.",
+  "frames_to_check": [
+   "02:05",
+   "03:19",
+   "03:59",
+   "06:21",
+   "02:31",
+   "07:48"
+  ],
+  "compression_bar": "Profile: D50 (round bar), sits at the top level between the columns, connected via bolted gusset plates welded to the columns.",
+  "timestamps": [
+   {
+    "t": "00:22",
+    "what": "Creating columns"
+   },
+   {
+    "t": "01:54",
+    "what": "Applying component"
+   },
+   {
+    "t": "02:05",
+    "what": "Picture tab shown"
+   },
+   {
+    "t": "03:19",
+    "what": "Parts tab shown"
+   },
+   {
+    "t": "03:59",
+    "what": "Compression bar tab shown"
+   },
+   {
+    "t": "06:21",
+    "what": "Joints tab shown"
+   },
+   {
+    "t": "07:48",
+    "what": "Manual bolt modification using 'Select objects in components'"
+   }
+  ]
+ }
+}

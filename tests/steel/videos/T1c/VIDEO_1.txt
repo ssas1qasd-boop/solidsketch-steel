@@ -1,0 +1,12 @@
+T1c · Cold rolled overlap (1) · video 1 (+ video 2 for the cleat and bolt values)
+URL 1: https://www.youtube.com/watch?v=CbOBUXL_4EI (Z20020 purlins over a rafter), read by Gemini without frames (gemini_CbOBUXL_4EI.json).
+URL 2: https://www.youtube.com/watch?v=froi0jRFbCM (imperial; C purlins), read by Gemini without frames (gemini_froi0jRFbCM.json).
+Help: conn_cold_rolled_overlap_1_help 2025 (help_1_2025.txt). READ WITHOUT FRAMES (no frame tool this cycle).
+Video 1: picks the rafter, two purlins, middle button; Picture tab: overlap 600 left / 600 right, bolt distance from the centre 50; the help
+  text shown: purlins at the same depth, parallel centre lines, alternating rotations (Top then Bottom). Final: green symbol, the Z purlins
+  nested and bolted to the rafter cleat.
+Video 2: cleat PLATE 6" x 1/4" (height 6"), welded to the rafter flange, bolted to the purlin web; Bolts tab: 1/2" bolts, 2 rows 3" apart,
+  the first 1 1/2" above the rafter flange, 2 across 3" apart, edge 1 1/2"; Stays tab: L2X2X1/4 stays on one or both sides (optional).
+Case t1c_v1: two Z200-2.5-20-70 (Z20020) purlins, the second 2.5 off the first (the webs side by side), over an IPE360 stand-in; overlap 600,
+  bolts 100 apart (50 from the centre), M12, the cleat 150 x 6 (video 2's 6" x 1/4" in metric), rows 75 apart from 40 above the rafter.
+To confirm with frames: video 1 0:10, 0:44, 1:09; video 2 4:30, 5:57, 8:21.

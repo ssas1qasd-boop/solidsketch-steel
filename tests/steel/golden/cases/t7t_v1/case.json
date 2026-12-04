@@ -1,0 +1,61 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 16,
+    "fw7t": 70,
+    "nb7t": 2,
+    "pb7t": "50"
+   }
+  ]
+ ],
+ "description": "Video 1 (En0dtRVaPmE, Tritio Darma, \"TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7\"): a rod brace into the purple column flange (HEA300 / D20 stand-ins; the sizes are not legible at 640 x 360); the gusset welded to the flange, the forked plate Part 1 on the rod lapped on it (4:37 - 6:17), two bolts along the rod at 7:57 - 8:47 (M16 at 50).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     4500
+    ],
+    "p2": [
+     3500,
+     0,
+     500
+    ],
+    "prof": "D20"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_v1",
+ "pageErrors": []
+}

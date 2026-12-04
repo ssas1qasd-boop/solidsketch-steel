@@ -1,0 +1,56 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Help page only, not in the video: D20 rods, both diagonals split at the crossing (four rods), the translation reversed (first Backwards).",
+ "gen": [
+  "T13b",
+  [
+   0,
+   1
+  ],
+  {
+   "prof": "D20",
+   "sp13b": "both",
+   "t13b": 1,
+   "tr13b": "bf"
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13b_help_split_both",
+ "pageErrors": []
+}
