@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T169",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "bolt": 16,
+    "gh169": 400,
+    "gt169": 12,
+    "gw169": 500,
+    "n169": 3,
+    "sp169": "60"
+   }
+  ]
+ ],
+ "description": "An L120*120*12 main diagonal with L90*90*9 halves (their backs level with the main part's back: moved by 15 off the plane), gusset 12 x 500 x 400, 3 bolts at 60, M16.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "L120*120*12"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     2000
+    ],
+    "pOff": -15,
+    "prof": "L90*90*9"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     2000
+    ],
+    "p2": [
+     6000,
+     0,
+     0
+    ],
+    "pOff": -15,
+    "prof": "L90*90*9"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t169_odd_l120_l90",
+ "pageErrors": []
+}

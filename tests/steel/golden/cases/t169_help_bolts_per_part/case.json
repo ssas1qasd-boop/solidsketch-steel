@@ -1,0 +1,80 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T169",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "gap169": 40,
+    "gc169": 50,
+    "gh169": 550,
+    "gw169": 550,
+    "n2169": 3,
+    "nm169": 1,
+    "sp2169": "60"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the main part with 1 bolt each side, brace 2 with 3 bolts at 60, gap 40, corner cut 50.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     4000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     4000
+    ],
+    "p2": [
+     3000,
+     0,
+     2000
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     3000,
+     0,
+     2000
+    ],
+    "p2": [
+     6000,
+     0,
+     0
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t169_help_bolts_per_part",
+ "pageErrors": []
+}

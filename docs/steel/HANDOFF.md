@@ -41,6 +41,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T169, 2026-12-04:** only new T169s; pick order changed to 'mss' (main = the continuous diagonal, braces = the halves, as the video);
+  the gusset centred on brace 1's meeting point with the main axis; seal plates not built; sizes not legible (L100*100*10, M20 at 70).
 - **T105, 2026-12-04:** only new T105s with hollow braces; the tee as two plates named TEE, the web on the brace axis, the gusset beside it
   (left / right); sizes not legible at 640 x 360 (CHS139.7x5, HEA300, plates 10).
 - **T11, 2026-12-03:** only new T11s with open-section braces get Tekla's Bolted gusset; hollow braces keep v69's gusset (slots / seal

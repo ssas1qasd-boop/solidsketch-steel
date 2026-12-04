@@ -27,8 +27,8 @@ class T11V1RecordingTest : T142RecordingBase() {
             openCatalog("Bolted gusset (11)")
             tab("Brace bolts 1"); pick("bolt", "M20"); field("tol", "2")
             field("bn11", "2"); field("bsp11", "50"); field("ln11", "3"); field("lsp11", "100"); field("le11", "45"); field("be11", "45"); shot("dialog11_bolts")
-            val cam = { look(Vec3(1500.0, 0.0, 4000.0), Vec3(0.0, -1.0, 0.15), 7000.0) }
-            val pairs = listOf(4500.0 to 2150.0, 5000.0 to 2650.0, 4000.0 to 1650.0, 5500.0 to 3150.0).map { (az, bx) -> Vec3(0.0, -150.0, az) to Vec3(bx, -80.0, 3000.0 + (bx - 150.0) * 0.7) }
+            val cam = { look(Vec3(700.0, 0.0, 3600.0), Vec3(0.0, -1.0, 0.15), 6000.0) }
+            val pairs = listOf(4300.0 to 1200.0, 4700.0 to 1500.0, 3900.0 to 900.0, 5000.0 to 1800.0).map { (az, bx) -> Vec3(0.0, -150.0, az) to Vec3(bx, -80.0, 3000.0 + (bx - 150.0) * 0.7) }
             pickParts("T11", cam, pairs)
             assertTrue("11 t11 ${q("T11", "t11")}", q("T11", "t11")?.toDoubleOrNull() == 1.0)
             assertTrue("bolt groups ${count("BOLTS")}", count("BOLTS") == 1)

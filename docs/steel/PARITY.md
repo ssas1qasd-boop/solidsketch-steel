@@ -732,6 +732,28 @@ goldens, the report). Never sit idle waiting for CI.
   gusset chamfers, the third brace (Bolts 3), slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T169 · Central gusset (169): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `Mm-1xoz3NHY` (TeklaBD, "Connection- Central Gusset (169) Tekla structure sotware"): two green diagonals crossing, the
+  second in two halves; Gusset tab: gusset 16 x 450 x 450 with cut corners, seal plate 12; Connection type Bolted; 2 bolts on each of the
+  4 arms. Apify Frameskim frames 1:30 (pick order: the continuous diagonal, then the halves) and 2:40 (640 x 360). Help help_169_2025.txt
+  ("connects 1 to 4 braces to a beam or column using a gusset plate, which is bolted or welded to the beam or column"). Other named videos
+  in vsearch.json, not read.
+- **Built** (`web/v70/t169.js`, app `FamT169.kt`, hooked at the top of FamGU.gen): v69's generic face gusset kept for old T169s. v70: one
+  gusset (thickness, width, height, corner cut) centred where brace 1 meets the main part's axis, in the braces' plane, edges level /
+  plumb; the main part lapped on it (its flat back) and bolted on both sides at the brace bolts' distances, or welded (Connection type
+  Welded); each brace cut back clear of the main part (distance between the braces and the main part) and lapped on the gusset, bolted
+  along (number, spacing, edge distance from the brace end). Pick order 'mss' (main part, brace 1, brace 2) as the video. Keys end in 169.
+- **Cases:** t169_std_l100, t169_odd_l120_l90 (L120 main, L90 braces), t169_skewed_steep, t169_v1 (L100*100*10 stand-ins); help page
+  only, not in the videos: t169_help_welded_one_brace (Connection type Welded, one brace), t169_help_bolts_per_part (main part bolts and
+  Brace bolts 2 entered apart). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of the gusset fails all 6), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t169_standard / t169_odd_profile / t169_skewed (T169's own cases); the later cases only by body
+  ids (checked: nothing else differs). The catalog pick order of T169 'ms' -> 'mss' (tk_catalog / tk_ui).
+- **Decisions (owner may change, HANDOFF):** (1) only new T169s; (2) the gusset centred on brace 1's meeting point with the main axis;
+  (3) seal plates not built (open braces in the video case); (4) sizes not legible at 640 x 360 (L100*100*10 stand-ins, M20 at 70, edge 40).
+- **Not built (recorded):** seal plates and slotted hollow braces, brace notches, the gusset on a flange / moved in z / y, braces 3 and 4,
+  the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /
