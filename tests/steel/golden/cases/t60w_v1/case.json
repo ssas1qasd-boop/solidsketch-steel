@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60w",
+   [
+    0,
+    1,
+    2
+   ],
+   {
+    "ae60w": 30,
+    "af60w": 45,
+    "ag60w": 45,
+    "ap60w": "L80*80*8",
+    "bn60w": 2,
+    "bolt": 20,
+    "bsp60w": "70",
+    "gt60w": 12,
+    "ln60w": 2,
+    "lsp60w": "70"
+   }
+  ]
+ ],
+ "description": "Video 1 (R_RklR-f7EY, \"Tekla Bracing - Wraparound Gusset Cross Connection (60)\", 0:59; imperial): a plan bracing, the WT6X15 brace (L150*150*15 stand-in: no tee sections in the catalog) into the corner of the red W beam (IPE400) and the green C8X11.5 channel (IPE220, 203 deep: the v69 face finder takes a channel web as centred); the gusset PL1/2 (12), upper and lower L3X3X3/8 clip angles (L80*80*8) on both parts (0:32), 4 bolts in the brace, 2 across x 2 along (0:20).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     -3000,
+     0
+    ],
+    "p2": [
+     0,
+     3000,
+     0
+    ],
+    "prof": "IPE400"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     300,
+     300,
+     -129
+    ],
+    "p2": [
+     4000,
+     4500,
+     -129
+    ],
+    "prof": "L150*150*15"
+   },
+   "set": "BRACING"
+  },
+  {
+   "extra": {
+    "p1": [
+     100,
+     0,
+     -100
+    ],
+    "p2": [
+     6000,
+     0,
+     -100
+    ],
+    "prof": "IPE220"
+   },
+   "set": "BEAM"
+  }
+ ],
+ "name": "t60w_v1",
+ "pageErrors": []
+}

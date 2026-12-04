@@ -30,7 +30,7 @@ const RX = {
         const [k, ix, q] = c.conns[0]; const r = st.connect(k, ix.map(i => ids[i]), q); const cn = S.stConns[S.stConns.length - 1];
         const s = st.status(cn.id); const p = st.symPos(cn.id);
         const bolts = S.bodies.filter(b => b.st && b.st.conn === cn.id && b.st.kind === 'bolts' && b.st.pts && b.st.pts.length).map(b => b.st.pts.map(P => P[2]));
-        res[c.name] = { k, members, q, ok: r.ok, status: s.s, msgs: s.msgs.map(m => m.replace(/^.*?#\d+: /, '')), rawMsgs: s.msgs, symPos: p && p.map(v => Math.round(v * 100) / 100), boltZ: bolts };
+        res[c.name] = { k, ix, members, q, ok: r.ok, status: s.s, msgs: s.msgs.map(m => m.replace(/^.*?#\d+: /, '')), rawMsgs: s.msgs, symPos: p && p.map(v => Math.round(v * 100) / 100), boltZ: bolts };
       }
       return res;
     }, { cases: CASES });
@@ -52,7 +52,7 @@ const RX = {
     if (vs.level != null && o.status !== vs.level) fails.push(`symbol level ${o.status}, video ${vs.level}`);
     console.log(`${fails.length ? 'FAIL' : 'ok  '} ${c.name}: level ${o.status} ${JSON.stringify(o.msgs)}${fails.length ? ' -> ' + fails.join('; ') : ''}`);
     if (fails.length) bad++;
-    gold[c.name] = { k: o.k, members: o.members, q: o.q, ok: o.ok, status: o.status, msgs: o.rawMsgs, symPos: o.symPos, video: vs };
+    gold[c.name] = { k: o.k, ix: o.ix, members: o.members, q: o.q, ok: o.ok, status: o.status, msgs: o.rawMsgs, symPos: o.symPos, video: vs };
   }
   const dir = path.join(GOLDEN, 's7'); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'video_status.json'), JSON.stringify({ source: 'web v70: tkStatus on the video-faithful cases (tools/golden/video_status.js)', cases: gold }, null, 1) + '\n');

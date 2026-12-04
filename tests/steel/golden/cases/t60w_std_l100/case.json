@@ -1,0 +1,75 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60w",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bn60w": 1
+   }
+  ]
+ ],
+ "description": "An L100*100*10 brace into the corner of an HEA300 column flange and the IPE360 beam on it (x-z plane), Wraparound gusset cross (60) with the defaults: gusset 12, 10 clear of both parts, upper and lower L100*100*10 clip angles with 2 M20 at 64 (edges 38, gauges 55), the brace 10 clear of the angles, 2 x 2 brace bolts (60 across, 70 along, edge 40).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     56,
+     5400
+    ],
+    "p2": [
+     4000,
+     56,
+     1500
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t60w_std_l100",
+ "pageErrors": []
+}

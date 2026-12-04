@@ -777,6 +777,35 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T60w · Wraparound gusset cross (60): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Video:** `R_RklR-f7EY` ("Tekla Bracing - Wraparound Gusset Cross Connection (60)", 0:59 short, imperial): a plan bracing, WT6X15 braces
+  into the corners of a W beam and C8X11.5 channels; each corner gusset PL1/2 held to both beams by upper and lower L3X3X3/8 clip angles,
+  2 x 2 bolts in each brace. Apify frames 0:00-0:56 every 4 s (640 x 338, USD 0.12). Help page det_bracing_wraparound_gusset_cross (2025):
+  1-10 braces to a gusset where 2 or 3 parts form a corner; clip angles or connection plates; the gusset may wrap a third part (a column);
+  selection order main part, braces, the secondary part of the corner, then (if needed) the column to wrap.
+- **Built** (`web/v70/t60w.js`, app `FamT60w.kt`, hooked in FamGU.gen after T59): v69's corner gusset kept for old T60ws (and their pick
+  order). v70, open braces (L, I, channel): Tekla's pick order (main part, brace, secondary part); the corner frame as T57 / T59; the gusset
+  lapped on the brace's flat back, clear of both parts (gaps), held to each part by clip angles (upper and lower, or one side only: Gusset
+  plate connection), bolted through the angle(s) and the gusset (Gusset conn 1 / 2: number, spacing, edge, gauges on both legs) and through
+  each part leg and the part; the brace cut clear of the clip angles (the brace distances measured from the angle legs) and bolted through its
+  back and the gusset (Brace bolts 1: number / spacing across and along, edge distance to the brace end).
+- **Cases:** t60w_std_l100, t60w_odd_upn160_base (UPN brace on its web back, column foot on a floor beam, L80 angles, M16, 3 bolts),
+  t60w_skewed_rafter (L120, sloped rafter, 1 x 3), t60w_v1 (the plan); help page only, not in the video: t60w_help_upper_only_gaps (upper
+  angles only, gaps, brace distances, gusset edge), t60w_help_lower_conn2 (lower angles only, conn 1 / conn 2 bolts, gauges, edge). Rule B
+  0 on all, app = web (a 1 mm shift of the gusset fails all 6), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t60w_standard / t60w_odd_profile / t60w_skewed (Tekla's pick order; the other s9_gu cases only
+  shifted body ids); `s7/video_status.json` gains each case's pick order (`ix`, used by S7StatusTest: the T57 / T59 corner cases pick in
+  Tekla's order). Catalog: T60w's pick prompts and dialog.
+- **Case setup (Tekla's work plane):** the brace is set off the parts' web planes by the gusset's position on its back, so the gusset lies
+  on the column / beam web line (otherwise the lower angle's bolts land on the column web: rule B caught it).
+- **Decisions (owner may change, HANDOFF):** (1) only new T60ws with an open brace; (2) stand-ins IPE220 for the C8X11.5 (v69's face finder
+  takes a channel's web as centred) and L150*150*15 for the WT6X15 (no tees in the catalog); (3) the brace distances from the clip angle legs;
+  (4) the gusset lapped on the brace back (Tekla's default "middle of brace" not built for tees).
+- **Not built (recorded):** connection plates, the wrapped column (sixth pick) and notches, seal plates, brace notches, round cuts, gusset
+  shape / corner angle / edge length, chamfers, more than one brace, clip angle orientation and attachment type (welded legs), erection
+  clearance, slotted holes, staggering, Angle bolts tab, the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T59 · Hollow brace wraparound gusset (59): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Videos:** `k3SkZuodwIg` (Gani sk, "Tekla Structures Tutorial 104 | Bracing Connection in Tekla", 10:42, imperial): an HSS brace into the
   corner of a column and a beam; the gusset held to each part by a pair of clip angles (L4X4X3/8), Gusset conn 1 / 2: 1/2" bolts at

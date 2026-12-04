@@ -1,0 +1,76 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T60w",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bn60w": 1,
+    "ln60w": 3
+   }
+  ]
+ ],
+ "description": "An L120*120*12 brace into the corner of the column and a sloped IPE360 rafter (600 rise over 5850), 1 x 3 brace bolts at 70.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5600
+    ],
+    "p2": [
+     6000,
+     0,
+     6200
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     66,
+     5300
+    ],
+    "p2": [
+     3500,
+     66,
+     1500
+    ],
+    "prof": "L120*120*12"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t60w_skewed_rafter",
+ "pageErrors": []
+}

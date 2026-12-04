@@ -35,7 +35,9 @@ class S7CatalogTest {
             // v70 renames T32 to Tekla's "Welded tee" (web web/v70/t32.js; v69 "Simple end plate")
             assertEquals(mapOf("T32" to "Welded tee")[c.id] ?: c.name, d.label); assertEquals(mapOf("T102t" to "GU", "T103t" to "GU", "Ttc" to "WF")[c.id] ?: c.family, d.fam); assertEquals(c.group, d.grp)
             // v70 T71 (web web/v70/t71.js): Tekla's two picks, the beam then the column standing on it (v69: one pick, 'part')
-            assertEquals(mapOf("T71" to listOf("main part", "secondary part"))[c.id] ?: data.tk.pickOrders[c.pick] ?: data.tk.pickOrders.getValue("ms"), d.parts)
+            // v70 T57 / T59 / T60w (web/v70/t57.js, t59.js, t60w.js): Tekla's corner pick order (main part, brace, secondary part of the corner)
+            val corner = listOf("main part (the first part of the corner)", "brace", "secondary part (the second part of the corner)")
+            assertEquals(mapOf("T71" to listOf("main part", "secondary part"), "T57" to corner, "T59" to corner, "T60w" to corner)[c.id] ?: data.tk.pickOrders[c.pick] ?: data.tk.pickOrders.getValue("ms"), d.parts)
             assertTrue(c.id, ui.catalog.first { it.first == c.group }.second.contains(c.id))
         }
         assertEquals(setOf("Tcl", "Ttg", "Ttgx", "Tsag", "Teh", "Tsep", "stairtreads", "Tcolcap"), ui.conn.keys - data.tk.components.map { it.id }.toSet())

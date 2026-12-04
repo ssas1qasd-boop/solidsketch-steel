@@ -41,6 +41,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T60w, 2026-12-04:** only new T60ws with an open brace; Tekla's pick order; the gusset lapped on the brace back; the brace distances from
+  the clip angle legs; stand-ins IPE220 (C8X11.5: v69's stFaceToward takes a channel web as centred, a shared-helper fix would move other
+  goldens) and L150*150*15 (WT6X15: no tees in the catalog); the brace set off the web plane so the gusset lies on it (Tekla's work plane).
+  S7StatusTest now takes the pick order from video_status.json (`ix`); S7CatalogTest expects the corner prompts for T57 / T59 / T60w.
 - **T59, 2026-12-04:** only new T59s with a hollow brace; Tekla's pick order; the brace distances measured from the clip angle legs; the
   video's 3 extra bolts near the brace end not built; metric stand-ins (L100*100*10, M12 at 64 / 38).
 - **T57, 2026-12-04:** only new T57s; Tekla's pick order (main part, brace, secondary corner part; old T57s keep v69's order); one

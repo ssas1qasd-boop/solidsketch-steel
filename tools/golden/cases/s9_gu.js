@@ -33,8 +33,8 @@ for (const k of ['T102t', 'T103t']) tri(k, 'CHS76.1x4', 'CHS60.3x3.2', 'CHS88.9x
 // corner gussets (column + beam + brace)
 for (const [k, a, b, c] of [['T56', 'CHS88.9x4', 'SHS100x100x5', 'CHS76.1x4'], ['T59', 'CHS88.9x4', 'RHS120x80x5', 'CHS76.1x4'], ['T57', 'L100*100*10', 'UPN160', 'L80*80*8'],
   ['T58', 'L100*100*10', 'IPE200', 'L80*80*8'], ['T63', 'L100*100*10', 'UPN140', 'L80*80*8'], ['T165', 'L100*100*10', 'UPN160', 'L90*90*9'], ['T60w', 'L100*100*10', 'UPN160', 'L80*80*8']]) {
-  // v70 T57 / T59 pick as Tekla (main part, brace, secondary part of the corner: web/v70/t57.js, t59.js); the others keep v69's (column, beam, brace)
-  const o = m => k === 'T57' || k === 'T59' ? [m[0], m[2], m[1]] : m;
+  // v70 T57 / T59 / T60w pick as Tekla (main part, brace, secondary part of the corner: web/v70/t57.js, t59.js, t60w.js); the others keep v69's (column, beam, brace)
+  const o = m => k === 'T57' || k === 'T59' || k === 'T60w' ? [m[0], m[2], m[1]] : m;
   const t = k.toLowerCase(); add(`${t}_standard`, k, o(cstd(a))); add(`${t}_odd_profile`, k, o(codd(b))); add(`${t}_skewed`, k, o(cskew(c)));
 }
 // crossing braces (cross / central): angles offset in y (packing / centre gusset), tubes in one plane (bolt only), a skewed pair

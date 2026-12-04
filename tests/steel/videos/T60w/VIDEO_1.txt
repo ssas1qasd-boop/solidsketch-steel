@@ -1,0 +1,18 @@
+T60w · Wraparound gusset cross (60) · video 1
+URL: https://www.youtube.com/watch?v=R_RklR-f7EY ("20240319 Tekla Bracing - Wraparound Gusset Cross Connection (60) - Vlog 24", 0:59 short;
+  the title names the component). The only named video (vsearch.json).
+Read: Apify frames 0:00-0:56 every 4 s (640 x 338, "standard" run, USD 0.12). No Gemini. Imperial.
+0:04: a plan bracing: WT braces into the corners of a red W beam and green channels framing into it from both sides; a horizontal gusset in
+  each corner, bolted to the brace (2 x 2) and held to both beams by clip angles.
+0:12: plan: the two braces in a V into the red beam, one gusset each side; brace WT6X15 (properties panel), the channel C8X11.5 (0:08).
+0:20: the gusset (notched where the parts meet), the clip angles on the red web, 4 bolts in the brace.
+0:24-0:28: the dialog Wraparound gusset cross (60), Picture tab (tabs: Picture, Gusset, Brace conn, General, Gusset conn 1, Gusset conn 2,
+  Brace bolts 1, Brace bolts 2, Angle bolts, Design, Analysis).
+0:32: Gusset tab: Gusset t 1/2; Connection plate (blank); Upper clip angle L3X3X3/8, Lower clip angle L3X3X3/8 (both ticked), name ANGLE.
+0:36-0:44: Gusset conn 1 (bolt 1", A325N, tolerance 1/16, slotted hole options), Gusset conn 2, Brace bolts 1 / 2.
+0:48-0:56: the Analysis tab, back to the Picture tab, the joint from below (the lower clip angles).
+Stand-ins: IPE400 main beam, IPE220 secondary beam (the C8X11.5, 203 deep; v69's face finder takes a channel's web as centred, so a channel
+  would put the angles on its flanges), L150*150*15 brace (no tee sections in the catalog; the help page allows L braces), gusset 12,
+  L80*80*8 clip angles (gauges 45, edges 30), M20; the brace set 129 below the main beam top so the gusset lies at mid-height of both webs.
+Help: https://help.trimble.com/doc/tekla-structures/2025/det_bracing_wraparound_gusset_cross (read 2026-12-04 by the web-fetch agent; not
+  stored verbatim: paraphrase in PARITY.md).
