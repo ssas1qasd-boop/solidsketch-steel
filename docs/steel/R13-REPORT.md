@@ -91,6 +91,14 @@ Group 1; a problem found then reopens that component. The connection rows C01–
 | T105 help | Portal bracing (105): **help page only, not in the videos**: a second brace (Bolts 2), entered tee length / depth, tee thicknesses and flange overhang, the gusset edge and clearance, staggering | (✓ rests on the video case) | 3 golden cases `t105_help_*`, rule B 0 each, app = web |
 | T169 | Central gusset (169), one video + the help page (v69: a generic face gusset; Tekla: one gusset where the diagonals cross, the main diagonal and both halves lapped on it and bolted; only new T169s, R12 / R13 untouched) | in progress | 4 golden cases (std / odd / skewed / v1), rule B 0, app = web; full suite / emulator to follow |
 | T169 help | Central gusset (169): **help page only, not in the videos**: Connection type Welded with one brace, main part bolts and Brace bolts 2 entered apart | (✓ rests on the video case) | 2 golden cases `t169_help_*`, rule B 0 each, app = web |
+| T56 | Corner tube gusset (56): **BLOCKED** (no video names it: vsearch 0 named of 36 hits) | BLOCKED | tests/steel/videos/T56/vsearch.json |
+| T58 | Wraparound gusset (58): **BLOCKED** (no video names it: vsearch 0 named of 37 hits) | BLOCKED | tests/steel/videos/T58/vsearch.json |
+| T63 | Corner wrapped gusset (63): **BLOCKED** (no video names it: vsearch 0 named of 32 hits) | BLOCKED | tests/steel/videos/T63/vsearch.json |
+| T165 | Heavy brace (165): **BLOCKED** (no video names it: vsearch 0 named of 30 hits) | BLOCKED | tests/steel/videos/T165/vsearch.json |
+| T18 | Tensioner central gusset (18): **BLOCKED** (no video names it: vsearch 0 named of 36 hits) | BLOCKED | tests/steel/videos/T18/vsearch.json |
+| T1w | Windbracing (1): **BLOCKED** (no video names it: vsearch 0 named of 45 hits) | BLOCKED | tests/steel/videos/T1w/vsearch.json |
+| T16 | Windbracing 2 (16): **BLOCKED** (no video names it: vsearch 0 named of 55 hits) | BLOCKED | tests/steel/videos/T16/vsearch.json |
+| T110 | Windbrace connection (110): **BLOCKED** (no video names it: vsearch 0 named of 32 hits) | BLOCKED | tests/steel/videos/T110/vsearch.json |
 | T22 | Tube crossing (22): **BLOCKED** (no video names it: vsearch 0 named of 44 hits) | BLOCKED | tests/steel/videos/T22/vsearch.json |
 | T52 | Traction bar (52): **BLOCKED** (no video names it: vsearch 0 named of 23 hits) | BLOCKED | tests/steel/videos/T52/vsearch.json |
 | T61 | Wrapped cross (61): **BLOCKED** (no video names it: vsearch 0 named of 45 hits) | BLOCKED | tests/steel/videos/T61/vsearch.json |

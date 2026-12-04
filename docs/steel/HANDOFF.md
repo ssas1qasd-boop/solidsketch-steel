@@ -41,6 +41,12 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T11 in TS56 (Vertical bracing), 2026-12-04 (shared code, checked):** TS56 places T11s, so new TS56s get Tekla's Bolted gusset
+  (gen/s9_gen.json TS56_std / odd / skew changed; nothing else moved; R13 / R12 untouched, golden files of the ✓ components unchanged).
+  TS56_std / odd: rule B 0. TS56_skew: v69 already failed it (8 grip findings); it now has 12 grip findings ("air 6.6"), because TS56 turns its
+  PL80*10 braces ~10 deg about their axis in a skewed bay, so only a corner sits on the gusset. The hole now reaches through a turned
+  section (t11.js / FamT11 lapFace ct; aligned sections unchanged). The brace turn is TS56's own fix, done when TS56 comes up in the list.
+- **T56, T58, T63, T165, T18, T1w, T16, T110 BLOCKED (no video names them), 2026-12-04;** T57, T59, T60w, T7t (+ T13b / T13c) have videos.
 - **T169, 2026-12-04:** only new T169s; pick order changed to 'mss' (main = the continuous diagonal, braces = the halves, as the video);
   the gusset centred on brace 1's meeting point with the main axis; seal plates not built; sizes not legible (L100*100*10, M20 at 70).
 - **T105, 2026-12-04:** only new T105s with hollow braces; the tee as two plates named TEE, the web on the brace axis, the gusset beside it

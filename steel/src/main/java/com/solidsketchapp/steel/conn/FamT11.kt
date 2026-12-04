@@ -53,14 +53,17 @@ object FamT11 {
         return Face(if (fl) m.eh * s else m.es * s, if (fl) m.h / 2 else (if (tube) m.b / 2 else m.tw / 2), pc)
     }
     /** The brace's flat back facing ±g (as t11.js lapFace). */
-    private class Lap(val sg: Double, val off: Double, val w: Double, val mid: Double, val tb: Double, val pw: D3)
+    private class Lap(val sg: Double, val off: Double, val ct: Double, val w: Double, val mid: Double, val tb: Double, val pw: D3)
     private fun lapFace(m: MemberFrame, outer: List<DoubleArray>, g: D3, tDef: Double): Lap {
         val gv0 = g dot m.es; val gv1 = g dot m.eh; val gl = hypot(gv0, gv1).let { if (it == 0.0) 1.0 else it }; val g2 = doubleArrayOf(gv0 / gl, gv1 / gl); val p2 = doubleArrayOf(-g2[1], g2[0])
         var best: DoubleArray? = null   // sg, off, c, w, mid
         for (sg in listOf(1.0, -1.0)) {
             val pr = outer.map { sg * (it[0] * g2[0] + it[1] * g2[1]) }; val mx = pr.max(); val on = outer.filterIndexed { i, _ -> pr[i] >= mx - 0.01 }.map { it[0] * p2[0] + it[1] * p2[1] }
             var c = 0.0; for (i in outer.indices) { val j = (i + 1) % outer.size; if (pr[i] >= mx - 0.01 && pr[j] >= mx - 0.01) c += hypot(outer[j][0] - outer[i][0], outer[j][1] - outer[i][1]) }
-            if (best == null || c > best[2] + 0.01) best = doubleArrayOf(sg, mx, c, on.max() - on.min(), (on.max() + on.min()) / 2)
+            // the turn of the section against g: the edge at the contact whose normal is closest to g (1 = a face square to g)
+            var ct = 0.0; for (i in outer.indices) { val j = (i + 1) % outer.size; if (!(pr[i] >= mx - 0.01 || pr[j] >= mx - 0.01)) continue
+                val ex = outer[j][0] - outer[i][0]; val ey = outer[j][1] - outer[i][1]; val el = hypot(ex, ey); if (el < 1e-9) continue; ct = max(ct, abs((ey * g2[0] - ex * g2[1]) / el)) }
+            if (best == null || c > best[2] + 0.01) best = doubleArrayOf(sg, mx, c, on.max() - on.min(), (on.max() + on.min()) / 2, ct)
         }
         val b = best!!; val o = doubleArrayOf(b[4] * p2[0] + b[0] * b[1] * g2[0], b[4] * p2[1] + b[0] * b[1] * g2[1]); val dir = doubleArrayOf(-b[0] * g2[0], -b[0] * g2[1]); var tb = Double.POSITIVE_INFINITY
         for (i in outer.indices) {
@@ -68,7 +71,7 @@ object FamT11 {
             val t = ((a[0] - o[0]) * ey - (a[1] - o[1]) * ex) / den; val uu = ((a[0] - o[0]) * dir[1] - (a[1] - o[1]) * dir[0]) / den
             if (t > 0.01 && uu >= -1e-9 && uu <= 1 + 1e-9) tb = min(tb, t)
         }
-        return Lap(b[0], b[1], b[3], b[4], if (tb.isFinite()) tb else tDef, (m.es * p2[0]).add(m.eh, p2[1]))
+        return Lap(b[0], b[1], b[5], b[3], b[4], if (tb.isFinite()) tb else tDef, (m.es * p2[0]).add(m.eh, p2[1]))
     }
 
     fun gen(x: FamCtx) {
@@ -103,7 +106,9 @@ object FamT11 {
             if (keep.isEmpty()) { keep = ArrayList(); for (r in rs) for (xx in xs) keep += r to xx }
             fun at(r: Double, xx: Double, z: Double): D3 { val p = w.add(d, xx).add(pIn, r); return p.add(g, z - ((p - gF.o) dot g)) }
             val zv = g * zDir; val bl = keep.map { (r, xx) -> at(r, xx, zFace - zDir * (tb + 0.1)) }
-            for ((r, xx) in keep) { val h = stCyl(at(r, xx, zFace - zDir * (tb + 1)), zv, (bolt + tol) / 2, tb + tg + 2, 24); x.cut(bId, h); holes += h }
+            // a section turned about its axis against the gusset (TS56's flat bars in a skewed bay: one corner on the gusset): the hole reaches through the whole tilted face
+            val cT = lp.ct; val rMax = rs.maxOf { abs(it - qc) }; val ext = if (cT > 0.999999) 0.0 else (rMax + (bolt + tol) / 2) * sqrt(max(0.0, 1 - cT * cT)) / max(cT, 0.2)
+            for ((r, xx) in keep) { val h = stCyl(at(r, xx, zFace - zDir * (tb + 1 + ext)), zv, (bolt + tol) / 2, tb + tg + 2 + ext, 24); x.cut(bId, h); holes += h }
             groups += Triple(x.group(bl, zv, bolt, tb + tg), bl.size, tb + tg + 2 * bolt)
             x.cut(bId, Joints.box3(w, d, pIn, -BIG, te, -5000.0, 5000.0, -5000.0, 5000.0))
             for (s in listOf(te - 10, tEnd)) for (r in listOf(qc - qw / 2 - ge, qc + qw / 2 + ge)) { val p = w.add(d, s).add(pIn, r) - gF.o; uv += doubleArrayOf(p dot gF.x, p dot gF.y) }

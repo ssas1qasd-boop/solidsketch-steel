@@ -1,0 +1,686 @@
+{
+ "component": "T1w",
+ "names": [
+  "Windbracing"
+ ],
+ "queries": [
+  "tekla Windbracing 1",
+  "tekla Windbracing (1)"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla Windbracing 1",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Windbracing 1",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Windbracing 1",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Windbracing 1",
+   "status": 200,
+   "hits": 1
+  },
+  {
+   "source": "youtube",
+   "query": "tekla Windbracing (1)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla Windbracing (1)",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla Windbracing (1)",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla Windbracing (1)",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "XFqgSmWs3Xk",
+   "url": "https://www.youtube.com/watch?v=XFqgSmWs3Xk",
+   "title": "Tekla Structures Tutorial 101 | Bracing Connection in Tekla",
+   "by": "Gani sk",
+   "len": "13:31",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk How to download and Install Screen ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "E4jXocbwdA8",
+   "url": "https://www.youtube.com/watch?v=E4jXocbwdA8",
+   "title": "How to create Angle Bracing with connections in Tekla Structures   Angle X Bracing Plate",
+   "by": "Gani sk",
+   "len": "25:51",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "c-PtyDQsBDk",
+   "url": "https://www.youtube.com/watch?v=c-PtyDQsBDk",
+   "title": "TUTORIAL MEMBUAT IKATAN ANGIN DI TEKLA STRUCTURE",
+   "by": "Ara Suji",
+   "len": "8:21",
+   "desc": "Assalamu'alaikum Warahmatullahi Wabarakatuhuh teman-teman Sipil Suhat, Saat ingin memasang ikatan angin atau tali rod ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "NWpUzqYA26w",
+   "url": "https://www.youtube.com/watch?v=NWpUzqYA26w",
+   "title": "Tekla Structures/Hollow Section Cross Bracing",
+   "by": "Civil & Structural Engineering Practice",
+   "len": "14:02",
+   "desc": "Modelling of cross bracing using circular hollow section by Tekla Structures 2020 with step by step explanation.",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "lldqJGig9i0",
+   "url": "https://www.youtube.com/watch?v=lldqJGig9i0",
+   "title": "Tekla Structures Tutorial 3- Create HSS Brace Connection Type1",
+   "by": "Gani sk",
+   "len": "12:24",
+   "desc": "For more Tekla structures Tutorials go to my channel, click on the following link https://www.youtube.com/ganisk Tekla Structures ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "FbiCqgu7X5Q",
+   "url": "https://www.youtube.com/watch?v=FbiCqgu7X5Q",
+   "title": "PEB Portal Frame from Tekla Warehouse",
+   "by": "The How's of Tekla Structures",
+   "len": "1:41",
+   "desc": "This video shows how create PEB Portal Frame from Tekla Warehouse if you have a video tutorial request on HOW to do it in ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "bw5755meSas",
+   "url": "https://www.youtube.com/watch?v=bw5755meSas",
+   "title": "how to create Rod Bracing connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "18:33",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Rod ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "vHCaXYRwXsA",
+   "url": "https://www.youtube.com/watch?v=vHCaXYRwXsA",
+   "title": "Tekla Structures Training   018  3D XSTEEL  BRACE CONNECTION",
+   "by": "Banzai _Vlog",
+   "len": "2:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AeKdMmqUTls",
+   "url": "https://www.youtube.com/watch?v=AeKdMmqUTls",
+   "title": "Create Wall Bracing In Tekla (Tekla Part 7)",
+   "by": "Dizar Smart",
+   "len": "10:22",
+   "desc": "Create Wall Bracing In Tekla 2016 - 2017. cara membuat wall brashing yang mudah diikuti oleh parah pemula yang baru belajar ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "VEoR4IvKTGY",
+   "url": "https://www.youtube.com/watch?v=VEoR4IvKTGY",
+   "title": "How to create Rod Bracing with connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "10:06",
+   "desc": "For more Tekla structures videos go to my channel, click on the following link https://www.youtube.com/ganisk How to create Rod ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "xZE-Kosr-po",
+   "url": "https://www.youtube.com/watch?v=xZE-Kosr-po",
+   "title": "Tekla Structures Training   017  3D XSTEEL  BRACE CONNECTION",
+   "by": "Banzai _Vlog",
+   "len": "7:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "7lqakAnZ9Ac",
+   "url": "https://www.youtube.com/watch?v=7lqakAnZ9Ac",
+   "title": "Tekla Structure | Cable or Rod Bracing on Roof in Rafter.",
+   "by": "Tekla Learning House",
+   "len": "11:56",
+   "desc": "Tekla Structure | Cable or Rod Bracing on Roof in Rafter. tekla structure roof bracing cable bracing in tekla structure rod bracing in ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "W5M-twStuBs",
+   "url": "https://www.youtube.com/watch?v=W5M-twStuBs",
+   "title": "Practical Tekla Structures_Components 1.8_ Creating WALL BRACE and Joint",
+   "by": "zSTEEL 2026 (Tekla Stuructures)",
+   "len": "22:31",
+   "desc": "I am the developer of zSTEEL, a utility program for Tekla Structures.\n\nThis is a course designed solely for learning Tekla ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "QYLeZ6w6pLo",
+   "url": "https://www.youtube.com/watch?v=QYLeZ6w6pLo",
+   "title": "Tekla Structures Training   004  3D XSTEEL  BRACE",
+   "by": "Banzai _Vlog",
+   "len": "6:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "fvSyHF7izN8",
+   "url": "https://www.youtube.com/watch?v=fvSyHF7izN8",
+   "title": "Turnbuckle Conection in Tekla (Tekla part 8)",
+   "by": "Dizar Smart",
+   "len": "4:35",
+   "desc": "Turnbuckle Conection in Tekla (Tekla part 8),Tekla Tutorial From Zero cara membuat koneksi turnbuckle atau watermur ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q0GrETjrnVs",
+   "url": "https://www.youtube.com/watch?v=Q0GrETjrnVs",
+   "title": "TEKLA STRUCTURE CC BOLT OF PURLIN",
+   "by": "Nguyễn Viết Bến",
+   "len": "1:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XOnXigv2S6E",
+   "url": "https://www.youtube.com/watch?v=XOnXigv2S6E",
+   "title": "Tekla Structures Training   019  3D XSTEEL  BRACE CONNECTION",
+   "by": "Banzai _Vlog",
+   "len": "7:07",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "UJjFw7ccs-U",
+   "url": "https://www.youtube.com/watch?v=UJjFw7ccs-U",
+   "title": "01 Windbrace (Tekla V.20)",
+   "by": "Designer Ndeso",
+   "len": "6:59",
+   "desc": "Tutorial Tekla For Beginer (Windbrace)",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "OAEjzeSRyB0",
+   "url": "https://www.youtube.com/watch?v=OAEjzeSRyB0",
+   "title": "16-03-Single Part Drawings for Vertical Bracing in Tekla||تفريد لابعاد المقصات الراسيه على التكلا",
+   "by": "Eslam Gamil",
+   "len": "5:15",
+   "desc": "01-Define Grids in Tekla Advanced Shop Drawing Course||كورس التكلا الشوب درونج الاحترافى والمتقدم الكورس مدفوع الاجر وللرغبه ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "mF1a1pO5AW4",
+   "url": "https://www.youtube.com/watch?v=mF1a1pO5AW4",
+   "title": "Tekla Structures: Roof Bracing | What is Roof Bracing? How To Brace Roof | Bracing and Connections",
+   "by": "Civil Center",
+   "len": "15:57",
+   "desc": "INDIA'S MOST HONEST WEBINAR Visit: https://civilcenter.co.in/ Registration link for live classes: ...",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UN4y1V7pX",
+   "url": "https://www.bilibili.com/video/BV1UN4y1V7pX",
+   "title": "安装Tekla_Structures_19.1钢结构软件并解决拖影问题",
+   "by": "一帆公子",
+   "len": "2:8",
+   "desc": "安装 Tekla_Structures_19.1 钢结构软件 并解决拖影问题",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16q4y1n7CL",
+   "url": "https://www.bilibili.com/video/BV16q4y1n7CL",
+   "title": "Tekla节点插件视频教程-ST605抗风柱",
+   "by": "Tekla石头哥",
+   "len": "9:1",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1RV41147Xo",
+   "url": "https://www.bilibili.com/video/BV1RV41147Xo",
+   "title": "005-详解tekla中应用1号节点创建檩条节点",
+   "by": "海南BIM",
+   "len": "17:19",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1e94y1f71q",
+   "url": "https://www.bilibili.com/video/BV1e94y1f71q",
+   "title": "深化技巧之【tekla中如何进行多用户建模】",
+   "by": "果芯数创",
+   "len": "3:55",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sf4y1D7ej",
+   "url": "https://www.bilibili.com/video/BV1Sf4y1D7ej",
+   "title": "如何利用pronest从tekla中获取1：1的零件图形",
+   "by": "智钰赢技术咨询服务",
+   "len": "2:48",
+   "desc": "本视频介绍如何快速的利用pronest从tekla中导出1：1的异型零件",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bv411W7UU",
+   "url": "https://www.bilibili.com/video/BV1bv411W7UU",
+   "title": "007-详解tekla中创建门钢结构的檩条",
+   "by": "海南BIM",
+   "len": "13:20",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1xu411m7BC",
+   "url": "https://www.bilibili.com/video/BV1xu411m7BC",
+   "title": "TEKLA软件常见问题解答",
+   "by": "晴天跑路",
+   "len": "17:21",
+   "desc": "欢迎加入tekla技术学习群：371712980",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sy4y1r7ds",
+   "url": "https://www.bilibili.com/video/BV1Sy4y1r7ds",
+   "title": "我爱装软件【详细讲解】Tekla 21.1 Tekla2016 Tekla2017 Tekla2018 钢结构详图设计软件视频安装教程",
+   "by": "我爱装软件",
+   "len": "31:58",
+   "desc": "我爱装软件 52zrj.com【详细讲解】Tekla 21.1 Tekla2016 Tekla2017 Tekla2018 钢结构详图设计软件视频安装教程",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1vf4y1o7Kg",
+   "url": "https://www.bilibili.com/video/BV1vf4y1o7Kg",
+   "title": "2022.07.13  如何用TEKLA出锚栓图",
+   "by": "钢刀VIP虫",
+   "len": "15:34",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sy4y117iY",
+   "url": "https://www.bilibili.com/video/BV1sy4y117iY",
+   "title": "1.Tekla定尺提料软件_案例上",
+   "by": "bili_93713581853",
+   "len": "67:52",
+   "desc": "1.Tekla定尺提料软件_案例上\n网站：www.gjg.ink",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1sc411D7kW",
+   "url": "https://www.bilibili.com/video/BV1sc411D7kW",
+   "title": "Tekla Structural Designer Tutorial 1",
+   "by": "俊涛_Arashi",
+   "len": "28:21",
+   "desc": "youtube\n简单易懂的tekla入门教学",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1nmAnzQEGQ",
+   "url": "https://www.bilibili.com/video/BV1nmAnzQEGQ",
+   "title": "Tekla安装+解决本地服务许可问题",
+   "by": "知鹿嘚吧嘚",
+   "len": "3:42",
+   "desc": "Tekla安装+解决本地服务许可问题，一键三连给大家发安装包哦",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iR4y1X7rq",
+   "url": "https://www.bilibili.com/video/BV1iR4y1X7rq",
+   "title": "tekla绿色套料版",
+   "by": "六九为极_既济未济",
+   "len": "6:41",
+   "desc": "tekla套料，排版图",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hZ4y1g7Tk",
+   "url": "https://www.bilibili.com/video/BV1hZ4y1g7Tk",
+   "title": "Tekla节点插件视频教程---ST802A拉条节点",
+   "by": "Tekla石头哥",
+   "len": "7:29",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iUisBWEDP",
+   "url": "https://www.bilibili.com/video/BV1iUisBWEDP",
+   "title": "Tekla-入门到精通",
+   "by": "工程从业人员",
+   "len": "225:52",
+   "desc": "Tekla-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV13WqoY5EXr",
+   "url": "https://www.bilibili.com/video/BV13WqoY5EXr",
+   "title": "Tekla Structures 20.1中文版安装包下载+安装教程",
+   "by": "游戏大王忘",
+   "len": "0:17",
+   "desc": "下载地址：www.aiguo.lol",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ca411175W",
+   "url": "https://www.bilibili.com/video/BV1ca411175W",
+   "title": "TEKLA多用户建模",
+   "by": "钢结构-冯美炫",
+   "len": "15:57",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing 1",
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1DvxQ6hE9j",
+   "url": "https://www.bilibili.com/video/BV1DvxQ6hE9j",
+   "title": "【钢蛋儿】tekla2026版本详图深化基础入门教程【第二章】",
+   "by": "tekla钢蛋儿",
+   "len": "1129:47",
+   "desc": "通过网盘分享的文件：tekla2026版本第二章课件.zip\n链接: https://pan.baidu.com/s/15H09tTOeS51Wfe09kTWnpQ?pwd=xbsz 提取码: xbsz\n\n课程插件安装视频及下载地址 www.ganggouezhan.com",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1ar4y1G7PV",
+   "url": "https://www.bilibili.com/video/BV1ar4y1G7PV",
+   "title": "Tekla二次开发插件---钢筋套筒",
+   "by": "Tekla石头哥",
+   "len": "2:38",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售  欢迎加微信18118231202交流",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1U64y1i7K6",
+   "url": "https://www.bilibili.com/video/BV1U64y1i7K6",
+   "title": "Tekla节点插件视频教程-ST804&804A水平支撑",
+   "by": "Tekla石头哥",
+   "len": "10:49",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing (1)"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1da411N7mc",
+   "url": "https://www.bilibili.com/video/BV1da411N7mc",
+   "title": "Tekla参数化节点展示-水平隅撑（普通版）",
+   "by": "夜流年ゆ",
+   "len": "2:27",
+   "desc": "重新剪辑发布了B站的第一个视频哦。必剪BUG导致这个不到3分钟的视频减了3遍，花了4个多小时。囧",
+   "names_component": false,
+   "queries": [
+    "tekla Windbracing (1)"
+   ]
+  }
+ ]
+}

@@ -55,13 +55,16 @@
         const pr = sec.outer.map(q => sg * (q[0] * G2[0] + q[1] * G2[1])), m = Math.max(...pr), on = sec.outer.filter((q, i) => pr[i] >= m - 0.01).map(q => q[0] * P2[0] + q[1] * P2[1]);
         // the solid contact: the edges lying on that line (a channel's flange tips touch at two short edges, its web back along the whole depth)
         let c = 0; sec.outer.forEach((q, i) => { const j = (i + 1) % sec.outer.length; if (pr[i] >= m - 0.01 && pr[j] >= m - 0.01) c += Math.hypot(sec.outer[j][0] - q[0], sec.outer[j][1] - q[1]); });
-        if (!best || c > best.c + 0.01) best = { sg, off: m, c, w: Math.max(...on) - Math.min(...on), mid: (Math.max(...on) + Math.min(...on)) / 2 };
+        // the turn of the section against g: the edge at the contact whose normal is closest to g (1 = a face square to g)
+        let ct = 0; sec.outer.forEach((q, i) => { const j = (i + 1) % sec.outer.length; if (!(pr[i] >= m - 0.01 || pr[j] >= m - 0.01)) return; const ex = sec.outer[j][0] - q[0], ey = sec.outer[j][1] - q[1], el = Math.hypot(ex, ey); if (el < 1e-9) return;
+          ct = Math.max(ct, Math.abs((ey * G2[0] - ex * G2[1]) / el)); });
+        if (!best || c > best.c + 0.01) best = { sg, off: m, c, ct, w: Math.max(...on) - Math.min(...on), mid: (Math.max(...on) + Math.min(...on)) / 2 };
       }
       // the wall behind the face: the first polygon crossing inward from the face's middle
       const o = [best.mid * P2[0] + best.sg * best.off * G2[0], best.mid * P2[1] + best.sg * best.off * G2[1]], dir = [-best.sg * G2[0], -best.sg * G2[1]]; let tb = Infinity;
       for (let i = 0; i < sec.outer.length; i++) { const a = sec.outer[i], b = sec.outer[(i + 1) % sec.outer.length], ex = b[0] - a[0], ey = b[1] - a[1], den = dir[0] * ey - dir[1] * ex; if (Math.abs(den) < 1e-12) continue;
         const t = ((a[0] - o[0]) * ey - (a[1] - o[1]) * ex) / den, u = ((a[0] - o[0]) * dir[1] - (a[1] - o[1]) * dir[0]) / den; if (t > 0.01 && u >= -1e-9 && u <= 1 + 1e-9) tb = Math.min(tb, t); }
-      return { sg: best.sg, off: best.off, w: best.w, mid: best.mid, tb: isFinite(tb) ? tb : (p.t || p.tw || 8), pw: M.es.clone().multiplyScalar(P2[0]).addScaledVector(M.eh, P2[1]) };
+      return { sg: best.sg, off: best.off, ct: best.ct, w: best.w, mid: best.mid, tb: isFinite(tb) ? tb : (p.t || p.tw || 8), pw: M.es.clone().multiplyScalar(P2[0]).addScaledVector(M.eh, P2[1]) };
     };
     const gen11 = X => {
       const { U, q, A, cut, plate, bolts, weld } = X, braces = [X.B, X.B2].filter(Boolean), BIG = 60000 * U;
@@ -94,7 +97,9 @@
         if (!keep.length) rs.forEach(r => xs.forEach(x => keep.push([r, x])));
         const at = (r, x, z) => { const P = W.clone().addScaledVector(d, x).addScaledVector(pIn, r); return P.addScaledVector(g, z - P.clone().sub(G.O).dot(g)); };
         const zv = g.clone().multiplyScalar(zDir), bl = keep.map(([r, x]) => at(r, x, zFace - zDir * (tb + 0.1 * U)));
-        for (const [r, x] of keep) { const h = stCyl(at(r, x, zFace - zDir * (tb + 1 * U)), zv.toArray(), (bolt + tol) / 2 * U, tb + tg + 2 * U, 24); cut(Br.id, h); holes.push(h); }
+        // a section turned about its axis against the gusset (TS56's flat bars in a skewed bay: one corner on the gusset): the hole reaches through the whole tilted face
+        const cT = L.ct, rMax = Math.max(...rs.map(r => Math.abs(r - qc))), ext = cT > 0.999999 ? 0 : (rMax + (bolt + tol) / 2 * U) * Math.sqrt(Math.max(0, 1 - cT * cT)) / Math.max(cT, 0.2);
+        for (const [r, x] of keep) { const h = stCyl(at(r, x, zFace - zDir * (tb + 1 * U + ext)), zv.toArray(), (bolt + tol) / 2 * U, tb + tg + 2 * U + ext, 24); cut(Br.id, h); holes.push(h); }
         groups.push([stBolts(bl, zv.toArray(), bolt, tb + tg, U), bl.length, (tb + tg) / U + 2 * bolt]);
         cut(Br.id, stBox3(W, d, pIn, -BIG, te, -5000 * U, 5000 * U, -5000 * U, 5000 * U));
         // the gusset outline: around the lap (the face width plus the edge distance, from the brace end to the last row plus the edge distance)
