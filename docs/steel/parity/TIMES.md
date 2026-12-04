@@ -96,6 +96,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T169 | Bracing (GU) | main session | 2026-12-04 | 2026-12-04 00:35 | 1.0 | 0.5 | 1 (+ Tekla help page) | v1: 1 (odd case brace offset sign); pick order ms -> mss | ✓ CI 47233218537 |
 | T56 T58 T63 T165 T18 T1w T16 T110 | Bracing | main session | 2026-12-04 | 2026-12-04 | 0.2 | 0 | 0 | - | BLOCKED: no video (vsearch.py) |
 | T57 | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.4 | 1 (+ Tekla help page) | cases: 1 (gusset past the corner faces: clipped) | in progress |
+| T59 | Bracing (GU) | main session | 2026-12-04 | - | 1.5 | 0.6 | 1 (+ family help page) | cases: 1 (the brace into the clip angles: distances from the angle legs) | in progress |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)

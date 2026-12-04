@@ -1,0 +1,73 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T59",
+   [
+    0,
+    2,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "An RHS120x80x5 brace into the corner of the column and a sloped IPE360 rafter (600 rise over 5850).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5600
+    ],
+    "p2": [
+     6000,
+     0,
+     6200
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5300
+    ],
+    "p2": [
+     3500,
+     0,
+     1500
+    ],
+    "prof": "RHS120x80x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t59_skewed_rafter",
+ "pageErrors": []
+}

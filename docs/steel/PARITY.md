@@ -777,6 +777,30 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T59 · Hollow brace wraparound gusset (59): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `k3SkZuodwIg` (Gani sk, "Tekla Structures Tutorial 104 | Bracing Connection in Tekla", 10:42, imperial): an HSS brace into the
+  corner of a column and a beam; the gusset held to each part by a pair of clip angles (L4X4X3/8), Gusset conn 1 / 2: 1/2" bolts at
+  2 1/2" with 1 1/2" edges; the brace slotted on the gusset and welded 3/16". Apify storyboard skim, then HD frames 3:36-9:36 (640 x 360).
+  The only named video (vsearch.json). Help: the corner bracing family page (det_bracing_corner_bracing_conns) lists it beside 57.
+- **Built** (`web/v70/t59.js`, app `FamT59.kt`, hooked at the top of FamGU.gen): v69's corner tube gusset kept for old T59s (and their pick
+  order). v70, hollow braces: Tekla's pick order (main part, brace, secondary part of the corner); the corner frame as T57; the gusset in the
+  corner plane through the brace axis, clear of both parts (gaps), held to each by a clip angle pair (profile, gauges on both legs, number /
+  spacing / edge of the bolts; conn 2 may differ), bolted through both angles and the gusset and through each part leg and the part's
+  flange; the brace cut clear of the angles (the brace distances measured from the angle legs), slotted through both walls and welded
+  along the slot (slot length, weld size); the gusset around the slot (edge beyond the brace) and long enough on each face for the angles.
+- **Cases:** t59_std_shs100, t59_odd_chs89_base (CHS, the column foot on a floor beam, L80 angles, M16, 3 bolts), t59_skewed_rafter (RHS,
+  sloped rafter), t59_v1; help page only, not in the videos: t59_help_gaps_slot (gaps, brace distances, slot, weld, gusset edge),
+  t59_help_conn2_bolts (conn 2 with its own bolts, gauges, edges). Rule B 0 on all, app = web (a 1 mm shift of the gusset fails all 6),
+  video status green.
+- **Goldens changed:** `comp/s9_gu.json` t59_standard / t59_odd_profile / t59_skewed (now in Tekla's pick order); nothing else. Catalog: T59's
+  pick prompts.
+- **Decisions (owner may change, HANDOFF):** (1) only new T59s with a hollow brace; (2) the brace distances from the clip angle legs (the
+  brace would hit the angles otherwise; the video's brace stops beyond them); (3) the 3 bolts near the brace end in the video not built;
+  (4) metric stand-ins for the imperial sizes.
+- **Not built (recorded):** bolts in the slot / seal plates, gusset shape options, notches, chamfers, braces 2-10, stiffeners, slotted holes,
+  the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

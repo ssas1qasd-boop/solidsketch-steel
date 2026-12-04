@@ -101,6 +101,7 @@ object FamGU {
     fun gen(x: FamCtx) {
         if (FamT169.applies(x)) { FamT169.gen(x); return }   // v70 T169: Tekla's Central gusset (web/v70/t169.js)
         if (FamT57.applies(x)) { FamT57.gen(x); return }   // v70 T57: Tekla's Corner bolted gusset (web/v70/t57.js)
+        if (FamT59.applies(x)) { FamT59.gen(x); return }   // v70 T59: Tekla's Hollow brace wraparound gusset (web/v70/t59.js)
         if (FamT105.applies(x)) { FamT105.gen(x); return }   // v70 T105: Tekla's Portal bracing (web/v70/t105.js)
         if (FamT11.applies(x)) { FamT11.gen(x); return }   // v70 T11: Tekla's Bolted gusset (web/v70/t11.js)
         val kind = x.s("kind"); if (kind !in listOf("squeeze", "fork", "rod", "strips")) return gu14(x)

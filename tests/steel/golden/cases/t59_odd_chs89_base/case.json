@@ -1,0 +1,82 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T59",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "ae59": 30,
+    "af59": 45,
+    "ag59": 45,
+    "an59": 3,
+    "ap59": "L80*80*8",
+    "as59": "50",
+    "bolt": 16,
+    "gt59": 12
+   }
+  ]
+ ],
+ "description": "A CHS88.9x4 brace into the corner of the column foot and an HEB240 floor beam: L80*80*8 angles, M16, 3 bolts at 50 on the column, gusset 12.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     -1000,
+     0,
+     -120
+    ],
+    "p2": [
+     3500,
+     0,
+     -120
+    ],
+    "prof": "HEB240"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     0
+    ],
+    "p2": [
+     3000,
+     0,
+     2500
+    ],
+    "prof": "CHS88.9x4"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t59_odd_chs89_base",
+ "pageErrors": []
+}

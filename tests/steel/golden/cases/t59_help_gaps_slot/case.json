@@ -1,0 +1,81 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T59",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "aw59": 6,
+    "bd259": 40,
+    "bd59": 30,
+    "ga59": 20,
+    "gc59": 15,
+    "ge59": 25,
+    "ls59": 200
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: the gusset 20 clear of the main part and 15 of the secondary part, the brace 30 / 40 clear, slot 200, weld 6, gusset edge 25 beyond the brace.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5400
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "SHS100x100x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t59_help_gaps_slot",
+ "pageErrors": []
+}

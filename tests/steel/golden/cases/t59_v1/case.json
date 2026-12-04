@@ -1,0 +1,80 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T59",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "ae59": 38,
+    "an59": 2,
+    "ap59": "L100*100*10",
+    "as59": "64",
+    "aw59": 5,
+    "bolt": 12
+   }
+  ]
+ ],
+ "description": "Video 1 (k3SkZuodwIg, Gani sk, \"Tekla Structures Tutorial 104 | Bracing Connection in Tekla\"; imperial): an HSS brace into the corner of the purple column and the green beam (SHS100x100x5 / HEA300 / IPE360 stand-ins); L4X4X3/8 clip angles (L100*100*10), 1/2\" bolts (M12), 2 at 2 1/2\" (64) with 1 1/2\" (38) edges in each pair (9:36), the brace slot welded 3/16\" (5).",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE360"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5400
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "SHS100x100x5"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t59_v1",
+ "pageErrors": []
+}
