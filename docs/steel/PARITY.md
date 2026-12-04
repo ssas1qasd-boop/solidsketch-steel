@@ -707,7 +707,7 @@ goldens, the report). Never sit idle waiting for CI.
   cases' column turned (rotation Top) so its flange faces the brace, as in the video; (5) the profile sizes are not legible: UPN160 / HEA300.
 - **Not built (recorded):** clip angles / connection plates and the gap to the main part, gusset bolts, seal plates and slotted hollow
   braces, notches, stiffeners, gusset chamfers / corner angle, more than two braces (Brace bolts 3), the Analysis tab.
-- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T11V1 to the end, the model saved), docs/steel/parity/t11_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
 
 ## T105 · Portal bracing (105): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Videos:** `_WuIr0fDUX4` (GEAR Channel, "Use to Portal bracing-105 in Tekla Structures", 5:32): CHS braces onto a column, tees on the tube
@@ -730,7 +730,7 @@ goldens, the report). Never sit idle waiting for CI.
   (the help's default); (3) the tee web centred on the brace axis, the gusset beside it; (4) the sizes are not legible at 640 x 360.
 - **Not built (recorded):** a tee profile (T or a cut I), minimum cut angle, bolt group alignment, gusset positions other than by distances,
   gusset chamfers, the third brace (Bolts 3), slotted holes, the Analysis tab.
-- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T105V1 to the end, the model saved), docs/steel/parity/t105_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
 
 ## T169 · Central gusset (169): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Videos:** `Mm-1xoz3NHY` (TeklaBD, "Connection- Central Gusset (169) Tekla structure sotware"): two green diagonals crossing, the
@@ -752,7 +752,7 @@ goldens, the report). Never sit idle waiting for CI.
   (3) seal plates not built (open braces in the video case); (4) sizes not legible at 640 x 360 (L100*100*10 stand-ins, M20 at 70, edge 40).
 - **Not built (recorded):** seal plates and slotted hollow braces, brace notches, the gusset on a flange / moved in z / y, braces 3 and 4,
   the Analysis tab.
-- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+- **Status: ✓ (2026-12-04)** CI 47233218537 on 27bd5ff green (T169V1 to the end, the model saved), docs/steel/parity/t169_v1.png (rule B 0 on the emulator model); app = web on the video case (0.1 mm); delivered (APK + v70 HTML from 27bd5ff, recording, PNG, .ss).
 
 ## T57 · Corner bolted gusset (57): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Videos:** `r9Gx0rVV23Q` ("Tekla Angle Bracing - Corner Bolted Gusset connection", 0:59 short; the catalog shows "Corner bolted gusset

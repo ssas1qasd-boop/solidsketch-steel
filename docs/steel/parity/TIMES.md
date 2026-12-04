@@ -91,6 +91,11 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T1068 | Base plates (BP), Group 2 | main session | 2026-12-03 11:25 | 2026-12-03 13:20 | 1.9 | 0.7 | 2 (no help page: 404) | 2 (c09 registration line broken by a sed: fixed; the bottom-section substitution needed the same BI string in the app: f6) | v70 1042 / 1004 path under the bottom section of the tapered column + web stiffeners |
 | T1020 | Cap plates / SD | main session | 2026-11-29 13:15 | 2026-11-29 13:20 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py 6 queries on YouTube / Bilibili: none naming LProf base detail / 1020); moved to the end of SD |
 | T1026 | SD | main session | 2026-11-29 13:20 | 2026-11-29 13:45 | 0.1 | 0 | 0 | - | BLOCKED: no video (vsearch.py on YouTube / Bilibili, YouTube Data API 2 queries: nothing naming Connection plate (1026)); moved to the end of SD |
+| T11 | Bracing (GU) | main session | 2026-12-03 22:30 | 2026-12-04 00:35 | 2.0 | 1.0 | 1 (+ Tekla help page) | v1: 2 (UPN lap face, column rotation); CI: 1 (pick camera off screen) | ✓ CI 47233218537 |
+| T105 | Bracing (GU) | main session | 2026-12-03 23:40 | 2026-12-04 00:35 | 1.0 | 0.5 | 1 (+ Tekla help page) | v1: 0 | ✓ CI 47233218537; Bright Data suspended, frames from Apify |
+| T169 | Bracing (GU) | main session | 2026-12-04 | 2026-12-04 00:35 | 1.0 | 0.5 | 1 (+ Tekla help page) | v1: 1 (odd case brace offset sign); pick order ms -> mss | ✓ CI 47233218537 |
+| T56 T58 T63 T165 T18 T1w T16 T110 | Bracing | main session | 2026-12-04 | 2026-12-04 | 0.2 | 0 | 0 | - | BLOCKED: no video (vsearch.py) |
+| T57 | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.4 | 1 (+ Tekla help page) | cases: 1 (gusset past the corner faces: clipped) | in progress |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
@@ -111,7 +116,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 2.50 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.18 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -126,6 +131,8 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-03 23:45 | T105 | _WuIr0fDUX4 | 2:30-4:00 / 90 s / 2 | hd | 0.63 | 0.6080 | 1.2601 | 2026-12-03 - 2027-01-02 |
 | 2026-12-03 23:54 | T169 | Mm-1xoz3NHY | 1:30-2:40 / 70 s / 2 | hd | 0.63 | 0.6080 | 1.8681 | 2026-12-03 - 2027-01-02 |
 | 2026-12-04 00:07 | T57 | r9Gx0rVV23Q | 0:04-0:56 / 8 s / 7 | hd | 0.65 | 0.6280 | 2.4961 | 2026-12-03 - 2027-01-02 |
+| 2026-12-04 00:28 | T59 | k3SkZuodwIg | 0:20-10:40 / 40 s / 16 | standard | 0.14 | 0.0600 | 2.5562 | 2026-12-03 - 2027-01-02 |
+| 2026-12-04 00:31 | T59 | k3SkZuodwIg | 3:36-9:36 / 60 s / 7 | hd | 0.65 | 0.6280 | 3.1843 | 2026-12-03 - 2027-01-02 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)
