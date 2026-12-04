@@ -1,0 +1,13 @@
+Corner bolted gusset (57) | Tekla Structures 2025 help (det_bracing_corner_bolted_gusset), read 2026-12-04 (summary of the page text)
+"Corner bolted gusset (57) connects 1 to 10 braces to the corner where two parts meet, using a gusset plate. Welds the gusset plate to the
+first selected part that forms the corner. Creates optional clip angles, either at the ends of the braces, or on each side. Seals RHS or
+tube braces." Objects: gusset plate, clip angles (optional), stiffeners, brace bolts, angle bolts, welds.
+Selection order: main part (the first corner part; the gusset is connected to it), brace 1, brace 2, ... then the secondary part that forms
+the corner; middle button.
+Picture tab: 1 gap gusset edge - main part; 2 edge distance last secondary part - last brace; 3 distance between braces; 4 edge distance first
+brace - main part; 5 gap gusset edge - secondary part; 6 corner angle; 7 edge length. Gusset position on the brace (middle / top flange /
+z / y move), weight optimisation, brace position, brace notch, round cut, gusset edge shape, fitting, inner corner chamfer.
+Gusset tab: thickness, width, height; Gusset welding: welded to the secondary part (default) / the main part / both.
+Stiffeners tab: stiffener 1 / 2 thickness and dimensions. Brace bolts 1 / 2: number, spacing, edge distance, vertical position; bolt
+distance; size, standard, tolerance, thread in material; slotted holes; assembly; length increase; staggering (not staggered, types 1-4).
+Angle bolts tab: the clip angle L profile, its bolts to the gusset, site / workshop, clip angle position.

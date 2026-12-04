@@ -1,0 +1,76 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "ln57": 3,
+    "lsp57": "65"
+   }
+  ]
+ ],
+ "description": "An L90*90*9 brace into the corner of the column and a sloped IPE330 rafter (600 rise over 5850), 3 bolts along at 65, M20.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5600
+    ],
+    "p2": [
+     6000,
+     0,
+     6200
+    ],
+    "prof": "IPE330"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5400
+    ],
+    "p2": [
+     3500,
+     0,
+     1500
+    ],
+    "prof": "L90*90*9"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_skewed_rafter",
+ "pageErrors": []
+}

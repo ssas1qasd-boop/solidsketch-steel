@@ -41,6 +41,8 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T57, 2026-12-04:** only new T57s; Tekla's pick order (main part, brace, secondary corner part; old T57s keep v69's order); one
+  brace; welded to the secondary part by default (Gusset tab default); the video's base plate as an HEB200 floor beam stand-in.
 - **T11 in TS56 (Vertical bracing), 2026-12-04 (shared code, checked):** TS56 places T11s, so new TS56s get Tekla's Bolted gusset
   (gen/s9_gen.json TS56_std / odd / skew changed; nothing else moved; R13 / R12 untouched, golden files of the ✓ components unchanged).
   TS56_std / odd: rule B 0. TS56_skew: v69 already failed it (8 grip findings); it now has 12 grip findings ("air 6.6"), because TS56 turns its

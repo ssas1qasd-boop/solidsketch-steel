@@ -754,6 +754,29 @@ goldens, the report). Never sit idle waiting for CI.
   the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T57 · Corner bolted gusset (57): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Videos:** `r9Gx0rVV23Q` ("Tekla Angle Bracing - Corner Bolted Gusset connection", 0:59 short; the catalog shows "Corner bolted gusset
+  (57)"): an angle brace into the corner of a column and its base plate; Picture tab 10.00 for the brace distances and the gusset edge, the
+  gaps blank; no stiffeners; 2 bolts along the leg. Apify HD frames 0:04-0:52 every 8 s (640 x 338). Help help_57_2025.txt
+  (det_bracing_corner_bolted_gusset). The only named video (vsearch.json).
+- **Built** (`web/v70/t57.js`, app `FamT57.kt`, hooked at the top of FamGU.gen): v69's generic corner gusset kept for old T57s (and their
+  pick order main 1 / main 2 / brace). v70: Tekla's pick order (main part, brace, secondary part of the corner; the catalog prompts change);
+  one gusset in the corner plane (the plane of both corner faces' normals), its edges on both faces with the gaps (Picture 1 / 5), welded to
+  the secondary part (default) / the main part / both; the brace cut clear of both parts (Picture 4 / 2) and lapped with its flat back,
+  bolted through both (across: number, spacing, Middle / Top / Bottom, edge, offset; along: number, spacing, edge to the brace end;
+  staggering 1 / 2); the gusset around the lap (edge distance beyond the brace) and along each face, clipped to the faces. Keys end in 57.
+- **Cases:** t57_std_l80 (column + beam on it), t57_odd_upn120_base (UPN120, column foot + floor beam, welded to both), t57_skewed_rafter
+  (sloped rafter), t57_v1; help page only, not in the videos: t57_help_weld_main_gap (welded to the main part, 15 clear of the secondary
+  part, brace distances 30 / 40), t57_help_staggered, t57_help_position_gusset (Top, offset, thickness, edge / face extents, gap to the main
+  part). Rule B 0 on all, app = web (S7T144Test; a 1 mm shift of the gusset fails all 7), video status green.
+- **Goldens changed:** `comp/s9_gu.json` t57_standard / t57_odd_profile / t57_skewed (now built in Tekla's pick order); nothing else.
+  Catalog: T57's pick prompts (tk_ui).
+- **Decisions (owner may change, HANDOFF):** (1) only new T57s; (2) one brace (the app's three picks); (3) welded to the secondary part by
+  default (the Gusset tab default; the help intro says "the first selected part": both options are there); (4) sizes not legible.
+- **Not built (recorded):** clip angles (Angle bolts tab), stiffeners, notches, round cuts, chamfers, corner angle / edge length, weight
+  optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T134 · Bolted moment connection (134): one video + Tekla's help page (main session, 2026-12-03; Group 3, Haunch and moment)
 - **Videos:** `Jp5LKPvpeoM` (Gani sk, "Tekla Structures Tutorial 43 | How to Create Bolted Moment Connection", 11:16, imperial): W beam
   into W column flanges; Picture cut 1/2"; Flange Pl upper / lower 1/2"; deck fill (shim) 7/16 x 6 1/2 on the top flange; Stiffeners Top /

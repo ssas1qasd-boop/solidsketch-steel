@@ -1,0 +1,83 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T57",
+   [
+    0,
+    2,
+    1
+   ],
+   {
+    "bd57": 25,
+    "be57": 30,
+    "bo57": -5,
+    "bp57": "top",
+    "ga57": 10,
+    "ge57": 20,
+    "gf57": 30,
+    "gt57": 15,
+    "gw57": "secondary"
+   }
+  ]
+ ],
+ "description": "Help page only, not in the video: 1 bolt across at Top (edge 30, offset -5), the gusset 15 thick, 20 beyond the brace and 30 beyond along the faces, 10 clear of the main part (Picture 1), welded to both.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5850
+    ],
+    "p2": [
+     6000,
+     0,
+     5850
+    ],
+    "prof": "IPE300"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     5700
+    ],
+    "p2": [
+     4000,
+     0,
+     1500
+    ],
+    "prof": "L100*100*10"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t57_help_position_gusset",
+ "pageErrors": []
+}
