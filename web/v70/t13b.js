@@ -42,10 +42,22 @@
         { name: 'Joints dir', groups: [offG('Not built', ['Up direction of the joints'])] },
         T4.find(t => t.name === 'General')].filter(Boolean) };
     }
+    // == T13c == Tensioner brace and compression bar (13) (video NQmfdzY8RMU, Tritio Darma, 17:09, read by Gemini without frames; Tekla's help
+    // page for it is not reachable): T13b plus a compression bar at the top level of each cross, between the main parts, joined to both as the
+    // diagonals are. New components only ('t13c: 1'); older T13cs keep v69's cross.
+    if (CONN.T13c) {
+      Object.assign(CONN.T13c.def, CONN.T13b.def, { kind: 'rodcross', t13b: 0, t13c: 1, cp13b: '', cz13b: 0 });
+      Object.assign(ST_LBL, { t13c: 'Tensioner brace and compression bar (13) as Tekla (T13b plus a compression bar at the top of each cross)',
+        cp13b: 'Compression bar profile (empty = the windbracing profile)', cz13b: 'Compression bar rise above the top level (along the main parts)' });
+      if (TKD.T13b) { const T = { help: 'sys_tensioner_brace_compression_bar_13', tabs: TKD.T13b.tabs.slice() };
+        T.tabs.splice(3, 0, { name: 'Compression bar', groups: [['Compression bar', [TKF('cp13b', 'Compression bar profile (empty = windbracing)', { dv: '' }), TKF('cz13b', 'Rise above the top level', { dv: 0 })]]] });
+        TKD.T13c = T; }
+    }
     const gen13 = stGenRun;
     stGenRun = function (k, parts, pts) {
       const CN = CONN[k], q = CN ? Object.assign({}, CN.def, stCQ(k)) : {};
-      if (k !== 'T13b' || +q.t13b !== 1) return gen13(k, parts, pts);
+      const on = k === 'T13b' ? +q.t13b === 1 : k === 'T13c' && +q.t13c === 1;
+      if (!on) return gen13(k, parts, pts);
       const U = stU(), A = stBody(parts[0]), B = parts[1] != null ? stBody(parts[1]) : null;
       if (!A || !B || !A.st || !B.st || A.st.kind !== 'member' || B.st.kind !== 'member') { toast('Pick two parts'); return; }
       const MA = stMF(A.st), MB = stMF(B.st), lo = M => M.c1.z <= M.c2.z ? [M.c1, M.c2] : [M.c2, M.c1];
@@ -61,8 +73,9 @@
       if (n.length() < 1e-6 * U) n = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 0, 1), uu); n.normalize();
       const off = (dR + (+q.dw13b || 0) * U) / 2, sg = q.tr13b === 'bf' ? -1 : 1, o0 = (+q.of13b || 0) * U;
       const sh = [n.clone().multiplyScalar(o0 + sg * off), n.clone().multiplyScalar(o0 - sg * off)];
-      const made = [], conns = [], gk = /^(?:D|RD|ROD)\s*\d+(\.\d+)?$/i.test(prof) ? 'T7t' : 'T11';   // Tensioner (7) on round bars, Bolted gusset (11) otherwise
-      const mem = (p1, p2) => { const st = Object.assign({ kind: 'member' }, ST_SETS.BRACING, { name: 'BRACING', prof, p1: p1.toArray(), p2: p2.toArray(), depth: 'Middle', rot: 'Top' }); try { const b = stRecord(st); made.push(b); return b; } catch (e) { toast(e.message || String(e)); return null; } };
+      const jk = pr => /^(?:D|RD|ROD)\s*\d+(\.\d+)?$/i.test(pr) ? 'T7t' : 'T11';   // Tensioner (7) on round bars, Bolted gusset (11) otherwise
+      const made = [], conns = [], gk = jk(prof), jq = g => g === 'T7t' && +q.nb13b > 0 ? { nb7t: +q.nb13b } : {};
+      const mem = (p1, p2, pr) => { const st = Object.assign({ kind: 'member' }, ST_SETS.BRACING, { name: 'BRACING', prof: pr || prof, p1: p1.toArray(), p2: p2.toArray(), depth: 'Middle', rot: 'Top' }); try { const b = stRecord(st); made.push(b); return b; } catch (e) { toast(e.message || String(e)); return null; } };
       const LA = lv(La), LB = lv(Lb), split = q.sp13b || 'none';
       for (let i = 0; i < LA.length; i++) {
         const pa = at(a0, a1, La, LA[i][0]), pb = at(b0, b1, Lb, LB[i][1]), qa = at(b0, b1, Lb, LB[i][0]), qb = at(a0, a1, La, LA[i][1]);
@@ -77,8 +90,13 @@
           // [lower-end part, rod piece at the lower end], [upper-end part, rod piece at the upper end]
           for (const [lowM, r, highM] of [[A, r1, B], [B, r2, A]]) {
             const ends = [[lowM, r[0]], [highM, r[1]]];
-            for (const [M, rr] of ends) if (rr) conns.push([gk, [M.id, rr.id], gk === 'T7t' && +q.nb13b > 0 ? { nb7t: +q.nb13b } : {}]);
+            for (const [M, rr] of ends) if (rr) conns.push([gk, [M.id, rr.id], jq(gk)]);
           }
+        }
+        if (k === 'T13c') {   // the compression bar: at the top level of the cross (+ its rise along the main parts), in the plane (+ the bracing offset)
+          const cz = num(q.cz13b, 0), cp = q.cp13b || prof; if (!stProf(cp)) { toast(`Unknown profile ${cp}`); return; }
+          const o = n.clone().multiplyScalar(o0), bar = mem(at(a0, a1, La, LA[i][1] + cz).add(o), at(b0, b1, Lb, LB[i][1] + cz).add(o), cp);
+          if (bar && +q.jn13b === 1) { const g = jk(cp); conns.push([g, [A.id, bar.id], jq(g)], [g, [B.id, bar.id], jq(g)]); }
         }
       }
       if (!made.length) return;

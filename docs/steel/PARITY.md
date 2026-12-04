@@ -777,6 +777,25 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T13c · Tensioner brace and compression bar (13): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `NQmfdzY8RMU` (Tritio Darma, 17:09), **read without frames** (one Gemini read, gemini-3-flash-preview; VIDEO_1.txt): the diagonals
+  pass beside each other, a gusset welded to each column with the diagonal and the compression bar bolted to it (2 bolts each), the final
+  model one cross of D50 with a D50 compression bar at the top level. Tekla's help page: 404 on every URL tried, and help.trimble.com answers
+  a headless browser with a bot check (not worked around).
+- **Built** (`web/v70/t13b.js`, app `GenRun.kt`, the T13b path): new T13cs (`t13c: 1`) are T13b (every option and default) plus a compression
+  bar at the top level of each cross, between the main part axes (+ the bracing offset), with its own profile (empty = the windbracing
+  profile) and a rise above the top level, joined to both main parts as the diagonals are (Tensioner (7) on a round bar, Bolted gusset (11)
+  otherwise). Old T13cs keep v69's cross (`t13c: 0`).
+- **Cases:** t13c_std_l70 (defaults: L70 diagonals and bar, Bolted gusset (11)), t13c_odd_heb240_d24 (D24 diagonals, a D30 bar 300 above the
+  top level, levels 400 / 500), t13c_skewed_cols (D20, a sloped bar), t13c_v1 (D50, 2 bolts, levels 300; video status: all 6 Tensioner (7)
+  green); dialog only, not in the video (no help page): t13c_help_two_crosses (a bar at the top of each cross). Rule B 0 on all (and no two
+  bodies intersect), app = web (S9GenTest, gen/t13c.json; a 1 mm move of the bar in the app fails all 5).
+- **Goldens changed:** gen/s9_gen.json T13c_std / _odd / _skew now say `t13c: 0, prof: ''` (v69's cross, bodies unchanged).
+- **Recording:** T13cV1RecordingTest (bay 1: the video case through the dialog; the parity option, the bar 300 above the top level, on bay 2).
+- **Not built (recorded):** as T13b; a horizontal angle bar with Bolted gusset (11) misses its bolt holes for small angles (L60: v70 T11's
+  gauges on a horizontal leg), so the cases use L70 / round bars.
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
+
 ## T13b · Tensioner brace (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
 - **Video:** `IvpRSlrMMfU` (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21), **read without frames**: two
   Gemini reads (gemini-3-flash-preview, free tier; gemini-flash-latest's daily quota was used up) in tests/steel/videos/T13b/. No frame tool
@@ -796,7 +815,8 @@ goldens, the report). Never sit idle waiting for CI.
 - **Cases:** t13b_std_l70 (defaults), t13b_odd_heb240_d24 (D24, gap 12, levels 400 / 350), t13b_skewed_cols (D20, columns of different
   heights, 1500 off the line), t13b_v1 (D30, 2 bolts; video status: all 4 Tensioner (7) green); help page only, not in the video:
   t13b_help_two_crosses, t13b_help_split_both (four rods, translation reversed), t13b_help_no_joints_offset (no joints, offset 60, the first
-  diagonal split). Rule B 0 on all, app = web (S9GenTest, gen/t13b.json; a 1 mm move of the diagonals in the app fails all 7). New GEN
+  diagonal split; with no joints the bare diagonals run to the main part axes, as Tekla's would). Rule B 0 on all, app = web (S9GenTest,
+  gen/t13b.json; a 1 mm move of the diagonals in the app fails all 7). New GEN
   harness: `gen: [key, [member indexes], q]` cases run by c09_cases.js (rule B), run_cases.js, gen_cases.js (an array file is read as GEN
   cases; the suite's gen step also writes gen/t13b.json) and video_status.js (every added component must be green).
 - **Goldens changed:** gen/s9_gen.json T13b_std / _odd / _skew now say `t13b: 0, prof: ''` (v69's D20 cross, bodies unchanged).

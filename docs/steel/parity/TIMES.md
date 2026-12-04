@@ -98,6 +98,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T57 | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.4 | 1 (+ Tekla help page) | cases: 1 (gusset past the corner faces: clipped) | in progress |
 | T59 | Bracing (GU) | main session | 2026-12-04 | - | 1.5 | 0.6 | 1 (+ family help page) | cases: 1 (the brace into the clip angles: distances from the angle legs) | in progress |
 | T60w | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.1 | 1 (+ help page) | cases: 2 (gusset off the web line; channel / root fillet stand-ins) | in progress |
+| T13c | Bracing (GEN) | main session | 2026-12-04 | - | 0.5 | - | 1 (Gemini, no frames) | cases: 0 | in progress |
 | T13b | Bracing (GEN) | main session | 2026-12-04 | - | 0.8 | - | 1 (not read yet) + help page | cases: 0 | in progress |
 | T7t | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.7 | 1 (+ help page) | cases: 0 | in progress |
 

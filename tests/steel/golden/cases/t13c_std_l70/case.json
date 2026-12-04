@@ -1,0 +1,53 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEA300 columns 6000 apart, 6000 high: one cross with the defaults (L70*70*7, levels 200, Bolted gusset (11)) and the compression bar (L70*70*7) at the top level.",
+ "gen": [
+  "T13c",
+  [
+   0,
+   1
+  ],
+  {
+   "t13c": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13c_std_l70",
+ "pageErrors": []
+}

@@ -107,7 +107,7 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
                 val r = mem(if (br) "BRIDGING" else "PURLIN", qs("prof", if (br) "D16" else "IPE160"), pa.add(D3.Z, if (br) 0.0 else MA.h / 2), pb.add(D3.Z, if (br) 0.0 else MB.h / 2), extra)
                 if (r != null && !br) { conns += "Tpc" to listOf(A, "$ref$r"); conns += "Tpc" to listOf(B, "$ref$r") }
                 x += if (br) L else s } }
-        if (kind == "rodcross" && k == "T13b" && Js.num(q["t13b"]) == 1.0) {
+        if (kind == "rodcross" && ((k == "T13b" && Js.num(q["t13b"]) == 1.0) || (k == "T13c" && Js.num(q["t13c"]) == 1.0))) {
             // v70 T13b (web/v70/t13b.js): Tekla's Tensioner brace (13): one or two crosses, the rods Forwards / Backwards of the plane, Tensioner (7) at the rod ends
             val (a0, a1) = lo(MA); val (b0, b1) = lo(MB); val La = a0.distanceTo(a1); val Lb = b0.distanceTo(b1)
             val prof = qs("prof", "L70*70*7"); val pp = data.profiles.lookup(prof) ?: return "Unknown profile $prof"
@@ -125,8 +125,9 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
             val sh = listOf(n * (o0 + sg * off), n * (o0 - sg * off))
             val LA = lv(La); val LB = lv(Lb); val split = qs("sp13b", "none")
             // Tensioner (7) on round bars, Bolted gusset (11) otherwise; nb13b = the bolts of each Tensioner (7)
-            val gk = if (Regex("^(?:D|RD|ROD)\\s*\\d+(\\.\\d+)?$", RegexOption.IGNORE_CASE).matches(prof)) "T7t" else "T11"
-            val cqx: Map<String, JsonElement> = if (gk == "T7t" && Js.num(q["nb13b"]) > 0) mapOf("nb7t" to jsNum(Js.num(q["nb13b"]))) else emptyMap()
+            fun jk(pr: String) = if (Regex("^(?:D|RD|ROD)\\s*\\d+(\\.\\d+)?$", RegexOption.IGNORE_CASE).matches(pr)) "T7t" else "T11"
+            fun jq(g: String): Map<String, JsonElement> = if (g == "T7t" && Js.num(q["nb13b"]) > 0) mapOf("nb7t" to jsNum(Js.num(q["nb13b"]))) else emptyMap()
+            val gk = jk(prof); val cqx = jq(gk)
             for (i in LA.indices) {
                 val pa = at(a0, a1, La, LA[i].first); val pb = at(b0, b1, Lb, LB[i].second); val qa = at(b0, b1, Lb, LB[i].first); val qb = at(a0, a1, La, LA[i].second)
                 val u = pb - pa; val v = qb - qa; val w0 = pa - qa; val a = u dot u; val b = u dot v; val c = v dot v; val d = u dot w0; val e = v dot w0; val den = a * c - b * b
@@ -137,6 +138,11 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
                 val r1 = diag(pa, pb, t, 0, split == "first" || split == "both"); val r2 = diag(qa, qb, s, 1, split == "second" || split == "both")
                 if (Js.num(q["jn13b"]) == 1.0) for ((lowM, r, highM) in listOf(Triple(A, r1, B), Triple(B, r2, A))) {
                     r.first?.let { conns += gk to listOf(lowM, "$ref$it"); connQ[conns.size - 1] = cqx }; r.second?.let { conns += gk to listOf(highM, "$ref$it"); connQ[conns.size - 1] = cqx } }
+                if (k == "T13c") {   // v70 T13c: the compression bar at the top level of the cross (+ its rise), in the plane (+ the bracing offset)
+                    val cz = num("cz13b", 0.0); val cp = qs("cp13b", prof); if (data.profiles.lookup(cp) == null) return "Unknown profile $cp"
+                    val o = n * o0; val bar = mem("BRACING", cp, at(a0, a1, La, LA[i].second + cz) + o, at(b0, b1, Lb, LB[i].second + cz) + o)
+                    if (bar != null && Js.num(q["jn13b"]) == 1.0) { val g = jk(cp); conns += g to listOf(A, "$ref$bar"); connQ[conns.size - 1] = jq(g); conns += g to listOf(B, "$ref$bar"); connQ[conns.size - 1] = jq(g) }
+                }
             }
         } else when (kind) {
             "xbrace", "rodcross", "tube" -> { val (a0, a1) = lo(MA); val (b0, b1) = lo(MB)

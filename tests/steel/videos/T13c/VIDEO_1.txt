@@ -1,0 +1,13 @@
+T13c · Tensioner brace and compression bar (13) · video 1
+URL: https://www.youtube.com/watch?v=NQmfdzY8RMU (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace and Compresion Bar (13)",
+  17:09; the title names the component). Metric.
+Read: Gemini (gemini-3-flash-preview, free tier), one read, READ WITHOUT FRAMES (no frame tool this cycle): gemini_read1.json. Tekla's help
+  page for this component is not reachable (404 on every URL tried; a bot check for headless browsers).
+0:22: columns; 1:54: the component applied; 2:05-2:31: Picture tab (levels 3500 / 0 first, later 300 / 3200; "calculation of levels").
+3:19: Parts tab (I-200X100X7X10 first in this user's environment); 3:59: Compression bar tab; 6:21: Joints tab (connect to columns, gusset
+  welded, bracing bolted); 7:48: bolts edited in the component.
+Diagonals offset so that one passes in front of the other, nothing at the crossing; a gusset welded to the column, the diagonal and the
+  compression bar bolted to it with 2 bolts each, the rod ends flattened / plated.
+Final model: one cross with a horizontal compression bar at the top level, all D50 round bars.
+Case t13c_v1: one cross of D50 with a D50 bar at the top level, levels 300, Tensioner (7) with 2 bolts; HEA300 stand-ins 6000 apart, 6000 high.
+To confirm with frames: 2:05, 2:31, 3:19, 3:59, 6:21, 7:48.

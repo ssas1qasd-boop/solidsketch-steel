@@ -1,0 +1,54 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEA300 columns of different heights, the second 1500 off the line: D20 diagonals and bar (a sloped bar between the top levels).",
+ "gen": [
+  "T13c",
+  [
+   0,
+   1
+  ],
+  {
+   "prof": "D20",
+   "t13c": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     5500,
+     1500,
+     0
+    ],
+    "p2": [
+     5500,
+     1500,
+     7500
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13c_skewed_cols",
+ "pageErrors": []
+}

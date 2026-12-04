@@ -41,6 +41,10 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T13c, 2026-12-04:** new T13cs (`t13c: 1`) = T13b + a compression bar at the top level of each cross (its profile empty = the diagonals',
+  a rise above the top level), joined like the diagonals. No help page reachable: the options beyond the video are the dialog's own.
+- **Emulator runs and pushes, 2026-12-04:** a push to the branch starts "Emulator UI tests" and cancels the run in progress (concurrency per
+  branch); doc-only or tool-only commits use `[skip ci]` while a recording run is wanted.
 - **T13b, 2026-12-04:** new T13bs (`t13b: 1`): the default profile L70*70*7 and levels 200 (the video, read without frames); Tensioner (7) at
   round bar ends (the video: a plate on the rod end, 2 bolts), Bolted gusset (11) at other ends (v69's Windbracing (1) fails rule B on its
   own). Levels are measured along each main part from its lower end. Old T13bs keep v69's cross (`t13b: 0`).
