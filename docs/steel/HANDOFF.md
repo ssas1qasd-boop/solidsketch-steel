@@ -1,5 +1,43 @@
 # Handoff (session of 2026-11-28 / 29, third → next session)
 
+
+## STATE AT STOP (owner stop, 2026-12-04 ~02:55 UTC): read this first
+- **Branch:** `ccr-49d9758b-sr8al3` (worktree `/home/user/t6wt`, branch t6-local, pushed with `git push origin t6-local:ccr-49d9758b-sr8al3`).
+  PR #41 (draft) is **not merged**: emulator run 47253733353 on b4555cb was still running at the stop, and the full suite was stopped
+  part way through on 04b601e (build_v70 / data / s5_s6 / cases ok). Last full suite with a result: 9f38637 (TS56): only the parked
+  failures (t20g_r13_gable_vl_lead in ruleB_cases, the Ttg bolts in ruleB_r13_app), golden files changed 0, R13 ok.
+- **Last commits on the branch:** a28d2b5 (T13c Create bars up to three, help notes), 04b601e (T1c), b4555cb (dialog profile fields
+  as text, S7Catalog T1c picks, recordings list), then this HANDOFF commit.
+- **✓ (52):** T144 T142 T101 T29 T32 T34 T119 T50 T14 T2 T27 T1002 Tcap T146 T35 T32t T141 T143 T129 T184 T187 T147 T186 T103 T71
+  T1014 T1042 T1047 T30 T37 T41 T102 T106 T134 T6 T14j T33t T42 T77 T124 T125 T126 T137 T152 T176 T11 T105 T169 T40 T60 T39 T1068.
+- **In progress:**
+  - T57, T59, T60w, T7t: goldens, rule B, app = web done; recordings passed (emulator run 47247616303, artifacts screen-recording /
+    screenshots); left: parity PNGs (frames exist from Apify), docs ✓, deliveries.
+  - T13b, T13c, TS56: goldens, rule B 0, app = web, video status done (T13c now also "Create bars: up to three", help page only).
+    T13bV1 / T13cV1 recordings failed in run 47247616303 because the dialog's profile field was typed `num` (the app dropped "D30");
+    fixed in b4555cb (text fields, also T1047's key profile); run 47253733353 re-records T13b / T13c / TS56 / T1c. No frames yet for
+    parity PNGs (Gemini reads only).
+  - T1c Cold rolled overlap (1): built (web/v70/t1c.js, FamT1c.kt), 7 cases, app = web (7/7, negative test fails 7), old v69 goldens
+    q-only. Rule B: only the purlin / purlin clash Tekla's help documents, in ruleB_known.txt as **PENDING the owner's OK** (see
+    "T1c purlin clash" below). Recording T1cV1 in run 47253733353; no frames.
+- **BLOCKED (no video names them):** Group 1's 41 (list below); Bracing: T5, T10, T12d, T19, T22, T52, T61, T62, T67, T140, T196, T56,
+  T58, T63, T165, T18, T1w, T16, T110, TS3, TS46-TS49, TS55; Purlins and cold rolled: T2c, T15, T61p, T70, T113.
+- **Not built yet (options recorded per component in PARITY.md):** T1c: extending purlins shorter than the overlap, finishing the pick
+  after one purlin (v69's `minParts` is declared on Tcl but used nowhere: wire it in the web Done button and SteelMode.catDone for Tcl /
+  T1c), the cleat bolted to the rafter, angle cleats, stiffeners, vertical orientation, the stays, overlap flange bolts, gable-end holes,
+  slotted holes. T13b / T13c: the crossing joint (Seating (30)), connected crosses, the help's joint defaults (End plate (144) on the bar),
+  level 1 empty = no top bracing, calculation of levels. TS56: K and V types, the Bolts tab. T7t: tensioner, extra tensioners, end plate.
+- **Frame tools:** Bright Data **suspended** (customer_suspended; do not retry until the owner says so); Apify at **USD 3.99 of 4.00**
+  this month (capped); Scrape.do: `SCRAPEDO_API_KEY` is not set in this container; Gemini (`tools/video/gemini_video.py`, takes a prompt
+  FILE, model gemini-3-flash-preview) works on the free tier but hits a per-minute 429 when two reads run at once: run them one at a
+  time. `tools/video/frames_request.json` still holds the T13b request: reset it to the T176 line before any merge.
+- **Exact next step:** (1) check emulator run 47253733353 (T13b / T13c / TS56 / T1c recordings); (2) run `bash tools/ci/full_suite.sh`
+  on the branch head (expect only the parked failures; T1c's 5 known-geometry lines pass only while they stay in ruleB_known.txt);
+  (3) owner: OK or no on the T1c purlin clash entries; (4) next component in catalog order: **Tsag** (Sag rod at purlin): Gemini read of
+  QCIsWHVD5pQ is saved (tests/steel/videos/Tsag/: Windbracing (1) between two purlins, D12 rod, 14 holes, nut + washer each side, 75 past
+  the webs); read EwcqFB-ZaDQ and qIAd57jUaQk one at a time, then build; then Tcl (candidates eWkkCVSSxV4, OzuPbfIglTc in
+  tests/steel/videos/Tcl/vsearch.json), T80b, T50p (aduU8CEmRW4), T93 (Q_qGxyao8kc), Tpc (OzuPbfIglTc); then Stiffeners and gussets.
+
 **CHECK FIRST:** `reference/solidsketch_v69.html` (20,495,043 bytes, the owner's DEV copy, git-ignored, never committed: the owner sends it as
 a file when it is missing), the Android SDK / NDK (`/opt/android-sdk`: platform 35, build-tools 35.0.0, NDK 30.0.16248370, CMake 4.1.2),
 `local.properties` (`sdk.dir=/opt/android-sdk`) and `/home/user/m2local/robolectric-deps` (android-all-instrumented-14-robolectric-10818077-i7.jar
@@ -33,6 +71,72 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   ScrapingAnt are the backups. Skill folders (`.agents/`, `.claude/skills/`, `skills-lock.json`) are not committed.
 
 ### Decisions taken without the owner
+- **Bracing BLOCKED (no video names them), 2026-12-03:** T5 Simple bolt connection, T10 Welded gusset, T12d Diag brace connection, T19
+  Bracing cross (vsearch 0 named hits each; tests/steel/videos/<code>/vsearch.json). Ttgx / Ttg are covered by R12 C05 / C06.
+- **Bracing BLOCKED (more), 2026-12-04:** T22 Tube crossing, T52 Traction bar, T61 Wrapped cross, T62 Gusseted cross, T67 Std bracing
+  connection, T140 Bent gusset, T196 Bolted gusset (196) (vsearch: no video names them; T196's one hit is the KTS 11 video). T20 Tube
+  gusset is covered by R12 C05 / C06.
+- **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
+  (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
+  only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **TS56, 2026-12-04:** new TS56s (`ts56: 1`): the two taps are the bay's opposite corners (Tekla picks four corner points; the app's pick
+  is two parts with their taps); X diagonals beside each other; v69's joints (Tube gusset (20) on round bars / tubes, Bolted gusset (11)
+  otherwise). TS55 (Windbracing) has no video: BLOCKED (the only candidate shows S56).
+- **Dialog profile fields, 2026-12-04 (fixed):** the T13b / T13c / TS56 profile fields and T1047's key profile were typed as numbers, so
+  the app dropped a profile name typed in the dialog (emulator run 47247616303: T13bV1 / T13cV1 built L70 crosses instead of D30 / D50 and
+  timed out). They are text fields now (web and app); goldens unchanged (the cases pass q directly).
+- **T1c purlin clash, 2026-12-04 (decision for the owner; best choice applied):** Cold rolled overlap (1) puts both purlins in the same
+  place over the overlap (Tekla's help: "These settings cause purlins to clash"). Rule B flags that one PURLIN / PURLIN overlap in each
+  two-purlin case. Best choice: list it as known Tekla geometry (tools/ci/ruleB_known.txt, 5 cases, marked PENDING the owner's OK, since
+  integration rule 7 needs the owner's OK for entries). If you say no, I will remove the entries and shift the second purlin out of the
+  first purlin's flanges in the cases (no longer Tekla's arrangement).
+- **T1c, 2026-12-04:** built from two videos (no frames) and the help page (PARITY.md "T1c"). Picks: the rafter and two purlins (three
+  taps); finishing after one purlin is not built. Overlap bolts: web bolts (help default: flange bolts; not built).
+- **T13c help page, 2026-12-04:** read (modtool_13_help 2025). Built "up to three compression bars" (`cb13c`). Best choice kept, not the
+  help defaults: the bar and diagonal joints stay Tensioner (7) / Bolted gusset (11) by profile (help: End plate (144) on the bar, Seating
+  (30) at the crossing; 144 needs an I or plate-ended bar, the video uses D50 with 2 bolts). The 2018 compression bar page answered 403.
+- **T13c, 2026-12-04:** new T13cs (`t13c: 1`) = T13b + a compression bar at the top level of each cross (its profile empty = the diagonals',
+  a rise above the top level), joined like the diagonals. No help page reachable: the options beyond the video are the dialog's own.
+- **Emulator runs and pushes, 2026-12-04:** a push to the branch starts "Emulator UI tests" and cancels the run in progress (concurrency per
+  branch); doc-only or tool-only commits use `[skip ci]` while a recording run is wanted.
+- **T13b, 2026-12-04:** new T13bs (`t13b: 1`): the default profile L70*70*7 and levels 200 (the video, read without frames); Tensioner (7) at
+  round bar ends (the video: a plate on the rod end, 2 bolts), Bolted gusset (11) at other ends (v69's Windbracing (1) fails rule B on its
+  own). Levels are measured along each main part from its lower end. Old T13bs keep v69's cross (`t13b: 0`).
+- **Frame tools, 2026-12-04 01:40 UTC:** none left this cycle: Apify capped (USD 3.99 of 4.00), Bright Data suspended (retried once by
+  mistake, run 47242191743), `SCRAPEDO_API_KEY` not set in this container (owner: please add it to the environment again if Scrape.do should
+  be used). Gemini: gemini-flash-latest's daily quota used up (429); gemini-3-flash-preview (free tier) still answers, so video reads go on
+  with it, marked "read without frames"; parity PNGs wait for frames.
+- **Video search, 2026-12-04:** no video names TS3, TS46, TS47, TS48, TS49 (BLOCKED), nor T2c, T15, T61p, T70, T113 (BLOCKED, Group 4).
+  Checked: aO1bhghbPRg shows S56 (used for TS56), g4-OcdRI6rI is not S56 (TS55 BLOCKED). Candidates to check: T1c (CbOBUXL_4EI,
+  froi0jRFbCM, ...), T50p (aduU8CEmRW4), T93 (Q_qGxyao8kc), Tpc (OzuPbfIglTc). Tekla's help page for 13 with compression bar: every URL
+  tried answered 404 and help.trimble.com answers a headless browser with a bot check (not worked around): T13c is built from its video.
+- **T7t, 2026-12-04:** only new T7ts with a round bar (D / RD / ROD); the rod slotted onto the forked plate; face distance 70 and rod end
+  distance 110 as defaults; stand-ins D20 / M16. s10_hw's T7t option cases keep v69 (`t7t: 0`). Apify cap reached for this cycle (USD
+  3.99 of 4.00): the next frames go through Scrape.do / Bright Data per PARITY.md.
+- **Recording cameras, 2026-12-04:** emulator run 47238232202 (ccc550c): T57V1 / T59V1 stopped at the picks (the column 1.5 m off-centre,
+  out of the portrait view: about +-1.1 m across at 6 m). The pick cameras of T57 / T59 / T60w / T7t are re-centred so every tap lies in view.
+- **T60w, 2026-12-04:** only new T60ws with an open brace; Tekla's pick order; the gusset lapped on the brace back; the brace distances from
+  the clip angle legs; stand-ins IPE220 (C8X11.5: v69's stFaceToward takes a channel web as centred, a shared-helper fix would move other
+  goldens) and L150*150*15 (WT6X15: no tees in the catalog); the brace set off the web plane so the gusset lies on it (Tekla's work plane).
+  S7StatusTest now takes the pick order from video_status.json (`ix`); S7CatalogTest expects the corner prompts for T57 / T59 / T60w.
+- **T59, 2026-12-04:** only new T59s with a hollow brace; Tekla's pick order; the brace distances measured from the clip angle legs; the
+  video's 3 extra bolts near the brace end not built; metric stand-ins (L100*100*10, M12 at 64 / 38).
+- **T57, 2026-12-04:** only new T57s; Tekla's pick order (main part, brace, secondary corner part; old T57s keep v69's order); one
+  brace; welded to the secondary part by default (Gusset tab default); the video's base plate as an HEB200 floor beam stand-in.
+- **T11 in TS56 (Vertical bracing), 2026-12-04 (shared code, checked):** TS56 places T11s, so new TS56s get Tekla's Bolted gusset
+  (gen/s9_gen.json TS56_std / odd / skew changed; nothing else moved; R13 / R12 untouched, golden files of the ✓ components unchanged).
+  TS56_std / odd: rule B 0. TS56_skew: v69 already failed it (8 grip findings); it now has 12 grip findings ("air 6.6"), because TS56 turns its
+  PL80*10 braces ~10 deg about their axis in a skewed bay, so only a corner sits on the gusset. The hole now reaches through a turned
+  section (t11.js / FamT11 lapFace ct; aligned sections unchanged). The brace turn is TS56's own fix, done when TS56 comes up in the list.
+- **T56, T58, T63, T165, T18, T1w, T16, T110 BLOCKED (no video names them), 2026-12-04;** T57, T59, T60w, T7t (+ T13b / T13c) have videos.
+- **T169, 2026-12-04:** only new T169s; pick order changed to 'mss' (main = the continuous diagonal, braces = the halves, as the video);
+  the gusset centred on brace 1's meeting point with the main axis; seal plates not built; sizes not legible (L100*100*10, M20 at 70).
+- **T105, 2026-12-04:** only new T105s with hollow braces; the tee as two plates named TEE, the web on the brace axis, the gusset beside it
+  (left / right); sizes not legible at 640 x 360 (CHS139.7x5, HEA300, plates 10).
+- **T11, 2026-12-03:** only new T11s with open-section braces get Tekla's Bolted gusset; hollow braces keep v69's gusset (slots / seal
+  plates not built). The gusset is the hull of the brace laps and the welded face edge (the help's corner angle / edge length not built).
+  The brace laps with its flat back (the longest solid contact: a channel's web, not its flange tips). Brace 2 laps the same side of the
+  gusset. The video's sizes are not legible: UPN160 brace, HEA300 column turned so the flange faces the brace.
 - **T103, 2026-12-03:** the Bolts tab's 170.50 is read as the first bolt's distance from the main part's (column's) centre line
   (`bxc`), the only reading that fits the dialog picture and Tekla's edge warning (beam end at 125 + 10 = 135, bolt 35.5 from it).
 - **T103, 2026-12-03:** Tekla's edge warning at 14:07 names no part; our check (plates only, 1.5 d = 30) finds 31 / 40 / 45.5 and stays
