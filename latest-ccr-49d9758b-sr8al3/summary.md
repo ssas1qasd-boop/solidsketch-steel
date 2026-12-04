@@ -1,12 +1,12 @@
-# Emulator UI run 47242750403 (861ad90)
+# Emulator UI run 47244731994 (0b26c47)
 
 - data files on main: true
 - KVM: yes · runner cores: 4
 - unit tests incl. UI golden (gate before the APK): success
 - build APK + test APK: success
 - emulator tests step: cancelled
-- connectedDebugAndroidTest exit code: 0 (196 s)
-- job time until this step: 819 s = 13.7 min (billed: whole minutes, rounded up per job)
+- connectedDebugAndroidTest exit code: 0 (168 s)
+- job time until this step: 794 s = 13.2 min (billed: whole minutes, rounded up per job)
 
 Device:
 ```
@@ -60,9 +60,9 @@ emulator-5554 - 15 Tests 0/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 1/2 completed. (0 skipped) (0 failed)
 emulator-5554 - 15 Tests 2/2 completed. (0 skipped) (0 failed)
 Finished 2 tests on emulator-5554 - 15
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796347706481.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/emu-1796348510587.json
 
-BUILD SUCCESSFUL in 3m 15s
+BUILD SUCCESSFUL in 2m 48s
 133 actionable tasks: 6 executed, 127 up-to-date
 
 ```
