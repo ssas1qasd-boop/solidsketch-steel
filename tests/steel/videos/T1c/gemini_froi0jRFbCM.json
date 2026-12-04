@@ -1,0 +1,100 @@
+{
+ "url": "https://www.youtube.com/watch?v=froi0jRFbCM",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "component_title": "Cold rolled overlap (1)",
+  "selection": "1. Rafter flange (main part), 2. One or two purlins (secondary parts), 3. Middle mouse button to finish.",
+  "tabs": [
+   {
+    "tab": "Picture",
+    "fields": [
+     {
+      "field": "Distance from rafter center to purlin end",
+      "value": "5\"",
+      "t": "3:17"
+     }
+    ]
+   },
+   {
+    "tab": "Cleat",
+    "fields": [
+     {
+      "field": "Cleat Profile",
+      "value": "PLATE6*1/4",
+      "t": "4:30"
+     },
+     {
+      "field": "Height (h)",
+      "value": "6\"",
+      "t": "4:18"
+     },
+     {
+      "field": "Thickness (t)",
+      "value": "1/4\"",
+      "t": "4:21"
+     }
+    ]
+   },
+   {
+    "tab": "Stays",
+    "fields": [
+     {
+      "field": "Stay Profile",
+      "value": "L2X2X1/4",
+      "t": "5:57"
+     },
+     {
+      "field": "Stay side selection",
+      "value": "One side or both sides",
+      "t": "5:33"
+     }
+    ]
+   },
+   {
+    "tab": "Bolts",
+    "fields": [
+     {
+      "field": "Bolt diameter",
+      "value": "1/2",
+      "t": "7:40"
+     },
+     {
+      "field": "Top of rafter flange to first bolt",
+      "value": "1 1/2\"",
+      "t": "8:21"
+     },
+     {
+      "field": "Number of bolts",
+      "value": "2",
+      "t": "8:07"
+     },
+     {
+      "field": "Vertical distance between bolts",
+      "value": "3\"",
+      "t": "8:08"
+     },
+     {
+      "field": "Edge distance",
+      "value": "1 1/2\"",
+      "t": "8:31"
+     },
+     {
+      "field": "Horizontal distance between bolts",
+      "value": "3\"",
+      "t": "8:54"
+     }
+    ]
+   }
+  ],
+  "geometry": "The connection joins C-purlins to a rafter flange. A plate cleat (6\" height, 1/4\" thickness) is bolted to the purlin web and welded to the rafter flange. 1/2\" bolts are used in a 2x2 pattern. An optional angle stay (L2x2x1/4) acts as a flange brace between the rafter and the purlin.",
+  "final_state": "A bolted purlin-to-rafter connection using a plate cleat, featuring a 2x2 bolt pattern and an optional angle flange brace.",
+  "frames_to_check": [
+   "1:06",
+   "1:59",
+   "3:17",
+   "4:30",
+   "5:57",
+   "7:40"
+  ]
+ }
+}
