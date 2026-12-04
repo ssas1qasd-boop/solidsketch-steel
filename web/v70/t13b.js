@@ -30,7 +30,7 @@
             TKF('l313b', 'Level 3 (from the lower end; empty = level 2)', { dv: '' }), TKF('l413b', 'Level 4 (from the upper end)', { dv: 200 })]],
           ['Bracing offset', [TKF('of13b', 'Offset perpendicular to the bracing', { dv: 0 })]], offG('Not built', ['Bracing reference'])] },
         { name: 'Levels', groups: [offG('Not built', ['Direction', 'Calculation of levels'])] },
-        { name: 'Parts', groups: [['Windbracing', [TKF('prof', 'Windbracing profile', { dv: 'L70*70*7' }),
+        { name: 'Parts', groups: [['Windbracing', [TKF('prof', 'Windbracing profile', { type: 'text', dv: 'L70*70*7' }),
             TKF('tr13b', 'Windbracing translation', { type: 'sel', dv: 'fb', opts: [tkOpt('fb', 'First Forwards, second Backwards'), tkOpt('bf', 'First Backwards, second Forwards')] }),
             TKF('dw13b', 'Distance between windbracings', { dv: 10 }),
             TKF('sp13b', 'Splitting the diagonal bracing', { type: 'sel', dv: 'none', opts: [tkOpt('none', 'Bracing is not split'), tkOpt('first', 'First diagonal is split'), tkOpt('second', 'Second diagonal is split'), tkOpt('both', 'Both diagonals are split')] })]],
@@ -50,7 +50,7 @@
       Object.assign(ST_LBL, { t13c: 'Tensioner brace and compression bar (13) as Tekla (T13b plus a compression bar at the top of each cross)',
         cp13b: 'Compression bar profile (empty = the windbracing profile)', cz13b: 'Compression bar rise above the top level (along the main parts)', cb13c: 'Compression bars (top of each cross, or also the bottom of the lowest cross)' });
       if (TKD.T13b) { const T = { help: 'sys_tensioner_brace_compression_bar_13', tabs: TKD.T13b.tabs.slice() };
-        T.tabs.splice(3, 0, { name: 'Compression bar', groups: [['Compression bar', [TKF('cp13b', 'Compression bar profile (empty = windbracing)', { dv: '' }), TKF('cz13b', 'Rise above the top level', { dv: 0 }),
+        T.tabs.splice(3, 0, { name: 'Compression bar', groups: [['Compression bar', [TKF('cp13b', 'Compression bar profile (empty = windbracing)', { type: 'text', dv: '' }), TKF('cz13b', 'Rise above the top level', { dv: 0 }),
           TKF('cb13c', 'Create bars', { type: 'sel', dv: 'top', opts: [tkOpt('top', 'At the top of each cross'), tkOpt('all', 'Also at the bottom of the lowest cross (up to three)')] })]]] });
         TKD.T13c = T; }
     }

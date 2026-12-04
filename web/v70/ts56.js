@@ -17,7 +17,7 @@
     if (TKD.T144) {
       const T4 = TKD.T144.tabs, offG = (h, l) => [h, l.map(x => TKF('_' + x, x, { off: 'Not used by this component in SolidSketch' }))];
       TKD.TS56 = { help: 'sys_vertical_bracing_s56', tabs: [
-        { name: 'Parts', groups: [['Diagonals', [TKF('prof', 'Diagonal profile', { dv: '' })]]] },
+        { name: 'Parts', groups: [['Diagonals', [TKF('prof', 'Diagonal profile', { type: 'text', dv: '' })]]] },
         { name: 'Parameters', groups: [['Bracing', [TKF('ty56', 'Bracing type', { type: 'sel', dv: 'x', opts: [tkOpt('x', 'X'), tkOpt('single', 'Single diagonal')] }),
             TKF('of56', 'Offset from the frame plane', { dv: 0 }), TKF('dw56', 'Distance between the diagonals (X)', { dv: 10 }),
             TKF('tr56', 'Diagonal translation', { type: 'sel', dv: 'fb', opts: [tkOpt('fb', 'First Forwards, second Backwards'), tkOpt('bf', 'First Backwards, second Forwards')] }),

@@ -44,6 +44,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **TS56, 2026-12-04:** new TS56s (`ts56: 1`): the two taps are the bay's opposite corners (Tekla picks four corner points; the app's pick
   is two parts with their taps); X diagonals beside each other; v69's joints (Tube gusset (20) on round bars / tubes, Bolted gusset (11)
   otherwise). TS55 (Windbracing) has no video: BLOCKED (the only candidate shows S56).
+- **Dialog profile fields, 2026-12-04 (fixed):** the T13b / T13c / TS56 profile fields and T1047's key profile were typed as numbers, so
+  the app dropped a profile name typed in the dialog (emulator run 47247616303: T13bV1 / T13cV1 built L70 crosses instead of D30 / D50 and
+  timed out). They are text fields now (web and app); goldens unchanged (the cases pass q directly).
 - **T1c purlin clash, 2026-12-04 (decision for the owner; best choice applied):** Cold rolled overlap (1) puts both purlins in the same
   place over the overlap (Tekla's help: "These settings cause purlins to clash"). Rule B flags that one PURLIN / PURLIN overlap in each
   two-purlin case. Best choice: list it as known Tekla geometry (tools/ci/ruleB_known.txt, 5 cases, marked PENDING the owner's OK, since
