@@ -1,5 +1,43 @@
 # Handoff (session of 2026-11-28 / 29, third → next session)
 
+
+## STATE AT STOP (owner stop, 2026-12-04 ~02:55 UTC): read this first
+- **Branch:** `ccr-49d9758b-sr8al3` (worktree `/home/user/t6wt`, branch t6-local, pushed with `git push origin t6-local:ccr-49d9758b-sr8al3`).
+  PR #41 (draft) is **not merged**: emulator run 47253733353 on b4555cb was still running at the stop, and the full suite was stopped
+  part way through on 04b601e (build_v70 / data / s5_s6 / cases ok). Last full suite with a result: 9f38637 (TS56): only the parked
+  failures (t20g_r13_gable_vl_lead in ruleB_cases, the Ttg bolts in ruleB_r13_app), golden files changed 0, R13 ok.
+- **Last commits on the branch:** a28d2b5 (T13c Create bars up to three, help notes), 04b601e (T1c), b4555cb (dialog profile fields
+  as text, S7Catalog T1c picks, recordings list), then this HANDOFF commit.
+- **✓ (52):** T144 T142 T101 T29 T32 T34 T119 T50 T14 T2 T27 T1002 Tcap T146 T35 T32t T141 T143 T129 T184 T187 T147 T186 T103 T71
+  T1014 T1042 T1047 T30 T37 T41 T102 T106 T134 T6 T14j T33t T42 T77 T124 T125 T126 T137 T152 T176 T11 T105 T169 T40 T60 T39 T1068.
+- **In progress:**
+  - T57, T59, T60w, T7t: goldens, rule B, app = web done; recordings passed (emulator run 47247616303, artifacts screen-recording /
+    screenshots); left: parity PNGs (frames exist from Apify), docs ✓, deliveries.
+  - T13b, T13c, TS56: goldens, rule B 0, app = web, video status done (T13c now also "Create bars: up to three", help page only).
+    T13bV1 / T13cV1 recordings failed in run 47247616303 because the dialog's profile field was typed `num` (the app dropped "D30");
+    fixed in b4555cb (text fields, also T1047's key profile); run 47253733353 re-records T13b / T13c / TS56 / T1c. No frames yet for
+    parity PNGs (Gemini reads only).
+  - T1c Cold rolled overlap (1): built (web/v70/t1c.js, FamT1c.kt), 7 cases, app = web (7/7, negative test fails 7), old v69 goldens
+    q-only. Rule B: only the purlin / purlin clash Tekla's help documents, in ruleB_known.txt as **PENDING the owner's OK** (see
+    "T1c purlin clash" below). Recording T1cV1 in run 47253733353; no frames.
+- **BLOCKED (no video names them):** Group 1's 41 (list below); Bracing: T5, T10, T12d, T19, T22, T52, T61, T62, T67, T140, T196, T56,
+  T58, T63, T165, T18, T1w, T16, T110, TS3, TS46-TS49, TS55; Purlins and cold rolled: T2c, T15, T61p, T70, T113.
+- **Not built yet (options recorded per component in PARITY.md):** T1c: extending purlins shorter than the overlap, finishing the pick
+  after one purlin (v69's `minParts` is declared on Tcl but used nowhere: wire it in the web Done button and SteelMode.catDone for Tcl /
+  T1c), the cleat bolted to the rafter, angle cleats, stiffeners, vertical orientation, the stays, overlap flange bolts, gable-end holes,
+  slotted holes. T13b / T13c: the crossing joint (Seating (30)), connected crosses, the help's joint defaults (End plate (144) on the bar),
+  level 1 empty = no top bracing, calculation of levels. TS56: K and V types, the Bolts tab. T7t: tensioner, extra tensioners, end plate.
+- **Frame tools:** Bright Data **suspended** (customer_suspended; do not retry until the owner says so); Apify at **USD 3.99 of 4.00**
+  this month (capped); Scrape.do: `SCRAPEDO_API_KEY` is not set in this container; Gemini (`tools/video/gemini_video.py`, takes a prompt
+  FILE, model gemini-3-flash-preview) works on the free tier but hits a per-minute 429 when two reads run at once: run them one at a
+  time. `tools/video/frames_request.json` still holds the T13b request: reset it to the T176 line before any merge.
+- **Exact next step:** (1) check emulator run 47253733353 (T13b / T13c / TS56 / T1c recordings); (2) run `bash tools/ci/full_suite.sh`
+  on the branch head (expect only the parked failures; T1c's 5 known-geometry lines pass only while they stay in ruleB_known.txt);
+  (3) owner: OK or no on the T1c purlin clash entries; (4) next component in catalog order: **Tsag** (Sag rod at purlin): Gemini read of
+  QCIsWHVD5pQ is saved (tests/steel/videos/Tsag/: Windbracing (1) between two purlins, D12 rod, 14 holes, nut + washer each side, 75 past
+  the webs); read EwcqFB-ZaDQ and qIAd57jUaQk one at a time, then build; then Tcl (candidates eWkkCVSSxV4, OzuPbfIglTc in
+  tests/steel/videos/Tcl/vsearch.json), T80b, T50p (aduU8CEmRW4), T93 (Q_qGxyao8kc), Tpc (OzuPbfIglTc); then Stiffeners and gussets.
+
 **CHECK FIRST:** `reference/solidsketch_v69.html` (20,495,043 bytes, the owner's DEV copy, git-ignored, never committed: the owner sends it as
 a file when it is missing), the Android SDK / NDK (`/opt/android-sdk`: platform 35, build-tools 35.0.0, NDK 30.0.16248370, CMake 4.1.2),
 `local.properties` (`sdk.dir=/opt/android-sdk`) and `/home/user/m2local/robolectric-deps` (android-all-instrumented-14-robolectric-10818077-i7.jar
