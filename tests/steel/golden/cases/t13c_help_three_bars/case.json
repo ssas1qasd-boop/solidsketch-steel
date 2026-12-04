@@ -1,0 +1,58 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Help page only, not in the video: two crosses of D20 (levels 2 / 3 at 4300 / 4700) and three compression bars (Create bars: also at the bottom of the lowest cross).",
+ "gen": [
+  "T13c",
+  [
+   0,
+   1
+  ],
+  {
+   "cb13c": "all",
+   "l213b": 4300,
+   "l313b": 4700,
+   "nc13b": 2,
+   "prof": "D20",
+   "t13c": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     9000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     9000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "t13c_help_three_bars",
+ "pageErrors": []
+}

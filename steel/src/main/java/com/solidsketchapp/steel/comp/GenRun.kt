@@ -159,8 +159,10 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
                     r.first?.let { conns += gk to listOf(lowM, "$ref$it"); connQ[conns.size - 1] = cqx }; r.second?.let { conns += gk to listOf(highM, "$ref$it"); connQ[conns.size - 1] = cqx } }
                 if (k == "T13c") {   // v70 T13c: the compression bar at the top level of the cross (+ its rise), in the plane (+ the bracing offset)
                     val cz = num("cz13b", 0.0); val cp = qs("cp13b", prof); if (data.profiles.lookup(cp) == null) return "Unknown profile $cp"
-                    val o = n * o0; val bar = mem("BRACING", cp, at(a0, a1, La, LA[i].second + cz) + o, at(b0, b1, Lb, LB[i].second + cz) + o)
-                    if (bar != null && Js.num(q["jn13b"]) == 1.0) { val g = jk(cp); conns += g to listOf(A, "$ref$bar"); connQ[conns.size - 1] = jq(g); conns += g to listOf(B, "$ref$bar"); connQ[conns.size - 1] = jq(g) }
+                    val o = n * o0; val zs = mutableListOf(LA[i].second + cz to LB[i].second + cz)
+                    if (i == 0 && qs("cb13c", "top") == "all") zs += (LA[0].first - cz) to (LB[0].first - cz)   // help page: up to three bars
+                    for ((za, zb) in zs) { val bar = mem("BRACING", cp, at(a0, a1, La, za) + o, at(b0, b1, Lb, zb) + o)
+                        if (bar != null && Js.num(q["jn13b"]) == 1.0) { val g = jk(cp); conns += g to listOf(A, "$ref$bar"); connQ[conns.size - 1] = jq(g); conns += g to listOf(B, "$ref$bar"); connQ[conns.size - 1] = jq(g) } }
                 }
             }
         } else when (kind) {

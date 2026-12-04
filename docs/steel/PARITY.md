@@ -796,7 +796,7 @@ goldens, the report). Never sit idle waiting for CI.
 - **Not built (recorded):** the K and V types, the Bolts tab (the joints' own bolts are used), picking four corner points (two taps).
 - **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
 
-## T13c · Tensioner brace and compression bar (13): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
+## T13c · Tensioner brace and compression bar (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
 - **Video:** `NQmfdzY8RMU` (Tritio Darma, 17:09), **read without frames** (one Gemini read, gemini-3-flash-preview; VIDEO_1.txt): the diagonals
   pass beside each other, a gusset welded to each column with the diagonal and the compression bar bolted to it (2 bolts each), the final
   model one cross of D50 with a D50 compression bar at the top level. Tekla's help page: 404 on every URL tried, and help.trimble.com answers
@@ -813,6 +813,13 @@ goldens, the report). Never sit idle waiting for CI.
 - **Recording:** T13cV1RecordingTest (bay 1: the video case through the dialog; the parity option, the bar 300 above the top level, on bay 2).
 - **Not built (recorded):** as T13b; a horizontal angle bar with Bolted gusset (11) misses its bolt holes for small angles (L60: v70 T11's
   gauges on a horizontal leg), so the cases use L70 / round bars.
+- **Help page (read later, 2026-12-04):** modtool_13_help 2025 (tests/steel/videos/T13c/help_13_2025.txt, via support.tekla.com, which
+  redirects to help.trimble.com). Added from it: **Create bars, up to three** (`cb13c: 'all'`: also a bar at the bottom of the lowest cross,
+  the rise taken downwards); case t13c_help_three_bars (two crosses, three bars): rule B 0, no two bodies intersect, app = web (T13c 9/9;
+  a 1 mm move of the bottom bar in the app fails it). Kept against the help page (HANDOFF): the joints (help defaults: Bolted gusset (11)
+  for the bracing, Seating (30) at the crossing, End plate (144) for the bar; ours: Tensioner (7) on round bars, Bolted gusset (11)
+  otherwise, the video's choice, End plate (144) does not fit a rod or angle bar); level 1 empty = no top bracing (ours: level 1 is a
+  distance and needs a value).
 - **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
 
 ## T13b · Tensioner brace (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)

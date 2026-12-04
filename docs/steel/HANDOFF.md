@@ -44,6 +44,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **TS56, 2026-12-04:** new TS56s (`ts56: 1`): the two taps are the bay's opposite corners (Tekla picks four corner points; the app's pick
   is two parts with their taps); X diagonals beside each other; v69's joints (Tube gusset (20) on round bars / tubes, Bolted gusset (11)
   otherwise). TS55 (Windbracing) has no video: BLOCKED (the only candidate shows S56).
+- **T13c help page, 2026-12-04:** read (modtool_13_help 2025). Built "up to three compression bars" (`cb13c`). Best choice kept, not the
+  help defaults: the bar and diagonal joints stay Tensioner (7) / Bolted gusset (11) by profile (help: End plate (144) on the bar, Seating
+  (30) at the crossing; 144 needs an I or plate-ended bar, the video uses D50 with 2 bolts). The 2018 compression bar page answered 403.
 - **T13c, 2026-12-04:** new T13cs (`t13c: 1`) = T13b + a compression bar at the top level of each cross (its profile empty = the diagonals',
   a rise above the top level), joined like the diagonals. No help page reachable: the options beyond the video are the dialog's own.
 - **Emulator runs and pushes, 2026-12-04:** a push to the branch starts "Emulator UI tests" and cancels the run in progress (concurrency per

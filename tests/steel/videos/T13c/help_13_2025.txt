@@ -1,0 +1,21 @@
+Tensioner brace and compression bar (13), Tekla Structures 2025 help (modtool_13_help; support.tekla.com 301 -> help.trimble.com),
+read by the web-fetch agent 2026-12-04. Paraphrased notes (option names and defaults as the page gives them).
+
+Creates one or two bracing crosses between two columns or beams; compression bars optional; connections main part - bracing, main part -
+compression bar, and in the bracing crosses (component level 0, connections level 1). Illustrated: two crosses with three compression bars;
+one cross; tapered main parts (mast) with two crosses.
+Picks: the first main part, the second main part (created on the second pick).
+Picture tab: level 1 top of the upper bracing (empty: the top bracing is not created), level 2 bottom of the upper bracing (empty: same),
+level 3 top of the lower bracing, level 4 bottom of the lower bracing; bracing reference per main part (horizontal / vertical); bracing
+offset perpendicular to the bracing (example IPE200 / IPE300 at Middle: 50); bracing direction (direction, start point, end point);
+calculation of levels for non-parallel main parts (seven options).
+Parts tab: windbracing profile; position in plane, rotation, translation (first Forwards, second Backwards typical); splitting the
+diagonals (none: possible Seating (30); first or second split: possible Bolted gusset (11); both: possible Central gusset (169));
+connecting the bracing crosses (gusset joining two crosses: Bolted gusset (11)); distance between windbracings; shorten windbracings (UDA);
+Pos_No / Material / Name / Class / Finish.
+Compression bar tab: bar thickness / width / height; Create bar: up to three compression bars; Y / X offsets from the Picture-tab level;
+position in plane, rotation, position in depth; part attributes.
+Joints tab: Creation of joints No / Yes; Connect to (main parts or compression bars); connection number, connect diagonals with joint
+number, userjoint application number, joint direction. Defaults: bracing Bolted gusset (11); diagonal cross Seating (30); compression bar
+End plate (144). Configuration file per joint; Tensioner position (when Tensioner (7) is used).
+Joints dir tab: up directions of the main part - diagonal and main part - compression bar connections. UDA tab.

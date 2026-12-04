@@ -46,11 +46,12 @@
     // page for it is not reachable): T13b plus a compression bar at the top level of each cross, between the main parts, joined to both as the
     // diagonals are. New components only ('t13c: 1'); older T13cs keep v69's cross.
     if (CONN.T13c) {
-      Object.assign(CONN.T13c.def, CONN.T13b.def, { kind: 'rodcross', t13b: 0, t13c: 1, cp13b: '', cz13b: 0 });
+      Object.assign(CONN.T13c.def, CONN.T13b.def, { kind: 'rodcross', t13b: 0, t13c: 1, cp13b: '', cz13b: 0, cb13c: 'top' });
       Object.assign(ST_LBL, { t13c: 'Tensioner brace and compression bar (13) as Tekla (T13b plus a compression bar at the top of each cross)',
-        cp13b: 'Compression bar profile (empty = the windbracing profile)', cz13b: 'Compression bar rise above the top level (along the main parts)' });
+        cp13b: 'Compression bar profile (empty = the windbracing profile)', cz13b: 'Compression bar rise above the top level (along the main parts)', cb13c: 'Compression bars (top of each cross, or also the bottom of the lowest cross)' });
       if (TKD.T13b) { const T = { help: 'sys_tensioner_brace_compression_bar_13', tabs: TKD.T13b.tabs.slice() };
-        T.tabs.splice(3, 0, { name: 'Compression bar', groups: [['Compression bar', [TKF('cp13b', 'Compression bar profile (empty = windbracing)', { dv: '' }), TKF('cz13b', 'Rise above the top level', { dv: 0 })]]] });
+        T.tabs.splice(3, 0, { name: 'Compression bar', groups: [['Compression bar', [TKF('cp13b', 'Compression bar profile (empty = windbracing)', { dv: '' }), TKF('cz13b', 'Rise above the top level', { dv: 0 }),
+          TKF('cb13c', 'Create bars', { type: 'sel', dv: 'top', opts: [tkOpt('top', 'At the top of each cross'), tkOpt('all', 'Also at the bottom of the lowest cross (up to three)')] })]]] });
         TKD.T13c = T; }
     }
     const gen13 = stGenRun;
@@ -95,8 +96,10 @@
         }
         if (k === 'T13c') {   // the compression bar: at the top level of the cross (+ its rise along the main parts), in the plane (+ the bracing offset)
           const cz = num(q.cz13b, 0), cp = q.cp13b || prof; if (!stProf(cp)) { toast(`Unknown profile ${cp}`); return; }
-          const o = n.clone().multiplyScalar(o0), bar = mem(at(a0, a1, La, LA[i][1] + cz).add(o), at(b0, b1, Lb, LB[i][1] + cz).add(o), cp);
-          if (bar && +q.jn13b === 1) { const g = jk(cp); conns.push([g, [A.id, bar.id], jq(g)], [g, [B.id, bar.id], jq(g)]); }
+          const o = n.clone().multiplyScalar(o0), zs = [[LA[i][1] + cz, LB[i][1] + cz]];
+          if (i === 0 && q.cb13c === 'all') zs.push([LA[0][0] - cz, LB[0][0] - cz]);   // help page: up to three bars (the bottom one below the lowest cross)
+          for (const [za, zb] of zs) { const bar = mem(at(a0, a1, La, za).add(o), at(b0, b1, Lb, zb).add(o), cp);
+            if (bar && +q.jn13b === 1) { const g = jk(cp); conns.push([g, [A.id, bar.id], jq(g)], [g, [B.id, bar.id], jq(g)]); } }
         }
       }
       if (!made.length) return;
