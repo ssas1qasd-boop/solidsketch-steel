@@ -778,32 +778,39 @@ goldens, the report). Never sit idle waiting for CI.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
 ## T13b · Tensioner brace (13): one video + Tekla's help page (main session, 2026-12-04; Bracing, GEN)
-- **Video:** `IvpRSlrMMfU` (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21). **Not read yet:** Apify is
-  capped for this cycle, Bright Data is suspended (frames.yml run 47242191743 retried once by mistake: "Account is suspended"), the
-  Scrape.do key is not set in this container and Gemini's daily quota was used up (429) at 01:40 UTC. The video case (t13b_v1) waits for a
-  Gemini read after the 08:00 UTC reset. Help: Tensioner brace (13) 2025 (tests/steel/videos/T13b/help_13_2025.txt): "creates one or two
-  bracing crosses between two columns or beams. It is also possible to add connections between columns or beams and the bracing crosses";
-  picks: the first main part, the second main part.
+- **Video:** `IvpRSlrMMfU` (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21), **read without frames**: two
+  Gemini reads (gemini-3-flash-preview, free tier; gemini-flash-latest's daily quota was used up) in tests/steel/videos/T13b/. No frame tool
+  is left this cycle: Apify capped (USD 3.99 of 4.00), Bright Data suspended (frames.yml run 47242191743 retried once by mistake: "Account is
+  suspended"), `SCRAPEDO_API_KEY` not set in this container. Both reads: the default profile L70*70*7, levels 200, RD20 / RD30 rods later,
+  a gusset welded to the column and a plate on the rod end with 2 bolts. Help: Tensioner brace (13) 2025 (help_13_2025.txt): "creates one or
+  two bracing crosses between two columns or beams [...] connections between columns or beams and the bracing crosses"; picks: the first
+  main part, the second main part.
 - **Built** (`web/v70/t13b.js` wrapping stGenRun, app `GenRun.kt` T13b branch): v69's rodcross (one cross of two rods in the plane of the
   column axes, 300 from the column ends, the rods through each other, T1w at every end) kept for old T13bs (`t13b: 0`) and for T13c / TS3.
   v70 (`t13b: 1`): one or two crosses (Picture tab: levels 1-4, measured along each main part from its lower end, level 4 from the upper
-  end; level 2 empty = halfway, level 3 empty = level 2), the bracing offset perpendicular to the bracing; Parts tab: the windbracing
-  profile, the translation (first Forwards / second Backwards or reversed: each rod (d + gap) / 2 off the plane, so the rods pass beside
+  end; level 2 empty = halfway, level 3 empty = level 2), the bracing offset perpendicular to the bracing; Parts tab: the profile (default
+  L70*70*7), the translation (first Forwards / second Backwards or reversed: each diagonal (d + gap) / 2 off the plane, so they pass beside
   each other with the clear gap = distance between windbracings), the splitting of the diagonals at their crossing (none / first / second /
-  both); Joints tab: creation of joints (yes / no), Tensioner (7) (`web/v70/t7t.js`) at every rod end.
-- **Cases:** t13b_std_d20, t13b_odd_heb240_d24 (D24, gap 12, levels 400 / 350), t13b_skewed_cols (columns of different heights, 1500 off
-  the line); help page only, not in the video: t13b_help_two_crosses, t13b_help_split_both (four rods, translation reversed),
-  t13b_help_no_joints_offset (no joints, offset 60, the first diagonal split). Rule B 0 on all, app = web (S9GenTest, gen/t13b.json; a 1 mm
-  move of the rods in the app fails all 6). New GEN harness: `gen: [key, [member indexes], q]` cases run by c09_cases.js (rule B),
-  run_cases.js and gen_cases.js (an array file is read as GEN cases; the suite's gen step also writes gen/t13b.json).
-- **Goldens changed:** gen/s9_gen.json T13b_std / _odd / _skew now say `t13b: 0` (v69's cross, bodies unchanged).
-- **Decisions (owner may change, HANDOFF):** (1) Tensioner (7) at the rod ends: v69's Windbracing (1) fails rule B on its own (its bearing
-  plate inside the column flange, also in v69's cross) and Bolted gusset (11) makes a bare gusset with no bolts on a round bar; Tekla's
-  default per the help page is Bolted gusset (11); (2) levels from the lower end of each main part; (3) the rod ends on the main part axes.
-- **Not built (recorded):** the connection in the bracing cross (Seating (30) / Bolted gusset (11) / Central gusset (169) on split diagonals),
-  connected crosses, the Levels tab (non-parallel main parts), the windbracing rotation, Shorten windbracings (a drawing UDA), Tensioner
-  position (the turnbuckle of Tensioner (7) is not built), Joints dir, the Analysis tab.
-- **Status:** in progress (help-page cases done; the video case, emulator recording and parity PNG wait for the video read).
+  both); Joints tab: creation of joints (yes / no); Tensioner (7) (`web/v70/t7t.js`) at round bar ends (bolts per joint), Bolted gusset
+  (11) (`web/v70/t11.js`) at other profiles' ends.
+- **Cases:** t13b_std_l70 (defaults), t13b_odd_heb240_d24 (D24, gap 12, levels 400 / 350), t13b_skewed_cols (D20, columns of different
+  heights, 1500 off the line), t13b_v1 (D30, 2 bolts; video status: all 4 Tensioner (7) green); help page only, not in the video:
+  t13b_help_two_crosses, t13b_help_split_both (four rods, translation reversed), t13b_help_no_joints_offset (no joints, offset 60, the first
+  diagonal split). Rule B 0 on all, app = web (S9GenTest, gen/t13b.json; a 1 mm move of the diagonals in the app fails all 7). New GEN
+  harness: `gen: [key, [member indexes], q]` cases run by c09_cases.js (rule B), run_cases.js, gen_cases.js (an array file is read as GEN
+  cases; the suite's gen step also writes gen/t13b.json) and video_status.js (every added component must be green).
+- **Goldens changed:** gen/s9_gen.json T13b_std / _odd / _skew now say `t13b: 0, prof: ''` (v69's D20 cross, bodies unchanged).
+- **Recording:** T13bV1RecordingTest (bay 1: the video case through the dialog; a generator keeps no component to Modify, so the parity
+  option, two crosses, is applied to bay 2).
+- **Decisions (owner may change, HANDOFF):** (1) Tensioner (7) at round bar ends (the video: a plate on the rod end, 2 bolts; v69's
+  Windbracing (1) fails rule B on its own: its bearing plate inside the column flange; Bolted gusset (11) makes no bolts on a round bar);
+  (2) levels from the lower end of each main part; (3) the diagonal ends on the main part axes.
+- **Not built (recorded):** the connection in the bracing cross (Seating (30) / Bolted gusset (11) / Central gusset (169) on split
+  diagonals), connected crosses (two crosses meeting at one level with angle diagonals clash at the shared level: keep levels 2 / 3 apart),
+  the Levels tab (non-parallel main parts), the windbracing rotation, Shorten windbracings (a drawing UDA), Tensioner position (the
+  turnbuckle of Tensioner (7) is not built), Joints dir, the Analysis tab.
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame (none can be taken this cycle),
+  the recording runs on the emulator.
 
 ## T7t · Tensioner (7): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Video:** `En0dtRVaPmE` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7", 12:36): a rod brace into a column flange; the

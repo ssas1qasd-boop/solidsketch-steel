@@ -1,7 +1,7 @@
 {
  "connResult": [],
  "conns": [],
- "description": "Two HEA300 columns of different heights, the second 1500 off the line (6000 / 7500 high): levels measured along each column.",
+ "description": "Two HEA300 columns of different heights, the second 1500 off the line (6000 / 7500 high): D20 rods, levels measured along each column.",
  "gen": [
   "T13b",
   [
@@ -9,6 +9,7 @@
    1
   ],
   {
+   "prof": "D20",
    "t13b": 1
   }
  ],

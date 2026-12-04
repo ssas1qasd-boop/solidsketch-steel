@@ -1,0 +1,612 @@
+{
+ "component": "Tpc",
+ "names": [
+  "Purlin cleat"
+ ],
+ "queries": [
+  "tekla purlin cleat connection"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla purlin cleat connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla purlin cleat connection",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla purlin cleat connection",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla purlin cleat connection",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "2x_E-WpMf-U",
+   "url": "https://www.youtube.com/watch?v=2x_E-WpMf-U",
+   "title": "MiTek Concealed Purlin Cleat™ | Hidden Bracket for Strong, Wind-Resistant Connections",
+   "by": "Mitek Australia Ltd.",
+   "len": "2:28",
+   "desc": "Achieve clean, secure, and wind-resistant connections with the MiTek Concealed Purlin Cleat™, an economical hidden bracket ...",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "s0pFrevg32A",
+   "url": "https://www.youtube.com/watch?v=s0pFrevg32A",
+   "title": "Roof purlin cleat connections detailing",
+   "by": "Maurice Dimba",
+   "len": "5:46",
+   "desc": "Roof purlin cleat connections detailing.",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "OzuPbfIglTc",
+   "url": "https://www.youtube.com/watch?v=OzuPbfIglTc",
+   "title": "INSTALL PURLIN CLEAT WITH TEKLA.. #purlincleat #purlin #cleat #tekla",
+   "by": "AYE MYAT MON Gallery ",
+   "len": "1:06",
+   "desc": "THANK YOU FOR YOUR WATCHING MY VIDEO... HAVE A NICE DAY.",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "O2EWaq8qU0g",
+   "url": "https://www.youtube.com/watch?v=O2EWaq8qU0g",
+   "title": "How to connect Purlin and Rafter in Tekla Structures",
+   "by": "Aik Sketches",
+   "len": "19:33",
+   "desc": "This videos shows how to use Tekla Structures software in the Design of Structures for both Beginners and Advanced Users.",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "PnkRbFTyPMg",
+   "url": "https://www.youtube.com/watch?v=PnkRbFTyPMg",
+   "title": "Tekla Structures Course For Beginners   53 Purlin Connection",
+   "by": "sikhry",
+   "len": "16:07",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "F0T5aZgibP8",
+   "url": "https://www.youtube.com/watch?v=F0T5aZgibP8",
+   "title": "Tekla structure - purlin connection plate with stiffener",
+   "by": "Engineer pshtewan",
+   "len": "14:24",
+   "desc": "Step by step tutorial my courses : https://t.me/+oh7BUIAijkgyOWVi My patreon page down load files there ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "2x_E-WpMf-U",
+   "url": "https://www.youtube.com/watch?v=2x_E-WpMf-U",
+   "title": "MiTek Concealed Purlin Cleat™ | Hidden Bracket for Strong, Wind-Resistant Connections",
+   "by": "Mitek Australia Ltd.",
+   "len": "2:28",
+   "desc": "Achieve clean, secure, and wind-resistant connections with the MiTek Concealed Purlin Cleat™, an economical hidden bracket ...",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "anvu3jqT0TQ",
+   "url": "https://www.youtube.com/watch?v=anvu3jqT0TQ",
+   "title": "TEKLA STRUCTURES CREATE Z PURLIN AND CONNECTION WITH RAFTER",
+   "by": "Tekla Learning House",
+   "len": "16:07",
+   "desc": "It is the best design, analysis and drafting software. Every famous and intelligent steel designer like this software in the world.",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "s0pFrevg32A",
+   "url": "https://www.youtube.com/watch?v=s0pFrevg32A",
+   "title": "Roof purlin cleat connections detailing",
+   "by": "Maurice Dimba",
+   "len": "5:46",
+   "desc": "Roof purlin cleat connections detailing.",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "GktbsuuQs9k",
+   "url": "https://www.youtube.com/watch?v=GktbsuuQs9k",
+   "title": "how to create Z purlin with connection in Tekla",
+   "by": "Gani sk",
+   "len": "22:19",
+   "desc": "For more videos go to my channel, click on the following link https://www.youtube.com/ganisk how to create Z purlin with ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "dY9oDhp7j1k",
+   "url": "https://www.youtube.com/watch?v=dY9oDhp7j1k",
+   "title": "Tekla Structures Tutorial PURLIN CONNECTION",
+   "by": "I'm Bangladeshi",
+   "len": "6:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "XvoetA3_x-k",
+   "url": "https://www.youtube.com/watch?v=XvoetA3_x-k",
+   "title": "Tekla Structure | How to Create Shear Custom Connection in Tekla",
+   "by": "Tekla Learning House",
+   "len": "9:00",
+   "desc": "... to joist Connection in tekla Structure Main to sub beam Connection in tekla Structure Tekla Shear Connection Cleat Connection ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aduU8CEmRW4",
+   "url": "https://www.youtube.com/watch?v=aduU8CEmRW4",
+   "title": "Purlin Generation (50) Component makes adding Purlins and Girts a breeze",
+   "by": "Tekcon Services - Maximize your Tekla investment",
+   "len": "0:42",
+   "desc": "The Purlin Generation (50) Component makes it really easy to add Purlins and Girts to your building and they are fully connected ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "8oVbm4UtMf0",
+   "url": "https://www.youtube.com/watch?v=8oVbm4UtMf0",
+   "title": "Z Profile Galvanized Section Roof Purlin Connection Detail",
+   "by": "structuraldetails store",
+   "len": "0:29",
+   "desc": "https://structuraldetails.com/products/z-profile-galvanized-section-roof-purlin-connection-detail Looking for a CAD detailed ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "eWkkCVSSxV4",
+   "url": "https://www.youtube.com/watch?v=eWkkCVSSxV4",
+   "title": "Modeling Purlin and Cleat Conection (Tekla Part 11)",
+   "by": "Dizar Smart",
+   "len": "18:07",
+   "desc": "in this tutorial contains about how to create Purlin modeling and cleat connections in modif become component of custom ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "OzuPbfIglTc",
+   "url": "https://www.youtube.com/watch?v=OzuPbfIglTc",
+   "title": "INSTALL PURLIN CLEAT WITH TEKLA.. #purlincleat #purlin #cleat #tekla",
+   "by": "AYE MYAT MON Gallery ",
+   "len": "1:06",
+   "desc": "THANK YOU FOR YOUR WATCHING MY VIDEO... HAVE A NICE DAY.",
+   "names_component": true,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "AkSSBF9a7As",
+   "url": "https://www.youtube.com/watch?v=AkSSBF9a7As",
+   "title": "Tekla Structures Tutorial 57 | How to Create Purlin Connection in Tekla Structures",
+   "by": "Gani sk",
+   "len": "11:11",
+   "desc": "For more Tekla structures Tutorials go to my channel: https://www.youtube.com/ganisk Tekla Structures Tutorial 57 | How to Create ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Q0GrETjrnVs",
+   "url": "https://www.youtube.com/watch?v=Q0GrETjrnVs",
+   "title": "TEKLA STRUCTURE CC BOLT OF PURLIN",
+   "by": "Nguyễn Viết Bến",
+   "len": "1:59",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "sqjaRzBg5i8",
+   "url": "https://www.youtube.com/watch?v=sqjaRzBg5i8",
+   "title": "TEKLA STRUCTURE AUTOMATIC PURLINS AND IT CONNECTION DESIGN",
+   "by": "Soft-Reason Academy",
+   "len": "4:41",
+   "desc": "TKLA STRUCTURE AUTOMATIC PURLINS AND IT CONNECTION DESIGN Structurally detailed all types of staircases To ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "Kqxj3bTUT9Q",
+   "url": "https://www.youtube.com/watch?v=Kqxj3bTUT9Q",
+   "title": "TEKLA PURLIN CONNECTION NO 74",
+   "by": "Mariam Ahmad",
+   "len": "2:00",
+   "desc": "TEKLA #Purlin #Connection.",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "MYq5aC7giHw",
+   "url": "https://www.youtube.com/watch?v=MYq5aC7giHw",
+   "title": "How to create Beam to Beam #steel Connection in #tekla Structure Two side clip angle #civil #shorts",
+   "by": "Civil Cube",
+   "len": "1:15",
+   "desc": "How to create two side clip angle connection in Tekla structure | Tekla tutorials for beginners | Tekla steel modelling and detailing ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "WfgBbfElUzU",
+   "url": "https://www.youtube.com/watch?v=WfgBbfElUzU",
+   "title": "Steel building detailing by tekla | A-Z | Part 5 | Purlin setting",
+   "by": "Engr Maidul",
+   "len": "19:58",
+   "desc": "... structures,2020 tutorial,tekla structures 2021,tekla 21.1,tekla training in hindi,tekla training bangla,tekla connection,tekla purlin ...",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "PXGi5kGm5yo",
+   "url": "https://www.youtube.com/watch?v=PXGi5kGm5yo",
+   "title": "TEKLA STRUCTURE EPISODE 9 PURLIN CONNECTION",
+   "by": "MD. NAZMUL HASAN",
+   "len": "42:09",
+   "desc": "HOW TO MAKE PURLIN CONNECTION IN TEKLA?",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Sc411d7N5",
+   "url": "https://www.bilibili.com/video/BV1Sc411d7N5",
+   "title": "[FINRG031] FINRG Recordings – FINRG Hakkapeliitta - Volume 1 (2007)",
+   "by": "绯想梦月乡",
+   "len": "69:22",
+   "desc": "https://www.youtube.com/playlist?list=OLAK5uy_kxUjzg0JOeKsD09-uOXzZ-_uKCd4jEznU\nFINRG Hakkapeliitta - Volume 1 (CD,Complication)\r\nCatalog Number: FINRG031\r\nRelease date: Dec 24, 2007\r\nPublisher: FINRG Recordings\r\nFINRG,FREEFORM",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1fm4y1Q7ou",
+   "url": "https://www.bilibili.com/video/BV1fm4y1Q7ou",
+   "title": "tekla插件_j11创建坡口",
+   "by": "张志远钢结构技术服务",
+   "len": "2:14",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UA411L71T",
+   "url": "https://www.bilibili.com/video/BV1UA411L71T",
+   "title": "Tayla Parx - Residue (Official Lyric Video)",
+   "by": "优美城市",
+   "len": "2:27",
+   "desc": "油管",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV15y4y1t75d",
+   "url": "https://www.bilibili.com/video/BV15y4y1t75d",
+   "title": "Tekla Grasshopper Connection Application",
+   "by": "Softy9035693",
+   "len": "3:26",
+   "desc": "https://www.youtube.com/c/Pulari/videos\n搬运一些国外大神录播的关于钢结构详图软件tekla与犀牛参数化交互软件grasshopper的演示视频！",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ff4y1f7Vw",
+   "url": "https://www.bilibili.com/video/BV1Ff4y1f7Vw",
+   "title": "中国制作人RENOLD联手瑞典歌手Scarlett新作《Tinkerbell》",
+   "by": "今天你EMO了玛",
+   "len": "2:52",
+   "desc": "www.google.com",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1qh4y1b7TD",
+   "url": "https://www.bilibili.com/video/BV1qh4y1b7TD",
+   "title": "Tekla Structures 2019i Lofted Plate",
+   "by": "Big_Dipper2",
+   "len": "6:48",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1kK4y1V7LP",
+   "url": "https://www.bilibili.com/video/BV1kK4y1V7LP",
+   "title": "PEMA Automated Fabrication and Welding -TEKLA Integration",
+   "by": "miaoqq123",
+   "len": "2:4",
+   "desc": "油管搬运，方便参看",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1LJ411y7gd",
+   "url": "https://www.bilibili.com/video/BV1LJ411y7gd",
+   "title": "【平展和晶体上同调】Etale and crystalline companions - Kiran Kedlaya",
+   "by": "羽山籍真",
+   "len": "65:55",
+   "desc": "www.youtube.com",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ji421S7xt",
+   "url": "https://www.bilibili.com/video/BV1Ji421S7xt",
+   "title": "Paul Novak - entwining (2021) for clarinet, violin, cello and piano (w/ score)",
+   "by": "液体_",
+   "len": "8:30",
+   "desc": "https://m.youtube.com/watch?v=Q8-Hv4ZrlHY",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oV411i72W",
+   "url": "https://www.bilibili.com/video/BV1oV411i72W",
+   "title": "TeklaGH-钢结构Tekla图纸视图自动对齐工具",
+   "by": "钢构之芯",
+   "len": "0:55",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Cs411t7NF",
+   "url": "https://www.bilibili.com/video/BV1Cs411t7NF",
+   "title": "Kaleidoscope - Courtney Act MV [百合]",
+   "by": "面具非人",
+   "len": "3:22",
+   "desc": "https://www.youtube.com/watch?v=KH8Gsd1HVkA \nKaleidoscope sing by Courtney Act",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1n3411p7t9",
+   "url": "https://www.bilibili.com/video/BV1n3411p7t9",
+   "title": "Polina in Irland(22-3-25)",
+   "by": "春雨逢岩",
+   "len": "23:25",
+   "desc": "bilibili\n波琳娜【乌克兰的波琳娜的个人空间-哔哩哔哩】 https://b23.tv/7wRkM7Y",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16i4y1E7C9",
+   "url": "https://www.bilibili.com/video/BV16i4y1E7C9",
+   "title": "Klon Centaur VS KTR  VS Archer VS ceriatone",
+   "by": "AnotherSideAudio",
+   "len": "6:21",
+   "desc": "youtube",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1hv4y127bG",
+   "url": "https://www.bilibili.com/video/BV1hv4y127bG",
+   "title": "泰科拉软件教学视频-tekla教学视频",
+   "by": "qi7286",
+   "len": "29:15",
+   "desc": "泰科拉软件教学视频-tekla教学视频",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Rt4y1Q7Jz",
+   "url": "https://www.bilibili.com/video/BV1Rt4y1Q7Jz",
+   "title": "SSBIM for Tekla演示教程，转载自官方网站",
+   "by": "郑州周大侠",
+   "len": "20:8",
+   "desc": "SSBIM for Tekla演示教程，转载自官方网站",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ddk7Y2E6m",
+   "url": "https://www.bilibili.com/video/BV1Ddk7Y2E6m",
+   "title": "Tekla节点插件视频教程-ST819&820 天沟托架节点套件",
+   "by": "Tekla石头哥",
+   "len": "5:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Eq4y1H7A5",
+   "url": "https://www.bilibili.com/video/BV1Eq4y1H7A5",
+   "title": "Tekla节点插件视频教程-ST504&505栏杆节点",
+   "by": "Tekla石头哥",
+   "len": "8:4",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV11X4y1K7Px",
+   "url": "https://www.bilibili.com/video/BV11X4y1K7Px",
+   "title": "006-详解tekla创建门钢结构中檩条上的拉条",
+   "by": "海南BIM",
+   "len": "18:7",
+   "desc": "如果想得到视频中的演示源文件，请联系微信xycost即可。\n全部学习视频请到https://space.bilibili.com/286733050/video查看\n公众号”海南BIM“或“CPPDBIM”\n知识店铺 https://k.ruyu.com/6IlP5HB=\n知识星球 https://t.zsxq.com/3vJYrJI\n官方网站 https://xycost.com",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1tQ4y127aF",
+   "url": "https://www.bilibili.com/video/BV1tQ4y127aF",
+   "title": "Tekla节点插件视频教程-ST507转角 处扶手连接",
+   "by": "Tekla石头哥",
+   "len": "4:14",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla purlin cleat connection"
+   ]
+  }
+ ]
+}

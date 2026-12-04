@@ -27,6 +27,11 @@ const RX = {
         S.bodies = []; S.stConns = []; S.stNextConn = 1;
         const members = c.members.map(m => [m.set, m.extra]);
         const ids = members.map(([set, o]) => st.add(Object.assign({ kind: 'member' }, st.ST_SETS[set], o), 'video').id);
+        if (c.gen) {   // GEN video case: every component the generator adds must be green (reported, not written to the gold)
+          const [gk, gp, gq] = c.gen; localStorage.removeItem('ss.connDef'); localStorage.setItem('ss.connDef', JSON.stringify({ [gk]: gq || {} }));
+          try { st.genRun(gk, gp.map(i => ids[i]), []); } finally { localStorage.removeItem('ss.connDef'); }
+          const all = S.stConns.map(cn => ({ type: cn.type, s: st.status(cn.id) })); res[c.name] = { gen: true, k: gk, n: all.length, status: all.every(x => x.s.s === 1) ? 'ok' : 'warn', msgs: all.flatMap(x => x.s.msgs.map(m => x.type + ': ' + m.replace(/^.*?#\d+: /, ''))) }; continue;
+        }
         const [k, ix, q] = c.conns[0]; const r = st.connect(k, ix.map(i => ids[i]), q); const cn = S.stConns[S.stConns.length - 1];
         const s = st.status(cn.id); const p = st.symPos(cn.id);
         const bolts = S.bodies.filter(b => b.st && b.st.conn === cn.id && b.st.kind === 'bolts' && b.st.pts && b.st.pts.length).map(b => b.st.pts.map(P => P[2]));
@@ -38,6 +43,7 @@ const RX = {
   let bad = 0; const gold = {};
   for (const c of CASES) {
     const o = out[c.name], vs = c.videoStatus || {}, fails = [];
+    if (o.gen) { const ok = o.n > 0 && o.status === 'ok'; if (!ok) bad++; console.log(`${ok ? 'ok  ' : 'FAIL'} ${c.name}: GEN ${o.k}, ${o.n} components ${o.status}${o.msgs.length ? ' ' + o.msgs.join(' | ') : ''}`); continue; }
     for (const e of vs.expect || []) {
       const hits = o.msgs.filter(m => RX[e.check].test(m));
       if (!hits.length) { fails.push(`no ${e.check} warning`); continue; }

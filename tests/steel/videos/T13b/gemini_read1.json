@@ -1,0 +1,63 @@
+{
+ "url": "https://www.youtube.com/watch?v=IvpRSlrMMfU",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "timestamps": [
+   {
+    "t": "1:18",
+    "what": "Tensioner brace (13) component selected from the Applications & components catalog."
+   },
+   {
+    "t": "1:23",
+    "what": "Picking the two columns to apply the bracing."
+   },
+   {
+    "t": "1:39",
+    "what": "Opening the component dialog to modify properties."
+   },
+   {
+    "t": "1:46",
+    "what": "Modifying levels in the Picture tab."
+   },
+   {
+    "t": "5:00",
+    "what": "Changing the bracing profile in the Parts tab."
+   },
+   {
+    "t": "6:05",
+    "what": "Changing the bracing configuration to two levels of X-bracing in the General tab."
+   },
+   {
+    "t": "10:13",
+    "what": "Viewing the bracing in an assembly drawing."
+   }
+  ],
+  "parts": "Two columns are picked sequentially.",
+  "rod_profile": "Initially an angle profile, changed to a circular rod profile (RD20, then RD30).",
+  "rod_count_per_bay": "Initially one cross (X-shape), then modified to two stacked crosses.",
+  "end_joint": "Bolted gusset plates connected to the column flanges.",
+  "crossing": "The rods are connected at the center intersection point.",
+  "dialog_values": [
+   {
+    "tab": "Picture",
+    "field": "Levels",
+    "value": "2500, 5000",
+    "t": "6:33"
+   },
+   {
+    "tab": "Parts",
+    "field": "Bracing profile",
+    "value": "RD20",
+    "t": "5:33"
+   },
+   {
+    "tab": "General",
+    "field": "Bracing type",
+    "value": "Stacked X-bracing (two levels)",
+    "t": "6:33"
+   }
+  ],
+  "geometry": "Gusset plates are used at each rod end, featuring 2 bolts per connection. The rods are centered on the column flange.",
+  "views": "3D model view and Assembly drawing view."
+ }
+}

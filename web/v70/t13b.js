@@ -7,34 +7,37 @@
   // bottom / top of the upper cross) and the bracing offset perpendicular to the bracing; Parts tab: the windbracing profile, the translation
   // (the first rod Forwards, the second Backwards, so the rods pass beside each other), the distance between the windbracings (the clear gap),
   // the splitting of the diagonals (none / first / second / both); Joints tab: creation of joints (yes / no), the connection between the main
-  // parts and the rods: Tensioner (7) (web/v70/t7t.js) at every rod end (v69's Windbracing (1) fails rule B on its own: its bearing plate in the
-  // column; Bolted gusset (11) makes no bolts on a round bar). New components only ('t13b: 1'); older T13bs keep v69's cross. Not built: the connection in the bracing cross (Tekla's Seating (30) / Bolted gusset (11) / Central gusset (169) on the split
+  // parts and the bracing: Tensioner (7) (web/v70/t7t.js) at every round bar end, Bolted gusset (11) (web/v70/t11.js) at other profiles' ends
+  // (v69's Windbracing (1) fails rule B on its own: its bearing plate in the column; Bolted gusset (11) makes no bolts on a round bar). Video
+  // read (Gemini, without frames): the default profile L70*70*7, levels 200, then RD20 / RD30 rods, a gusset welded to the column and a plate
+  // on the rod end with 2 bolts. New components only ('t13b: 1'); older T13bs keep v69's cross. Not built: the connection in the bracing cross (Tekla's Seating (30) / Bolted gusset (11) / Central gusset (169) on the split
   // diagonals; split rods meet end to end with no part between them), connected crosses (one gusset for two crosses), the Levels tab (non-parallel
   // main parts: levels are measured along each main part from its lower end), the rotation, the Shorten windbracings UDA (drawings only),
   // Joints dir, Tensioner position (the turnbuckle of Tensioner (7) is not built), the Analysis tab.
   if (CONN.T13b) {
-    Object.assign(CONN.T13b.def, { t13b: 1, nc13b: 1, l113b: 300, l213b: '', l313b: '', l413b: 300, prof: 'D20', dw13b: 10, tr13b: 'fb', of13b: 0, sp13b: 'none', jn13b: 1, ej13b: 'T7t' });
+    Object.assign(CONN.T13b.def, { t13b: 1, nc13b: 1, l113b: 200, l213b: '', l313b: '', l413b: 200, prof: 'L70*70*7', dw13b: 10, tr13b: 'fb', of13b: 0, sp13b: 'none', jn13b: 1, ej13b: 'auto', nb13b: '' });
     Object.assign(ST_LBL, { t13b: 'Tensioner brace (13) as Tekla (one or two crosses, the rods beside each other, joints at the rod ends)',
       nc13b: 'Number of bracing crosses (1 or 2)', l113b: 'Level 1: bottom of the lower cross, from the lower end of each main part',
       l213b: 'Level 2: top of the lower cross, from the lower end (empty = halfway)', l313b: 'Level 3: bottom of the upper cross, from the lower end (empty = level 2)',
       l413b: 'Level 4: top of the upper cross, from the upper end of each main part', dw13b: 'Distance between windbracings (clear gap)',
       tr13b: 'Windbracing translation (first / second)', of13b: 'Bracing offset perpendicular to the bracing', sp13b: 'Splitting the diagonal bracing',
-      jn13b: 'Creation of joints', ej13b: 'Connection between the main parts and the bracing' });
+      jn13b: 'Creation of joints', ej13b: 'Connection between the main parts and the bracing', nb13b: 'Bolts in each joint (Tensioner (7); empty = its default)' });
     if (TKD.T144) {
       const T4 = TKD.T144.tabs, offG = (h, l) => [h, l.map(x => TKF('_' + x, x, { off: 'Not used by this component in SolidSketch' }))];
       TKD.T13b = { help: 'sys_tensioner_brace_13', tabs: [
         { name: 'Picture', groups: [['Bracing levels', [TKF('nc13b', 'Number of bracing crosses', { type: 'sel', dv: 1, opts: [tkOpt(1, '1'), tkOpt(2, '2')] }),
-            TKF('l113b', 'Level 1 (from the lower end)', { dv: 300 }), TKF('l213b', 'Level 2 (from the lower end; empty = halfway)', { dv: '' }),
-            TKF('l313b', 'Level 3 (from the lower end; empty = level 2)', { dv: '' }), TKF('l413b', 'Level 4 (from the upper end)', { dv: 300 })]],
+            TKF('l113b', 'Level 1 (from the lower end)', { dv: 200 }), TKF('l213b', 'Level 2 (from the lower end; empty = halfway)', { dv: '' }),
+            TKF('l313b', 'Level 3 (from the lower end; empty = level 2)', { dv: '' }), TKF('l413b', 'Level 4 (from the upper end)', { dv: 200 })]],
           ['Bracing offset', [TKF('of13b', 'Offset perpendicular to the bracing', { dv: 0 })]], offG('Not built', ['Bracing reference'])] },
         { name: 'Levels', groups: [offG('Not built', ['Direction', 'Calculation of levels'])] },
-        { name: 'Parts', groups: [['Windbracing', [TKF('prof', 'Windbracing profile', { dv: 'D20' }),
+        { name: 'Parts', groups: [['Windbracing', [TKF('prof', 'Windbracing profile', { dv: 'L70*70*7' }),
             TKF('tr13b', 'Windbracing translation', { type: 'sel', dv: 'fb', opts: [tkOpt('fb', 'First Forwards, second Backwards'), tkOpt('bf', 'First Backwards, second Forwards')] }),
             TKF('dw13b', 'Distance between windbracings', { dv: 10 }),
             TKF('sp13b', 'Splitting the diagonal bracing', { type: 'sel', dv: 'none', opts: [tkOpt('none', 'Bracing is not split'), tkOpt('first', 'First diagonal is split'), tkOpt('second', 'Second diagonal is split'), tkOpt('both', 'Both diagonals are split')] })]],
           offG('Not built', ['Windbracing rotation', 'Connecting bracing crosses', 'Shorten windbracings'])] },
         { name: 'Joints', groups: [['Joints', [TKF('jn13b', 'Creation of joints', { type: 'sel', dv: 1, opts: [tkOpt(0, 'No'), tkOpt(1, 'Yes')] }),
-            TKF('ej13b', 'Connection number', { type: 'sel', dv: 'T7t', opts: [tkOpt('T7t', 'Tensioner (7)')] })]],
+            TKF('ej13b', 'Connection number', { type: 'sel', dv: 'auto', opts: [tkOpt('auto', 'Tensioner (7) on round bars, Bolted gusset (11) otherwise')] }),
+            TKF('nb13b', 'Bolts in each joint (Tensioner (7))', { dv: '' })]],
           offG('Not built', ['Tensioner position', 'Connect diagonals with joint number', 'Userjoint application number', 'Joint direction', 'Configuration file'])] },
         { name: 'Joints dir', groups: [offG('Not built', ['Up direction of the joints'])] },
         T4.find(t => t.name === 'General')].filter(Boolean) };
@@ -47,9 +50,9 @@
       if (!A || !B || !A.st || !B.st || A.st.kind !== 'member' || B.st.kind !== 'member') { toast('Pick two parts'); return; }
       const MA = stMF(A.st), MB = stMF(B.st), lo = M => M.c1.z <= M.c2.z ? [M.c1, M.c2] : [M.c2, M.c1];
       const [a0, a1] = lo(MA), [b0, b1] = lo(MB), La = a0.distanceTo(a1), Lb = b0.distanceTo(b1);
-      const prof = q.prof || 'D20', P = stProf(prof); if (!P) { toast(`Unknown profile ${prof}`); return; }
+      const prof = q.prof || 'L70*70*7', P = stProf(prof); if (!P) { toast(`Unknown profile ${prof}`); return; }
       const dR = (P.d || P.b || P.h || 20) * U, num = (v, d) => v === '' || v == null || isNaN(+v) ? d : +v * U;
-      const s1 = num(q.l113b, 300 * U), s4 = num(q.l413b, 300 * U), two = +q.nc13b === 2;
+      const s1 = num(q.l113b, 200 * U), s4 = num(q.l413b, 200 * U), two = +q.nc13b === 2;
       // levels as distances along each main part from its lower end (level 4 from the upper end)
       const lv = L => { const e1 = s1, e4 = L - s4; if (!two) return [[e1, e4]]; const e2 = num(q.l213b, (e1 + e4) / 2), e3 = num(q.l313b, e2); return [[e1, e2], [e3, e4]]; };
       const at = (c0, c1, L, s) => c0.clone().lerp(c1, s / L);
@@ -58,7 +61,7 @@
       if (n.length() < 1e-6 * U) n = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 0, 1), uu); n.normalize();
       const off = (dR + (+q.dw13b || 0) * U) / 2, sg = q.tr13b === 'bf' ? -1 : 1, o0 = (+q.of13b || 0) * U;
       const sh = [n.clone().multiplyScalar(o0 + sg * off), n.clone().multiplyScalar(o0 - sg * off)];
-      const made = [], conns = [];
+      const made = [], conns = [], gk = /^(?:D|RD|ROD)\s*\d+(\.\d+)?$/i.test(prof) ? 'T7t' : 'T11';   // Tensioner (7) on round bars, Bolted gusset (11) otherwise
       const mem = (p1, p2) => { const st = Object.assign({ kind: 'member' }, ST_SETS.BRACING, { name: 'BRACING', prof, p1: p1.toArray(), p2: p2.toArray(), depth: 'Middle', rot: 'Top' }); try { const b = stRecord(st); made.push(b); return b; } catch (e) { toast(e.message || String(e)); return null; } };
       const LA = lv(La), LB = lv(Lb), split = q.sp13b || 'none';
       for (let i = 0; i < LA.length; i++) {
@@ -74,12 +77,12 @@
           // [lower-end part, rod piece at the lower end], [upper-end part, rod piece at the upper end]
           for (const [lowM, r, highM] of [[A, r1, B], [B, r2, A]]) {
             const ends = [[lowM, r[0]], [highM, r[1]]];
-            for (const [M, rr] of ends) if (rr) conns.push(['T7t', [M.id, rr.id]]);
+            for (const [M, rr] of ends) if (rr) conns.push([gk, [M.id, rr.id], gk === 'T7t' && +q.nb13b > 0 ? { nb7t: +q.nb13b } : {}]);
           }
         }
       }
       if (!made.length) return;
-      step(() => { S.bodies = [...S.bodies, ...made]; ensureFolder28('stBrace'); const ids = []; for (const [ck, ps] of conns) { if (!CONN[ck]) continue; stConnAdd(ck, ps, stCQ(ck)); ids.push(...ps); } if (ids.length) stRegen([...new Set(ids)]); }, CN.label);
+      step(() => { S.bodies = [...S.bodies, ...made]; ensureFolder28('stBrace'); const ids = []; for (const [ck, ps, cq] of conns) { if (!CONN[ck]) continue; stConnAdd(ck, ps, Object.assign(stCQ(ck), cq)); ids.push(...ps); } if (ids.length) stRegen([...new Set(ids)]); }, CN.label);
       commit(); stWeldsDraw(); toast(`${CN.label}: ${made.length} parts${conns.length ? ` · ${conns.length} connections` : ''}`);
     };
     window.__st.genRun = (k, p, q) => stGenRun(k, p, q);

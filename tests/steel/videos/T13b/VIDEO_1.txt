@@ -1,0 +1,18 @@
+T13b · Tensioner brace (13) · video 1
+URL: https://www.youtube.com/watch?v=IvpRSlrMMfU (Tritio Darma, "Tekla Structures 2021 - Component Tensioner Brace (13)", 13:21; the title
+  names the component). Metric.
+Read: Gemini (gemini-3-flash-preview, free tier), two reads, READ WITHOUT FRAMES (no frame tool left this cycle: Apify capped, Bright Data
+  suspended, no Scrape.do key in the container): gemini_read1.json (timestamps, parts, profile), gemini_read2.json (dialog values, end
+  joints). The two reads disagree on the number of crosses in the final model (two stacked vs one); values below that both reads give are
+  used; the rest waits for frames.
+1:18-1:23: Tensioner brace (13) from the catalog; the two columns picked.
+1:40: Picture tab: top / bottom distances 200 / 200 (read 2) -> levels 200.
+5:02: Parts tab: the bracing profile L70*70*7 (Tekla's default, angle diagonals after the first apply) -> the v70 default.
+5:10 / 5:33: RD20; 9:16: RD30 (the final model).
+6:05-6:55: two stacked crosses tried (read 1: levels 2500 / 5000).
+8:10: Joints tab: connections at the top and the bottom: yes.
+End joints (both reads): a gusset welded to the column flange, a plate on the rod end, 2 bolts -> Tensioner (7) with 2 bolts.
+10:13: an assembly drawing.
+Case t13b_v1: the final model: one cross, RD30 (D30), levels 200, Tensioner (7) with 2 bolts; HEA300 stand-ins 6000 apart, 6000 high.
+Help: tests/steel/videos/T13b/help_13_2025.txt (Tensioner brace (13), 2025).
+To confirm with frames (read 2's list): 1:40, 5:02, 6:38, 6:55, 8:10, 9:23.

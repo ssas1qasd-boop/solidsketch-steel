@@ -1,0 +1,365 @@
+{
+ "component": "TS56",
+ "names": [
+  "Vertical bracing"
+ ],
+ "queries": [
+  "tekla vertical bracing S56"
+ ],
+ "scrapedo_credits": 0,
+ "log": [
+  {
+   "source": "youtube",
+   "query": "tekla vertical bracing S56",
+   "status": 200,
+   "hits": 3
+  },
+  {
+   "source": "bilibili",
+   "query": "tekla vertical bracing S56",
+   "status": 200,
+   "hits": 20
+  },
+  {
+   "source": "vimeo",
+   "query": "tekla vertical bracing S56",
+   "status": 0,
+   "hits": 0
+  },
+  {
+   "source": "tekla",
+   "query": "tekla vertical bracing S56",
+   "status": 200,
+   "hits": 1
+  }
+ ],
+ "named": [
+  {
+   "src": "youtube",
+   "id": "g4-OcdRI6rI",
+   "url": "https://www.youtube.com/watch?v=g4-OcdRI6rI",
+   "title": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "2:13",
+   "desc": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing | #TwinProfile #Verticalbracing #Bracing Double ...",
+   "names_component": true,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "src": "youtube",
+   "id": "_7qx3dtHeTM",
+   "url": "https://www.youtube.com/watch?v=_7qx3dtHeTM",
+   "title": "Adding Vertical and Horizontal Bracing",
+   "by": "Engineering HUB PRO",
+   "len": "17:03",
+   "desc": "The video illustrates the steps of adding vertical and horizontal bracing to increase the rigidity of the warehouse.",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "g4-OcdRI6rI",
+   "url": "https://www.youtube.com/watch?v=g4-OcdRI6rI",
+   "title": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing in Tekla Structures",
+   "by": "Make Me Engineer",
+   "len": "2:13",
+   "desc": "Double Angle Vertical Bracing | How to Place Double Angle Vertical Bracing | #TwinProfile #Verticalbracing #Bracing Double ...",
+   "names_component": true,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "youtube",
+   "id": "aO1bhghbPRg",
+   "url": "https://www.youtube.com/watch?v=aO1bhghbPRg",
+   "title": "Tekla structures - wind bracing easy",
+   "by": "Lucián Lesňák",
+   "len": "2:21",
+   "desc": "Windbracing by one macro - step by step.",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Zb421E7Zi",
+   "url": "https://www.bilibili.com/video/BV1Zb421E7Zi",
+   "title": "拉力车架DGY 1/10 4WD Rally Chassis ARTR 基本介绍",
+   "by": "七叔的日常",
+   "len": "5:41",
+   "desc": "【东莞玲珑 出品 七叔的日常已上架】很多玩家比较感兴趣的1/10拉力车架，不过要注意这台车的宽度会略大一些，加上轮胎后差不多在200-205mm左右。核型零件来自轮胎更大并且玩的更加暴力的越野车型，所以在强度上不用太多担心，但是很多螺丝是M2的，安装和维修的工具一定要采用高硬度的才行。",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1d24y1Q73v",
+   "url": "https://www.bilibili.com/video/BV1d24y1Q73v",
+   "title": "Tekla节点插件视频教程-ST403双曲截面",
+   "by": "Tekla石头哥",
+   "len": "3:28",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1jw411z7bh",
+   "url": "https://www.bilibili.com/video/BV1jw411z7bh",
+   "title": "Tekla节点插件视频教程-ST611B&C抗风柱Z形节点",
+   "by": "Tekla石头哥",
+   "len": "5:27",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV19M4y1y76H",
+   "url": "https://www.bilibili.com/video/BV19M4y1y76H",
+   "title": "少见的具有导向功能的刚性驱动后桥 GINAF HD 5395 TS",
+   "by": "卡二代",
+   "len": "2:14",
+   "desc": "https://www.youtube.com/watch?v=GLKCjxCy7bA\nGINAF HD 5395 TS 10x6驱动，最后一桥为刚性驱动后桥，但可以偏转一定角度，提升导向性及减少轮胎磨损。额定载重70吨",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1XRyJBpEM7",
+   "url": "https://www.bilibili.com/video/BV1XRyJBpEM7",
+   "title": "QM508旋转楼梯X",
+   "by": "SST钢构人",
+   "len": "20:42",
+   "desc": "QM508旋转楼梯X",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV16A411V753",
+   "url": "https://www.bilibili.com/video/BV16A411V753",
+   "title": "tekla培训教程完整版（周老师）【附tekla在混凝土结构中应用展示】",
+   "by": "稀有的童话",
+   "len": "1205:33",
+   "desc": "转自周老师网络资源http://www.teklaxsteelzhou.com以及youtube\n自用的tekla钢结构教程，特别喜欢他们团队的教学方法，欢迎大家支持周老师的技术团队\r\n最后一集是天宝公司的tekla在混凝土结构中的演示\r\n视频声明：教程来源于网络，自学使用，如有侵权，请联系删除",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1UTg6zKEWf",
+   "url": "https://www.bilibili.com/video/BV1UTg6zKEWf",
+   "title": "Tekla-告别手动开坡口！插件不求人之对齐到零件边缘【每日一例007】",
+   "by": "Tekla钢构巫师",
+   "len": "10:58",
+   "desc": "关注up主，获取更多Tekla OpenAPI的实战案例",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1JwUfY4Eep",
+   "url": "https://www.bilibili.com/video/BV1JwUfY4Eep",
+   "title": "新手入门好选择！2980元拿下14比例四轮驱动金属底盘的工程自卸车遥控模型 卡勃力特K5701 #kabolite #自卸车 #卡车模型 适合新手玩家的专业模型",
+   "by": "机器杰克",
+   "len": "2:31",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ca4y1v7io",
+   "url": "https://www.bilibili.com/video/BV1Ca4y1v7io",
+   "title": "2020 CIP Tekla Formwork模型模板",
+   "by": "Tekla软件",
+   "len": "10:24",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1F2a3zYEA8",
+   "url": "https://www.bilibili.com/video/BV1F2a3zYEA8",
+   "title": "今天把自卸车模型的差速锁装好了测试下网红坡",
+   "by": "Rc玩家-Chen",
+   "len": "3:15",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1so4y147ps",
+   "url": "https://www.bilibili.com/video/BV1so4y147ps",
+   "title": "Tekla联动GH画胎架",
+   "by": "明天你好11111111",
+   "len": "1:5",
+   "desc": "-",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Ds4h66E94",
+   "url": "https://www.bilibili.com/video/BV1Ds4h66E94",
+   "title": "Matteo's RC Movies-Tamiya 6x6 KONGHEAD Fighting Ahead!",
+   "by": "77猫哆哩",
+   "len": "4:35",
+   "desc": "https://www.youtube.com/watch?v=tQQ69n5jpFM&t=53s",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1Mt411r7W3",
+   "url": "https://www.bilibili.com/video/BV1Mt411r7W3",
+   "title": "Tekla新版本教程&技巧",
+   "by": "蜡笔小Y",
+   "len": "54:46",
+   "desc": "Tekla新版本教程&技巧",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1oV411i72W",
+   "url": "https://www.bilibili.com/video/BV1oV411i72W",
+   "title": "TeklaGH-钢结构Tekla图纸视图自动对齐工具",
+   "by": "钢构之芯",
+   "len": "0:55",
+   "desc": "钢结构TeklaGH参数化建模出图",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1iUisBWEDP",
+   "url": "https://www.bilibili.com/video/BV1iUisBWEDP",
+   "title": "Tekla-入门到精通",
+   "by": "工程从业人员",
+   "len": "225:52",
+   "desc": "Tekla-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1bkfdYZEHG",
+   "url": "https://www.bilibili.com/video/BV1bkfdYZEHG",
+   "title": "【Cranes Etc TV】TWH Potain MDT 178 塔式起重机 + 攀爬架",
+   "by": "海屿星明",
+   "len": "14:32",
+   "desc": "转自：https://www.youtube.com/watch?v=KcQ3ZqsmTzk，侵删\nThis was a RETRO review from 2008. 这是一个2008年模型的回顾视频。\nCranes Etc 网站：http://www.cranesetc.co.uk/",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1VW4y1C7Jz",
+   "url": "https://www.bilibili.com/video/BV1VW4y1C7Jz",
+   "title": "tekla钢结构建模视频教程全套-入门到精通",
+   "by": "qi7286",
+   "len": "40:46",
+   "desc": "tekla钢结构建模视频教程全套-入门到精通",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV18L411E7u6",
+   "url": "https://www.bilibili.com/video/BV18L411E7u6",
+   "title": "Tekla节点插件视频教程-ST612门撑节点",
+   "by": "Tekla石头哥",
+   "len": "4:22",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务\nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书\n﻿欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV1NV411J7g6",
+   "url": "https://www.bilibili.com/video/BV1NV411J7g6",
+   "title": "Tekla实战直播课 | 门钢厂房从建模到出图（1）",
+   "by": "Tekla软件",
+   "len": "83:16",
+   "desc": "Tekla中国邀请天津优构图的亢文权老师一起为大家直播。本次课程免费，共11节！适合Tekla软件初级使用者，以及希望体验从建模到出图完整操作过程的用户粉丝。\n凡是参加本次直播课的报名学员，4月31日之前提交模型到2584934116@qq.com，并附上联系人姓名及电话，我们将择优评选出10名优胜模型奖并颁发证书；未获奖的学员，只要提交的模型达到基础合格水平，亦可获得Tekla官方颁发的Tekla在线培训证书。     \n注意：正版用户请使用正版软件，其他用户请使用免费的教育版软件。",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "bilibili",
+   "id": "BV12P4y1x789",
+   "url": "https://www.bilibili.com/video/BV12P4y1x789",
+   "title": "Tekla节点插件视频教程-ST816圆管组合支撑",
+   "by": "Tekla石头哥",
+   "len": "5:16",
+   "desc": "石头哥专业从事TEKLA培训及二次开发插件销售 定制等业务 \nTEKLA官方二次开发合作伙伴 培训后发TEKLA官方证书  \n欢迎加微信18118231202咨询",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  },
+  {
+   "src": "tekla.com",
+   "id": "https://videos.trimble.com/library/categories/tekla",
+   "url": "https://videos.trimble.com/library/categories/tekla",
+   "title": "Webinars",
+   "by": "Tekla",
+   "len": "",
+   "desc": "",
+   "names_component": false,
+   "queries": [
+    "tekla vertical bracing S56"
+   ]
+  }
+ ]
+}

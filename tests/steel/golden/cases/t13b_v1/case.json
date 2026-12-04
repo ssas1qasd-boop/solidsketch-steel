@@ -1,7 +1,7 @@
 {
  "connResult": [],
  "conns": [],
- "description": "Two HEA300 columns 6000 apart, 6000 high: one cross of D20 rods with the defaults: levels 300 from the column ends, the first rod Forwards and the second Backwards with a 10 clear gap, Tensioner (7) at every rod end.",
+ "description": "Video 1 (IvpRSlrMMfU, Tritio Darma, \"Tekla Structures 2021 - Component Tensioner Brace (13)\"; read by Gemini without frames): the final model, one cross of RD30 rods (D30) between two columns (HEA300 stand-ins, 6000 apart, 6000 high), levels 200, a gusset welded to each column flange and a plate on each rod end with 2 bolts (Tensioner (7), 2 bolts).",
  "gen": [
   "T13b",
   [
@@ -9,6 +9,8 @@
    1
   ],
   {
+   "nb13b": 2,
+   "prof": "D30",
    "t13b": 1
   }
  ],
@@ -48,6 +50,6 @@
    "set": "COLUMN"
   }
  ],
- "name": "t13b_std_d20",
+ "name": "t13b_v1",
  "pageErrors": []
 }
