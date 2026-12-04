@@ -27,9 +27,9 @@ class T59V1RecordingTest : T142RecordingBase() {
             openCatalog("Hollow brace wraparound gusset (59)")
             tab("Brace conn"); field("aw59", "5"); shot("dialog59_brace")
             tab("Gusset conn 1"); pick("bolt", "M12"); field("an59", "2"); field("as59", "64"); field("ae59", "38"); shot("dialog59_conn1")
-            val cam = { look(Vec3(1800.0, 0.0, 3800.0), Vec3(0.0, -1.0, 0.15), 6500.0) }
+            val cam = { look(Vec3(400.0, 0.0, 4800.0), Vec3(0.0, -1.0, 0.15), 6000.0) }   // portrait shows about +-1.1 m across at 6 m: every tap within it
             val zb = { x: Double -> 5400.0 - 3900.0 * (x - 150.0) / 3850.0 }
-            val triples = listOf(1500.0 to 3000.0, 2000.0 to 4000.0, 2500.0 to 5000.0).mapIndexed { i, (xb, xf) -> Triple(Vec3(0.0, -150.0, 2500.0 + 300.0 * i), Vec3(xb, -50.0, zb(xb)), Vec3(xf, -10.0, 5650.0)) }
+            val triples = listOf(900.0 to 900.0, 1100.0 to 1100.0, 1300.0 to 1300.0).mapIndexed { i, (xb, xf) -> Triple(Vec3(0.0, -150.0, 4000.0 + 300.0 * i), Vec3(xb, -50.0, zb(xb)), Vec3(xf, -10.0, 5650.0)) }
             pickParts3("T59", cam, triples)
             assertTrue("59 t59 ${q("T59", "t59")}", q("T59", "t59")?.toDoubleOrNull() == 1.0)
             assertTrue("bolt groups ${count("BOLTS")}", count("BOLTS") == 6)

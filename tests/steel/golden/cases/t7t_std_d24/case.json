@@ -1,0 +1,56 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {}
+  ]
+ ],
+ "description": "A D24 rod into the HEA300 column flange (x-z plane), Tensioner (7) with the defaults: gusset 12 welded to the flange, forked plate Part 1 12 x 80, 1 M20 70 from the flange, the rod 110 beyond the bolt and 80 on the plate.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     150,
+     0,
+     4000
+    ],
+    "p2": [
+     4000,
+     0,
+     500
+    ],
+    "prof": "D24"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_std_d24",
+ "pageErrors": []
+}

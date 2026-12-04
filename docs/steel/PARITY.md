@@ -777,6 +777,31 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## T7t · Tensioner (7): one video + Tekla's help page (main session, 2026-12-04; Bracing)
+- **Video:** `En0dtRVaPmE` (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7", 12:36): a rod brace into a column flange; the
+  gusset welded to the flange, the forked plate (Part 1, circular end) on the rod lapped on it, one bolt (3:47 - 6:17), two along the rod
+  (7:57 - 8:47). Apify storyboard skim, then HD frames 3:47-8:47 (640 x 360). Help: det_bracing_tensioner (help_7_2025.txt): "Forked plate
+  is welded to a bracing rod and bolted to a gusset plate. The gusset plate is welded to the main part."; picks: main part, brace.
+- **Built** (`web/v70/t7t.js`, app `FamT7t.kt`, hooked in FamGU.gen after T60w): v69's fork (two lugs straddling the gusset, a pin, a fork
+  body) kept for old T7ts and every non-rod brace. v70, round bars (D / RD / ROD): the gusset in the plane of the face normal and the rod,
+  welded to the main part's face, around the bolts with its bolt edge distance and clipped to the face and just beyond the last bolt; the
+  forked plate in the rod's plane beside it (Part 1: a circular end around the first bolt; Part 2: a simple plate with an end distance), the
+  rod cut back past the last bolt (Fork tab: the rod end distance) and slotted onto the plate (weld length), the bolts along the rod from the
+  face distance, through the forked plate and the gusset; the gusset on side 1 or side 2.
+- **Cases:** t7t_std_d24, t7t_odd_d30_beam (a rod up into a beam's bottom flange, Part 2, 2 M24), t7t_skewed_d20 (out of the column plane),
+  t7t_v1; help page only, not in the video: t7t_help_part2_side2 (Part 2, 15 thick, side 2), t7t_help_gusset_fork_dims (gusset 15, bolt
+  edges 60, face distance 90, plate 100 wide, rod 130 / 100, weld 8). Rule B 0 on all, app = web (a 1 mm shift of the gusset fails all 6),
+  video status green.
+- **Goldens changed:** `comp/s9_gu.json` t7t_standard / t7t_skewed / t7t_nb3 (D rods: Tekla's geometry; t7t_odd_profile keeps v69 with its
+  CHS brace); `comp/s10_hw.json`: the T7t option cases (v69's fork options) now say `t7t: 0` (old components) and keep their v69 bodies
+  exactly; its source line now names tools/golden/cases/s10_hw.js, so the suite's comp step regenerates it with the others.
+- **Decisions (owner may change, HANDOFF):** (1) only new T7ts with a round bar; (2) the rod slotted onto the forked plate (the plate in the
+  rod's plane); (3) the face-to-first-bolt distance (70) and the rod end distance (110, help Plate tab item 7) as the plate's positions;
+  (4) stand-ins D20 / M16 for the video's illegible sizes.
+- **Not built (recorded):** the tensioner (turnbuckle) and extra tensioners, the end plate option (Parameters), the gusset shapes / chamfers /
+  width / height overrides, the UDA and Analysis tabs.
+- **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
+
 ## T60w · Wraparound gusset cross (60): one video + Tekla's help page (main session, 2026-12-04; Bracing)
 - **Video:** `R_RklR-f7EY` ("Tekla Bracing - Wraparound Gusset Cross Connection (60)", 0:59 short, imperial): a plan bracing, WT6X15 braces
   into the corners of a W beam and C8X11.5 channels; each corner gusset PL1/2 held to both beams by upper and lower L3X3X3/8 clip angles,

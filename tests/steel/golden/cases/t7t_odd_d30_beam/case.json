@@ -1,0 +1,65 @@
+{
+ "connResult": [
+  {
+   "id": 1,
+   "ok": true
+  }
+ ],
+ "conns": [
+  [
+   "T7t",
+   [
+    0,
+    1
+   ],
+   {
+    "bolt": 24,
+    "fe7t": 45,
+    "fs7t": "part2",
+    "ft7t": 15,
+    "fw7t": 100,
+    "ge7t": 55,
+    "gt7t": 15,
+    "nb7t": 2,
+    "pb7t": "70"
+   }
+  ]
+ ],
+ "description": "A D30 rod up into the bottom flange of an IPE330 beam: Part 2 plate 15 x 100, 2 M24 at 70, gusset 15.",
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     -500,
+     0,
+     5000
+    ],
+    "p2": [
+     5000,
+     0,
+     5000
+    ],
+    "prof": "IPE330"
+   },
+   "set": "BEAM"
+  },
+  {
+   "extra": {
+    "p1": [
+     500,
+     0,
+     4835
+    ],
+    "p2": [
+     3500,
+     0,
+     1000
+    ],
+    "prof": "D30"
+   },
+   "set": "BRACING"
+  }
+ ],
+ "name": "t7t_odd_d30_beam",
+ "pageErrors": []
+}

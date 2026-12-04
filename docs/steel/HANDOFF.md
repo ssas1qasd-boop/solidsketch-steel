@@ -41,6 +41,11 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **T7t, 2026-12-04:** only new T7ts with a round bar (D / RD / ROD); the rod slotted onto the forked plate; face distance 70 and rod end
+  distance 110 as defaults; stand-ins D20 / M16. s10_hw's T7t option cases keep v69 (`t7t: 0`). Apify cap reached for this cycle (USD
+  3.99 of 4.00): the next frames go through Scrape.do / Bright Data per PARITY.md.
+- **Recording cameras, 2026-12-04:** emulator run 47238232202 (ccc550c): T57V1 / T59V1 stopped at the picks (the column 1.5 m off-centre,
+  out of the portrait view: about +-1.1 m across at 6 m). The pick cameras of T57 / T59 / T60w / T7t are re-centred so every tap lies in view.
 - **T60w, 2026-12-04:** only new T60ws with an open brace; Tekla's pick order; the gusset lapped on the brace back; the brace distances from
   the clip angle legs; stand-ins IPE220 (C8X11.5: v69's stFaceToward takes a channel web as centred, a shared-helper fix would move other
   goldens) and L150*150*15 (WT6X15: no tees in the catalog); the brace set off the web plane so the gusset lies on it (Tekla's work plane).

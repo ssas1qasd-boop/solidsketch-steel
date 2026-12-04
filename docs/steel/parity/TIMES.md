@@ -98,6 +98,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | T57 | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.4 | 1 (+ Tekla help page) | cases: 1 (gusset past the corner faces: clipped) | in progress |
 | T59 | Bracing (GU) | main session | 2026-12-04 | - | 1.5 | 0.6 | 1 (+ family help page) | cases: 1 (the brace into the clip angles: distances from the angle legs) | in progress |
 | T60w | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.1 | 1 (+ help page) | cases: 2 (gusset off the web line; channel / root fillet stand-ins) | in progress |
+| T7t | Bracing (GU) | main session | 2026-12-04 | - | 1.0 | 0.7 | 1 (+ help page) | cases: 0 | in progress |
 
 ## Apify Frameskim ledger (account 1, history)
 (owner rule 2026-11-28, amended 2026-11-29: stop at USD 4.00 of 5.00 a month, every run capped below 4.00; then Scrape.do / HasData / "read without frames"; tools/video/frameskim.py writes this)
@@ -118,7 +119,7 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 ## Apify Frameskim ledger (account 2)
 (owner 2026-11-29: the new APIFY_TOKEN; usage checked before every run, cap below USD 4.00; at 4.00 continue with Scrape.do / read without frames; tools/video/frameskim.py writes this)
 
-**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.30 of 4.00.**
+**Running total, cycle 2026-11-28 - 2026-12-27: USD 3.99 of 4.00.**
 
 | date (UTC) | component | video | range / every / frames | quality | cap USD | run cost USD | month total USD | cycle |
 |---|---|---|---|---|---|---|---|---|
@@ -136,6 +137,8 @@ Hours = real work only, from picking the videos to "accepted (pending phone OK)"
 | 2026-12-04 00:28 | T59 | k3SkZuodwIg | 0:20-10:40 / 40 s / 16 | standard | 0.14 | 0.0600 | 2.5562 | 2026-12-03 - 2027-01-02 |
 | 2026-12-04 00:31 | T59 | k3SkZuodwIg | 3:36-9:36 / 60 s / 7 | hd | 0.65 | 0.6280 | 3.1843 | 2026-12-03 - 2027-01-02 |
 | 2026-12-04 00:45 | T60w | R_RklR-f7EY | 0-58 / 4 s / 15 | standard | 0.14 | 0.1200 | 3.3043 | 2026-12-03 - 2027-01-02 |
+| 2026-12-04 01:01 | T7t | En0dtRVaPmE | 20-740 / 40 s / 18 | standard | 0.15 | 0.0600 | 3.3644 | 2026-12-03 - 2027-01-02 |
+| 2026-12-04 01:03 | T7t | En0dtRVaPmE | 227-527 / 50 s / 7 | hd | 0.64 | 0.6280 | 3.9924 | 2026-12-03 - 2027-01-02 |
 
 ## Scrape.do ledger
 (owner 2026-11-29: Scrape.do, render + residential, 25 credits a call, 1,000 a month; tools/video/sdframe.py writes this)

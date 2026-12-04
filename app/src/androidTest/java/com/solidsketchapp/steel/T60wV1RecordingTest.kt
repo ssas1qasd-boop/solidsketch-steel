@@ -29,9 +29,9 @@ class T60wV1RecordingTest : T142RecordingBase() {
             tab("Gusset"); field("gt60w", "12"); field("ap60w", "L80*80*8"); shot("dialog60w_gusset")
             tab("Gusset conn 1"); field("ag60w", "45"); field("af60w", "45"); field("ae60w", "30"); shot("dialog60w_conn1")
             tab("Brace bolts 1"); field("bn60w", "2"); field("bsp60w", "70"); field("ln60w", "2"); field("lsp60w", "70"); shot("dialog60w_bolts")
-            val cam = { look(Vec3(1500.0, 1000.0, -150.0), Vec3(0.0, 0.0, 1.0), 7000.0) }
+            val cam = { look(Vec3(400.0, 400.0, -150.0), Vec3(0.0, -0.05, 1.0), 7000.0) }   // portrait shows about +-1.3 m across at 7 m: every tap within it
             val by = { x: Double -> 300.0 + 4200.0 * (x - 300.0) / 3700.0 }
-            val triples = listOf(1500.0 to 3000.0, 2000.0 to 4000.0, 2500.0 to 5000.0).mapIndexed { i, (xb, xs) -> Triple(Vec3(0.0, -1500.0 - 300.0 * i, 0.0), Vec3(xb, by(xb), -129.0), Vec3(xs, 0.0, -100.0)) }
+            val triples = listOf(800.0 to 1000.0, 1000.0 to 1200.0, 1200.0 to 800.0).mapIndexed { i, (xb, xs) -> Triple(Vec3(0.0, 1200.0 + 300.0 * i, 0.0), Vec3(xb, by(xb), -129.0), Vec3(xs, 0.0, -100.0)) }
             pickParts3("T60w", cam, triples)
             assertTrue("60w t60w ${q("T60w", "t60w")}", q("T60w", "t60w")?.toDoubleOrNull() == 1.0)
             assertTrue("bolt groups ${count("BOLTS")}", count("BOLTS") == 7)

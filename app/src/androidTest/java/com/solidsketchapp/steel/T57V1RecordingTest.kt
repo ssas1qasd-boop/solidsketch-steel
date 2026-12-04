@@ -27,9 +27,9 @@ class T57V1RecordingTest : T142RecordingBase() {
             openCatalog("Corner bolted gusset (57)")
             tab("Picture"); field("bd57", "10"); field("bd257", "10"); field("ge57", "10"); shot("dialog57_picture")
             tab("Brace bolts 1"); pick("bolt", "M20"); field("bn57", "1"); field("ln57", "2"); shot("dialog57_bolts")
-            val cam = { look(Vec3(1500.0, 0.0, 1000.0), Vec3(0.0, -1.0, 0.15), 6000.0) }
+            val cam = { look(Vec3(300.0, 0.0, 800.0), Vec3(0.0, -1.0, 0.15), 6000.0) }   // portrait shows about +-1.1 m across at 6 m: every tap within it
             val zb = { x: Double -> 2500.0 * (x - 150.0) / 4850.0 }
-            val triples = listOf(1500.0 to -500.0, 2000.0 to -700.0, 1000.0 to 3200.0).mapIndexed { i, (xb, xf) -> Triple(Vec3(0.0, -150.0, 1500.0 + 300.0 * i), Vec3(xb + 1000.0, -40.0, zb(xb + 1000.0)), Vec3(xf, -100.0, -100.0)) }
+            val triples = listOf(900.0 to -350.0, 1000.0 to -500.0, 1100.0 to -650.0).mapIndexed { i, (xb, xf) -> Triple(Vec3(0.0, -150.0, 1500.0 + 300.0 * i), Vec3(xb, -40.0, zb(xb)), Vec3(xf, -100.0, -100.0)) }
             pickParts3("T57", cam, triples)
             assertTrue("57 t57 ${q("T57", "t57")}", q("T57", "t57")?.toDoubleOrNull() == 1.0)
             assertTrue("bolt groups ${count("BOLTS")}", count("BOLTS") == 1)

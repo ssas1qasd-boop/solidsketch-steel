@@ -1,0 +1,15 @@
+T7t · Tensioner (7) · video 1
+URL: https://www.youtube.com/watch?v=En0dtRVaPmE (Tritio Darma, "TUTORIAL TEKLA STRUCTURE - COMPONENT TENSIONER 7", 12:36; the title names
+  the component). Metric (Tekla educational version).
+Read: Apify storyboard skim 0:24-12:16 every 40 s (160 x 90, USD 0.06), then Apify HD frames 3:47-8:47 every 50 s (640 x 360, USD 0.63).
+  No Gemini.
+0:24-2:23: a column and a rod brace modelled; the component catalog.
+3:07-3:47: the Tensioner (7) dialog, Plate tab (tabs: Plate, Fork, Parameters, General, Bolts, Tensioner, Extra tensioners, UDA, Analysis);
+  the gusset on the purple column's flange, the forked plate on the green rod lapped on it, one bolt.
+4:37-5:27: Fork tab: Part 1 (a plate with a circular end) and Part 2 (a simple plate); the forked plate with its round end around the bolt.
+6:17: Parameters tab (the end plate options); the joint from the column side.
+7:07: General tab; the forked plate and the gusset from below.
+7:57-8:47: Tensioner tab (tensioner 1 / part B, not built); two bolts along the rod in the forked plate and the gusset.
+9:28-12:16: the tensioner in the rod, drawings, the end.
+Stand-ins: HEA300 column, D20 rod, M16 bolts (2 at 50), forked plate 70 wide (the sizes are not legible at 640 x 360).
+Help: tests/steel/videos/T7t/help_7_2025.txt (det_bracing_tensioner, 2025).

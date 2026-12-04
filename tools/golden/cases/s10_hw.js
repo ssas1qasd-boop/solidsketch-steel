@@ -8,11 +8,13 @@ const VARY = {
   SP: { gap: 20, tp: 25, tfp: 20, twp: 12, cols: 3, wrows: 3, pitch: 100, e: 50, ext: 40, bolt: 24, grade: '10.9', n: 6, Ls: 750 },
 };
 const FAM = { T102t: 'GU', T103t: 'GU', T7t: 'GU', T1w: 'GU', T16: 'GU', T52: 'GU', T1c: 'PU', T2c: 'PU', T133: 'SP', T135: 'SP' };
+// v70 replaced these with Tekla's geometry for new components (web/v70/t7t.js: 't7t: 1'); the options here are v69's, so they stay on the v69 build
+const OLD = { T7t: { t7t: 0 } };
 const out = {};
 for (const [k, fam] of Object.entries(FAM)) {
   const base = Object.entries(s9).find(([n, c]) => c.k === k && /standard/.test(n)) || Object.entries(s9).find(([, c]) => c.k === k);
   if (!base) throw new Error('no S9 case for ' + k);
   const [, c] = base;
-  for (const [o, v] of Object.entries(VARY[fam])) out[`${k.toLowerCase()}_${o}_${String(v).replace(/[^a-z0-9]/gi, '')}`] = Object.assign({}, c, { q: Object.assign({}, c.q || {}, { [o]: v }) });
+  for (const [o, v] of Object.entries(VARY[fam])) out[`${k.toLowerCase()}_${o}_${String(v).replace(/[^a-z0-9]/gi, '')}`] = Object.assign({}, c, { q: Object.assign({}, c.q || {}, OLD[k] || {}, { [o]: v }) });
 }
 module.exports = out;
