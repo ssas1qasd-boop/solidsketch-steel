@@ -41,6 +41,9 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
 - **Bright Data suspended, 2026-12-03 23:43 (owner, please check the account):** frames.yml failed with "403 Auth Failed (customer_suspended)"
   (743.3 of 1024 MB used, so not the monthly cap). Frames now come from Apify Frameskim (account 2, USD 1.26 of 4.00 after T105; 640 x 360
   only, so dialog values are read with care). frames.yml stays as it is; nothing is retried on Bright Data until the owner says so.
+- **TS56, 2026-12-04:** new TS56s (`ts56: 1`): the two taps are the bay's opposite corners (Tekla picks four corner points; the app's pick
+  is two parts with their taps); X diagonals beside each other; v69's joints (Tube gusset (20) on round bars / tubes, Bolted gusset (11)
+  otherwise). TS55 (Windbracing) has no video: BLOCKED (the only candidate shows S56).
 - **T13c, 2026-12-04:** new T13cs (`t13c: 1`) = T13b + a compression bar at the top level of each cross (its profile empty = the diagonals',
   a rise above the top level), joined like the diagonals. No help page reachable: the options beyond the video are the dialog's own.
 - **Emulator runs and pushes, 2026-12-04:** a push to the branch starts "Emulator UI tests" and cancels the run in progress (concurrency per
@@ -53,7 +56,7 @@ Read first: `CLAUDE.md` (the acceptance / pace rule), `docs/steel/PARITY.md` (Gr
   be used). Gemini: gemini-flash-latest's daily quota used up (429); gemini-3-flash-preview (free tier) still answers, so video reads go on
   with it, marked "read without frames"; parity PNGs wait for frames.
 - **Video search, 2026-12-04:** no video names TS3, TS46, TS47, TS48, TS49 (BLOCKED), nor T2c, T15, T61p, T70, T113 (BLOCKED, Group 4).
-  Candidates to check: TS55 (aO1bhghbPRg), TS56 (g4-OcdRI6rI, double angle vertical bracing: maybe not S56), T1c (CbOBUXL_4EI,
+  Checked: aO1bhghbPRg shows S56 (used for TS56), g4-OcdRI6rI is not S56 (TS55 BLOCKED). Candidates to check: T1c (CbOBUXL_4EI,
   froi0jRFbCM, ...), T50p (aduU8CEmRW4), T93 (Q_qGxyao8kc), Tpc (OzuPbfIglTc). Tekla's help page for 13 with compression bar: every URL
   tried answered 404 and help.trimble.com answers a headless browser with a bot check (not worked around): T13c is built from its video.
 - **T7t, 2026-12-04:** only new T7ts with a round bar (D / RD / ROD); the rod slotted onto the forked plate; face distance 70 and rod end

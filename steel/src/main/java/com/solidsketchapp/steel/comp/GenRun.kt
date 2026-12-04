@@ -107,7 +107,26 @@ class GenRun(private val data: SteelData, private val doc: DocumentApi, private 
                 val r = mem(if (br) "BRIDGING" else "PURLIN", qs("prof", if (br) "D16" else "IPE160"), pa.add(D3.Z, if (br) 0.0 else MA.h / 2), pb.add(D3.Z, if (br) 0.0 else MB.h / 2), extra)
                 if (r != null && !br) { conns += "Tpc" to listOf(A, "$ref$r"); conns += "Tpc" to listOf(B, "$ref$r") }
                 x += if (br) L else s } }
-        if (kind == "rodcross" && ((k == "T13b" && Js.num(q["t13b"]) == 1.0) || (k == "T13c" && Js.num(q["t13c"]) == 1.0))) {
+        if (k == "TS56" && kind == "xbrace" && Js.num(q["ts56"]) == 1.0) {
+            // v70 TS56 (web/v70/ts56.js): Tekla's Vertical bracing (S56): X or one diagonal in the bay between the picked points, beside each other, joints at the ends
+            val prof = qs("prof", "PL80*10"); val pp = data.profiles.lookup(prof) ?: return "Unknown profile $prof"
+            fun proj(m: MemberFrame, x: D3): D3 { val t = (x - m.c1) dot m.a; return m.c1.add(m.a, t) }
+            val LA = MA.c1.distanceTo(MA.c2); val ins = q["in56"].let { e -> if (e == null || e is kotlinx.serialization.json.JsonNull || (e is JsonPrimitive && e.isString && e.content == "") || Js.num(e).isNaN()) 300.0 else Js.num(e) }
+            val p0 = pts.getOrNull(0); val p1 = pts.getOrNull(1)
+            val P1: D3; val P1b: D3
+            if (p0 != null && p1 != null) { P1 = proj(MA, D3(p0[0], p0[1], p0[2])); val P2t = proj(MB, D3(p1[0], p1[1], p1[2])); P1b = proj(MA, P2t) }
+            else { P1 = MA.c1.add(MA.a, ins); P1b = MA.c1.add(MA.a, LA - ins) }
+            val P2 = proj(MB, P1b); val P2b = proj(MB, P1)
+            var n = MA.a cross (P2 - P1); if (n.length() < 1e-6) n = D3.Z cross (P2 - P1); n = n.normalize()
+            val dR = listOf(pp.d, pp.b, pp.h).firstOrNull { it != null && it != 0.0 && !it.isNaN() } ?: 20.0
+            val x = Js.str(q["ty56"]) != "single"; val dw = if (Js.truthy(q["dw56"])) Js.num(q["dw56"]) else 0.0; val off = if (x) (dR + dw) / 2 else 0.0
+            val sg = if (Js.str(q["tr56"]) == "bf") -1.0 else 1.0; val o0 = if (Js.truthy(q["of56"])) Js.num(q["of56"]) else 0.0
+            val sh = listOf(n * (o0 + sg * off), n * (o0 - sg * off))
+            val gk = if (pp.kind == "O" || pp.kind == "R" || Regex("^(?:D|RD|ROD)\\s*\\d+(\\.\\d+)?$", RegexOption.IGNORE_CASE).matches(prof)) "T20" else "T11"
+            val ds = mutableListOf(Triple(P1, P2, 0)); if (x) ds += Triple(P2b, P1b, 1)
+            for ((a1, a2, i) in ds) { val r = mem("BRACING", prof, a1 + sh[i], a2 + sh[i])
+                if (r != null && Js.num(q["jn56"]) == 1.0) { val ms = if (i == 0) listOf(A, B) else listOf(B, A); conns += gk to listOf(ms[0], "$ref$r"); conns += gk to listOf(ms[1], "$ref$r") } }
+        } else         if (kind == "rodcross" && ((k == "T13b" && Js.num(q["t13b"]) == 1.0) || (k == "T13c" && Js.num(q["t13c"]) == 1.0))) {
             // v70 T13b (web/v70/t13b.js): Tekla's Tensioner brace (13): one or two crosses, the rods Forwards / Backwards of the plane, Tensioner (7) at the rod ends
             val (a0, a1) = lo(MA); val (b0, b1) = lo(MB); val La = a0.distanceTo(a1); val Lb = b0.distanceTo(b1)
             val prof = qs("prof", "L70*70*7"); val pp = data.profiles.lookup(prof) ?: return "Unknown profile $prof"

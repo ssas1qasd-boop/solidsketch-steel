@@ -1,0 +1,56 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Dialog only, not in the video: X of D20 from the picked points, the translation reversed, a 20 clear gap.",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "dw56": 20,
+   "prof": "D20",
+   "tr56": "bf",
+   "ts56": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_help_bf_gap",
+ "pageErrors": []
+}

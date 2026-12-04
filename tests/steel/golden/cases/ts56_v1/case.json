@@ -1,0 +1,55 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Video 1 (aO1bhghbPRg, Lucián Lesňák, \"Tekla structures - wind bracing easy\"; read by Gemini without frames): X bracing of ROD50 (D50), offset 40 from the frame plane, Tube gusset (20) at every end; HEA300 column stand-ins 6000 apart, 6000 high, corners 300 from the column ends.",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "of56": 40,
+   "prof": "D50",
+   "ts56": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_v1",
+ "pageErrors": []
+}

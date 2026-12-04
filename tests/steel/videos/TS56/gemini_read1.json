@@ -1,0 +1,51 @@
+{
+ "url": "https://www.youtube.com/watch?v=aO1bhghbPRg",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "selection": "two beams (top and bottom) and then four points defining the corners of the bracing area (bottom-left, top-right, top-left, bottom-right)",
+  "tabs": [
+   {
+    "tab": "Parts (Prvky)",
+    "fields": [
+     {
+      "field": "Diagonals (Diagon\u00e1ly) profile",
+      "value": "ROD50",
+      "t": "1:14"
+     }
+    ]
+   },
+   {
+    "tab": "Parameters (Parametry)",
+    "fields": [
+     {
+      "field": "Bracing type",
+      "value": "X-bracing (first icon)",
+      "t": "1:24"
+     },
+     {
+      "field": "Offset (Odsazen\u00ed)",
+      "value": "40.00",
+      "t": "1:24"
+     },
+     {
+      "field": "Connection (Spoj)",
+      "value": "Component 20 (Sty\u010dn\u00edk pro trubku)",
+      "t": "1:28"
+     }
+    ]
+   }
+  ],
+  "bracing_types_offered": "X-bracing, single diagonal (left or right), K-bracing, and V-bracing; X-bracing is chosen",
+  "geometry": "The diagonals are round bars (ROD50) that cross each other, ending at the four points picked by the user. An offset of 40mm is applied to position them relative to the frame plane.",
+  "end_connections": "S56 is configured to use an external component (20) to handle the connections at the diagonal ends.",
+  "component20": "Component 20 (Gusset for tubes) creates a gusset plate welded to the main member, a connection plate on the rod end, and a single M20 bolt connecting them.",
+  "final_state": "A complete X-bracing system using round bars with gusseted and bolted connections at all four corners of the bay.",
+  "frames_to_check": [
+   "0:55",
+   "1:14",
+   "1:24",
+   "1:41",
+   "2:15"
+  ]
+ }
+}

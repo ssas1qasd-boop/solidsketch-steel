@@ -10,10 +10,10 @@ for (const k of ['T13b', 'T13c', 'TS3']) {   // rodcross: T1w on both columns (T
   C[k + '_odd'] = { k, members: [col(0, 0, 5000, { prof: 'HEB240', rot: 'Top' }), col(5000, 0, 5000, { prof: 'HEB240', rot: 'Top' })], q: Object.assign({}, o, { prof: 'D24' }) };
   C[k + '_skew'] = { k, members: [col(0, 0, 6000), col(5500, 1500, 7500)], q: k === 'TS3' ? undefined : o };
 }
-C.TS56_std = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)] };
-C.TS56_odd = { k: 'TS56', members: [col(0, 0, 6000, { prof: 'HEB300' }), col(6000, 0, 6000, { prof: 'HEB300' })], q: { prof: 'L80x8' } };
-C.TS56_skew = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 800, 7000)] };
-C.TS56_tube = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { prof: 'SHS100x5' } };
+C.TS56_std = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { ts56: 0 } };   // v69's cross (ts56: 0; the Tekla TS56 is in ts56.js)
+C.TS56_odd = { k: 'TS56', members: [col(0, 0, 6000, { prof: 'HEB300' }), col(6000, 0, 6000, { prof: 'HEB300' })], q: { prof: 'L80x8', ts56: 0 } };
+C.TS56_skew = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 800, 7000)], q: { ts56: 0 } };
+C.TS56_tube = { k: 'TS56', members: [col(0, 0, 6000), col(6000, 0, 6000)], q: { prof: 'SHS100x5', ts56: 0 } };
 for (const k of ['TS46', 'TS47', 'TS48', 'TS49']) {   // tube: one brace, T20
   C[k + '_std'] = { k, members: [col(0, 0, 6000), col(6000, 0, 6000)] };
   C[k + '_odd'] = { k, members: [col(0, 0, 6000, { prof: 'HEB260' }), col(5000, 0, 6000, { prof: 'HEB260' })], q: { prof: 'RHS120x80x5' } };

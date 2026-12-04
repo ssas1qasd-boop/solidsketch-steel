@@ -1,0 +1,55 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Two HEB240 columns 5000 apart: D24 diagonals, offset 40 from the frame plane, Tube gusset (20) at every end.",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "of56": 40,
+   "prof": "D24",
+   "ts56": 1
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     5000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     5000,
+     0,
+     0
+    ],
+    "p2": [
+     5000,
+     0,
+     5000
+    ],
+    "prof": "HEB240",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_odd_heb240_d24",
+ "pageErrors": []
+}

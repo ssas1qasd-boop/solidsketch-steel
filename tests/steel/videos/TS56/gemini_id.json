@@ -1,0 +1,41 @@
+{
+ "url": "https://www.youtube.com/watch?v=aO1bhghbPRg",
+ "model": "gemini-3-flash-preview",
+ "answer": {
+  "components": [
+   {
+    "name": "Vertik\u00e1ln\u00ed ztu\u017een\u00ed",
+    "number": "S56",
+    "t": "0:06"
+   },
+   {
+    "name": "Sty\u010dn\u00edk pro trubku",
+    "number": "20",
+    "t": "1:41"
+   }
+  ],
+  "parts_picked": "For S56: two beams and points to define the bracing layout. For 20: bracing member and supporting beam.",
+  "result": "Vertical cross bracing and gusset plate connections.",
+  "dialog_tabs": "S56: Obr\u00e1zek, Prvky, Parametry, \u0160rouby. 20: Obr\u00e1zek, Sty\u010dn\u00edk, V\u00fdztuhy, P\u0159\u00edpoj ztu\u017een\u00ed, P\u0159\u00edpoj p\u0159es sty\u010dn\u00edk, Anal\u00fdza.",
+  "dialog_values": [
+   {
+    "tab": "Prvky",
+    "field": "Diagon\u00e1ly",
+    "value": "ROD50",
+    "t": "1:15"
+   },
+   {
+    "tab": "Parametry",
+    "field": "Typ ztu\u017een\u00ed",
+    "value": "X-ztu\u017een\u00ed",
+    "t": "1:28"
+   },
+   {
+    "tab": "Sty\u010dn\u00edk",
+    "field": "Typ sty\u010dn\u00edku",
+    "value": "K\u0159\u00ed\u017eov\u00fd",
+    "t": "1:45"
+   }
+  ]
+ }
+}

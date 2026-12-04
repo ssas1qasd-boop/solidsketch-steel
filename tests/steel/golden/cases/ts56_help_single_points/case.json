@@ -1,0 +1,55 @@
+{
+ "connResult": [],
+ "conns": [],
+ "description": "Dialog only, not in the video: a single L70*70*7 diagonal between two columns from the picked points (the first column at 800, the second at 5200).",
+ "gen": [
+  "TS56",
+  [
+   0,
+   1
+  ],
+  {
+   "prof": "L70*70*7",
+   "ts56": 1,
+   "ty56": "single"
+  }
+ ],
+ "members": [
+  {
+   "extra": {
+    "p1": [
+     0,
+     0,
+     0
+    ],
+    "p2": [
+     0,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  },
+  {
+   "extra": {
+    "p1": [
+     6000,
+     0,
+     0
+    ],
+    "p2": [
+     6000,
+     0,
+     6000
+    ],
+    "prof": "HEA300",
+    "rot": "Top"
+   },
+   "set": "COLUMN"
+  }
+ ],
+ "name": "ts56_help_single_points",
+ "pageErrors": []
+}

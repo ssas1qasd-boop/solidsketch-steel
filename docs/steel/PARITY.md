@@ -777,6 +777,25 @@ goldens, the report). Never sit idle waiting for CI.
   optimisation, braces 2-10, seal plates for hollow braces, slotted holes, the Analysis tab.
 - **Status:** in progress (goldens, rule B, app = web done; full suite, emulator recording and parity PNG to follow).
 
+## TS56 · Vertical bracing (S56): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
+- **Video:** `aO1bhghbPRg` (Lucián Lesňák, "Tekla structures - wind bracing easy", 2:21, Czech UI), found while searching TS55 and identified
+  by Gemini as Vertical bracing (S56); **read without frames** (VIDEO_1.txt): two parts and the bay's corners picked; Parts tab: diagonals
+  ROD50; Parameters tab: bracing type X (X / single / K / V offered), offset 40, connection component 20 at the diagonal ends.
+- **Built** (`web/v70/ts56.js` wrapping stGenRun, app `GenRun.kt` TS56 branch): v69's xbrace kept for old TS56s (`ts56: 0`). v70 (`ts56: 1`):
+  the corners from the two picked points (opposite corners; the other two are their projections on the other part; no points: 300 from the
+  first part's ends), X (the diagonals beside each other with a clear gap, translation first Forwards / Backwards) or a single diagonal, the
+  offset from the frame plane, Tube gusset (20) at round bar / tube ends, Bolted gusset (11) otherwise (v69's choice of joint).
+- **Cases:** ts56_std_pl80 (no points: v69's profile and corners), ts56_odd_heb240_d24 (D24, offset 40, T20), ts56_skewed_cols (L70, corner
+  distance 400), ts56_v1 (D50, offset 40, T20; video status green); dialog only, not in the video (no help page): ts56_help_single_points
+  (one diagonal from the picked points), ts56_help_bf_gap (X from the picked points, translation reversed, gap 20). Rule B 0 on all, no two
+  bodies intersect, app = web (S9GenTest, gen/ts56.json; a 1 mm offset in the app fails all 6).
+- **Goldens changed:** gen/s9_gen.json TS56_* now say `ts56: 0` (v69's bracing, bodies unchanged).
+- **Recording:** TS56V1RecordingTest (the taps on the columns are the corners; the parity option, a single diagonal, on bay 2).
+- **To check with frames:** Gemini describes component 20 as a gusset plus a plate on the rod end with one M20; SolidSketch's Tube gusset
+  (20) welds a round bar to the gusset (no bolt).
+- **Not built (recorded):** the K and V types, the Bolts tab (the joints' own bolts are used), picking four corner points (two taps).
+- **Status:** in progress: goldens, rule B, app = web, video status done; the parity PNG needs a video frame.
+
 ## T13c · Tensioner brace and compression bar (13): one video, no help page reachable (main session, 2026-12-04; Bracing, GEN)
 - **Video:** `NQmfdzY8RMU` (Tritio Darma, 17:09), **read without frames** (one Gemini read, gemini-3-flash-preview; VIDEO_1.txt): the diagonals
   pass beside each other, a gusset welded to each column with the diagonal and the compression bar bolted to it (2 bolts each), the final
